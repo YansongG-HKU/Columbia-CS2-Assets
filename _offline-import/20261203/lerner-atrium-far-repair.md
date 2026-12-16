@@ -1,0 +1,9 @@
+# Lerner Hall: restore the far silhouette of the sloped atrium canopy
+
+![Reopened far model: two matching before / after views](./lerner-atrium-far-repair.jpg)
+
+The main and mid-distance assets retain the sloped atrium roof in their window submesh. Its far replacement was a flat slab that exposed a dark patch and omitted the slope. The local candidate restores the source LOD1 canopy height and adds two covered side returns above the wings. It reuses a guarded inset of the replaced roof's texture region for muted blue glazing; the existing front atrium provides the comparison values for the material masks. This is an opaque baked far-distance representation, not a new transparency mode or an in-game test.
+
+- Blender reopened all seven FBX files. Body triangle counts 30,708 / 23,652 / 90; near/mid add 238 glass and 956 window triangles each. No zero-area geometry or exact same-facing duplicate triangles in the scan. All 10 PNGs decode. Existing near/mid printed point-sampled details remain (9,911 / 7,775, each at most 0.128 m² in the inspected main body), not a claim of globally noncollapsed UVs. Near/mid entrance lettering and other geometry are unchanged in this step.
+- Comparing reopened far and the reference glass submesh: 484 roof height samples, maximum height discrepancy under 0.004 mm (earlier up to 4.164 m in the same grid), 86 other far triangles match with identical per-corner UV coordinates and less than 0.007 mm position drift. The final far asset stays 72 × 72 m on the established pivot. In 16 whole-building views against the combined LOD1 body, glass and windows, worst projected overlap 98.24%; no new sample rays outside both the prior far and reference silhouettes.
+- Only verification text and images are stored in this draft PR. No binary model transfer, Editor import, in-game material test, packaging or release.
