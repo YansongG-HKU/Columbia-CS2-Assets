@@ -1,0 +1,5 @@
+# 2026-12-14 model-stage follow-up
+
+St. Paul’s Chapel trial inputs were read from the pinned clean local candidate, not from Columbia Next. Blender 4.3.2 found **two zero-area polygons in each of the main and LOD1 body** at the `1e-11 m²` local-face threshold. Removing just these polygons from copies and exporting/reimporting gives **22,655 → 22,653** and **15,571 → 15,569** triangles respectively, both without zero-area polygons. Positive-area oriented world-position/UV face multisets (rounded to 5/6 decimals), material-slot names, pivot transform and mesh/object naming matched the original. Special glazing and window FBX and far geometry were left untouched. Actual far on this source version is 1,396 triangles; the older 616-triangle observation is not proof of this candidate’s geometry.
+
+Local-only candidate SHA-256: main `e7ca1c63c8238f5481642bc49c453d8c40f4d655c9f4f1588c309cfb8dfdffe7`; LOD1 `f582ccb47af94a867f6c936aa66c56ba77dae5ce67907a4e20372dbbc609bb8b`. These binaries have not been uploaded; existing LFS rules are unchanged. Window count, normals, visible equivalence and the far ControlMask remain open; no Editor, formal package or release.

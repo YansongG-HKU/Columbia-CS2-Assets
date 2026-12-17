@@ -1,0 +1,5 @@
+# Havemeyer Hall — what the near and mid UV warnings cover
+
+All 53,258 main and 27,898 mid warnings were triangles whose three UVs coincide, not line-collapsed charts. The exact same dark atlas point accounts for 40,536 main and 20,424 mid triangles (60,960 / 81,156). Its normal sample is neutral and its emissive sample is black. In the [diagnostic image](./havemeyer-dominant-swatch.jpg) the point is painted magenta for identification only: it follows the repeated recessed windows and their grids, not the brick facades. Retain that shared sample rather than bulk-remapping the whole building.
+
+For the dominant sample, the SW/NE first-hit projections found 1,841/1,991 main and 1,321/1,470 mid hits. Other point samples produced 331/358 main and 258/280 mid hits in those same views. Those other samples still need site-specific inspection; counts alone do not show an error. This comparison shows the body alone in Blender, not the final window materials in game. No mesh or texture was changed.

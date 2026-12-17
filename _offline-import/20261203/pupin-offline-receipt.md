@@ -1,0 +1,6 @@
+# Pupin Hall — offline model acceptance
+
+- Bodies 82,336 / 54,880 / 300 triangles. Blender 4.3.2 reopened all seven FBX meshes. No defined zero-area or same-facing duplicates, or out-of-range UVs. The 10,168 point-sampled UV triangles per near/mid mesh are unchanged; no line-collapsed triangles were found in those meshes. Main and middle body, glazing and window FBX files unchanged.
+- LOD2 restores the recessed roof and stone parapet with 48 triangles. Notes: deck p95 top-ray error vs LOD1 0.75 → 0.05 m in 19,457 deck hits; no new lost roof hits relative to the prior far roof. 16-view worst silhouette IoU 98.487%, four recovered observations, zero losses/outside. LOD2 roof/plinth normals corrected on 16 planar faces; 625 bad dome-normal texels repaired in a guarded area. Roof material patch does not overwrite prior UV owners.
+- After clipping the roof edge, 44 facade-loop UV coordinates were re-anchored to the original world-height mapping. All positive window samples preserved exactly on four cardinal projections; max offset to the other tier's night-window footprint 0.213 m on the 0.15 m grid. Original far roof mass and dome geometry heights still set the silhouette.
+- [Blender day/night comparison](pupin-final-offline-model.jpg). Editor import, game play, package and release not run; no source binaries in this commit.
