@@ -1,0 +1,6 @@
+# Kent Hall — offline model acceptance
+
+- Blender 4.3.2 reopened 7 FBX files, with zero defined zero-area triangles, same-facing duplicates, collapsed UV triangles or out-of-range UVs. Body triangles 53,876 / 30,956 / 712. Ten PNG files decoded, five LOD1 texture aliases resolve.
+- LOD2 restores four chimney stacks from LOD1 (640 → 712 triangles); the new atlas patch does not overwrite previously used UV pixels. Copied 18 loop normals from the matching LOD1 roof corners; tangents were orthogonalized locally. Near/mid body files unchanged. Named window and glass slots restored without mesh or UV changes.
+- 16-view silhouette minimum remains 96.875%, 38 recovered samples, zero lost or outside samples relative to the previous far silhouette and LOD1. The +/-0.35 m side-eave simplification is retained. Far emissive map unchanged. In four orthographic cardinal projections sampled every 0.15 m, nearest same-side middle window footprint distances p95 ≤0.15 m and max 0.336 m; no far light sample is >0.5 m away. Count of exact hits is unchanged by the roof repair.
+- [Blender day/night comparison](kent-final-offline-model.jpg). Preview is model-stage evidence only. The Editor, game, packaging and release were not run. No source asset binaries are included in this commit.
