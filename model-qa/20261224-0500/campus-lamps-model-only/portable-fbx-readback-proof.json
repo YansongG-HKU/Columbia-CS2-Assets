@@ -1,0 +1,67 @@
+{
+  "NA_ColumbiaMorningsideEagleGlobe": [
+    {
+      "file": "NA_ColumbiaMorningsideEagleGlobe.fbx",
+      "triangles": 998,
+      "portable_sha256": "64f6037d45879b3f1fbcda5bea9bf2803f40221dae49d8ceea29cd9da995c1e3",
+      "geometry_UV_normals_identical": true,
+      "absolute_path_fields_removed": 1,
+      "resolved_texture_files": [
+        {
+          "file": "NA_ColumbiaMorningsideEagleGlobe_BaseColor.png",
+          "exists": true
+        },
+        {
+          "file": "NA_ColumbiaMorningsideEagleGlobe_Emissive.png",
+          "exists": true
+        },
+        {
+          "file": "NA_ColumbiaMorningsideEagleGlobe_Normal.png",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "file": "NA_ColumbiaMorningsideEagleGlobe_LOD1.fbx",
+      "triangles": 626,
+      "portable_sha256": "3988c3bfa6797bf1c373bb7f37d406cd0e08ff9f9edbdf24ccf62db8d52235d9",
+      "geometry_UV_normals_identical": true,
+      "absolute_path_fields_removed": 1,
+      "resolved_texture_files": [
+        {
+          "file": "NA_ColumbiaMorningsideEagleGlobe_BaseColor.png",
+          "exists": true
+        },
+        {
+          "file": "NA_ColumbiaMorningsideEagleGlobe_Emissive.png",
+          "exists": true
+        },
+        {
+          "file": "NA_ColumbiaMorningsideEagleGlobe_Normal.png",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "file": "NA_ColumbiaMorningsideEagleGlobe_LOD2.fbx",
+      "triangles": 362,
+      "portable_sha256": "9c3e840561f40eb99606f1308d57303508870c83a464826562c05a712100996b",
+      "geometry_UV_normals_identical": true,
+      "absolute_path_fields_removed": 1,
+      "resolved_texture_files": [
+        {
+          "file": "NA_ColumbiaMorningsideEagleGlobe_LOD2_BaseColor.png",
+          "exists": true
+        },
+        {
+          "file": "NA_ColumbiaMorningsideEagleGlobe_LOD2_Emissive.png",
+          "exists": true
+        },
+        {
+          "file": "NA_ColumbiaMorningsideEagleGlobe_LOD2_Normal.png",
+          "exists": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "NA_ColumbiaMorningsideEagleGlobe": {
+    "source": "Grand Light contractor historic Columbia bronze post restoration, confirmed 18-inch opal globe, original independently sculpted eagle finial and original estimated proportions; total height and base form not field measured, no source mesh or photo copied. Not Low Steps multi-globe architecture lamp. Actual eagle feathers artistic approximation; no survey-grade claim.",
+    "editor_light_effect_required": true,
+    "editor_light_anchor_m": [
+      0,
+      0,
+      3.02
+    ],
+    "effect_CCT_K": null,
+    "distribution_family": "approximate opal globe ambient light; exact source CCT and output not established",
+    "tiers": {
+      "Main": {
+        "triangles": 998,
+        "bronze_eagle_triangles": 230,
+        "closed_boundary_edges": 0,
+        "overconnected_edges": 0,
+        "directed_edge_errors": 0,
+        "positive_UV_triangles": 998,
+        "UV_overlap_pairs": 0,
+        "globe_emission_probes": 1344,
+        "bronze_nonemissive_probes": 5642,
+        "bronze_emission_leak_probes": 0,
+        "bounds_m": [
+          [
+            -0.22859999537467957,
+            -0.22859950363636017,
+            -2.150552802504535e-08
+          ],
+          [
+            0.22859999537467957,
+            0.22860048711299896,
+            3.729933500289917
+          ]
+        ],
+        "verified_globe_diameter_m": 0.4572,
+        "readback_error": 6.07222318649292e-07,
+        "normal_error_degrees": 0.006423725173801447,
+        "sha256": "3c03b7716eaf381a82ce95975b30e87bfd0bceaf36f2aadf61f17159ba0ff740",
+        "physical_connected_components": 6,
+        "ground_reachable_components": 6,
+        "support_bridges": [
+          {
+            "component_pair": "cast ankle-to-body",
+            "source_gap_m": 0.016328535974025726,
+            "source_nearest_points": [
+              [
+                -0.027136586606502533,
+                -0.008384705521166325,
+                3.48361873626709
+              ],
+              [
+                -0.026658428832888603,
+                0.006659441161900759,
+                3.4899485111236572
+              ]
+            ],
+            "added_triangles": 8,
+            "actual_intersection_counts": [
+              8,
+              11
+            ]
+          },
+          {
+            "component_pair": "cast ankle-to-body",
+            "source_gap_m": 0.011134223081171513,
+            "source_nearest_points": [
+              [
+                0.026978647336363792,
+                -0.00850213598459959,
+                3.4934332370758057
+              ],
+              [
+                0.02133069559931755,
+                0.0004080105572938919,
+                3.4969942569732666
+              ]
+            ],
+            "added_triangles": 8,
+            "actual_intersection_counts": [
+              9,
+              8
+            ]
+          }
+        ],
+        "source_geometry_exact_retained": 982,
+        "surface_readback_error": 6.07222318649292e-07,
+        "normal_readback_error": 0.002866837656931335,
+        "normal_smooth_globe_faces": 192,
+        "near_source_globe_radius_max_error_m": 9.881019584490058e-07,
+        "geometry_UV_unchanged": true
+      },
+      "_LOD1": {
+        "triangles": 626,
+        "bronze_eagle_triangles": 146,
+        "closed_boundary_edges": 0,
+        "overconnected_edges": 0,
+        "directed_edge_errors": 0,
+        "positive_UV_triangles": 626,
+        "UV_overlap_pairs": 0,
+        "globe_emission_probes": 672,
+        "bronze_nonemissive_probes": 3710,
+        "bronze_emission_leak_probes": 0,
+        "bounds_m": [
+          [
+            -0.22859999537467957,
+            -0.22859950363636017,
+            -2.150552802504535e-08
+          ],
+          [
+            0.22859999537467957,
+            0.22860048711299896,
+            3.729666233062744
+          ]
+        ],
+        "verified_globe_diameter_m": 0.4572,
+        "readback_error": 6.07222318649292e-07,
+        "normal_error_degrees": 0.0050485312772493435,
+        "sha256": "10d6e5a37cc424a4ab1ecf56f16213929ea828ca39f36e33628dac37025660bc",
+        "physical_connected_components": 6,
+        "ground_reachable_components": 6,
+        "support_bridges": [
+          {
+            "component_pair": "cast ankle-to-body",
+            "source_gap_m": 0.01633535325527191,
+            "source_nearest_points": [
+              [
+                0.035422660410404205,
+                -0.006662045139819384,
+                3.4909424781799316
+              ],
+              [
+                0.027394281700253487,
+                0.006068823859095573,
+                3.4972918033599854
+              ]
+            ],
+            "added_triangles": 8,
+            "actual_intersection_counts": [
+              8,
+              8
+            ]
+          },
+          {
+            "component_pair": "cast ankle-to-body",
+            "source_gap_m": 0.018091971054673195,
+            "source_nearest_points": [
+              [
+                -0.027707481756806374,
+                -0.016187215223908424,
+                3.4968059062957764
+              ],
+              [
+                -0.020338427275419235,
+                -0.0025014225393533707,
+                3.5060641765594482
+              ]
+            ],
+            "added_triangles": 8,
+            "actual_intersection_counts": [
+              6,
+              8
+            ]
+          }
+        ],
+        "source_geometry_exact_retained": 610,
+        "surface_readback_error": 6.07222318649292e-07,
+        "normal_readback_error": 0.0024088109474744057,
+        "normal_smooth_globe_faces": 96,
+        "near_source_globe_radius_max_error_m": 9.881019584490058e-07,
+        "geometry_UV_unchanged": true
+      },
+      "_LOD2": {
+        "triangles": 362,
+        "bronze_eagle_triangles": 122,
+        "closed_boundary_edges": 0,
+        "overconnected_edges": 0,
+        "directed_edge_errors": 0,
+        "positive_UV_triangles": 362,
+        "UV_overlap_pairs": 0,
+        "globe_emission_probes": 448,
+        "bronze_nonemissive_probes": 2086,
+        "bronze_emission_leak_probes": 0,
+        "bounds_m": [
+          [
+            -0.22859999537467957,
+            -0.22859950363636017,
+            -2.150552802504535e-08
+          ],
+          [
+            0.22859999537467957,
+            0.22860048711299896,
+            3.730564832687378
+          ]
+        ],
+        "verified_globe_diameter_m": 0.4572,
+        "readback_error": 6.076879799365997e-07,
+        "normal_error_degrees": 0.0058537424683564356,
+        "sha256": "1428e7098ca86860307f379250e39ca64c0bb89bde161b7c67db67c91d53d500",
+        "physical_connected_components": 7,
+        "ground_reachable_components": 7,
+        "support_bridges": [
+          {
+            "component_pair": "cast ankle-to-body",
+            "source_gap_m": 0.010558976791799068,
+            "source_nearest_points": [
+              [
+                0.033145882189273834,
+                -0.004732146859169006,
+                3.4912455081939697
+              ],
+              [
+                0.027454432100057602,
+                0.0038130711764097214,
+                3.493710994720459
+              ]
+            ],
+            "added_triangles": 8,
+            "actual_intersection_counts": [
+              8,
+              10
+            ]
+          },
+          {
+            "component_pair": "cast ankle-to-body",
+            "source_gap_m": 0.017609212547540665,
+            "source_nearest_points": [
+              [
+                -0.02487853914499283,
+                -0.017158396542072296,
+                3.4970381259918213
+              ],
+              [
+                -0.01857108250260353,
+                -0.004137424752116203,
+                3.507075786590576
+              ]
+            ],
+            "added_triangles": 8,
+            "actual_intersection_counts": [
+              8,
+              8
+            ]
+          },
+          {
+            "component_pair": "claw-on-ball",
+            "source_gap_m": 0.00331840175203979,
+            "source_nearest_points": [
+              [
+                -0.01767767034471035,
+                -0.017677107825875282,
+                3.450000047683716
+              ],
+              [
+                -0.02080686017870903,
+                -0.016602851450443268,
+                3.4497432708740234
+              ]
+            ],
+            "added_triangles": 8,
+            "actual_intersection_counts": [
+              13,
+              10
+            ]
+          }
+        ],
+        "source_geometry_exact_retained": 338,
+        "surface_readback_error": 6.076879799365997e-07,
+        "normal_readback_error": 0.005421868283867636,
+        "normal_smooth_globe_faces": 64,
+        "near_source_globe_radius_max_error_m": 9.881019584490058e-07,
+        "geometry_UV_unchanged": true
+      }
+    }
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "NA_ColumbiaMorningsideEagleGlobe": {
+    "tiers": [
+      {
+        "tier": "Main",
+        "FBX_binary_triangles": 998,
+        "Blender_triangles": 998,
+        "material_count": 1,
+        "base_contact_probes": 49,
+        "base_contact_failures": 0
+      },
+      {
+        "tier": "LOD1",
+        "FBX_binary_triangles": 626,
+        "Blender_triangles": 626,
+        "material_count": 1,
+        "base_contact_probes": 49,
+        "base_contact_failures": 0
+      },
+      {
+        "tier": "LOD2",
+        "FBX_binary_triangles": 362,
+        "Blender_triangles": 362,
+        "material_count": 1,
+        "base_contact_probes": 49,
+        "base_contact_failures": 0
+      }
+    ],
+    "actual_24_view_silhouette_IoU_min_mid": 0.9294470411852898,
+    "actual_24_view_silhouette_IoU_min_far": 0.9100956056486273,
+    "actual_24_view_silhouette_IoU_mean_mid": 0.9518976793956329,
+    "actual_24_view_silhouette_IoU_mean_far": 0.9271584679814125,
+    "views": [
+      [
+        0.9725218043702523,
+        0.96024208566108
+      ],
+      [
+        0.9297703180212014,
+        0.9104293396808605
+      ],
+      [
+        0.930234601528864,
+        0.9113257243195786
+      ],
+      [
+        0.9729605444679481,
+        0.9584093396570594
+      ],
+      [
+        0.9305738641356885,
+        0.9100956056486273
+      ],
+      [
+        0.9296806070231163,
+        0.9105633802816901
+      ],
+      [
+        0.9723575712143928,
+        0.9596834264432029
+      ],
+      [
+        0.930117501546073,
+        0.9110778179254428
+      ],
+      [
+        0.9302407309787384,
+        0.910686085278119
+      ],
+      [
+        0.9716833685758941,
+        0.9583181320685881
+      ],
+      [
+        0.930925388874242,
+        0.9102788984388703
+      ],
+      [
+        0.9294470411852898,
+        0.9104989879433248
+      ],
+      [
+        0.9639175257731959,
+        0.9487989886219975
+      ],
+      [
+        0.9549332184403274,
+        0.9158403035267741
+      ],
+      [
+        0.9515388539364054,
+        0.9125223157357817
+      ],
+      [
+        0.980755894590846,
+        0.9631197097944377
+      ],
+      [
+        0.9626081058165169,
+        0.9138691081722617
+      ],
+      [
+        0.9517377838953889,
+        0.9129537244108034
+      ],
+      [
+        0.9646409839030566,
+        0.9491601950514719
+      ],
+      [
+        0.9510742945896972,
+        0.9127771546889828
+      ],
+      [
+        0.9511902723069019,
+        0.912875867386276
+      ],
+      [
+        0.9790703758611669,
+        0.9635493692909961
+      ],
+      [
+        0.9524176954732511,
+        0.9138596040113139
+      ],
+      [
+        0.951145958986731,
+        0.9108680675163624
+      ]
+    ],
+    "local_eagle_24view_IoU": {
+      "min_mid": 0.916620742863441,
+      "min_far": 0.8501219022929976,
+      "mean_mid": 0.9316145357944378,
+      "mean_far": 0.8802491776635977
+    },
+    "finial_physical_support": [
+      {
+        "tier": "Main",
+        "components": 6,
+        "ground_supported_components": 6,
+        "components_contact": [
+          {
+            "connected_components": [
+              0,
+              1
+            ],
+            "intersections": 13,
+            "nearest_m": 0.002517690183594823
+          },
+          {
+            "connected_components": [
+              0,
+              3
+            ],
+            "intersections": 13,
+            "nearest_m": 0.00018073650426231325
+          },
+          {
+            "connected_components": [
+              1,
+              4
+            ],
+            "intersections": 8,
+            "nearest_m": 0.0015639483463019133
+          },
+          {
+            "connected_components": [
+              3,
+              5
+            ],
+            "intersections": 9,
+            "nearest_m": 0.0027730173896998167
+          },
+          {
+            "connected_components": [
+              4,
+              2
+            ],
+            "intersections": 11,
+            "nearest_m": 0.000830340082757175
+          }
+        ],
+        "unconnected_bounds": []
+      },
+      {
+        "tier": "_LOD1",
+        "components": 6,
+        "ground_supported_components": 6,
+        "components_contact": [
+          {
+            "connected_components": [
+              0,
+              2
+            ],
+            "intersections": 12,
+            "nearest_m": 0.00018073650426231325
+          },
+          {
+            "connected_components": [
+              0,
+              3
+            ],
+            "intersections": 9,
+            "nearest_m": 0.0034806099720299244
+          },
+          {
+            "connected_components": [
+              2,
+              4
+            ],
+            "intersections": 8,
+            "nearest_m": 4.911721043754369e-05
+          },
+          {
+            "connected_components": [
+              3,
+              5
+            ],
+            "intersections": 6,
+            "nearest_m": 0.0022569471038877964
+          },
+          {
+            "connected_components": [
+              4,
+              1
+            ],
+            "intersections": 8,
+            "nearest_m": 0.0021104933694005013
+          }
+        ],
+        "unconnected_bounds": []
+      },
+      {
+        "tier": "_LOD2",
+        "components": 7,
+        "ground_supported_components": 7,
+        "components_contact": [
+          {
+            "connected_components": [
+              0,
+              2
+            ],
+            "intersections": 10,
+            "nearest_m": 0.0010168039007112384
+          },
+          {
+            "connected_components": [
+              0,
+              6
+            ],
+            "intersections": 13,
+            "nearest_m": 0.00012962601613253355
+          },
+          {
+            "connected_components": [
+              2,
+              4
+            ],
+            "intersections": 8,
+            "nearest_m": 0.000719627714715898
+          },
+          {
+            "connected_components": [
+              6,
+              3
+            ],
+            "intersections": 10,
+            "nearest_m": 3.23038352689764e-06
+          },
+          {
+            "connected_components": [
+              3,
+              5
+            ],
+            "intersections": 8,
+            "nearest_m": 0.0011631393572315574
+          },
+          {
+            "connected_components": [
+              4,
+              1
+            ],
+            "intersections": 10,
+            "nearest_m": 0.0005149628268554807
+          }
+        ],
+        "unconnected_bounds": []
+      }
+    ]
+  }
+}
