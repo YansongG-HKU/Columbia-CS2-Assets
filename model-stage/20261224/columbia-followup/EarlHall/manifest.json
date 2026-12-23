@@ -1,0 +1,140 @@
+{
+  "asset": "EarlHall",
+  "size": 21066574,
+  "sha256": "7941209c563428889244568ce9fda465c680ab19b9dc9ac43d79fd208b592736",
+  "parts": [
+    {
+      "name": "EarlHall-columbia-followup-model.zip.part001",
+      "bytes": 4194304,
+      "sha256": "a85527e048c88eda6d3cb135d22145029fe2cf7d69a14001bfb00084f3f3d848"
+    },
+    {
+      "name": "EarlHall-columbia-followup-model.zip.part002",
+      "bytes": 4194304,
+      "sha256": "d4340cbda07c59e9304184f4a3f292af3989d430cf1ed762c2ea7e8491c9870e"
+    },
+    {
+      "name": "EarlHall-columbia-followup-model.zip.part003",
+      "bytes": 4194304,
+      "sha256": "4c88b467bdd1677ca3167ee1fab0c3a0ee18039eb9ee629162053a220c257c8a"
+    },
+    {
+      "name": "EarlHall-columbia-followup-model.zip.part004",
+      "bytes": 4194304,
+      "sha256": "b7662bd2d67c64f26edce81f56bdbc945d743ac13314279bce567dc76f1660ce"
+    },
+    {
+      "name": "EarlHall-columbia-followup-model.zip.part005",
+      "bytes": 4194304,
+      "sha256": "39784af649fff60861f670436113b88b11c08a0249171bc2370e9aa787b02c64"
+    },
+    {
+      "name": "EarlHall-columbia-followup-model.zip.part006",
+      "bytes": 95054,
+      "sha256": "7c5f962c7ce0250f0fc5af50d56d7aa01f13a0cf1b5600a7ad3663ff357d9429"
+    }
+  ],
+  "files": [
+    {
+      "name": "EarlHall-actual-day-night-comparison.jpg",
+      "sha256": "03b615792ab90304aaca5d351cc270f54c3e45481cf0ca53eded077c2c530cc9",
+      "bytes": 82541
+    },
+    {
+      "name": "model/NA_EarlHall_3x5.fbx",
+      "sha256": "b316f7d5a8ca55654414f9dfd736264a37d2ea76c98cb41b19dcd9d5f29a59a4",
+      "bytes": 615980
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_BaseColor.png",
+      "sha256": "7c077d16ad92516c708a2b7c7cf398338e65bcef1f2fa1e6a8e8104805a52580",
+      "bytes": 9387377
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_ControlMask.png",
+      "sha256": "600c47d3adb93294d20c7e6f11adfeb8d1fb1550c0fb219e14bce395bdb1f819",
+      "bytes": 313986
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_Emissive.png",
+      "sha256": "e11290c03ddb3f357573233b3486266b0ffdf9f0773b7cd3d61e1fc9bc64ea8e",
+      "bytes": 306138
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_Gls.fbx",
+      "sha256": "64b9fb8018b58dd72f259f23d54737efb5635f905a107225c8a3b1aa5f1753b8",
+      "bytes": 14988
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_LOD1.fbx",
+      "sha256": "ccda9d90e6873aaa7aa09e47e5c8e5cee9ab0817406505f77108c50ed379c9e7",
+      "bytes": 439228
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_LOD1_Gls.fbx",
+      "sha256": "119f2e539fced5acbae8bab0d5700c5d906a0cce954c0786c1b8edcf5de3e6f6",
+      "bytes": 14988
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_LOD1_Win.fbx",
+      "sha256": "6d5b3e5d9b626a927f5dd0f35a5f1ff9b7bac7afcc6f57d2fb7f6b9a34541217",
+      "bytes": 16988
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_LOD2.fbx",
+      "sha256": "071d930bb1557fe47914aa10f55efcd05488cc8fb689515926b9d9458c5090b2",
+      "bytes": 153276
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_LOD2_BaseColor.png",
+      "sha256": "86b2c103988e7dba1f5d92f52fad4c9a544d39126913f408fe5d6883abb0e1df",
+      "bytes": 2171322
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_LOD2_ControlMask.png",
+      "sha256": "8faec856dfe12aa0d76811d6684e87cee6c4717e18d90f0573799443d851afe6",
+      "bytes": 119313
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_LOD2_Emissive.png",
+      "sha256": "cd3719ea9c44e965565f595953006d1ec7b92e0aae54d8d0ece516bf44ebcf43",
+      "bytes": 23504
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_LOD2_MaskMap.png",
+      "sha256": "4f878d7d724517e6b1a49b6b392c0fcf0834c0474a5db4da2f756e64788ad1f9",
+      "bytes": 148338
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_LOD2_Normal.png",
+      "sha256": "c8e9c4206642a3992b0bfb91a132a640fb9620c363b6a19e0d39b233b5f530ca",
+      "bytes": 1343849
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_LOD2_Win.fbx",
+      "sha256": "54245da85860290416f61fad44a3a144eb00213586bd67bc651411f809144093",
+      "bytes": 19036
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_MaskMap.png",
+      "sha256": "8f9cf341d933c7ac825169c5f3abf622eed41c0ba409a5c392801c87275509ed",
+      "bytes": 319041
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_Normal.png",
+      "sha256": "efd656b0d37de9ad86b3506b900c4cb9bbcc34c7a054101f183d9d147e7c6b18",
+      "bytes": 6749709
+    },
+    {
+      "name": "model/NA_EarlHall_3x5_Win.fbx",
+      "sha256": "d142ebdf0ef169abcb7df78dec92a3fd28f5c16ccf85a8f81ab0b6ba1b653952",
+      "bytes": 16988
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "18bb79dc77643cc7291de5e66d1415a99d2ebfa4537c3243ed9eb9e4648f33ac",
+      "bytes": 19819
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}

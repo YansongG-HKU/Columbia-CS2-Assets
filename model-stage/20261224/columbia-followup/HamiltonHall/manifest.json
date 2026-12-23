@@ -1,0 +1,125 @@
+{
+  "asset": "HamiltonHall",
+  "size": 10982493,
+  "sha256": "22475cfaf5adf7f8443bde658ddc205181640e4c177fededcf025a548fb2b106",
+  "parts": [
+    {
+      "name": "HamiltonHall-columbia-followup-model.zip.part001",
+      "bytes": 4194304,
+      "sha256": "281abe4fe87767aa0a11fcfc862be919c107100196d7aeec175ee9bf5376ce4d"
+    },
+    {
+      "name": "HamiltonHall-columbia-followup-model.zip.part002",
+      "bytes": 4194304,
+      "sha256": "3e0a6c5d64efe6f2ab66952649e9cfef9af0f4ba67b771e432159f04abdbfa53"
+    },
+    {
+      "name": "HamiltonHall-columbia-followup-model.zip.part003",
+      "bytes": 2593885,
+      "sha256": "7c35248252018cf11bb58cc63a2477483a0cd56f170c0e74b7c7997264fcd2b9"
+    }
+  ],
+  "files": [
+    {
+      "name": "HamiltonHall-actual-day-night-comparison.jpg",
+      "sha256": "00c561d4822d5312254aca4ac47411620357f6a2e3dfb3aa4a9784ba6f5e923d",
+      "bytes": 97952
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4.fbx",
+      "sha256": "30e518e0e551d98c1e2e65aa9726ac573284773fda9bec81e42c2874a783bca3",
+      "bytes": 1339260
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_BaseColor.png",
+      "sha256": "7f6ff2c0afb891b9d772fca78560d87f2566bccae669b62f58af2501d7484db7",
+      "bytes": 2947282
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_ControlMask.png",
+      "sha256": "42e2bc922aa72d45d22477e528c5cfb6c1166a92fbec1f289e73b6dc6a6b37ce",
+      "bytes": 77819
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_Emissive.png",
+      "sha256": "789d63d1da8da1796a37336cf20e7ef29c95f358e16c4bb510fce633d8be2576",
+      "bytes": 306962
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_Gls.fbx",
+      "sha256": "d663ff977b58a2e132ee2088fcd473ddff749bf398889a3359d89a061fb8ed93",
+      "bytes": 27900
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_LOD1.fbx",
+      "sha256": "b755c68ec272cbb7061abc995e773aea9af246bb66305e6ab5dc4b8ec404fd96",
+      "bytes": 775708
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_LOD1_Gls.fbx",
+      "sha256": "e4df2f4a6a6ef243890f3b25379ea1958d060f75d910c7743902ec17092c745b",
+      "bytes": 27900
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_LOD1_Win.fbx",
+      "sha256": "98f30afd647e381a5bf81a1764cb5eca2535191350ce919d4be8ff2624f308de",
+      "bytes": 34396
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_LOD2.fbx",
+      "sha256": "f1d70b23a4f946ca82339d9a4b45d1d3c8eeccef3e6224a84624719462ec4466",
+      "bytes": 47660
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_LOD2_BaseColor.png",
+      "sha256": "0cd15a2337a83427ba3aa298d4d87464798eddd90675dc3e9458f753cac2e30a",
+      "bytes": 3203360
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_LOD2_ControlMask.png",
+      "sha256": "d42e6455548eba95f87d0ee0a0358f9021a307ff20e32783a0409ea5d6c31741",
+      "bytes": 143268
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_LOD2_Emissive.png",
+      "sha256": "99b4db8017b041d48439140b9c3aae6fcf66ed61af06750a9753193ce055374c",
+      "bytes": 20609
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_LOD2_MaskMap.png",
+      "sha256": "13511a0f29583290c4d8a66c21fbd9a478f97229aebb81576c07872ec9944bae",
+      "bytes": 255099
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_LOD2_Normal.png",
+      "sha256": "b4f5cff12716a5abea096a376001edda3c5d39f81cd88a4dd10593983c78f3b3",
+      "bytes": 1655310
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_LOD2_Win.fbx",
+      "sha256": "b75c96a55cca4b45df45cc97dd5afeaa0a83c93d98ddda8d81ff817c48a7b3fe",
+      "bytes": 38444
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_MaskMap.png",
+      "sha256": "a23156466808bb1b5b6f90fe1be83879c799aa7896728e68ccc9679643ff707f",
+      "bytes": 91925
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_Normal.png",
+      "sha256": "39771605598791306cb9eb5f0a6256f215dd0462b604017ea17427533ddd6555",
+      "bytes": 960076
+    },
+    {
+      "name": "model/NA_HamiltonHall_8x4_Win.fbx",
+      "sha256": "c640ae1145277608f07bdea6a327aead87618e1dc3bdd21994376fa581576209",
+      "bytes": 34380
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "b5fb51f9dff5e043d84e284746d8389b96054a991e2dcef2d5f3dc13913d89a7",
+      "bytes": 21352
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}

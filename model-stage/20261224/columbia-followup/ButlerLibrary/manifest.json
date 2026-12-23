@@ -1,0 +1,125 @@
+{
+  "asset": "ButlerLibrary",
+  "size": 11246639,
+  "sha256": "0dc3a8de5868105e662fa8ac54af83cf97e2f66d59b101f1f501c1887e36b6cd",
+  "parts": [
+    {
+      "name": "ButlerLibrary-columbia-followup-model.zip.part001",
+      "bytes": 4194304,
+      "sha256": "ae82b18917ef3cd87204d2e4de6cb72e6cdb56613711b192fcd35b9133eec815"
+    },
+    {
+      "name": "ButlerLibrary-columbia-followup-model.zip.part002",
+      "bytes": 4194304,
+      "sha256": "677a8183c52adb59dddce130dd09fed2e14de06e59abff2452c8882824fd5fe4"
+    },
+    {
+      "name": "ButlerLibrary-columbia-followup-model.zip.part003",
+      "bytes": 2858031,
+      "sha256": "25cfc1c65d6f5ff51ab3c01a4ab7af1b67ffc2b5504c1b4e690595846bd2bfa2"
+    }
+  ],
+  "files": [
+    {
+      "name": "ButlerLibrary-actual-day-night-comparison.jpg",
+      "sha256": "06035f33fc81797ab97b3e9dce4fc128416292181f447200a8e924e56c1a729f",
+      "bytes": 92202
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7.fbx",
+      "sha256": "072a493200f0a35e79e79c6a231390f7d33514395aeb6c5143f2a763a09bc569",
+      "bytes": 2446268
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_BaseColor.png",
+      "sha256": "a59cc449f0cae2da09f252f9564d2a9cb604b8eb2c8740d9f263007f92c3f331",
+      "bytes": 2452962
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_ControlMask.png",
+      "sha256": "d7c0053757e272beab15e6515c876d8bf2bf26d4f39029db4b6e0abbb96dcc07",
+      "bytes": 310100
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_Emissive.png",
+      "sha256": "22dd7ffa2162e5c3636772fcab4d8fc774c88395f2f50af67591d06e121ed6e5",
+      "bytes": 308366
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_Gls.fbx",
+      "sha256": "5d27a8a1b3d3a8b55f1726fd358e910ec0c8d4ce0fb15c411b943057499e1831",
+      "bytes": 12956
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_LOD1.fbx",
+      "sha256": "82e70579ff503a1f6c44ca82ff8130132d9b31158be0633991ced26a01eb91a4",
+      "bytes": 1519596
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_LOD1_Gls.fbx",
+      "sha256": "287876de569bee269aa4be7e2caa1b9dc36243ca81ac5dc74f7afb3680551969",
+      "bytes": 12972
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_LOD1_Win.fbx",
+      "sha256": "fb6ac0d3a5bc5021e2d9556ff52729f351eaec1002aeb1f56c19041aadbf30b0",
+      "bytes": 38716
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_LOD2.fbx",
+      "sha256": "4886dc62765a5b8a68df5dfa03438e81e4a22ac0bbf4f348b95b3b54e17b2492",
+      "bytes": 57228
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_LOD2_BaseColor.png",
+      "sha256": "4381c1143bbcf71be5c29caf9f55d50f1561c8f9c43d9748bc99945833664316",
+      "bytes": 2891128
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_LOD2_ControlMask.png",
+      "sha256": "b06266e508f954cbc3798e6a087bd8427a66eb0d8f0bb0ce7142d1088d446325",
+      "bytes": 181330
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_LOD2_Emissive.png",
+      "sha256": "85d40b49e3aa4c40a56bb5f2bbcf9ea406a182dfab1e9c3572dc8adac367d301",
+      "bytes": 20121
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_LOD2_MaskMap.png",
+      "sha256": "1a38ffe2b18900b5f57d416dc9cc11663d6235ffae4d7d2e8bd892808d42a0d6",
+      "bytes": 266784
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_LOD2_Normal.png",
+      "sha256": "acd9bdc823662c05109f131b0ae0ebd26a1eb7fb0f4f851862accd006f94ef03",
+      "bytes": 1199005
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_LOD2_Win.fbx",
+      "sha256": "e429ac90f0dd9279fdc654c8fcbd36c8ba0ca790e5ea1ca5e45d822446725829",
+      "bytes": 38364
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_MaskMap.png",
+      "sha256": "838313cd0cb32c4c0132380ffd8e25ceaf7f1979f7bf1264ba0c7eb1da54b8d5",
+      "bytes": 320062
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_Normal.png",
+      "sha256": "d659b5db2cbaba347ec972d5867b511d743d8218b8c81a5922e779d7f81309df",
+      "bytes": 774695
+    },
+    {
+      "name": "model/NA_ButlerLibrary_11x7_Win.fbx",
+      "sha256": "4fc7f72f0706b0e7800db444ef68bad6bcdf3ceb6bb36258222dceb19da52105",
+      "bytes": 38700
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "a5a7c5955de31b33993a06394441d502ed3d972e69294e54a226d27ce05e24a6",
+      "bytes": 20061
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}
