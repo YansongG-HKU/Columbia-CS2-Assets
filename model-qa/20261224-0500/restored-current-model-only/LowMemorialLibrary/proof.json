@@ -1,0 +1,475 @@
+{
+  "scope": "Exact restored current named source checkpoint, selected actual model files only. LowMemorial sculpture and lamp excluded; no third-party scan or source archive. Model-only, not game/Editor/release.",
+  "repo": "Columbia-CS2-Assets",
+  "family": "LowMemorial",
+  "source_exact_archive": "LowMemorial-library-site-sculpture-model-only-checkpoint.zip",
+  "source_exact_archive_sha256": "ce07b3d5e5e3f57aeb176c078b1f933044125b702d5633575115d07db3d9fc10",
+  "source_member_receipts": {
+    "NA_ColumbiaLowLibrary_13x10.fbx": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10.fbx",
+      "source_exact_sha256": "5506d0c80923b5c90213f1b641198b8aac84461758f714d77af18ad94d73df8b"
+    },
+    "NA_ColumbiaLowLibrary_13x10_Gra.fbx": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_Gra.fbx",
+      "source_exact_sha256": "590114c0cdc87d7673c1b5231149ce90cd4d4465caac32481a27c1fa71d860f9"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD1.fbx": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD1.fbx",
+      "source_exact_sha256": "f71420b5c56caedde39a14a8725c9d1d1b512b8fb44dcbcd5d6a7fa1ed843c14"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD1_Gra.fbx": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD1_Gra.fbx",
+      "source_exact_sha256": "eabd86bdb594177e5902185082aa7105a73306ec2c1b9cc4f9003dbc05f81527"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD1_Win.fbx": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD1_Win.fbx",
+      "source_exact_sha256": "6a276e0b1e139fb9377a3d6f7d105fcc7571bf5843f7e5bbeed0d4751e827145"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2.fbx": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD2.fbx",
+      "source_exact_sha256": "e861a03898192809bd0be2955ab395f80cdfd493b3f5151cb9dcd6f2a7d1143a"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2_Gra.fbx": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD2_Gra.fbx",
+      "source_exact_sha256": "3d9cb3b31898dc6ec34238418c07f18fa6fdea8aeae7c2def03f99b1d5a60d06"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2_Win.fbx": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD2_Win.fbx",
+      "source_exact_sha256": "123c000475e7bfccd36c8d5a1d6120266ad514302b91d466a72204aaec14f9f2"
+    },
+    "NA_ColumbiaLowLibrary_13x10_Win.fbx": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_Win.fbx",
+      "source_exact_sha256": "ec766466b37e1ae63fe3a2abd2794fb42e6b68c1f7a048b27db0b0f0e4f0a899"
+    }
+  },
+  "source_exact_lineage": {
+    "body_archive_sha256": "ce07b3d5e5e3f57aeb176c078b1f933044125b702d5633575115d07db3d9fc10",
+    "source_current_window_group_count": 69,
+    "source_current_window_original_sha": {
+      "near_win": "9d82d9265fe4ac93966295b37d8eda12a1747a97c4b5ecf8a14595c5a0c32d70",
+      "mid_win": "fc43fd90204f4e04703546e013a365d71901e51dd6d0abccd1e9a14e9b9d6534",
+      "far_body": "fb471d8a7837a2fc4613ab96eedb3573d229569b7a0bb194ca6901ed3a3be8e4"
+    }
+  },
+  "far_actual_reopened_backing_probes": 1470,
+  "far_actual_reopened_unsupported": 0,
+  "far_actual_reopened_outside_depth": 0,
+  "far_actual_reopened_backing_depth_m": [
+    0.017993850707909147,
+    0.01800609588626252
+  ],
+  "body_triangles": [
+    54633,
+    32638,
+    806
+  ],
+  "native_win_triangles": [
+    210,
+    210,
+    210
+  ],
+  "components": {
+    "NA_ColumbiaLowLibrary_13x10.fbx": {
+      "triangles": 54633,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "5506d0c80923b5c90213f1b641198b8aac84461758f714d77af18ad94d73df8b",
+      "output_sha256": "5506d0c80923b5c90213f1b641198b8aac84461758f714d77af18ad94d73df8b",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "9d878614d244a19eff44c544cc34c2e7fc7d5e2495ecfc0aaa6e47f39590e04b"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "9d878614d244a19eff44c544cc34c2e7fc7d5e2495ecfc0aaa6e47f39590e04b"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "9d878614d244a19eff44c544cc34c2e7fc7d5e2495ecfc0aaa6e47f39590e04b"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "fe1ec8294de06ba43e0185e8b4bb20ee53b0b02682279e44c69b6ee0cf48fd73"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "dd9a0c94ac5c9ad37bf48db3481866231556521486787c1f565ea726363c3169"
+        }
+      ]
+    },
+    "NA_ColumbiaLowLibrary_13x10_Gra.fbx": {
+      "triangles": 24,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "590114c0cdc87d7673c1b5231149ce90cd4d4465caac32481a27c1fa71d860f9",
+      "output_sha256": "590114c0cdc87d7673c1b5231149ce90cd4d4465caac32481a27c1fa71d860f9",
+      "metadata_paths_changed": [],
+      "grass_uv_check": {
+        "triangles": 24,
+        "groups": 12,
+        "zero_or_negative_uv_area": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": [],
+        "window_room_boundary_applicable": false,
+        "cross_room_not_applicable_to_grass": 20
+      }
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD1.fbx": {
+      "triangles": 32638,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "f71420b5c56caedde39a14a8725c9d1d1b512b8fb44dcbcd5d6a7fa1ed843c14",
+      "output_sha256": "f71420b5c56caedde39a14a8725c9d1d1b512b8fb44dcbcd5d6a7fa1ed843c14",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "9d878614d244a19eff44c544cc34c2e7fc7d5e2495ecfc0aaa6e47f39590e04b"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "9d878614d244a19eff44c544cc34c2e7fc7d5e2495ecfc0aaa6e47f39590e04b"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "9d878614d244a19eff44c544cc34c2e7fc7d5e2495ecfc0aaa6e47f39590e04b"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "fe1ec8294de06ba43e0185e8b4bb20ee53b0b02682279e44c69b6ee0cf48fd73"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "dd9a0c94ac5c9ad37bf48db3481866231556521486787c1f565ea726363c3169"
+        }
+      ]
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD1_Gra.fbx": {
+      "triangles": 24,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "eabd86bdb594177e5902185082aa7105a73306ec2c1b9cc4f9003dbc05f81527",
+      "output_sha256": "eabd86bdb594177e5902185082aa7105a73306ec2c1b9cc4f9003dbc05f81527",
+      "metadata_paths_changed": [],
+      "grass_uv_check": {
+        "triangles": 24,
+        "groups": 12,
+        "zero_or_negative_uv_area": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": [],
+        "window_room_boundary_applicable": false,
+        "cross_room_not_applicable_to_grass": 20
+      }
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD1_Win.fbx": {
+      "triangles": 210,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "6a276e0b1e139fb9377a3d6f7d105fcc7571bf5843f7e5bbeed0d4751e827145",
+      "output_sha256": "6a276e0b1e139fb9377a3d6f7d105fcc7571bf5843f7e5bbeed0d4751e827145",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 210,
+        "groups": 69,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2.fbx": {
+      "triangles": 806,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "e861a03898192809bd0be2955ab395f80cdfd493b3f5151cb9dcd6f2a7d1143a",
+      "output_sha256": "e861a03898192809bd0be2955ab395f80cdfd493b3f5151cb9dcd6f2a7d1143a",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "eab2c94bbcf552396960de6cdd8aa27dd128a10416349543945bc5acdbe2bd0d"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "eab2c94bbcf552396960de6cdd8aa27dd128a10416349543945bc5acdbe2bd0d"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_LOD2_Emissive.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "727d96493e45c453a801a7b94c5ce009f5b60a7454402a6f80f2966881792251"
+        },
+        {
+          "name": "NA_ColumbiaLowLibrary_13x10_LOD2_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "4b6ca8a7ab816aa4cf6cb696eae4d5c818c519657a6eb16f50f31513a49fdc7a"
+        }
+      ]
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2_Gra.fbx": {
+      "triangles": 24,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "3d9cb3b31898dc6ec34238418c07f18fa6fdea8aeae7c2def03f99b1d5a60d06",
+      "output_sha256": "3d9cb3b31898dc6ec34238418c07f18fa6fdea8aeae7c2def03f99b1d5a60d06",
+      "metadata_paths_changed": [],
+      "grass_uv_check": {
+        "triangles": 24,
+        "groups": 12,
+        "zero_or_negative_uv_area": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": [],
+        "window_room_boundary_applicable": false,
+        "cross_room_not_applicable_to_grass": 20
+      }
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2_Win.fbx": {
+      "triangles": 210,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "123c000475e7bfccd36c8d5a1d6120266ad514302b91d466a72204aaec14f9f2",
+      "output_sha256": "123c000475e7bfccd36c8d5a1d6120266ad514302b91d466a72204aaec14f9f2",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 210,
+        "groups": 69,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_ColumbiaLowLibrary_13x10_Win.fbx": {
+      "triangles": 210,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "ec766466b37e1ae63fe3a2abd2794fb42e6b68c1f7a048b27db0b0f0e4f0a899",
+      "output_sha256": "ec766466b37e1ae63fe3a2abd2794fb42e6b68c1f7a048b27db0b0f0e4f0a899",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 210,
+        "groups": 69,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    }
+  },
+  "textures": {
+    "NA_ColumbiaLowLibrary_13x10_BaseColor.png": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_BaseColor.png",
+      "sha256": "9d878614d244a19eff44c544cc34c2e7fc7d5e2495ecfc0aaa6e47f39590e04b",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_ColumbiaLowLibrary_13x10_Normal.png": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_Normal.png",
+      "sha256": "dd9a0c94ac5c9ad37bf48db3481866231556521486787c1f565ea726363c3169",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_ColumbiaLowLibrary_13x10_MaskMap.png": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_MaskMap.png",
+      "sha256": "3f62224943fe2a7e20b6d386ae46ea0a8ae44a89bad5216814e19d0eae827eeb",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_ColumbiaLowLibrary_13x10_ControlMask.png": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_ControlMask.png",
+      "sha256": "aad6ade0155a5547e7c1d0220dec1dcf886c82028cb3f36604e5a43471db78b1",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_ColumbiaLowLibrary_13x10_Emissive.png": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_Emissive.png",
+      "sha256": "fe1ec8294de06ba43e0185e8b4bb20ee53b0b02682279e44c69b6ee0cf48fd73",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2_BaseColor.png": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD2_BaseColor.png",
+      "sha256": "eab2c94bbcf552396960de6cdd8aa27dd128a10416349543945bc5acdbe2bd0d",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2_Normal.png": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD2_Normal.png",
+      "sha256": "4b6ca8a7ab816aa4cf6cb696eae4d5c818c519657a6eb16f50f31513a49fdc7a",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2_MaskMap.png": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD2_MaskMap.png",
+      "sha256": "cb9f45bc05d132ea2cb622ba047a6e55dad193cbdaf61be41dd295a1559c7042",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2_ControlMask.png": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD2_ControlMask.png",
+      "sha256": "00d94af641d5f7bfb9c8e95b2259d7b7020b2faf75c9b4aa1e95a667ac633c7e",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2_Emissive.png": {
+      "archive_member": "model/building/NA_ColumbiaLowLibrary_13x10_LOD2_Emissive.png",
+      "sha256": "727d96493e45c453a801a7b94c5ce009f5b60a7454402a6f80f2966881792251",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    }
+  },
+  "original_exact_current_grass_placement_proof": {
+    "main": {
+      "patches": 12,
+      "probes": 972,
+      "hits": 972
+    },
+    "_LOD1": {
+      "patches": 12,
+      "probes": 972,
+      "hits": 972
+    },
+    "_LOD2": {
+      "patches": 12,
+      "probes": 972,
+      "hits": 972
+    }
+  }
+}
