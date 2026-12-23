@@ -1,0 +1,373 @@
+{
+  "scope": "Exact restored current named checkpoint asset candidate; all original split body/Gls archive member SHA match source receipt, native current Win output SHA match same-source previously tested native candidate. Selected files only, no raw archive published. Source type and any prior UV-body derivative explicitly linked. Physical model checks only, not editor/game/runtime/release; props/grass/lighting applicability separate.",
+  "repo": "Columbia-CS2-Assets",
+  "family": "JohnJayHall",
+  "source_exact_archive": "John-Jay-Native-Dormers-Offline.zip",
+  "source_exact_archive_sha256": "3b6bb2494ba6898fba7dc2b53f66ade8888aedf0aa972a4e56c995990320c1f2",
+  "source_member_receipts": {
+    "NA_JohnJayHall_8x4.fbx": {
+      "archive_member": "JohnJayHall/fbx/split/NA_JohnJayHall_8x4.fbx",
+      "source_exact_sha256": "0ade5713f6b15610c2bf7278459ae6ab27ec74db02d638f8ae9109438975ca37",
+      "type": "main",
+      "source_receipt_triangles": 90944
+    },
+    "NA_JohnJayHall_8x4_LOD1.fbx": {
+      "archive_member": "JohnJayHall/fbx/split/NA_JohnJayHall_8x4_LOD1.fbx",
+      "source_exact_sha256": "619bb7efd72975cea242beaa593fd11b54640efb7f6bf6542adf92b25f8c5173",
+      "type": "lod1",
+      "source_receipt_triangles": 59260
+    },
+    "NA_JohnJayHall_8x4_LOD2.fbx": {
+      "archive_member": "JohnJayHall/fbx/split/NA_JohnJayHall_8x4_LOD2.fbx",
+      "source_exact_sha256": "bba8827fc8361f91d2682bd5fb9ddc8f0e832c2b50870490ce669748ffa0673f",
+      "type": "lod2",
+      "source_receipt_triangles": 1456
+    },
+    "NA_JohnJayHall_8x4_Win.fbx": {
+      "archive_member": "JohnJayHall/fbx/split/NA_JohnJayHall_8x4_Win.fbx",
+      "source_exact_sha256": "ac4d1e93221ec66352df4b224369f76326b549998ed2f4f0aac6dbd528c1d089",
+      "type": "win_main",
+      "source_receipt_triangles": 1528,
+      "native_candidate_sha256": "5683520f36490d1048080dca07f3849aecc51f467824bce6a3f28b06ab89c938"
+    },
+    "NA_JohnJayHall_8x4_LOD1_Win.fbx": {
+      "archive_member": "JohnJayHall/fbx/split/NA_JohnJayHall_8x4_LOD1_Win.fbx",
+      "source_exact_sha256": "8cfecf41dc4826e66b2c8a457a50a176796d263ac26c1a32ef85faaf8cb21da4",
+      "type": "win_lod1",
+      "source_receipt_triangles": 1528,
+      "native_candidate_sha256": "56148afbc52a33440b5fc34c907f5524175fba6c8ac9913ecdcd02bb262389d5"
+    },
+    "NA_JohnJayHall_8x4_Gls.fbx": {
+      "archive_member": "JohnJayHall/fbx/split/NA_JohnJayHall_8x4_Gls.fbx",
+      "source_exact_sha256": "f33987e4a609948327fa178f9eb006db367dd187d752ae4d6a38c487f6e38e6d",
+      "type": "gls_main",
+      "source_receipt_triangles": 112
+    },
+    "NA_JohnJayHall_8x4_LOD1_Gls.fbx": {
+      "archive_member": "JohnJayHall/fbx/split/NA_JohnJayHall_8x4_LOD1_Gls.fbx",
+      "source_exact_sha256": "cf74b50b7d4573fe13e2824a99c6c240a9c7e19af3f981d64b701ffdd78891ec",
+      "type": "gls_lod1",
+      "source_receipt_triangles": 112
+    },
+    "NA_JohnJayHall_8x4_LOD2_Win.fbx": {
+      "type": "derived_native_far_win",
+      "native_candidate_sha256": "43bebdc5169d8a948f19ff9bf89d6d93773fcb72d66518cf9cc84090e3b3c656"
+    }
+  },
+  "original_current_native_source_sha256": {
+    "near_win": "ac4d1e93221ec66352df4b224369f76326b549998ed2f4f0aac6dbd528c1d089",
+    "mid_win": "8cfecf41dc4826e66b2c8a457a50a176796d263ac26c1a32ef85faaf8cb21da4",
+    "far_body": "bba8827fc8361f91d2682bd5fb9ddc8f0e832c2b50870490ce669748ffa0673f"
+  },
+  "native_prior_scope": "exact current verified offline checkpoint; variant kept distinct from current official main",
+  "native_source_group_count": 764,
+  "native_source_supported_groups": 764,
+  "far_actual_reopened_backing_probes": 10696,
+  "far_actual_reopened_unsupported": 0,
+  "far_actual_reopened_outside_depth": 0,
+  "far_actual_reopened_backing_depth_m": [
+    0.017992134092844492,
+    0.01800907135143211
+  ],
+  "body_triangles": [
+    90944,
+    59260,
+    1456
+  ],
+  "native_win_triangles": [
+    1528,
+    1528,
+    1528
+  ],
+  "components": {
+    "NA_JohnJayHall_8x4.fbx": {
+      "triangles": 90944,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "0ade5713f6b15610c2bf7278459ae6ab27ec74db02d638f8ae9109438975ca37",
+      "output_sha256": "0ade5713f6b15610c2bf7278459ae6ab27ec74db02d638f8ae9109438975ca37",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_JohnJayHall_8x4_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "a6fb2cf96e3f2db549a8f582f05818c1e7399e29ecfc7345d500e73b51893c56"
+        },
+        {
+          "name": "NA_JohnJayHall_8x4_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "05538950fd7a7093200a1c3806ccc24805850218e9d4fd4dadc2688921a96205"
+        },
+        {
+          "name": "NA_JohnJayHall_8x4_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "1f2bf6323ec94c952a9569cc44a88bdeb6b8d64bee0a4aa2c91741fbc60ae585"
+        }
+      ]
+    },
+    "NA_JohnJayHall_8x4_LOD1.fbx": {
+      "triangles": 59260,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "619bb7efd72975cea242beaa593fd11b54640efb7f6bf6542adf92b25f8c5173",
+      "output_sha256": "619bb7efd72975cea242beaa593fd11b54640efb7f6bf6542adf92b25f8c5173",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_JohnJayHall_8x4_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "a6fb2cf96e3f2db549a8f582f05818c1e7399e29ecfc7345d500e73b51893c56"
+        },
+        {
+          "name": "NA_JohnJayHall_8x4_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "05538950fd7a7093200a1c3806ccc24805850218e9d4fd4dadc2688921a96205"
+        },
+        {
+          "name": "NA_JohnJayHall_8x4_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "1f2bf6323ec94c952a9569cc44a88bdeb6b8d64bee0a4aa2c91741fbc60ae585"
+        }
+      ]
+    },
+    "NA_JohnJayHall_8x4_LOD2.fbx": {
+      "triangles": 1456,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "bba8827fc8361f91d2682bd5fb9ddc8f0e832c2b50870490ce669748ffa0673f",
+      "output_sha256": "bba8827fc8361f91d2682bd5fb9ddc8f0e832c2b50870490ce669748ffa0673f",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_JohnJayHall_8x4_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "83981161528f6cc7743a5391d0e86941cdf8cca2c282c7c206d700fe08e3fd0b"
+        },
+        {
+          "name": "NA_JohnJayHall_8x4_LOD2_Emissive.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "5a1b98d19412c1231be5b15ff7d23636b23498a94cc7f2d2d079f4265eb3ab23"
+        },
+        {
+          "name": "NA_JohnJayHall_8x4_LOD2_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "e7f2df692a7d9e75e681ceb76c20cc87b26af1ae6025487dbb9a8239bb9fb2f0"
+        }
+      ]
+    },
+    "NA_JohnJayHall_8x4_Gls.fbx": {
+      "triangles": 112,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "f33987e4a609948327fa178f9eb006db367dd187d752ae4d6a38c487f6e38e6d",
+      "output_sha256": "f33987e4a609948327fa178f9eb006db367dd187d752ae4d6a38c487f6e38e6d",
+      "metadata_paths_changed": []
+    },
+    "NA_JohnJayHall_8x4_LOD1_Gls.fbx": {
+      "triangles": 112,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "cf74b50b7d4573fe13e2824a99c6c240a9c7e19af3f981d64b701ffdd78891ec",
+      "output_sha256": "cf74b50b7d4573fe13e2824a99c6c240a9c7e19af3f981d64b701ffdd78891ec",
+      "metadata_paths_changed": []
+    },
+    "NA_JohnJayHall_8x4_Win.fbx": {
+      "triangles": 1528,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "5683520f36490d1048080dca07f3849aecc51f467824bce6a3f28b06ab89c938",
+      "output_sha256": "5683520f36490d1048080dca07f3849aecc51f467824bce6a3f28b06ab89c938",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 1528,
+        "groups": 764,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_JohnJayHall_8x4_LOD1_Win.fbx": {
+      "triangles": 1528,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "56148afbc52a33440b5fc34c907f5524175fba6c8ac9913ecdcd02bb262389d5",
+      "output_sha256": "56148afbc52a33440b5fc34c907f5524175fba6c8ac9913ecdcd02bb262389d5",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 1528,
+        "groups": 764,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_JohnJayHall_8x4_LOD2_Win.fbx": {
+      "triangles": 1528,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "43bebdc5169d8a948f19ff9bf89d6d93773fcb72d66518cf9cc84090e3b3c656",
+      "output_sha256": "43bebdc5169d8a948f19ff9bf89d6d93773fcb72d66518cf9cc84090e3b3c656",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 1528,
+        "groups": 764,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    }
+  },
+  "textures": {
+    "NA_JohnJayHall_8x4_BaseColor.png": {
+      "archive_member": "JohnJayHall/textures/NA_JohnJayHall_8x4_BaseColor.png",
+      "sha256": "a6fb2cf96e3f2db549a8f582f05818c1e7399e29ecfc7345d500e73b51893c56",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_JohnJayHall_8x4_Normal.png": {
+      "archive_member": "JohnJayHall/textures/NA_JohnJayHall_8x4_Normal.png",
+      "sha256": "1f2bf6323ec94c952a9569cc44a88bdeb6b8d64bee0a4aa2c91741fbc60ae585",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_JohnJayHall_8x4_MaskMap.png": {
+      "archive_member": "JohnJayHall/textures/NA_JohnJayHall_8x4_MaskMap.png",
+      "sha256": "44ad658a2205c6cc2eb19bc957e526016c61ee46efa8ac7d54ccc99d6896944b",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_JohnJayHall_8x4_ControlMask.png": {
+      "archive_member": "JohnJayHall/textures/NA_JohnJayHall_8x4_ControlMask.png",
+      "sha256": "e71e11f962eb51976a6ec97118581ef55cb904ac80d6a056b06c10f08acd654e",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_JohnJayHall_8x4_Emissive.png": {
+      "archive_member": "JohnJayHall/textures/NA_JohnJayHall_8x4_Emissive.png",
+      "sha256": "05538950fd7a7093200a1c3806ccc24805850218e9d4fd4dadc2688921a96205",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_JohnJayHall_8x4_LOD2_BaseColor.png": {
+      "archive_member": "JohnJayHall/textures/NA_JohnJayHall_8x4_LOD2_BaseColor.png",
+      "sha256": "83981161528f6cc7743a5391d0e86941cdf8cca2c282c7c206d700fe08e3fd0b",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_JohnJayHall_8x4_LOD2_Normal.png": {
+      "archive_member": "JohnJayHall/textures/NA_JohnJayHall_8x4_LOD2_Normal.png",
+      "sha256": "e7f2df692a7d9e75e681ceb76c20cc87b26af1ae6025487dbb9a8239bb9fb2f0",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_JohnJayHall_8x4_LOD2_MaskMap.png": {
+      "archive_member": "JohnJayHall/textures/NA_JohnJayHall_8x4_LOD2_MaskMap.png",
+      "sha256": "1b07ed5ad69b810e8fa9e2ffd4aff46adc984c568bd97e941f4b94e8acb8cff8",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_JohnJayHall_8x4_LOD2_ControlMask.png": {
+      "archive_member": "JohnJayHall/textures/NA_JohnJayHall_8x4_LOD2_ControlMask.png",
+      "sha256": "d893d719b7918920958488909490da725f20572ff979fe5f1ee413458b538e15",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_JohnJayHall_8x4_LOD2_Emissive.png": {
+      "archive_member": "JohnJayHall/textures/NA_JohnJayHall_8x4_LOD2_Emissive.png",
+      "sha256": "5a1b98d19412c1231be5b15ff7d23636b23498a94cc7f2d2d079f4265eb3ab23",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    }
+  },
+  "hill_exact_body_derivative": null
+}

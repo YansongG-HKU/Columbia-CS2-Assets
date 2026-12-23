@@ -1,0 +1,128 @@
+[
+  {
+    "path": "fbx/split/NA_LewisohnHall_6x4.fbx",
+    "size": 798476,
+    "sha256": "a546ca5e01873a1adaaf4d78a36d489d4ede39289e4110332a757d28be44d821",
+    "git_blob_sha": "21a41dc540dbe6c7f479ff28d932e8cd74117543",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_LewisohnHall_6x4_Gls.fbx",
+    "size": 15756,
+    "sha256": "c29ae52783b84553c603279d0fc432d4da323af8a778976c03416b0b232ad4d0",
+    "git_blob_sha": "ab4a02477d43a6e7ce4946f293029e3c2a63903b",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_LewisohnHall_6x4_LOD1.fbx",
+    "size": 470284,
+    "sha256": "facc9bc029deda4b3d4965929196888608be9a1eea24fab0427a536c6d49705b",
+    "git_blob_sha": "d0154c44851f51630ebafcd4fc2365c57b5bae41",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_LewisohnHall_6x4_LOD1_Gls.fbx",
+    "size": 15756,
+    "sha256": "d25c0fc10578145b878a5f20924a012a4f9e40fd9e5ac137d943d168551b24e4",
+    "git_blob_sha": "ae5daaa073a87388dbfaa4bb6e5b8846cafdbfef",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_LewisohnHall_6x4_LOD1_Win.fbx",
+    "size": 25564,
+    "sha256": "b65995bd6b3122ff369ad705bdc0460abc0ce60d07f587cf4580a2a62e086f8c",
+    "git_blob_sha": "dd5d996341edeef6edc8d2e8ab0263b2ea78d76c",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_LewisohnHall_6x4_LOD2.fbx",
+    "size": 37820,
+    "sha256": "e5a7c4fa68596070c539b6224ecc8fd549a41bbc94bbfa391ddd49d02f38cffa",
+    "git_blob_sha": "75dcd49baf9521f0dc37cd12a9e7c087d0b6233e",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_LewisohnHall_6x4_LOD2_Win.fbx",
+    "size": 24972,
+    "sha256": "650b25e920a6aa56e4ecf21216ae7ce3800ff5e642918574df2d55d988b8dacd",
+    "git_blob_sha": "31e01e53abb7f0c717a705e88f433236502d8e4c",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_LewisohnHall_6x4_Win.fbx",
+    "size": 25548,
+    "sha256": "a75db6af026471123898de0efdc25069f84b102b0090bcc54c973696f81f03a9",
+    "git_blob_sha": "e59d603ebcc2af5f6c484ea457aaab86b13ba5f6",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_LewisohnHall_6x4_BaseColor.png",
+    "size": 4571097,
+    "sha256": "d5d349f247f37a8eb0fc9166c8303faeee6918df09c697adccad0823bfd94a78",
+    "git_blob_sha": "f9b763bc03dc1f39e5edeb2085f4345590608d44",
+    "storage": "exact existing LFS object pointer"
+  },
+  {
+    "path": "textures/NA_LewisohnHall_6x4_ControlMask.png",
+    "size": 312360,
+    "sha256": "0cc33feaf8bfa9a7160f7081c29bb01d0e9b56c51385f2129592232e5331fe40",
+    "git_blob_sha": "cab07ea6de3987610513d48eb96d6c337ab3de82",
+    "storage": "exact existing LFS object pointer"
+  },
+  {
+    "path": "textures/NA_LewisohnHall_6x4_Emissive.png",
+    "size": 308042,
+    "sha256": "7ab95b8ba5f18cb5117e4b9acae65e479fd9a05a2108a34a5f3e0aa8f4297ba0",
+    "git_blob_sha": "3c514d9a1ea5a2ddab3a173751916cf546b8c85e",
+    "storage": "exact existing LFS object pointer"
+  },
+  {
+    "path": "textures/NA_LewisohnHall_6x4_LOD2_BaseColor.png",
+    "size": 1372137,
+    "sha256": "443a711eaee0b0ec2f5374e9549aca84bfe6018324bdb782ca447ed02793e61f",
+    "git_blob_sha": "cebf68b5868d02f4d6962436d3a675fdb7f8877c",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_LewisohnHall_6x4_LOD2_ControlMask.png",
+    "size": 55981,
+    "sha256": "4d7e988e33506f719f8dfb702e735a15e1e35bc85755003fcf301ca9ec3ed4fb",
+    "git_blob_sha": "40bbad8427ed07cc2149c94d310f1f5252ad7ec3",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_LewisohnHall_6x4_LOD2_Emissive.png",
+    "size": 10952,
+    "sha256": "449f81c4a27da005688edccb84083917d0c33f6b793ba3043b5609c9fb7bbe0d",
+    "git_blob_sha": "42243618ecd1ddd7e6e2f0b2553a4fbd5efc11cf",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_LewisohnHall_6x4_LOD2_MaskMap.png",
+    "size": 132359,
+    "sha256": "b25065b48d0d33f2fa898a7d33b7729373ae6d85f1ac70a86fa84fb85009511c",
+    "git_blob_sha": "46bd20f54dd3a14616c173f8610ec02b5dae496f",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_LewisohnHall_6x4_LOD2_Normal.png",
+    "size": 756991,
+    "sha256": "c14fe69933fdb2cd27e054776882b7d69af147d0a2bae452c7fe3470a213b6e2",
+    "git_blob_sha": "617bad13f20ea0954a4cd022cf0b6c575a005d96",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_LewisohnHall_6x4_MaskMap.png",
+    "size": 377487,
+    "sha256": "fb03a8d194cf19ce34280ad5cc8bf2bd7d3ffe78ce356a159790d2a93bbf4b78",
+    "git_blob_sha": "3d5a7444486571382d9190023cd902208a8ad6e8",
+    "storage": "exact existing LFS object pointer"
+  },
+  {
+    "path": "textures/NA_LewisohnHall_6x4_Normal.png",
+    "size": 1595422,
+    "sha256": "1b729fc36ae11382752ae0ddd4174fb604d8159d42eefc464f164860abe8efe7",
+    "git_blob_sha": "8da96eca6fe65ac2d175d5f02ec37fbf2ab34eb6",
+    "storage": "exact existing LFS object pointer"
+  }
+]

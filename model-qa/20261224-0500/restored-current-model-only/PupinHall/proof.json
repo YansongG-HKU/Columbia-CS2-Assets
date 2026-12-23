@@ -1,0 +1,578 @@
+{
+  "scope": "Exact restored current named checkpoint asset candidate; all original split body/Gls archive member SHA match source receipt, native current Win output SHA match same-source previously tested native candidate. Selected files only, no raw archive published. Source type and any prior UV-body derivative explicitly linked. Physical model checks only, not editor/game/runtime/release; props/grass/lighting applicability separate.",
+  "repo": "Columbia-CS2-Assets",
+  "family": "PupinHall",
+  "source_exact_archive": "Pupin-Hall-Consolidated-offline-source.zip",
+  "source_exact_archive_sha256": "aedd9fdefbfe3a8e233a8707036e91f788d92355e86a57a61e705eca9cef8a12",
+  "source_member_receipts": {
+    "NA_PupinHall_8x3.fbx": {
+      "archive_member": "NA_PupinHall_8x3.fbx",
+      "source_exact_sha256": "2566822d5857d48cf41ec6c2d1f775f9fd5616411f0ee79c1d36e9ab22c4e0a9",
+      "type": "main",
+      "source_receipt_triangles": 82336
+    },
+    "NA_PupinHall_8x3_LOD1.fbx": {
+      "archive_member": "NA_PupinHall_8x3_LOD1.fbx",
+      "source_exact_sha256": "ee6557fa14c2e591b4bf8b5da398ec95e82169e1bfc7b0995ace4af46effd8dc",
+      "type": "lod1",
+      "source_receipt_triangles": 54880
+    },
+    "NA_PupinHall_8x3_LOD2.fbx": {
+      "archive_member": "NA_PupinHall_8x3_LOD2.fbx",
+      "source_exact_sha256": "1028649099cb3b5ad2e3f2a9e284d8a17019f5d249869f622d3250695efe9488",
+      "type": "lod2",
+      "source_receipt_triangles": 860
+    },
+    "NA_PupinHall_8x3_Win.fbx": {
+      "archive_member": "NA_PupinHall_8x3_Win.fbx",
+      "source_exact_sha256": "a1cbc557bce08f4972aca244a5cc68ab009624e9536a50bc286b0869704ddf39",
+      "type": "win_main",
+      "source_receipt_triangles": 1458,
+      "native_candidate_sha256": "dff2bb256f8e2c87023c249baacfa56e5400a98c33e2a6d53d12fb4e206220e5"
+    },
+    "NA_PupinHall_8x3_LOD1_Win.fbx": {
+      "archive_member": "NA_PupinHall_8x3_LOD1_Win.fbx",
+      "source_exact_sha256": "02e9e3acc14b2b94378ccb78a9a4ab6aef0c09042442fe3715307736f32b43e1",
+      "type": "win_lod1",
+      "source_receipt_triangles": 1458,
+      "native_candidate_sha256": "7e32e3b78a8920846786cb095a61fa9873ed3422bbdf2eafc005ef1bcb9b3a20"
+    },
+    "NA_PupinHall_8x3_Gls.fbx": {
+      "archive_member": "NA_PupinHall_8x3_Gls.fbx",
+      "source_exact_sha256": "fc245e17b9c6a0a472775cb5958b372108d29fd56080c3e9561e2254362b78a0",
+      "type": "gls_main",
+      "source_receipt_triangles": 112
+    },
+    "NA_PupinHall_8x3_LOD1_Gls.fbx": {
+      "archive_member": "NA_PupinHall_8x3_LOD1_Gls.fbx",
+      "source_exact_sha256": "b9aba857a7e244c32878b7ead2936dbcdac307aa771cb9152e3dcceedfb02b1c",
+      "type": "gls_lod1",
+      "source_receipt_triangles": 112
+    },
+    "NA_PupinHall_8x3_LOD2_Win.fbx": {
+      "type": "derived_native_far_win",
+      "native_candidate_sha256": "fb52d1700102909ff1f947a5a51db776b5835543ac3a7b061e384d3214098710"
+    }
+  },
+  "original_current_native_source_sha256": {
+    "near_win": "a1cbc557bce08f4972aca244a5cc68ab009624e9536a50bc286b0869704ddf39",
+    "mid_win": "02e9e3acc14b2b94378ccb78a9a4ab6aef0c09042442fe3715307736f32b43e1",
+    "far_body": "1028649099cb3b5ad2e3f2a9e284d8a17019f5d249869f622d3250695efe9488"
+  },
+  "native_prior_scope": "exact current verified offline checkpoint; variant kept distinct from current official main",
+  "native_source_group_count": 582,
+  "native_source_supported_groups": 582,
+  "far_actual_reopened_backing_probes": 10206,
+  "far_actual_reopened_unsupported": 0,
+  "far_actual_reopened_outside_depth": 0,
+  "far_actual_reopened_backing_depth_m": [
+    0.017992019653318536,
+    0.01800823211669922
+  ],
+  "body_triangles": [
+    82336,
+    54880,
+    860
+  ],
+  "native_win_triangles": [
+    1458,
+    1458,
+    1458
+  ],
+  "components": {
+    "NA_PupinHall_8x3.fbx": {
+      "triangles": 82336,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "2566822d5857d48cf41ec6c2d1f775f9fd5616411f0ee79c1d36e9ab22c4e0a9",
+      "output_sha256": "7d729cde122b518fb4b242419783e3664bda126685319d73e58ef3fd2aacab44",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 53
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_PupinHall_8x3_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "7978b88f8cbc3fc942244582b6bb092a0c634fd4dad42286e4e84327320fd5e1"
+        },
+        {
+          "name": "NA_PupinHall_8x3_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "4db7a42fcbd7b1a666a67dafa0ae70d6792d4e994722eef9154c5df5ac018ff1"
+        },
+        {
+          "name": "NA_PupinHall_8x3_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "cf67dc519a34699a63f381b5133d9cbd5d5357aec7847c57d3355f37d1851b34"
+        }
+      ]
+    },
+    "NA_PupinHall_8x3_LOD1.fbx": {
+      "triangles": 54880,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "ee6557fa14c2e591b4bf8b5da398ec95e82169e1bfc7b0995ace4af46effd8dc",
+      "output_sha256": "e2916f24e1a282a12f3ea1e953c5cb8f072dc3f1db562f5c0b1d8b5e2ad7bab0",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 53
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_PupinHall_8x3_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "7978b88f8cbc3fc942244582b6bb092a0c634fd4dad42286e4e84327320fd5e1"
+        },
+        {
+          "name": "NA_PupinHall_8x3_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "4db7a42fcbd7b1a666a67dafa0ae70d6792d4e994722eef9154c5df5ac018ff1"
+        },
+        {
+          "name": "NA_PupinHall_8x3_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "cf67dc519a34699a63f381b5133d9cbd5d5357aec7847c57d3355f37d1851b34"
+        }
+      ]
+    },
+    "NA_PupinHall_8x3_LOD2.fbx": {
+      "triangles": 860,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "1028649099cb3b5ad2e3f2a9e284d8a17019f5d249869f622d3250695efe9488",
+      "output_sha256": "c2f34592bc9e73fb49b510c3a4ad429ca90b8d24923943e074aa8fc6f3acae74",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 53
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_LOD2_BaseColor.png",
+          "bytes": 82
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_LOD2_Emissive.png",
+          "bytes": 81
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_LOD2_Normal.png",
+          "bytes": 79
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_LOD2_BaseColor.png",
+          "bytes": 82
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_LOD2_BaseColor.png",
+          "bytes": 82
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_LOD2_Emissive.png",
+          "bytes": 81
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_LOD2_Emissive.png",
+          "bytes": 81
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_LOD2_Normal.png",
+          "bytes": 79
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_LOD2_Normal.png",
+          "bytes": 79
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_PupinHall_8x3_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "ba7a8133cb128baf3988a6af369751bed06d18e714a6ce8ca497cc5a0491f794"
+        },
+        {
+          "name": "NA_PupinHall_8x3_LOD2_Emissive.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "0128266238fccda6af5117a8ce42778443f4df23e946298d5181ccd44e155a8c"
+        },
+        {
+          "name": "NA_PupinHall_8x3_LOD2_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "a591c42196b61d7dbd575e13836abc6b7ff81de30aa2299af63c876336cfaa0f"
+        }
+      ]
+    },
+    "NA_PupinHall_8x3_Gls.fbx": {
+      "triangles": 112,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "fc245e17b9c6a0a472775cb5958b372108d29fd56080c3e9561e2254362b78a0",
+      "output_sha256": "fa42f5766d929b28f8defed5a2a94966c68861d8518afef98eb6f930d9c76fda",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 53
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        }
+      ]
+    },
+    "NA_PupinHall_8x3_LOD1_Gls.fbx": {
+      "triangles": 112,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "b9aba857a7e244c32878b7ead2936dbcdac307aa771cb9152e3dcceedfb02b1c",
+      "output_sha256": "f34a1e01b901a16c40fbbf6f5a702470542eb48c27dcf45e58cdba8d198a4c74",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 53
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_PupinHall_8x3_Normal.png",
+          "bytes": 74
+        }
+      ]
+    },
+    "NA_PupinHall_8x3_Win.fbx": {
+      "triangles": 1458,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "dff2bb256f8e2c87023c249baacfa56e5400a98c33e2a6d53d12fb4e206220e5",
+      "output_sha256": "dff2bb256f8e2c87023c249baacfa56e5400a98c33e2a6d53d12fb4e206220e5",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 1458,
+        "groups": 582,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_PupinHall_8x3_LOD1_Win.fbx": {
+      "triangles": 1458,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "7e32e3b78a8920846786cb095a61fa9873ed3422bbdf2eafc005ef1bcb9b3a20",
+      "output_sha256": "7e32e3b78a8920846786cb095a61fa9873ed3422bbdf2eafc005ef1bcb9b3a20",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 1458,
+        "groups": 582,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_PupinHall_8x3_LOD2_Win.fbx": {
+      "triangles": 1458,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "fb52d1700102909ff1f947a5a51db776b5835543ac3a7b061e384d3214098710",
+      "output_sha256": "fb52d1700102909ff1f947a5a51db776b5835543ac3a7b061e384d3214098710",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 1458,
+        "groups": 582,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    }
+  },
+  "textures": {
+    "NA_PupinHall_8x3_BaseColor.png": {
+      "archive_member": "NA_PupinHall_8x3_BaseColor.png",
+      "sha256": "7978b88f8cbc3fc942244582b6bb092a0c634fd4dad42286e4e84327320fd5e1",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_PupinHall_8x3_Normal.png": {
+      "archive_member": "NA_PupinHall_8x3_Normal.png",
+      "sha256": "cf67dc519a34699a63f381b5133d9cbd5d5357aec7847c57d3355f37d1851b34",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_PupinHall_8x3_MaskMap.png": {
+      "archive_member": "NA_PupinHall_8x3_MaskMap.png",
+      "sha256": "397a6cd15fa5b08024ffb2b21989af89940f669d54670e957fd2c211a207d4e3",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_PupinHall_8x3_ControlMask.png": {
+      "archive_member": "NA_PupinHall_8x3_ControlMask.png",
+      "sha256": "fdcc4f43025f4b49f7eb37ea52812e84678fa55aec42e9290e664602bba2e347",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_PupinHall_8x3_Emissive.png": {
+      "archive_member": "NA_PupinHall_8x3_Emissive.png",
+      "sha256": "4db7a42fcbd7b1a666a67dafa0ae70d6792d4e994722eef9154c5df5ac018ff1",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_PupinHall_8x3_LOD2_BaseColor.png": {
+      "archive_member": "NA_PupinHall_8x3_LOD2_BaseColor.png",
+      "sha256": "ba7a8133cb128baf3988a6af369751bed06d18e714a6ce8ca497cc5a0491f794",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_PupinHall_8x3_LOD2_Normal.png": {
+      "archive_member": "NA_PupinHall_8x3_LOD2_Normal.png",
+      "sha256": "a591c42196b61d7dbd575e13836abc6b7ff81de30aa2299af63c876336cfaa0f",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_PupinHall_8x3_LOD2_MaskMap.png": {
+      "archive_member": "NA_PupinHall_8x3_LOD2_MaskMap.png",
+      "sha256": "e1841e441faf08be0c074e542e2b0d4bbb937599c5eb41db7a48b4807981134d",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_PupinHall_8x3_LOD2_ControlMask.png": {
+      "archive_member": "NA_PupinHall_8x3_LOD2_ControlMask.png",
+      "sha256": "b05557b4ddd903ed36a77bc5889be5e8e7ca3cb08c3c0598088d63c7638f53cf",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_PupinHall_8x3_LOD2_Emissive.png": {
+      "archive_member": "NA_PupinHall_8x3_LOD2_Emissive.png",
+      "sha256": "0128266238fccda6af5117a8ce42778443f4df23e946298d5181ccd44e155a8c",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    }
+  },
+  "hill_exact_body_derivative": null
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "path": "fbx/split/NA_JohnJayHall_8x4.fbx",
+    "size": 1751820,
+    "sha256": "0ade5713f6b15610c2bf7278459ae6ab27ec74db02d638f8ae9109438975ca37",
+    "git_blob_sha": "143b7a4110c355233a78175d035cf0a5126fc0d1",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_JohnJayHall_8x4_Gls.fbx",
+    "size": 15612,
+    "sha256": "f33987e4a609948327fa178f9eb006db367dd187d752ae4d6a38c487f6e38e6d",
+    "git_blob_sha": "4c931544c35aa9ac0026ac50264591f82f43f6c7",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_JohnJayHall_8x4_LOD1.fbx",
+    "size": 1231804,
+    "sha256": "619bb7efd72975cea242beaa593fd11b54640efb7f6bf6542adf92b25f8c5173",
+    "git_blob_sha": "5831a000ae0d24401bb9eaaa6c5acf27bb4d421f",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_JohnJayHall_8x4_LOD1_Gls.fbx",
+    "size": 15628,
+    "sha256": "cf74b50b7d4573fe13e2824a99c6c240a9c7e19af3f981d64b701ffdd78891ec",
+    "git_blob_sha": "60995bb1ee9cbbf25b68dc9c38b2b3b9290388ea",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_JohnJayHall_8x4_LOD1_Win.fbx",
+    "size": 56316,
+    "sha256": "56148afbc52a33440b5fc34c907f5524175fba6c8ac9913ecdcd02bb262389d5",
+    "git_blob_sha": "f583be463a07ad148e75bb6f09f8087fd229f1c7",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_JohnJayHall_8x4_LOD2.fbx",
+    "size": 45484,
+    "sha256": "bba8827fc8361f91d2682bd5fb9ddc8f0e832c2b50870490ce669748ffa0673f",
+    "git_blob_sha": "f7e851067fca6da2f6144c97086d4c091cdf942c",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_JohnJayHall_8x4_LOD2_Win.fbx",
+    "size": 54188,
+    "sha256": "43bebdc5169d8a948f19ff9bf89d6d93773fcb72d66518cf9cc84090e3b3c656",
+    "git_blob_sha": "ebf1b9af46b20f5ddf1f22dfa8b354b47336f61f",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "fbx/split/NA_JohnJayHall_8x4_Win.fbx",
+    "size": 56300,
+    "sha256": "5683520f36490d1048080dca07f3849aecc51f467824bce6a3f28b06ab89c938",
+    "git_blob_sha": "05265488a2467c494689ed00b16d266481c1006d",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_JohnJayHall_8x4_BaseColor.png",
+    "size": 2127243,
+    "sha256": "a6fb2cf96e3f2db549a8f582f05818c1e7399e29ecfc7345d500e73b51893c56",
+    "git_blob_sha": "0edb5becd565246679e03f4263753f730d9e8abc",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_JohnJayHall_8x4_ControlMask.png",
+    "size": 78178,
+    "sha256": "e71e11f962eb51976a6ec97118581ef55cb904ac80d6a056b06c10f08acd654e",
+    "git_blob_sha": "44a7e93f162ae84fa07eadb565403ff3e6b72fc2",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_JohnJayHall_8x4_Emissive.png",
+    "size": 75842,
+    "sha256": "05538950fd7a7093200a1c3806ccc24805850218e9d4fd4dadc2688921a96205",
+    "git_blob_sha": "df14b4f70498ca06ed5be7a93c36e2401143f65c",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_JohnJayHall_8x4_LOD2_BaseColor.png",
+    "size": 1280656,
+    "sha256": "83981161528f6cc7743a5391d0e86941cdf8cca2c282c7c206d700fe08e3fd0b",
+    "git_blob_sha": "369a06de5aa0cc247fcbac23517b104af523ea59",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_JohnJayHall_8x4_LOD2_ControlMask.png",
+    "size": 55707,
+    "sha256": "d893d719b7918920958488909490da725f20572ff979fe5f1ee413458b538e15",
+    "git_blob_sha": "40898c07a3f73d59162cfa746ff352638c5d7eef",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_JohnJayHall_8x4_LOD2_Emissive.png",
+    "size": 11529,
+    "sha256": "5a1b98d19412c1231be5b15ff7d23636b23498a94cc7f2d2d079f4265eb3ab23",
+    "git_blob_sha": "aa52c729e9c07cb652aa23d617c7c2f954f54cc9",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_JohnJayHall_8x4_LOD2_MaskMap.png",
+    "size": 89259,
+    "sha256": "1b07ed5ad69b810e8fa9e2ffd4aff46adc984c568bd97e941f4b94e8acb8cff8",
+    "git_blob_sha": "57c55cbfd4109dc7c84bf096adca6636ea734b87",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_JohnJayHall_8x4_LOD2_Normal.png",
+    "size": 566736,
+    "sha256": "e7f2df692a7d9e75e681ceb76c20cc87b26af1ae6025487dbb9a8239bb9fb2f0",
+    "git_blob_sha": "c7e08646c862ac4814365354546994aa1ace33b5",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_JohnJayHall_8x4_MaskMap.png",
+    "size": 86579,
+    "sha256": "44ad658a2205c6cc2eb19bc957e526016c61ee46efa8ac7d54ccc99d6896944b",
+    "git_blob_sha": "af814dba5cfe074ead6d96ad702224b6250eaeb3",
+    "storage": "actual raw Git binary"
+  },
+  {
+    "path": "textures/NA_JohnJayHall_8x4_Normal.png",
+    "size": 571698,
+    "sha256": "1f2bf6323ec94c952a9569cc44a88bdeb6b8d64bee0a4aa2c91741fbc60ae585",
+    "git_blob_sha": "e86a3603b697e04074ce92b3f94612f9bc901cd3",
+    "storage": "actual raw Git binary"
+  }
+]

@@ -1,0 +1,373 @@
+{
+  "scope": "Exact restored current named checkpoint asset candidate; all original split body/Gls archive member SHA match source receipt, native current Win output SHA match same-source previously tested native candidate. Selected files only, no raw archive published. Source type and any prior UV-body derivative explicitly linked. Physical model checks only, not editor/game/runtime/release; props/grass/lighting applicability separate.",
+  "repo": "Columbia-CS2-Assets",
+  "family": "LewisohnHall",
+  "source_exact_archive": "LewisohnHall-Cumulative-Model-Lighting-Offline.zip",
+  "source_exact_archive_sha256": "a75dd2b31856260c767be0afbd12004231f16b20163629ba043081020b2b8c81",
+  "source_member_receipts": {
+    "NA_LewisohnHall_6x4.fbx": {
+      "archive_member": "LewisohnHall/fbx/split/NA_LewisohnHall_6x4.fbx",
+      "source_exact_sha256": "a546ca5e01873a1adaaf4d78a36d489d4ede39289e4110332a757d28be44d821",
+      "type": "main",
+      "source_receipt_triangles": 37682
+    },
+    "NA_LewisohnHall_6x4_LOD1.fbx": {
+      "archive_member": "LewisohnHall/fbx/split/NA_LewisohnHall_6x4_LOD1.fbx",
+      "source_exact_sha256": "facc9bc029deda4b3d4965929196888608be9a1eea24fab0427a536c6d49705b",
+      "type": "lod1",
+      "source_receipt_triangles": 16932
+    },
+    "NA_LewisohnHall_6x4_LOD2.fbx": {
+      "archive_member": "LewisohnHall/fbx/split/NA_LewisohnHall_6x4_LOD2.fbx",
+      "source_exact_sha256": "e5a7c4fa68596070c539b6224ecc8fd549a41bbc94bbfa391ddd49d02f38cffa",
+      "type": "lod2",
+      "source_receipt_triangles": 932
+    },
+    "NA_LewisohnHall_6x4_Win.fbx": {
+      "archive_member": "LewisohnHall/fbx/split/NA_LewisohnHall_6x4_Win.fbx",
+      "source_exact_sha256": "7e7b4776de0567f18eb6ad6cf4ff716983cd6438ae60eabfd78a1690c7c3bb86",
+      "type": "win_main",
+      "source_receipt_triangles": 431,
+      "native_candidate_sha256": "a75db6af026471123898de0efdc25069f84b102b0090bcc54c973696f81f03a9"
+    },
+    "NA_LewisohnHall_6x4_LOD1_Win.fbx": {
+      "archive_member": "LewisohnHall/fbx/split/NA_LewisohnHall_6x4_LOD1_Win.fbx",
+      "source_exact_sha256": "687ed2df8d010564902ce78fbedc6a4ed9dd29cc9b1a1bc7da68f931cd5c4d6d",
+      "type": "win_lod1",
+      "source_receipt_triangles": 431,
+      "native_candidate_sha256": "b65995bd6b3122ff369ad705bdc0460abc0ce60d07f587cf4580a2a62e086f8c"
+    },
+    "NA_LewisohnHall_6x4_Gls.fbx": {
+      "archive_member": "LewisohnHall/fbx/split/NA_LewisohnHall_6x4_Gls.fbx",
+      "source_exact_sha256": "c29ae52783b84553c603279d0fc432d4da323af8a778976c03416b0b232ad4d0",
+      "type": "gls_main",
+      "source_receipt_triangles": 112
+    },
+    "NA_LewisohnHall_6x4_LOD1_Gls.fbx": {
+      "archive_member": "LewisohnHall/fbx/split/NA_LewisohnHall_6x4_LOD1_Gls.fbx",
+      "source_exact_sha256": "d25c0fc10578145b878a5f20924a012a4f9e40fd9e5ac137d943d168551b24e4",
+      "type": "gls_lod1",
+      "source_receipt_triangles": 112
+    },
+    "NA_LewisohnHall_6x4_LOD2_Win.fbx": {
+      "type": "derived_native_far_win",
+      "native_candidate_sha256": "650b25e920a6aa56e4ecf21216ae7ce3800ff5e642918574df2d55d988b8dacd"
+    }
+  },
+  "original_current_native_source_sha256": {
+    "near_win": "7e7b4776de0567f18eb6ad6cf4ff716983cd6438ae60eabfd78a1690c7c3bb86",
+    "mid_win": "687ed2df8d010564902ce78fbedc6a4ed9dd29cc9b1a1bc7da68f931cd5c4d6d",
+    "far_body": "e5a7c4fa68596070c539b6224ecc8fd549a41bbc94bbfa391ddd49d02f38cffa"
+  },
+  "native_prior_scope": "exact current verified offline checkpoint; variant kept distinct from current official main",
+  "native_source_group_count": 210,
+  "native_source_supported_groups": 210,
+  "far_actual_reopened_backing_probes": 3017,
+  "far_actual_reopened_unsupported": 0,
+  "far_actual_reopened_outside_depth": 0,
+  "far_actual_reopened_backing_depth_m": [
+    0.01799632072470446,
+    0.018003463745117188
+  ],
+  "body_triangles": [
+    37682,
+    16932,
+    932
+  ],
+  "native_win_triangles": [
+    431,
+    431,
+    431
+  ],
+  "components": {
+    "NA_LewisohnHall_6x4.fbx": {
+      "triangles": 37682,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "a546ca5e01873a1adaaf4d78a36d489d4ede39289e4110332a757d28be44d821",
+      "output_sha256": "a546ca5e01873a1adaaf4d78a36d489d4ede39289e4110332a757d28be44d821",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_LewisohnHall_6x4_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "d5d349f247f37a8eb0fc9166c8303faeee6918df09c697adccad0823bfd94a78"
+        },
+        {
+          "name": "NA_LewisohnHall_6x4_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "7ab95b8ba5f18cb5117e4b9acae65e479fd9a05a2108a34a5f3e0aa8f4297ba0"
+        },
+        {
+          "name": "NA_LewisohnHall_6x4_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "1b729fc36ae11382752ae0ddd4174fb604d8159d42eefc464f164860abe8efe7"
+        }
+      ]
+    },
+    "NA_LewisohnHall_6x4_LOD1.fbx": {
+      "triangles": 16932,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "facc9bc029deda4b3d4965929196888608be9a1eea24fab0427a536c6d49705b",
+      "output_sha256": "facc9bc029deda4b3d4965929196888608be9a1eea24fab0427a536c6d49705b",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_LewisohnHall_6x4_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "d5d349f247f37a8eb0fc9166c8303faeee6918df09c697adccad0823bfd94a78"
+        },
+        {
+          "name": "NA_LewisohnHall_6x4_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "7ab95b8ba5f18cb5117e4b9acae65e479fd9a05a2108a34a5f3e0aa8f4297ba0"
+        },
+        {
+          "name": "NA_LewisohnHall_6x4_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "1b729fc36ae11382752ae0ddd4174fb604d8159d42eefc464f164860abe8efe7"
+        }
+      ]
+    },
+    "NA_LewisohnHall_6x4_LOD2.fbx": {
+      "triangles": 932,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "e5a7c4fa68596070c539b6224ecc8fd549a41bbc94bbfa391ddd49d02f38cffa",
+      "output_sha256": "e5a7c4fa68596070c539b6224ecc8fd549a41bbc94bbfa391ddd49d02f38cffa",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_LewisohnHall_6x4_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "443a711eaee0b0ec2f5374e9549aca84bfe6018324bdb782ca447ed02793e61f"
+        },
+        {
+          "name": "NA_LewisohnHall_6x4_LOD2_Emissive.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "449f81c4a27da005688edccb84083917d0c33f6b793ba3043b5609c9fb7bbe0d"
+        },
+        {
+          "name": "NA_LewisohnHall_6x4_LOD2_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "c14fe69933fdb2cd27e054776882b7d69af147d0a2bae452c7fe3470a213b6e2"
+        }
+      ]
+    },
+    "NA_LewisohnHall_6x4_Gls.fbx": {
+      "triangles": 112,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "c29ae52783b84553c603279d0fc432d4da323af8a778976c03416b0b232ad4d0",
+      "output_sha256": "c29ae52783b84553c603279d0fc432d4da323af8a778976c03416b0b232ad4d0",
+      "metadata_paths_changed": []
+    },
+    "NA_LewisohnHall_6x4_LOD1_Gls.fbx": {
+      "triangles": 112,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "d25c0fc10578145b878a5f20924a012a4f9e40fd9e5ac137d943d168551b24e4",
+      "output_sha256": "d25c0fc10578145b878a5f20924a012a4f9e40fd9e5ac137d943d168551b24e4",
+      "metadata_paths_changed": []
+    },
+    "NA_LewisohnHall_6x4_Win.fbx": {
+      "triangles": 431,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "a75db6af026471123898de0efdc25069f84b102b0090bcc54c973696f81f03a9",
+      "output_sha256": "a75db6af026471123898de0efdc25069f84b102b0090bcc54c973696f81f03a9",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 431,
+        "groups": 210,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_LewisohnHall_6x4_LOD1_Win.fbx": {
+      "triangles": 431,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "b65995bd6b3122ff369ad705bdc0460abc0ce60d07f587cf4580a2a62e086f8c",
+      "output_sha256": "b65995bd6b3122ff369ad705bdc0460abc0ce60d07f587cf4580a2a62e086f8c",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 431,
+        "groups": 210,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_LewisohnHall_6x4_LOD2_Win.fbx": {
+      "triangles": 431,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "650b25e920a6aa56e4ecf21216ae7ce3800ff5e642918574df2d55d988b8dacd",
+      "output_sha256": "650b25e920a6aa56e4ecf21216ae7ce3800ff5e642918574df2d55d988b8dacd",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 431,
+        "groups": 210,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    }
+  },
+  "textures": {
+    "NA_LewisohnHall_6x4_BaseColor.png": {
+      "archive_member": "LewisohnHall/textures/NA_LewisohnHall_6x4_BaseColor.png",
+      "sha256": "d5d349f247f37a8eb0fc9166c8303faeee6918df09c697adccad0823bfd94a78",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_LewisohnHall_6x4_Normal.png": {
+      "archive_member": "LewisohnHall/textures/NA_LewisohnHall_6x4_Normal.png",
+      "sha256": "1b729fc36ae11382752ae0ddd4174fb604d8159d42eefc464f164860abe8efe7",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_LewisohnHall_6x4_MaskMap.png": {
+      "archive_member": "LewisohnHall/textures/NA_LewisohnHall_6x4_MaskMap.png",
+      "sha256": "fb03a8d194cf19ce34280ad5cc8bf2bd7d3ffe78ce356a159790d2a93bbf4b78",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_LewisohnHall_6x4_ControlMask.png": {
+      "archive_member": "LewisohnHall/textures/NA_LewisohnHall_6x4_ControlMask.png",
+      "sha256": "0cc33feaf8bfa9a7160f7081c29bb01d0e9b56c51385f2129592232e5331fe40",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_LewisohnHall_6x4_Emissive.png": {
+      "archive_member": "LewisohnHall/textures/NA_LewisohnHall_6x4_Emissive.png",
+      "sha256": "7ab95b8ba5f18cb5117e4b9acae65e479fd9a05a2108a34a5f3e0aa8f4297ba0",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_LewisohnHall_6x4_LOD2_BaseColor.png": {
+      "archive_member": "LewisohnHall/textures/NA_LewisohnHall_6x4_LOD2_BaseColor.png",
+      "sha256": "443a711eaee0b0ec2f5374e9549aca84bfe6018324bdb782ca447ed02793e61f",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_LewisohnHall_6x4_LOD2_Normal.png": {
+      "archive_member": "LewisohnHall/textures/NA_LewisohnHall_6x4_LOD2_Normal.png",
+      "sha256": "c14fe69933fdb2cd27e054776882b7d69af147d0a2bae452c7fe3470a213b6e2",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_LewisohnHall_6x4_LOD2_MaskMap.png": {
+      "archive_member": "LewisohnHall/textures/NA_LewisohnHall_6x4_LOD2_MaskMap.png",
+      "sha256": "b25065b48d0d33f2fa898a7d33b7729373ae6d85f1ac70a86fa84fb85009511c",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_LewisohnHall_6x4_LOD2_ControlMask.png": {
+      "archive_member": "LewisohnHall/textures/NA_LewisohnHall_6x4_LOD2_ControlMask.png",
+      "sha256": "4d7e988e33506f719f8dfb702e735a15e1e35bc85755003fcf301ca9ec3ed4fb",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_LewisohnHall_6x4_LOD2_Emissive.png": {
+      "archive_member": "LewisohnHall/textures/NA_LewisohnHall_6x4_LOD2_Emissive.png",
+      "sha256": "449f81c4a27da005688edccb84083917d0c33f6b793ba3043b5609c9fb7bbe0d",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    }
+  },
+  "hill_exact_body_derivative": null
+}
