@@ -617,7 +617,7 @@
           ],
           "resolved": true,
           "path_is_local_atlas": true,
-          "sha256": "c930a7b7cc49b5dacfbd976b56449a9e1509e796afac2ead41ba9e720d5a1db8"
+          "sha256": "dc9327ec4630ff53fc50f3e9009f26e21aed651e16c9652dd43de5843a20fe34"
         },
         {
           "name": "NA_MathematicsHall_7x5_LOD2_Normal.png",
@@ -707,12 +707,13 @@
     },
     "NA_MathematicsHall_7x5_LOD2_Emissive.png": {
       "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
-      "sha256": "c930a7b7cc49b5dacfbd976b56449a9e1509e796afac2ead41ba9e720d5a1db8",
+      "sha256": "dc9327ec4630ff53fc50f3e9009f26e21aed651e16c9652dd43de5843a20fe34",
       "resolution": [
         1024,
         1024
       ],
-      "mode": "RGBA"
+      "mode": "RGBA",
+      "source_original_sha256": "c930a7b7cc49b5dacfbd976b56449a9e1509e796afac2ead41ba9e720d5a1db8"
     },
     "NA_MathematicsHall_7x5_LOD2_BaseColor.png": {
       "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
@@ -723,5 +724,60 @@
       ],
       "mode": "RGB"
     }
+  },
+  "far_ordinary_emissive_native_window_precise_repair": {
+    "original_emissive_sha256": "c930a7b7cc49b5dacfbd976b56449a9e1509e796afac2ead41ba9e720d5a1db8",
+    "corrected_emissive_sha256": "dc9327ec4630ff53fc50f3e9009f26e21aed651e16c9652dd43de5843a20fe34",
+    "source_mapped_faces": [
+      6,
+      7,
+      8,
+      9,
+      23,
+      24,
+      25,
+      26
+    ],
+    "native_window_polygons": 401,
+    "precisely_cleared_nonzero_pixels": 34313,
+    "other_mapped_body_UV_shared_changes": 0,
+    "outside_window_mask_rgb_exact": true,
+    "physical_backing_reopen_probes": 2527,
+    "nonzero_remaining": 0,
+    "max_remaining": 0
+  },
+  "ordinary_emissive_near_mid_actual_backing_probe_audit": {
+    "near": {
+      "family": "MathematicsHall",
+      "tier": "",
+      "actual_paired_window_probes": 2527,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "mid": {
+      "family": "MathematicsHall",
+      "tier": "_LOD1",
+      "actual_paired_window_probes": 2527,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "shared_near_mid_emissive_entire_atlas_RGB_extrema": [
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        231
+      ],
+      [
+        0,
+        196
+      ]
+    ],
+    "all_RGB_zero": false,
+    "scope": "Actual native window backing probes. A miss in a near/mid real window opening is not a required LOD2 simplified body backing test; whole atlas RGB extrema provide independent no-duplicate light evidence when fully black."
   }
 }

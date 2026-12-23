@@ -471,5 +471,45 @@
       "probes": 972,
       "hits": 972
     }
+  },
+  "ordinary_emissive_near_mid_actual_backing_probe_audit": {
+    "near": {
+      "family": "LowMemorial",
+      "tier": "",
+      "actual_paired_window_probes": 1470,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "mid": {
+      "family": "LowMemorial",
+      "tier": "_LOD1",
+      "actual_paired_window_probes": 1470,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "shared_near_mid_emissive_entire_atlas_RGB_extrema": [
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        237
+      ],
+      [
+        0,
+        203
+      ]
+    ],
+    "all_RGB_zero": false,
+    "scope": "Actual native window backing probes. A miss in a near/mid real window opening is not a required LOD2 simplified body backing test; whole atlas RGB extrema provide independent no-duplicate light evidence when fully black."
+  },
+  "far_ordinary_emissive_native_window_actual_audit": {
+    "physical_backing_probes": 1470,
+    "ordinary_nonzero": 0,
+    "max_RGB8": 0,
+    "unchanged_exact_original_map": true
   }
 }

@@ -497,7 +497,7 @@
           ],
           "resolved": true,
           "path_is_local_atlas": true,
-          "sha256": "2d0a9b2fa0b0cff09c9d1f89289c3fd6f6f18de8a156d2ca8e3ca18b31a23a1f"
+          "sha256": "841a13cbab51acfd7aed8e2365d92cfa848e325f15af6e1f8c1d43229c4514bf"
         },
         {
           "name": "NA_DodgeHall_9x5_LOD2_Normal.png",
@@ -607,12 +607,13 @@
     },
     "NA_DodgeHall_9x5_LOD2_Emissive.png": {
       "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
-      "sha256": "2d0a9b2fa0b0cff09c9d1f89289c3fd6f6f18de8a156d2ca8e3ca18b31a23a1f",
+      "sha256": "841a13cbab51acfd7aed8e2365d92cfa848e325f15af6e1f8c1d43229c4514bf",
       "resolution": [
         1024,
         1024
       ],
-      "mode": "RGBA"
+      "mode": "RGBA",
+      "source_original_sha256": "2d0a9b2fa0b0cff09c9d1f89289c3fd6f6f18de8a156d2ca8e3ca18b31a23a1f"
     },
     "NA_DodgeHall_9x5_LOD2_ControlMask.png": {
       "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
@@ -623,5 +624,60 @@
       ],
       "mode": "RGBA"
     }
+  },
+  "far_ordinary_emissive_native_window_precise_repair": {
+    "original_emissive_sha256": "2d0a9b2fa0b0cff09c9d1f89289c3fd6f6f18de8a156d2ca8e3ca18b31a23a1f",
+    "corrected_emissive_sha256": "841a13cbab51acfd7aed8e2365d92cfa848e325f15af6e1f8c1d43229c4514bf",
+    "source_mapped_faces": [
+      6,
+      7,
+      8,
+      9,
+      29,
+      30,
+      31,
+      32
+    ],
+    "native_window_polygons": 545,
+    "precisely_cleared_nonzero_pixels": 26331,
+    "other_mapped_body_UV_shared_changes": 0,
+    "outside_window_mask_rgb_exact": true,
+    "physical_backing_reopen_probes": 3444,
+    "nonzero_remaining": 0,
+    "max_remaining": 0
+  },
+  "ordinary_emissive_near_mid_actual_backing_probe_audit": {
+    "near": {
+      "family": "DodgeHall",
+      "tier": "",
+      "actual_paired_window_probes": 3444,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "mid": {
+      "family": "DodgeHall",
+      "tier": "_LOD1",
+      "actual_paired_window_probes": 3444,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "shared_near_mid_emissive_entire_atlas_RGB_extrema": [
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        231
+      ],
+      [
+        0,
+        196
+      ]
+    ],
+    "all_RGB_zero": false,
+    "scope": "Actual native window backing probes. A miss in a near/mid real window opening is not a required LOD2 simplified body backing test; whole atlas RGB extrema provide independent no-duplicate light evidence when fully black."
   }
 }
