@@ -1,0 +1,23 @@
+{
+  "Main": {
+    "rock_vertices_moved": 87,
+    "max_local_rock_raise_m": 0.14,
+    "all_other_geometry_unchanged": true,
+    "UV_unchanged": true,
+    "sha256": "885f897b0501a970dd409f594a00a384d69cce993daee66f906f9efdd9ff0656"
+  },
+  "_LOD1": {
+    "rock_vertices_moved": 36,
+    "max_local_rock_raise_m": 0.14,
+    "all_other_geometry_unchanged": true,
+    "UV_unchanged": true,
+    "sha256": "42a91cc1820f8465a0154c0fbd3fc98d1d0e74f46392fe99b6cdaf97c09be56d"
+  },
+  "_LOD2": {
+    "rock_vertices_moved": 6,
+    "max_local_rock_raise_m": 0.14,
+    "all_other_geometry_unchanged": true,
+    "UV_unchanged": true,
+    "sha256": "e9b79dbf04bf2a3fb5c043aa100b5677230a2c5267d500f919e260541853666f"
+  }
+}

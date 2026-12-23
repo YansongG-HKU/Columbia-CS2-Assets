@@ -1,0 +1,85 @@
+{
+  "NA_Lewisohn_GreatGodPan": [
+    {
+      "file": "NA_Lewisohn_GreatGodPan.fbx",
+      "binary_triangles": 18890,
+      "Blender_triangles": 18890,
+      "portable_sha256": "d06bfb8f17df81a2156ccf07988ee0f273d21b16b69ba75f9d8ab7bf876f1441",
+      "geometry_UV_normals_identical": true,
+      "absolute_path_fields_removed": 1,
+      "closed_edges": true,
+      "consistent_winding": true,
+      "zero_geometry_area": 0,
+      "actual_ground_contact_probes": 49,
+      "actual_ground_contact_failures": 0,
+      "resolved_texture_files": [
+        {
+          "file": "NA_Lewisohn_GreatGodPan_BaseColor.png",
+          "exists": true
+        },
+        {
+          "file": "NA_Lewisohn_GreatGodPan_Emissive.png",
+          "exists": true
+        },
+        {
+          "file": "NA_Lewisohn_GreatGodPan_Normal.png",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "file": "NA_Lewisohn_GreatGodPan_LOD1.fbx",
+      "binary_triangles": 5400,
+      "Blender_triangles": 5400,
+      "portable_sha256": "280254763dbfd07da83346617e3a8711cf06b1d76c9977930620912933e60083",
+      "geometry_UV_normals_identical": true,
+      "absolute_path_fields_removed": 1,
+      "closed_edges": true,
+      "consistent_winding": true,
+      "zero_geometry_area": 0,
+      "actual_ground_contact_probes": 49,
+      "actual_ground_contact_failures": 0,
+      "resolved_texture_files": [
+        {
+          "file": "NA_Lewisohn_GreatGodPan_BaseColor.png",
+          "exists": true
+        },
+        {
+          "file": "NA_Lewisohn_GreatGodPan_Emissive.png",
+          "exists": true
+        },
+        {
+          "file": "NA_Lewisohn_GreatGodPan_Normal.png",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "file": "NA_Lewisohn_GreatGodPan_LOD2.fbx",
+      "binary_triangles": 742,
+      "Blender_triangles": 742,
+      "portable_sha256": "45170399f2f148215df0499cc79949ff71e5a8771070448285dc1ac1fa5c953d",
+      "geometry_UV_normals_identical": true,
+      "absolute_path_fields_removed": 1,
+      "closed_edges": true,
+      "consistent_winding": true,
+      "zero_geometry_area": 0,
+      "actual_ground_contact_probes": 49,
+      "actual_ground_contact_failures": 0,
+      "resolved_texture_files": [
+        {
+          "file": "NA_Lewisohn_GreatGodPan_LOD2_BaseColor.png",
+          "exists": true
+        },
+        {
+          "file": "NA_Lewisohn_GreatGodPan_LOD2_Emissive.png",
+          "exists": true
+        },
+        {
+          "file": "NA_Lewisohn_GreatGodPan_LOD2_Normal.png",
+          "exists": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "Main": {
+    "source_other_geometry_unchanged": true,
+    "shank_move_corners": 1966,
+    "geometry_max_change_m": 0.08599999999999997,
+    "remaining_inside_vertex_count": 0,
+    "UV_islands_repacked": [
+      {
+        "triangle": 1489,
+        "scale": 1.0
+      },
+      {
+        "triangle": 1491,
+        "scale": 1.0
+      },
+      {
+        "triangle": 4625,
+        "scale": 1.0
+      },
+      {
+        "triangle": 7333,
+        "scale": 1.0
+      },
+      {
+        "triangle": 10075,
+        "scale": 1.0
+      },
+      {
+        "triangle": 10081,
+        "scale": 1.0
+      },
+      {
+        "triangle": 10082,
+        "scale": 1.0
+      },
+      {
+        "triangle": 10590,
+        "scale": 1.0
+      },
+      {
+        "triangle": 12365,
+        "scale": 1.0
+      },
+      {
+        "triangle": 13143,
+        "scale": 1.0
+      },
+      {
+        "triangle": 15897,
+        "scale": 1.0
+      }
+    ],
+    "sha256": "d746fecd8099246888348e2834ddb637d1d7fd23acd04390aa798f979e0ac7c0"
+  },
+  "_LOD1": {
+    "source_other_geometry_unchanged": true,
+    "shank_move_corners": 473,
+    "geometry_max_change_m": 0.08599999999999997,
+    "remaining_inside_vertex_count": 0,
+    "UV_islands_repacked": [
+      {
+        "triangle": 335,
+        "scale": 0.7007026705322619
+      },
+      {
+        "triangle": 353,
+        "scale": 0.6613035517788457
+      },
+      {
+        "triangle": 2070,
+        "scale": 1.0
+      },
+      {
+        "triangle": 2584,
+        "scale": 1.0
+      },
+      {
+        "triangle": 2598,
+        "scale": 0.6324998256378357
+      },
+      {
+        "triangle": 2602,
+        "scale": 0.5886088446312983
+      },
+      {
+        "triangle": 2624,
+        "scale": 0.5531725379105314
+      },
+      {
+        "triangle": 3983,
+        "scale": 1.0
+      }
+    ],
+    "sha256": "571cc42e56b1a64b306335b46a642f2ae40c9a211aabeadebd94dbefc88fb7c1"
+  },
+  "_LOD2": {
+    "source_other_geometry_unchanged": true,
+    "shank_move_corners": 43,
+    "geometry_max_change_m": 0.08452249380677102,
+    "remaining_inside_vertex_count": 0,
+    "UV_islands_repacked": [],
+    "sha256": "3d6e396abb3fe6fe85d1138477b4737c278b11037d7b0018efaad47213487a47"
+  }
+}

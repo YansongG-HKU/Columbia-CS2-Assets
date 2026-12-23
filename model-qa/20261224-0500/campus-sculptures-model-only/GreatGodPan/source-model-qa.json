@@ -1,0 +1,242 @@
+{
+  "Main": {
+    "triangles": 18890,
+    "components": {
+      "figure": 17200,
+      "reed": 44,
+      "rock": 1092,
+      "granite": 44,
+      "lion0": 170,
+      "lion1": 170,
+      "lion2": 170
+    },
+    "geometry_zero": 0,
+    "UV_zero": 0,
+    "UV_positive": 18890,
+    "boundary_edges": 0,
+    "overconnected_edges": 0,
+    "directed_edge_errors": 0,
+    "bronze_actual_bounds_m": [
+      [
+        -1.5054538249969482,
+        -0.7697925567626953,
+        0.3380717635154724
+      ],
+      [
+        1.2756500244140625,
+        0.3781004548072815,
+        1.5826715230941772
+      ]
+    ],
+    "base_actual_bounds_m": [
+      [
+        -1.4160499572753906,
+        -0.5715000033378601,
+        -9.310916482263565e-08
+      ],
+      [
+        1.4160499572753906,
+        0.5715001225471497,
+        0.6985000967979431
+      ]
+    ],
+    "readback_error": 2.60770320892334e-07,
+    "normal_error_degrees": 0.0013016061352054706,
+    "localized_shank_y_max_displacement_m": 0.086,
+    "localized_shank_vertex_occurrences": 1966,
+    "UV_overlap_repack_only": [
+      {
+        "triangle": 1489,
+        "scale": 1.0
+      },
+      {
+        "triangle": 1491,
+        "scale": 1.0
+      },
+      {
+        "triangle": 4625,
+        "scale": 1.0
+      },
+      {
+        "triangle": 7333,
+        "scale": 1.0
+      },
+      {
+        "triangle": 10075,
+        "scale": 1.0
+      },
+      {
+        "triangle": 10081,
+        "scale": 1.0
+      },
+      {
+        "triangle": 10082,
+        "scale": 1.0
+      },
+      {
+        "triangle": 10590,
+        "scale": 1.0
+      },
+      {
+        "triangle": 12365,
+        "scale": 1.0
+      },
+      {
+        "triangle": 13143,
+        "scale": 1.0
+      },
+      {
+        "triangle": 15897,
+        "scale": 1.0
+      }
+    ],
+    "local_rock_source_relief_refinement": {
+      "rock_vertices_moved": 87,
+      "max_local_rock_raise_m": 0.14,
+      "all_other_geometry_unchanged": true,
+      "UV_unchanged": true,
+      "sha256": "885f897b0501a970dd409f594a00a384d69cce993daee66f906f9efdd9ff0656"
+    }
+  },
+  "_LOD1": {
+    "triangles": 5400,
+    "components": {
+      "figure": 4600,
+      "reed": 28,
+      "rock": 488,
+      "granite": 44,
+      "lion0": 80,
+      "lion1": 80,
+      "lion2": 80
+    },
+    "geometry_zero": 0,
+    "UV_zero": 0,
+    "UV_positive": 5400,
+    "boundary_edges": 0,
+    "overconnected_edges": 0,
+    "directed_edge_errors": 0,
+    "bronze_actual_bounds_m": [
+      [
+        -1.5069016218185425,
+        -0.7703536152839661,
+        0.3391055166721344
+      ],
+      [
+        1.2744832038879395,
+        0.3780020475387573,
+        1.582221508026123
+      ]
+    ],
+    "base_actual_bounds_m": [
+      [
+        -1.4160499572753906,
+        -0.5715000033378601,
+        -9.310916482263565e-08
+      ],
+      [
+        1.4160499572753906,
+        0.5715001225471497,
+        0.6985000967979431
+      ]
+    ],
+    "readback_error": 2.60770320892334e-07,
+    "normal_error_degrees": 0.0007796996381557173,
+    "localized_shank_y_max_displacement_m": 0.086,
+    "localized_shank_vertex_occurrences": 473,
+    "UV_overlap_repack_only": [
+      {
+        "triangle": 335,
+        "scale": 0.7007026705322619
+      },
+      {
+        "triangle": 353,
+        "scale": 0.6613035517788457
+      },
+      {
+        "triangle": 2070,
+        "scale": 1.0
+      },
+      {
+        "triangle": 2584,
+        "scale": 1.0
+      },
+      {
+        "triangle": 2598,
+        "scale": 0.6324998256378357
+      },
+      {
+        "triangle": 2602,
+        "scale": 0.5886088446312983
+      },
+      {
+        "triangle": 2624,
+        "scale": 0.5531725379105314
+      },
+      {
+        "triangle": 3983,
+        "scale": 1.0
+      }
+    ],
+    "local_rock_source_relief_refinement": {
+      "rock_vertices_moved": 36,
+      "max_local_rock_raise_m": 0.14,
+      "all_other_geometry_unchanged": true,
+      "UV_unchanged": true,
+      "sha256": "42a91cc1820f8465a0154c0fbd3fc98d1d0e74f46392fe99b6cdaf97c09be56d"
+    }
+  },
+  "_LOD2": {
+    "triangles": 742,
+    "components": {
+      "figure": 478,
+      "reed": 20,
+      "rock": 136,
+      "granite": 12,
+      "lion0": 32,
+      "lion1": 32,
+      "lion2": 32
+    },
+    "geometry_zero": 0,
+    "UV_zero": 0,
+    "UV_positive": 742,
+    "boundary_edges": 0,
+    "overconnected_edges": 0,
+    "directed_edge_errors": 0,
+    "bronze_actual_bounds_m": [
+      [
+        -1.5144180059432983,
+        -0.7355145812034607,
+        0.32316792011260986
+      ],
+      [
+        1.2769653797149658,
+        0.37710505723953247,
+        1.5915918350219727
+      ]
+    ],
+    "base_actual_bounds_m": [
+      [
+        -1.4160499572753906,
+        -0.5715000033378601,
+        -9.310916482263565e-08
+      ],
+      [
+        1.4160499572753906,
+        0.5715001225471497,
+        0.6985000967979431
+      ]
+    ],
+    "readback_error": 2.60770320892334e-07,
+    "normal_error_degrees": 0.0008158695093081006,
+    "localized_shank_y_max_displacement_m": 0.08452249380677102,
+    "localized_shank_vertex_occurrences": 43,
+    "UV_overlap_repack_only": [],
+    "local_rock_source_relief_refinement": {
+      "rock_vertices_moved": 6,
+      "max_local_rock_raise_m": 0.14,
+      "all_other_geometry_unchanged": true,
+      "UV_unchanged": true,
+      "sha256": "e9b79dbf04bf2a3fb5c043aa100b5677230a2c5267d500f919e260541853666f"
+    }
+  }
+}
