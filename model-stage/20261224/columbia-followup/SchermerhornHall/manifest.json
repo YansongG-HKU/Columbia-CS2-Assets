@@ -1,0 +1,125 @@
+{
+  "asset": "SchermerhornHall",
+  "size": 12344818,
+  "sha256": "5c26313b5173073aeef829aa01818ad1956989f74888b27bf70b04b8b3363d73",
+  "parts": [
+    {
+      "name": "SchermerhornHall-columbia-followup-model.zip.part001",
+      "bytes": 4194304,
+      "sha256": "2ce9da99337d0fd9cac3933526b8838b2e651852dc52099893b0c0220d8c2146"
+    },
+    {
+      "name": "SchermerhornHall-columbia-followup-model.zip.part002",
+      "bytes": 4194304,
+      "sha256": "e1a7b47034458b0c53f10f046976ad45ec31933d98a16d6983dffa863914e128"
+    },
+    {
+      "name": "SchermerhornHall-columbia-followup-model.zip.part003",
+      "bytes": 3956210,
+      "sha256": "94324f1da915c9c8a4b1e918483b1e2aa6491c1352147f57eab2ca714fcabbb1"
+    }
+  ],
+  "files": [
+    {
+      "name": "SchermerhornHall-actual-day-night-comparison.jpg",
+      "sha256": "c564ac794eef3b11a7c8dc3df027250dc0edc8e39864a44ed546f51aa22d2aa5",
+      "bytes": 92812
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6.fbx",
+      "sha256": "2379a816cdce4e9cef619dc77c429fffed9af54056f6f4d5c1dc3a6be8e5099b",
+      "bytes": 1094892
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_BaseColor.png",
+      "sha256": "80851ed594aa257f6a8a229acad93bd70478f1476619723e6336096b5a00c0da",
+      "bytes": 4202227
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_ControlMask.png",
+      "sha256": "5bcd2cb450c12cfab8983caee46d592c0fbf389310d53bd63cf30e86f2d879ee",
+      "bytes": 78734
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_Emissive.png",
+      "sha256": "4d567f839ee24ae309bcfce764f88025553444140caa9b1b4975cff2acc180df",
+      "bytes": 75855
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_Gls.fbx",
+      "sha256": "9655e1341ccea77aeb2a88412edaaf34dd29b3f7b3bac89f864ff52a8226c3df",
+      "bytes": 15340
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_LOD1.fbx",
+      "sha256": "be7f7dc72aa70c9f6fe750b52d42849782e0cb1354437d1fe87d852fa1a402db",
+      "bytes": 651900
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_LOD1_Gls.fbx",
+      "sha256": "a0a934a80cb26cf9197880ed5b61f6d986dc7e8fbaa3a8ab2d767a39c06ce382",
+      "bytes": 15340
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_LOD1_Win.fbx",
+      "sha256": "290e06261c232bfc53a3af0327f01e145cd1c0e3a4a36831f6c1c8db200a9f1e",
+      "bytes": 32764
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_LOD2.fbx",
+      "sha256": "df80ed9fcd28f55fdf1118f7b88a94a6eeaed60463c4117a2cf1d1e1d28b904a",
+      "bytes": 51740
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_LOD2_BaseColor.png",
+      "sha256": "38fb81584bb60c0575aabf3fa93a88377ce0647ec212bea7e0a392e49ea7e056",
+      "bytes": 3079541
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_LOD2_ControlMask.png",
+      "sha256": "050999580473ac6904dfa9c155962451d7269d01ceea07ab69da21ba287a02f6",
+      "bytes": 157520
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_LOD2_Emissive.png",
+      "sha256": "3032be616945a67892b0c31558a20b352d319a27dd45814124d379b5caa80033",
+      "bytes": 20120
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_LOD2_MaskMap.png",
+      "sha256": "dcf1d4a2887a3e18894486948b32e0768d2aaf1e9ae1fbd4870ae0f951118785",
+      "bytes": 349953
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_LOD2_Normal.png",
+      "sha256": "37f15b624fd63ee9625e14436e18d22f2deb6cab62ebbc2cbdbc040c70efd61e",
+      "bytes": 1473411
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_LOD2_Win.fbx",
+      "sha256": "ca7ec9f5717c04aff98f34debc01fb310e20e086c2db74e0b8b224a1831255c5",
+      "bytes": 39340
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_MaskMap.png",
+      "sha256": "39018a7a6c503ac12a2caa0b62780456766e0837c9df6a571d28ee4181831129",
+      "bytes": 115205
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_Normal.png",
+      "sha256": "5b78b8dbf41a831b1d9585b8f269106c34d3d8681ac6502916239155ad540f5d",
+      "bytes": 1455820
+    },
+    {
+      "name": "model/NA_SchermerhornHall_8x6_Win.fbx",
+      "sha256": "b98dc368a79bd2203cbc3f075a92fd6cb888ce6923ba161b9d5514a458b501ac",
+      "bytes": 32764
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "0549336b3090626e5ca4e0fb8de5830ab75d26ba4c2b069a41261ab24e17b515",
+      "bytes": 20114
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}

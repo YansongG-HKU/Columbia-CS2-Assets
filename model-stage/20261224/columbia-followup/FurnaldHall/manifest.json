@@ -1,0 +1,130 @@
+{
+  "asset": "FurnaldHall",
+  "size": 9977540,
+  "sha256": "7b4e0b1e5a73523166935ac6e0b7c154092b0ec7e83b7ff851f91d8fedf8a13c",
+  "parts": [
+    {
+      "name": "FurnaldHall-columbia-followup-model.zip.part001",
+      "bytes": 4194304,
+      "sha256": "881291fc94f8b78d97b8c588b0bac7e5529ec8f09daf862910d23b0a150d3467"
+    },
+    {
+      "name": "FurnaldHall-columbia-followup-model.zip.part002",
+      "bytes": 4194304,
+      "sha256": "f165f036226e16c2188407144d75ddcf729f73eca0d0ae0bb9b529de2e862193"
+    },
+    {
+      "name": "FurnaldHall-columbia-followup-model.zip.part003",
+      "bytes": 1588932,
+      "sha256": "03f69647537486ffa6007480df037f7359e57c8bf69bf9f3a2c24836f2f6f455"
+    }
+  ],
+  "files": [
+    {
+      "name": "Furnald-same-native-UV-source-roof-occlusion.json",
+      "sha256": "ef9283383098796af60dcf65ca4b674ee401158c00a5192343b1a6b84f2a9235",
+      "bytes": 7759
+    },
+    {
+      "name": "FurnaldHall-actual-day-night-comparison.jpg",
+      "sha256": "6d98e6a440477adb45fc1919064f0a4df58993f389c4c31b356420717e4655dd",
+      "bytes": 87808
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5.fbx",
+      "sha256": "a473c5d48f4f7def4ee08fadcaf86bd3a693eb547de27a194d98f663ffa7e24e",
+      "bytes": 948668
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_BaseColor.png",
+      "sha256": "d1dfe8f0aa6178f3fbf745e37b914702ae3273cf6f4f2a21e37ecc875f9a5c8c",
+      "bytes": 2943469
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_ControlMask.png",
+      "sha256": "7cd99b59d2c8a3d98e5f45978ca85d31dbcf42b074afb8dea1ec2ff9605db6c2",
+      "bytes": 77299
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_Emissive.png",
+      "sha256": "9d03bc8e4980a5ad7ca1ec43222f726fc7c06e28900b7333e3f659804f9160b3",
+      "bytes": 75742
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_Gls.fbx",
+      "sha256": "fe5d7687081c121ee11a90c50c7f0c2ab343aec6eb60d656f3c2c1b509ed569e",
+      "bytes": 15180
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_LOD1.fbx",
+      "sha256": "0d3fbfc2214ec49f99af4b1c12a0169659242810fe3ebe769524f0c580ebce95",
+      "bytes": 581660
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_LOD1_Gls.fbx",
+      "sha256": "d7dee7b637140fa579a6d55dc02f53b379badbcd3bf5e793c2ad806f643c7213",
+      "bytes": 15196
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_LOD1_Win.fbx",
+      "sha256": "94f702c4e086021d0f341ed7f5a2cf7a4df09021b6c71838095c6a3cbff34f70",
+      "bytes": 30572
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_LOD2.fbx",
+      "sha256": "8022c22b7c6570d5e8d305e2a5bcbcbe9e327c5446c056c78e5280f171b4be06",
+      "bytes": 47644
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_LOD2_BaseColor.png",
+      "sha256": "849b3122b1392b74964be1afb360b9bc08ea9d4c15617f73718dfa6eb3777ba6",
+      "bytes": 2902374
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_LOD2_ControlMask.png",
+      "sha256": "c5f5f1c6807ec42e3633fb1d014263faa0a2b4700b4c27d9fb5aef6e17997f83",
+      "bytes": 100955
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_LOD2_Emissive.png",
+      "sha256": "2fa7bf7af9c5037200e54f5cd55498a96e187b867abfcc6a72b8375b296be396",
+      "bytes": 20499
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_LOD2_MaskMap.png",
+      "sha256": "735e139de2b653ec306fe85b88acca76a6a31b343e553250558e42aff5ccb1d1",
+      "bytes": 200643
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_LOD2_Normal.png",
+      "sha256": "9d60e27e39eea4ac7a4d5ebdfc4d1c727b93477c41cb892d3d9a2327266278a3",
+      "bytes": 1472579
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_LOD2_Win.fbx",
+      "sha256": "0f5ebbdd2d68798a159b85a22de36d770f7430bfe46a2d2951a7d48dd715b116",
+      "bytes": 29532
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_MaskMap.png",
+      "sha256": "be12fcdf63ec74ab065d2058545211d56b4d7fd2f569b090b41e291c67f9d6af",
+      "bytes": 100787
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_Normal.png",
+      "sha256": "d4085d6454d12a164d857e5d175fcd042fd42ac092168e2df9b21a54c77e9308",
+      "bytes": 1061862
+    },
+    {
+      "name": "model/NA_FurnaldHall_8x5_Win.fbx",
+      "sha256": "a6d4b7f87fc2e75100fd5d1f195671056cc5e1aee0056951f630e35ec27ddecd",
+      "bytes": 30556
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "aa0d10d18c2a9dcb227e0672a21c6bf6ff23442a8c072b9f2e9ed3ae37b37cee",
+      "bytes": 29336
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}

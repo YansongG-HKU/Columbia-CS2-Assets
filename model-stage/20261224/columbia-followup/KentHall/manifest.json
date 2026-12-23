@@ -1,0 +1,125 @@
+{
+  "asset": "KentHall",
+  "size": 9079453,
+  "sha256": "6dcfabe341514b14324fdf3f8c0ea5b4920dfbc9f76e8c0a69128b3ecca4c302",
+  "parts": [
+    {
+      "name": "KentHall-columbia-followup-model.zip.part001",
+      "bytes": 4194304,
+      "sha256": "92f0c59d33c969f6b754f67dfc5dad4416eee4e366901596ad26be14b1f194e2"
+    },
+    {
+      "name": "KentHall-columbia-followup-model.zip.part002",
+      "bytes": 4194304,
+      "sha256": "79c485347d969a68f9f223e7d8c776045cf2f90224ee6c2257e89219ff3ad6fd"
+    },
+    {
+      "name": "KentHall-columbia-followup-model.zip.part003",
+      "bytes": 690845,
+      "sha256": "80fdca47f3ed6fc03820e2623f214f4dd409f6752e25670d06a685a7ce4ede8e"
+    }
+  ],
+  "files": [
+    {
+      "name": "model/NA_KentHall_8x4.fbx",
+      "sha256": "58a347563fc7afe738254b33012df4ccb60572b12cfe3312f57a5e2441ff535b",
+      "bytes": 2168524
+    },
+    {
+      "name": "model/NA_KentHall_8x4_BaseColor.png",
+      "sha256": "c7fcf2483ce2f717eb9cc9c7e90402d536913b2880801fe4e7e03762aee2d62a",
+      "bytes": 3714006
+    },
+    {
+      "name": "model/NA_KentHall_8x4_ControlMask.png",
+      "sha256": "207e27239c53dda325bde43a80931cb4dbf7e8b2d70fa24c8c35e327ef60bbfb",
+      "bytes": 312429
+    },
+    {
+      "name": "model/NA_KentHall_8x4_Emissive.png",
+      "sha256": "e6b9d026402679ae6bfb9eb294355dba125dece5725e46d22fac948cd9eadfb6",
+      "bytes": 308022
+    },
+    {
+      "name": "model/NA_KentHall_8x4_Gls.fbx",
+      "sha256": "8ff9608165d44a8267c930e6e27b694938f80f8554093506a0b9f6a53330c965",
+      "bytes": 23772
+    },
+    {
+      "name": "model/NA_KentHall_8x4_LOD1.fbx",
+      "sha256": "56e8ae60c08dbf35632d799c6cbaeb193a219e0c72fcc73f6d13b9480c0a0a8b",
+      "bytes": 1390300
+    },
+    {
+      "name": "model/NA_KentHall_8x4_LOD1_Gls.fbx",
+      "sha256": "e49013ad6ffcbb90f39abf3dd24a5687cec31d7bed12e31baf4f59f31cf170e7",
+      "bytes": 23788
+    },
+    {
+      "name": "model/NA_KentHall_8x4_LOD1_Win.fbx",
+      "sha256": "cbb21a2df58bdea3d3e8570dbee82ac6561483b95565413781a7654f538f86db",
+      "bytes": 26556
+    },
+    {
+      "name": "model/NA_KentHall_8x4_LOD2.fbx",
+      "sha256": "12d11ee4dd532eaa76d36f618978642de4ef3d82080b005efd8c0725b1bd2c70",
+      "bytes": 103388
+    },
+    {
+      "name": "model/NA_KentHall_8x4_LOD2_BaseColor.png",
+      "sha256": "4a9f6942e039be4867f83295949a247cafccda7cc5c1a99340c4c2c521554256",
+      "bytes": 518719
+    },
+    {
+      "name": "model/NA_KentHall_8x4_LOD2_ControlMask.png",
+      "sha256": "08323a2ccad78c008d37fd8f1ad7d2b05e521be5869067f665a5ca424a3e4976",
+      "bytes": 31238
+    },
+    {
+      "name": "model/NA_KentHall_8x4_LOD2_Emissive.png",
+      "sha256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+      "bytes": 6488
+    },
+    {
+      "name": "model/NA_KentHall_8x4_LOD2_MaskMap.png",
+      "sha256": "794679825c2769c50dde482ac288bd7b5b6f661420d50b5b47c2f7edcc426a83",
+      "bytes": 30364
+    },
+    {
+      "name": "model/NA_KentHall_8x4_LOD2_Normal.png",
+      "sha256": "5353a350c2bb808e468511233598ac57f25a9ffdd95d5c4496e178e886dc4178",
+      "bytes": 193232
+    },
+    {
+      "name": "model/NA_KentHall_8x4_LOD2_Win.fbx",
+      "sha256": "09689e4444613fb2684734ccdd165b33652e397301f64d4bd902b4183639982f",
+      "bytes": 32108
+    },
+    {
+      "name": "model/NA_KentHall_8x4_MaskMap.png",
+      "sha256": "e860babd5a90805d6f4f14bf60b25c6584720fb4068681a1fc86289ed61b7ec3",
+      "bytes": 365482
+    },
+    {
+      "name": "model/NA_KentHall_8x4_Normal.png",
+      "sha256": "83367b7490b801f6fd416622ba862399948d1bea86e02befcd72f10f89f5a247",
+      "bytes": 1306940
+    },
+    {
+      "name": "model/NA_KentHall_8x4_Win.fbx",
+      "sha256": "65a58063e5c4c16515cf68a888d8313b69fa8f9fc1467db3b37f3a8084f2dd40",
+      "bytes": 26556
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "42128cb18f49a86923d74b6e781845e54a20bef61a775898320c0e73325fce48",
+      "bytes": 14372
+    },
+    {
+      "name": "source-archive-exact-member-lineage.json",
+      "sha256": "38c5513e3ffb182bb255c603b0115549fe2eacd99c76130ac8f104c428cb2cf1",
+      "bytes": 5746
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}

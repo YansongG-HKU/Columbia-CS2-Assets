@@ -1,0 +1,2 @@
+# FurnaldHall source checkpoint model-only follow-up
+Portable original-source body/native meshes and corrected source atlas maps with per-file reread evidence. Fourteen low-angle samples show true original source roof dormer occlusion, not unsupported glass; do not lift. Ground surface/placement, Editor/game lighting not certified. Separate branch; reassemble numbered ZIP parts and check manifest SHA.

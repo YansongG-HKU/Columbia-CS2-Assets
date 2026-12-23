@@ -1,0 +1,125 @@
+{
+  "asset": "LernerHall",
+  "size": 9432640,
+  "sha256": "8ab4f13f779365a6fa670585f0704beae377682096b2550feff8222b0d8c664b",
+  "parts": [
+    {
+      "name": "LernerHall-columbia-followup-model.zip.part001",
+      "bytes": 4194304,
+      "sha256": "6067386c8f5b39aad31bf0f17ffcb65ca6a0fa9485f01226a3cf51d0604ce0a0"
+    },
+    {
+      "name": "LernerHall-columbia-followup-model.zip.part002",
+      "bytes": 4194304,
+      "sha256": "2a9c1382a964d2be4d7afdcc9c08a57362392e0a67d0638f508fa62d0911b8fd"
+    },
+    {
+      "name": "LernerHall-columbia-followup-model.zip.part003",
+      "bytes": 1044032,
+      "sha256": "52ed29f6dc36e6afb79747a6902c44f242d913ba19f66985dcb528023c9435be"
+    }
+  ],
+  "files": [
+    {
+      "name": "LernerHall-actual-day-night-comparison.jpg",
+      "sha256": "c47846483b7bc9c3b7605895f7b520b3f0925fbae6b59ffd94f340e92c3698c5",
+      "bytes": 101146
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9.fbx",
+      "sha256": "f129e49989e71450cc95c13eec10fcdd77498693da1e993b4dd7e3972ed8f5f3",
+      "bytes": 1587980
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_BaseColor.png",
+      "sha256": "0ea660edea73b5237a1ce7b8b79098e1ff543882737473cf89dc6390ebd611ee",
+      "bytes": 3504882
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_ControlMask.png",
+      "sha256": "33c6a7a6b9d1e9e279454eedb9c4282126ff38d0cf89aebf3ec58046b41b670d",
+      "bytes": 41785
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_Emissive.png",
+      "sha256": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+      "bytes": 21233
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_Gls.fbx",
+      "sha256": "d5772f1e2ee41cb18e00a6eff941644c4be4dc54f543a3753048436696f9b003",
+      "bytes": 78540
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_LOD1.fbx",
+      "sha256": "7346521a573d04bdedc6c8e094f1aa703d7e22efc4ddc321652eb8cad8929dc6",
+      "bytes": 767100
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_LOD1_Gls.fbx",
+      "sha256": "30ae1a8814434b3ca99fba61a4217de235389417eac61741560b76f5cadfc020",
+      "bytes": 78556
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_LOD1_Win.fbx",
+      "sha256": "535b6ab3e3fb0014edb0a6c0322fe7379c4b4aa793a31d29481a52377fba5bae",
+      "bytes": 42108
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_LOD2.fbx",
+      "sha256": "a61b5b8cd068a123c08fdf45fe29d63c515c8315895b4520419bdaa83419c60d",
+      "bytes": 43980
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_LOD2_BaseColor.png",
+      "sha256": "20dec55f59df1781ccdcf4f2ef1b1554abe633e0518e07f46bb54c189a5ad747",
+      "bytes": 505458
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_LOD2_ControlMask.png",
+      "sha256": "b492a42082e0d7e531c99f60cb5dc1b6a54a3f82725c4b7ec6c9393e3a20f3e3",
+      "bytes": 63328
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_LOD2_Emissive.png",
+      "sha256": "c595d3c88a94838227901d87379f2b8a5574601dbb171e0edf451c7640fd11dc",
+      "bytes": 27357
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_LOD2_MaskMap.png",
+      "sha256": "573510f5e3e25ef7e66a7934e18f70688a16912e178d354fd90785fda4da222b",
+      "bytes": 55559
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_LOD2_Normal.png",
+      "sha256": "7f0b135c26d6f26500bc289145b3aade79d9cfda267a354d9937c3bd5bda3af2",
+      "bytes": 276221
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_LOD2_Win.fbx",
+      "sha256": "e7dc63acca7aea2b38785948a627bfd58e71f656650117d1b52d74a43ca2355d",
+      "bytes": 47644
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_MaskMap.png",
+      "sha256": "adfce40e1a5fd14320c7bf3346ab9cdf035bb3e9df51d6732ea96c7443991359",
+      "bytes": 42616
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_Normal.png",
+      "sha256": "c91ecfed103e00a3c9392187c9fb143b3b9f2efec35d8385129b1f42d5e38f9c",
+      "bytes": 2515292
+    },
+    {
+      "name": "model/NA_LernerHallTrial_9x9_Win.fbx",
+      "sha256": "02d9c54af0a87f2e5597696654af56737daf3d709a1eab9588f62f7a1976431d",
+      "bytes": 42092
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "4f41d6bb8b39e87f26ed53f46a4cd712e2c3e2f7450884761e30c48632b7555e",
+      "bytes": 20051
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}

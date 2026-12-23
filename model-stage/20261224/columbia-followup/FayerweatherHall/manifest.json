@@ -1,0 +1,125 @@
+{
+  "asset": "FayerweatherHall",
+  "size": 12043797,
+  "sha256": "15187179744960bc1b96c903f8c8fcbf4bf816e4611f31f9246285bdefeebe11",
+  "parts": [
+    {
+      "name": "FayerweatherHall-columbia-followup-model.zip.part001",
+      "bytes": 4194304,
+      "sha256": "b04e97fb4ba264ff7925952b5d2705b75b970988d93f94f34c3132a0e977c57b"
+    },
+    {
+      "name": "FayerweatherHall-columbia-followup-model.zip.part002",
+      "bytes": 4194304,
+      "sha256": "8f14997918808cb1bbc98580a184bca736870b763d00de30847c14982d49bc5b"
+    },
+    {
+      "name": "FayerweatherHall-columbia-followup-model.zip.part003",
+      "bytes": 3655189,
+      "sha256": "b17b7307f508a72deb113b427688fbc38ce20d1225c096abda633f50cee3f4ce"
+    }
+  ],
+  "files": [
+    {
+      "name": "FayerweatherHall-actual-day-night-comparison.jpg",
+      "sha256": "411dece357d7f2edf8b31538bdf54ea095f7c3f9006785cb48c960d564e22c7d",
+      "bytes": 98450
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5.fbx",
+      "sha256": "b7cbd9ddc3ee52c1875b5d3f7b681323f98fe26b004cbe5babdbb2ddc7427a49",
+      "bytes": 818764
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_BaseColor.png",
+      "sha256": "b69776a3ac528d6f048799ea0f0056581fc002fec6c560e426d8d20114f36837",
+      "bytes": 4384647
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_ControlMask.png",
+      "sha256": "a4915d154fb8338455b68ae1b82419a007510bf97a0782970cf6d8c5a8bfbc9d",
+      "bytes": 78642
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_Emissive.png",
+      "sha256": "3b0e76b60d57007f358d07f565017f58d06653b8fc27f2b916e5508d661f485a",
+      "bytes": 75848
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_Gls.fbx",
+      "sha256": "18618cf8b5abd56f9f2e8bcdca2abbc6df68a70b397768fa86001599be8a2764",
+      "bytes": 15132
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_LOD1.fbx",
+      "sha256": "ddc1850d822f681ee1a2e237313dd5a1860d10c63d22f4b7cf163615252f14b2",
+      "bytes": 441516
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_LOD1_Gls.fbx",
+      "sha256": "27f45d2e9b8f8a426df3a3781dadf8702f279ce7c5b6e1666c67afc929020347",
+      "bytes": 15148
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_LOD1_Win.fbx",
+      "sha256": "f619c88f12fd9fa8db487fc0680192639f55de1027973e84c858c311076a4c03",
+      "bytes": 25244
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_LOD2.fbx",
+      "sha256": "18b8144763ee2475ca791622ee1d7a30a4667332381347085e2d7dd547b9373e",
+      "bytes": 75436
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_LOD2_BaseColor.png",
+      "sha256": "2c972cfc8261950b7492c2583a353f62a839650fee76611801ab4af400116d6e",
+      "bytes": 2849869
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_LOD2_ControlMask.png",
+      "sha256": "98f36039855e1eb21403095860ef090cdf2e835f11a2638a309531441054c972",
+      "bytes": 90549
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_LOD2_Emissive.png",
+      "sha256": "fdd19b345ac9990b1f27ec8097b6e53893c28c2ce26daf7d4e7d9d16f96e0f7c",
+      "bytes": 20108
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_LOD2_MaskMap.png",
+      "sha256": "6122aef1c61a5c69f7ddff0a7fbcab3a098ae595a3b92975d0fe5ee2315a0203",
+      "bytes": 245761
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_LOD2_Normal.png",
+      "sha256": "059405b39e63404bded94754444cf5a6398399f67afd6cd3e80355cd537328d8",
+      "bytes": 1626562
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_LOD2_Win.fbx",
+      "sha256": "f033f2bc09af54606887d0a8381d7c5611ed99c8fb78c46d886125d701c09519",
+      "bytes": 24780
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_MaskMap.png",
+      "sha256": "e80b857bc4de82833191b41167c7684868278029f759ca2fb8a1e45e66193540",
+      "bytes": 117752
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_Normal.png",
+      "sha256": "64a0b7cd2e071a9b04151f46c3e458a2c664023a168fd93af339219cf78904a8",
+      "bytes": 1648974
+    },
+    {
+      "name": "model/NA_FayerweatherHall_6x5_Win.fbx",
+      "sha256": "4fe4d55de84afa138c24e65864e19424eb81cf64fffd287524f16c0bf94f74ea",
+      "bytes": 25244
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "74f79756134eddb2fbca904291152b718b610ac7c43cb422f518b738eb967250",
+      "bytes": 20297
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}

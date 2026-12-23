@@ -1,0 +1,125 @@
+{
+  "asset": "AveryHall",
+  "size": 2748655,
+  "sha256": "b9ed09aa826c72f7324948337bc998c0670a59897433f8b4942edda83c97aa9d",
+  "parts": [
+    {
+      "name": "AveryHall-columbia-followup-model.zip.part001",
+      "bytes": 2748655,
+      "sha256": "b9ed09aa826c72f7324948337bc998c0670a59897433f8b4942edda83c97aa9d"
+    }
+  ],
+  "files": [
+    {
+      "name": "model/NA_AveryHallTrial_6x4.fbx",
+      "sha256": "4d4611c70e4261f8d7f04ee7d36690f4d5c1f452263acb0487f6a92a6f95256c",
+      "bytes": 1111564
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_BaseColor.png",
+      "sha256": "19e40783101c42bf916aa170fef97d30ace69eb174428ba0b5503ff5839e283d",
+      "bytes": 309545
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_ControlMask.png",
+      "sha256": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+      "bytes": 16350
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_Emissive.png",
+      "sha256": "b283d31a91b37991c1c8c1b3ee4e48cc9addca17df7e4098a2a5ea3f9f7e818d",
+      "bytes": 21238
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD1.fbx",
+      "sha256": "d237b4b344c6765ec061f67f6eccc2f8f7d33b8ac08a32a6fc4e03a805433477",
+      "bytes": 617868
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD1_BaseColor.png",
+      "sha256": "7b1e74ac07c926509f386e70a775d00f2d87c370095686136c1607250bda9ea6",
+      "bytes": 337712
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD1_ControlMask.png",
+      "sha256": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+      "bytes": 16350
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD1_Emissive.png",
+      "sha256": "b283d31a91b37991c1c8c1b3ee4e48cc9addca17df7e4098a2a5ea3f9f7e818d",
+      "bytes": 21238
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD1_MaskMap.png",
+      "sha256": "dac8c20856ab3df190d712a7999ccba346351622682c7d350d7b3e30d4df0a0f",
+      "bytes": 21239
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD1_Normal.png",
+      "sha256": "e8a7c51e5513cb6989ebc7494110b2f6b9a92cf28d24767ea6ee564916d2b568",
+      "bytes": 16912
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD1_Win.fbx",
+      "sha256": "3d98c6b52514ddc64ab52bcc5a21bc6d6ec955dabd6ae6671e9d632d34a87081",
+      "bytes": 28124
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD2.fbx",
+      "sha256": "a7d0241af257f27503798544b6b7f28099858701382fcea68a8268d0f8ff8024",
+      "bytes": 40876
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD2_BaseColor.png",
+      "sha256": "6ff1ed526c3a6a2c9e332fac18086d8532465946cf5679e8e516ee99d1108042",
+      "bytes": 503477
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD2_ControlMask.png",
+      "sha256": "59141e9a74fea7b8e5ccee9078846a0efaaab2e3628f0fd0f6c472b4c1ca8322",
+      "bytes": 4144
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD2_Emissive.png",
+      "sha256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+      "bytes": 6488
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD2_MaskMap.png",
+      "sha256": "295875f6154ec680c09a5321b0b32820986c5eaa6b2794a4369ce058882eaff2",
+      "bytes": 6489
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD2_Normal.png",
+      "sha256": "86993e9276b669289b91c2563b704bd0116c0c59af1949f08c79bfc2e2e8ff9b",
+      "bytes": 5334
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_LOD2_Win.fbx",
+      "sha256": "5a946767ab5ddd07858e3e4d451fc4802a47c4185c9418986c9f71f0f76867c5",
+      "bytes": 28236
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_MaskMap.png",
+      "sha256": "dac8c20856ab3df190d712a7999ccba346351622682c7d350d7b3e30d4df0a0f",
+      "bytes": 21239
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_Normal.png",
+      "sha256": "e8a7c51e5513cb6989ebc7494110b2f6b9a92cf28d24767ea6ee564916d2b568",
+      "bytes": 16912
+    },
+    {
+      "name": "model/NA_AveryHallTrial_6x4_Win.fbx",
+      "sha256": "01448215b193b64e9f2c978e08e9b98f2a53f655e0dc5125c311b66869b26a1a",
+      "bytes": 28108
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "6de782bf5aa1c9d9732702171f04bbbd8fa0991d4b2b0657518522f1047cfe09",
+      "bytes": 13775
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}

@@ -1,0 +1,120 @@
+{
+  "asset": "PhilosophyHall",
+  "size": 7789659,
+  "sha256": "c7f47233ed212265044464f76217f426ccfb3efd3d89c77a6da39aa53e13d586",
+  "parts": [
+    {
+      "name": "PhilosophyHall-columbia-followup-model.zip.part001",
+      "bytes": 4194304,
+      "sha256": "054cd73d259824a78fcdd91456de8077bf275c1fc0ee426a2240998c9097d267"
+    },
+    {
+      "name": "PhilosophyHall-columbia-followup-model.zip.part002",
+      "bytes": 3595355,
+      "sha256": "20b3b1192a7f9dc91e163067acbd66b271698ba169353b918851e78289bcc923"
+    }
+  ],
+  "files": [
+    {
+      "name": "model/NA_PhilosophyHall_6x4.fbx",
+      "sha256": "6b002909a2c523aea3221de6f3944c958bb353dea73f0405afdc324da1b6462f",
+      "bytes": 848588
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_BaseColor.png",
+      "sha256": "22bc2dc2d234102b6bba55711ca9b54c2a67672dab026c8caf6c3565e201421f",
+      "bytes": 4081214
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_ControlMask.png",
+      "sha256": "802d12ca6b4f18213841c072f79e7e0b1aa50aaf2543b1287e5a7b3bb8d6e21e",
+      "bytes": 312193
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_Emissive.png",
+      "sha256": "eced134564f786018534d0ee3a866ed9a1a525f0e833d4f474da41fc0a50b186",
+      "bytes": 307043
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_Gls.fbx",
+      "sha256": "ca40f2614fd48b4d2cd68e4d2617adc74dbfda0bcb0bb610a3878b465a3799c5",
+      "bytes": 23836
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_LOD1.fbx",
+      "sha256": "3b620dc06d71246b24876bbfd336d4d6e622e95418da31812db69c163055be71",
+      "bytes": 518556
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_LOD1_Gls.fbx",
+      "sha256": "7c6854cdc1b6dc46e6bcccebbff95270bf8caf5d547b2e71b808e07ba5de740c",
+      "bytes": 23852
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_LOD1_Win.fbx",
+      "sha256": "0c7cbf17f2451ca032f0c42523cf47acfc6d0b2a13192fe0535d111728665633",
+      "bytes": 33260
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_LOD2.fbx",
+      "sha256": "e2429738e8a747cae262431f4178153bace2ae4c11357c50d77f07a53c7317c5",
+      "bytes": 105676
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_LOD2_BaseColor.png",
+      "sha256": "79c5092fe3a3902488ffba36c221a0651006fdff8b3b6e13355b6658ce32722c",
+      "bytes": 627939
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_LOD2_ControlMask.png",
+      "sha256": "fbd0bfdb4d7dd04f49c83d56f96dde9f1df13096f044796cddb5f2d633ac000b",
+      "bytes": 27894
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_LOD2_Emissive.png",
+      "sha256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+      "bytes": 6488
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_LOD2_MaskMap.png",
+      "sha256": "dfa647c782ed9a4c251e7b3325415925de439ed6ffd5fe20e718a0a698d8ccb2",
+      "bytes": 40379
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_LOD2_Normal.png",
+      "sha256": "bad9b12ab5575e29c5bc4569a548a19df70c1e8786565adecb51aa2434949ca4",
+      "bytes": 263235
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_LOD2_Win.fbx",
+      "sha256": "c3552fd08918221a3de9a56c708c33901f63812b7a3ddecff59be7448bd61531",
+      "bytes": 41852
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_MaskMap.png",
+      "sha256": "b99adaeb0e741f73c578af532993896865df56c873da57edf603cabc374642a9",
+      "bytes": 361830
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_Normal.png",
+      "sha256": "f8ed62b6bd67480aeea59bda22181b4aa5de3b1fca0b01c0d733eb0a16d788ac",
+      "bytes": 1464619
+    },
+    {
+      "name": "model/NA_PhilosophyHall_6x4_Win.fbx",
+      "sha256": "9dc29f6f2d4db1b3209c6fe28f3dc4b99d79299a0429271e7f8499a3b802d955",
+      "bytes": 33244
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "12d636669c922986f83926dd618dd0b50650360c470809b4334a2799de075b0c",
+      "bytes": 14268
+    },
+    {
+      "name": "source-archive-exact-member-lineage.json",
+      "sha256": "e0c7adb4068d6f07a777f88bffa6802fc402c7d3e74e97a059eb268de320c380",
+      "bytes": 5914
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}

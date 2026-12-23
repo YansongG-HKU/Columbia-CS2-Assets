@@ -1,0 +1,115 @@
+{
+  "asset": "HavemeyerHall",
+  "size": 11020600,
+  "sha256": "e54711478d5ae854ef821bd2bf4463d3683620804b4ffaef859b281162ab293c",
+  "parts": [
+    {
+      "name": "HavemeyerHall-columbia-followup-model.zip.part001",
+      "bytes": 4194304,
+      "sha256": "d01bfcf7e06ece7a003c17b784ee279c51fb1085f623bc6440c5c08eac01b1ef"
+    },
+    {
+      "name": "HavemeyerHall-columbia-followup-model.zip.part002",
+      "bytes": 4194304,
+      "sha256": "5f2c8821a0079cf125f4aef8aca701ad4e8d7ce9b32ee46acc8e523c21fbd048"
+    },
+    {
+      "name": "HavemeyerHall-columbia-followup-model.zip.part003",
+      "bytes": 2631992,
+      "sha256": "2c67b8ee1973e523a43ed8195a971b743e63f881510b9bd656c5897bf56c714b"
+    }
+  ],
+  "files": [
+    {
+      "name": "HavemeyerHall-actual-day-night-comparison.jpg",
+      "sha256": "d3e94ce4d2954799b1566ae97878af618f63c38938f013543c272e22224fc3e8",
+      "bytes": 127577
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8.fbx",
+      "sha256": "6997dcbefff188ea3293a5c2c86269319a13725dc39aa71022de88d0a9eb2db1",
+      "bytes": 1476012
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_BaseColor.png",
+      "sha256": "9e132d6e0d79e848a4887cf3e6c348ccac00f41968c4526c0e566d060a579f4b",
+      "bytes": 2820514
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_ControlMask.png",
+      "sha256": "a730dbc882d197a2b81c376294950399580f8c50317fc613a8e06137d3974355",
+      "bytes": 78390
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_Emissive.png",
+      "sha256": "e18404797ef03c75d26c547198157cb2528b9f93e68d299648d10a6111c69705",
+      "bytes": 75766
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_LOD1.fbx",
+      "sha256": "c861a70292ca625fbe64d4c8a12ee3af68f826ac6e7c8db51e5c052926080c18",
+      "bytes": 870156
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_LOD1_Win.fbx",
+      "sha256": "158c16381fa93aa359e6c8f6f9aeeb0c10b361634e753a4973a6fc3492426ab8",
+      "bytes": 41036
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_LOD2.fbx",
+      "sha256": "c1eba320823c2d9477edca902f6f08e55c3cd7a67e5275238da2f4a574ee1cb6",
+      "bytes": 53132
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_LOD2_BaseColor.png",
+      "sha256": "5799ffb493c825b9e2b02088411d6ebd31b73488032e5204f2d373296a1e8cec",
+      "bytes": 3248353
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_LOD2_ControlMask.png",
+      "sha256": "e20592df7c86e3c7342521fb2d5c87468b0e2dd2b95f31855ab9a2410523ba0b",
+      "bytes": 144312
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_LOD2_Emissive.png",
+      "sha256": "1b0faa36e20c1ef34ed3b37fcf2b7f052673a621cc0c50d7c868d0b76bafaf2b",
+      "bytes": 20329
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_LOD2_MaskMap.png",
+      "sha256": "dc0fa59999bb321bfca1753b1e75d4772ac4a4711879b74e92f288a552e09f7e",
+      "bytes": 339197
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_LOD2_Normal.png",
+      "sha256": "5badaa60f394a6037d4e1d2ce1451b2be14653503429beb36b73e35b34c26a27",
+      "bytes": 1504962
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_LOD2_Win.fbx",
+      "sha256": "feb428a3e745e31fa1732378859885dd97ab7fd2880ffc8bc905d9ee01fb4fb5",
+      "bytes": 47292
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_MaskMap.png",
+      "sha256": "3b98b175582975499a09c43cf9f7d1496b7ce7dd88624db9760ee9edc1ef032c",
+      "bytes": 96144
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_Normal.png",
+      "sha256": "26218552bbc093f130bbccaf9552dbd7e37a0f280fcdb4f5c71e2f1bd66ca47d",
+      "bytes": 893822
+    },
+    {
+      "name": "model/NA_HavemeyerHall_8x8_Win.fbx",
+      "sha256": "1a5a416fa84ea42cdac6b79e046f3f9d63ec66a65735d0b7cf213c4ba0e1e08d",
+      "bytes": 41020
+    },
+    {
+      "name": "model-readback.json",
+      "sha256": "e6b91f0cbf6639683b480368db005acfaab40a2e05c4d0d097dcd56943607d78",
+      "bytes": 19199
+    }
+  ],
+  "scope": "exact checkpoint model-only follow-up, original geometry/UV source-bound, no Editor/game or final placement approval"
+}
