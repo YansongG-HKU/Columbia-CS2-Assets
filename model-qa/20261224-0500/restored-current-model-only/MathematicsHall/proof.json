@@ -1,0 +1,727 @@
+{
+  "scope": "Exact restored current named source checkpoint, selected actual model files only. LowMemorial sculpture and lamp excluded; no third-party scan or source archive. Model-only, not game/Editor/release.",
+  "repo": "Columbia-CS2-Assets",
+  "family": "MathematicsHall",
+  "source_exact_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
+  "source_exact_archive_sha256": "03e869b06a03cddd3d74a85422e9d6520afc104a6fa2b5f916c3d58eac5efaba",
+  "source_member_receipts": {
+    "NA_MathematicsHall_7x5.fbx": {
+      "source_exact_sha256": "c833f2eed28754ff659c7e0ef63246cd1328287c8b1031dcc2add4251fe637e9",
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582"
+    },
+    "NA_MathematicsHall_7x5_LOD1.fbx": {
+      "source_exact_sha256": "0d0fd10ca6069bd242f28cf870c0b742735b10ee7c0565a95c81c442e8a0a944",
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582"
+    },
+    "NA_MathematicsHall_7x5_Gls.fbx": {
+      "source_exact_sha256": "d3092f998a288a99807f1f01ae2fb7f0431a6aacfa43839f77b0a891d2522223",
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582"
+    },
+    "NA_MathematicsHall_7x5_LOD1_Gls.fbx": {
+      "source_exact_sha256": "e32f7fd920488679d68fa331f6061a2082d4437edd3b4f9beda61096532cb387",
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582"
+    },
+    "NA_MathematicsHall_7x5_LOD1_Win.fbx": {
+      "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "30854ed25ba8680b46f24571f144d0274e97db7816590780a3f2a682a77f06b9"
+    },
+    "NA_MathematicsHall_7x5_Win.fbx": {
+      "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "bfab5e1088e7ed4c17cfa9247062b457f6ce4aa808b3866089db21189878e1e2"
+    },
+    "NA_MathematicsHall_7x5_LOD2_Win.fbx": {
+      "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "e877fcc7142f71f3c9e40d5adcd91b73e24ede3290227b1f78956b87111bf60a"
+    },
+    "NA_MathematicsHall_7x5_LOD2.fbx": {
+      "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "079aa6454d914fa8b4b0cd9de4852f07ffb49412c297c776120988ed2d670cbd"
+    }
+  },
+  "source_exact_lineage": {
+    "checkpoint_archive_sha256": "03e869b06a03cddd3d74a85422e9d6520afc104a6fa2b5f916c3d58eac5efaba",
+    "pinned_source_members": {
+      "fbx/split/NA_MathematicsHall_7x5.fbx": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/MathematicsHall/fbx/split/NA_MathematicsHall_7x5.fbx",
+        "sha256": "e3137844563dfa31525a999bc318487b537165364b66eabe00abdb169ae1880d",
+        "size": 1112332,
+        "source_receipt_exact": true
+      },
+      "fbx/split/NA_MathematicsHall_7x5_LOD1.fbx": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/MathematicsHall/fbx/split/NA_MathematicsHall_7x5_LOD1.fbx",
+        "sha256": "0d0fd10ca6069bd242f28cf870c0b742735b10ee7c0565a95c81c442e8a0a944",
+        "size": 736652,
+        "source_receipt_exact": false
+      },
+      "fbx/split/NA_MathematicsHall_7x5_Gls.fbx": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/MathematicsHall/fbx/split/NA_MathematicsHall_7x5_Gls.fbx",
+        "sha256": "d3092f998a288a99807f1f01ae2fb7f0431a6aacfa43839f77b0a891d2522223",
+        "size": 27116,
+        "source_receipt_exact": false
+      },
+      "fbx/split/NA_MathematicsHall_7x5_LOD1_Gls.fbx": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/MathematicsHall/fbx/split/NA_MathematicsHall_7x5_LOD1_Gls.fbx",
+        "sha256": "e32f7fd920488679d68fa331f6061a2082d4437edd3b4f9beda61096532cb387",
+        "size": 27116,
+        "source_receipt_exact": false
+      },
+      "textures/NA_MathematicsHall_7x5_BaseColor.png": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/MathematicsHall/textures/NA_MathematicsHall_7x5_BaseColor.png",
+        "sha256": "92e6129d13fead2f4ea8550ea9437b69f0fdf92dd4aad9a8f3a9d25579edf50e",
+        "size": 4280724,
+        "source_receipt_exact": false
+      },
+      "textures/NA_MathematicsHall_7x5_Normal.png": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/MathematicsHall/textures/NA_MathematicsHall_7x5_Normal.png",
+        "sha256": "5f7b57fd9082698dbeabf173f6e1d3801b94ab89e41e41b85474159fb8fee97c",
+        "size": 2045126,
+        "source_receipt_exact": false
+      },
+      "textures/NA_MathematicsHall_7x5_MaskMap.png": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/MathematicsHall/textures/NA_MathematicsHall_7x5_MaskMap.png",
+        "sha256": "4d6b316ade3155853abc459f70eeb7d7287c79a442411da6575d6c345fd4d772",
+        "size": 370785,
+        "source_receipt_exact": false
+      },
+      "textures/NA_MathematicsHall_7x5_ControlMask.png": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/MathematicsHall/textures/NA_MathematicsHall_7x5_ControlMask.png",
+        "sha256": "a551b7190af56b8bf9467aaf191febb740e88ad1db6bded5c459e15c538d2b78",
+        "size": 309097,
+        "source_receipt_exact": false
+      },
+      "textures/NA_MathematicsHall_7x5_Emissive.png": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/MathematicsHall/textures/NA_MathematicsHall_7x5_Emissive.png",
+        "sha256": "cb422681c06da96083cce3e44a38bc26b34a3673eee72f188111daf35695af89",
+        "size": 305878,
+        "source_receipt_exact": false
+      }
+    },
+    "previous_candidate_far_source_sha256": "079aa6454d914fa8b4b0cd9de4852f07ffb49412c297c776120988ed2d670cbd",
+    "native_source_public_baseline_receipt": {
+      "near_win": "edb444c83004cf68d607f7dbdc47a2cd0aa172a057cb272bce93ab88dfb7e096",
+      "mid_win": "80f8063cdf22145d7467834f00a1c761abe38f8d38c4e7de61926aaf3524fb1c",
+      "far_body": "35b3df07fcdeaa52539f3da1bd24059140e201e170122bbb22abab6db8abc257"
+    },
+    "exact_near_body_delta": {
+      "saved": "zero-fix/fbx/split/NA_MathematicsHall_7x5.fbx",
+      "before_sha": "e3137844563dfa31525a999bc318487b537165364b66eabe00abdb169ae1880d",
+      "after_sha": "c833f2eed28754ff659c7e0ef63246cd1328287c8b1031dcc2add4251fe637e9",
+      "before_faces": 33680,
+      "after_faces": 33676,
+      "removed": [
+        16558,
+        16560,
+        16608,
+        16610
+      ],
+      "removed_collinear_positions": [
+        [
+          [
+            0.6751499176025391,
+            6.049480438232422,
+            8.319999694824219
+          ],
+          [
+            0.8154299259185791,
+            6.049480438232422,
+            8.319999694824219
+          ],
+          [
+            0.576029896736145,
+            6.049480438232422,
+            8.319999694824219
+          ]
+        ],
+        [
+          [
+            0.7163099050521851,
+            6.049480438232422,
+            8.319999694824219
+          ],
+          [
+            0.8154299259185791,
+            6.049480438232422,
+            8.319999694824219
+          ],
+          [
+            0.6751499176025391,
+            6.049480438232422,
+            8.319999694824219
+          ]
+        ],
+        [
+          [
+            -0.7028700709342957,
+            6.049480438232422,
+            8.319999694824219
+          ],
+          [
+            -0.5625900626182556,
+            6.049480438232422,
+            8.319999694824219
+          ],
+          [
+            -0.8019900918006897,
+            6.049480438232422,
+            8.319999694824219
+          ]
+        ],
+        [
+          [
+            -0.6617100834846497,
+            6.049480438232422,
+            8.319999694824219
+          ],
+          [
+            -0.5625900626182556,
+            6.049480438232422,
+            8.319999694824219
+          ],
+          [
+            -0.7028700709342957,
+            6.049480438232422,
+            8.319999694824219
+          ]
+        ]
+      ],
+      "edge_total_before": 50072,
+      "edge_total_after": 50066,
+      "surviving_vertices_same": true,
+      "redirected_shared_edges": 0
+    },
+    "actual_four_face_removal_geometry_UV_normals": {
+      "source_triangle_count": 33680,
+      "current_count": 33676,
+      "removed_face_indices": [
+        16558,
+        16560,
+        16608,
+        16610
+      ],
+      "max_world_coordinate_error_m": 0.0,
+      "max_uv_error": 0.0,
+      "max_normal_vector_error": 0.0
+    }
+  },
+  "far_actual_reopened_backing_probes": 2527,
+  "far_actual_reopened_unsupported": 0,
+  "far_actual_reopened_outside_depth": 0,
+  "far_actual_reopened_backing_depth_m": [
+    0.017996444702406116,
+    0.01800434112586013
+  ],
+  "body_triangles": [
+    33676,
+    19498,
+    80
+  ],
+  "native_win_triangles": [
+    361,
+    361,
+    361
+  ],
+  "components": {
+    "NA_MathematicsHall_7x5.fbx": {
+      "triangles": 33676,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "c833f2eed28754ff659c7e0ef63246cd1328287c8b1031dcc2add4251fe637e9",
+      "output_sha256": "da923c1928e4371c824f1e3568cf0e6ff24a0e33df28347a4918ca1ee046be5a",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 59
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_MathematicsHall_7x5_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "92e6129d13fead2f4ea8550ea9437b69f0fdf92dd4aad9a8f3a9d25579edf50e"
+        },
+        {
+          "name": "NA_MathematicsHall_7x5_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "cb422681c06da96083cce3e44a38bc26b34a3673eee72f188111daf35695af89"
+        },
+        {
+          "name": "NA_MathematicsHall_7x5_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "5f7b57fd9082698dbeabf173f6e1d3801b94ab89e41e41b85474159fb8fee97c"
+        }
+      ]
+    },
+    "NA_MathematicsHall_7x5_LOD1.fbx": {
+      "triangles": 19498,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "0d0fd10ca6069bd242f28cf870c0b742735b10ee7c0565a95c81c442e8a0a944",
+      "output_sha256": "53f1cb9fe321a0d910c3bac9b29b0069e5f0fd3e576023527f990e1787df5c66",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 59
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_MathematicsHall_7x5_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "92e6129d13fead2f4ea8550ea9437b69f0fdf92dd4aad9a8f3a9d25579edf50e"
+        },
+        {
+          "name": "NA_MathematicsHall_7x5_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "cb422681c06da96083cce3e44a38bc26b34a3673eee72f188111daf35695af89"
+        },
+        {
+          "name": "NA_MathematicsHall_7x5_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "5f7b57fd9082698dbeabf173f6e1d3801b94ab89e41e41b85474159fb8fee97c"
+        }
+      ]
+    },
+    "NA_MathematicsHall_7x5_Gls.fbx": {
+      "triangles": 112,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "d3092f998a288a99807f1f01ae2fb7f0431a6aacfa43839f77b0a891d2522223",
+      "output_sha256": "674ec45521b29df07b0963e0fd56853845db217bb5b8cead53c1eb065a7556e6",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 59
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        }
+      ]
+    },
+    "NA_MathematicsHall_7x5_LOD1_Gls.fbx": {
+      "triangles": 112,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "e32f7fd920488679d68fa331f6061a2082d4437edd3b4f9beda61096532cb387",
+      "output_sha256": "80baa9cd08e11b6676331c76b0b4c3df08907b9f83052dd55185f4d5ef90e96a",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 59
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_BaseColor.png",
+          "bytes": 89
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Emissive.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_Normal.png",
+          "bytes": 86
+        }
+      ]
+    },
+    "NA_MathematicsHall_7x5_LOD1_Win.fbx": {
+      "triangles": 361,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "30854ed25ba8680b46f24571f144d0274e97db7816590780a3f2a682a77f06b9",
+      "output_sha256": "30854ed25ba8680b46f24571f144d0274e97db7816590780a3f2a682a77f06b9",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 361,
+        "groups": 175,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_MathematicsHall_7x5_Win.fbx": {
+      "triangles": 361,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "bfab5e1088e7ed4c17cfa9247062b457f6ce4aa808b3866089db21189878e1e2",
+      "output_sha256": "bfab5e1088e7ed4c17cfa9247062b457f6ce4aa808b3866089db21189878e1e2",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 361,
+        "groups": 175,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_MathematicsHall_7x5_LOD2_Win.fbx": {
+      "triangles": 361,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "e877fcc7142f71f3c9e40d5adcd91b73e24ede3290227b1f78956b87111bf60a",
+      "output_sha256": "e877fcc7142f71f3c9e40d5adcd91b73e24ede3290227b1f78956b87111bf60a",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 361,
+        "groups": 175,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_MathematicsHall_7x5_LOD2.fbx": {
+      "triangles": 80,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "079aa6454d914fa8b4b0cd9de4852f07ffb49412c297c776120988ed2d670cbd",
+      "output_sha256": "a2a30ec2811ff00b97b644bf85b56e9c523c8df409c009db7450ad22928e0aff",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 59
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_LOD2_BaseColor.png",
+          "bytes": 94
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_LOD2_Emissive.png",
+          "bytes": 93
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_LOD2_Normal.png",
+          "bytes": 91
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_LOD2_BaseColor.png",
+          "bytes": 94
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_LOD2_BaseColor.png",
+          "bytes": 94
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_LOD2_Emissive.png",
+          "bytes": 93
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_LOD2_Emissive.png",
+          "bytes": 93
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_LOD2_Normal.png",
+          "bytes": 91
+        },
+        {
+          "relative_filename": "NA_MathematicsHall_7x5_LOD2_Normal.png",
+          "bytes": 91
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_MathematicsHall_7x5_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "7c20b2d0b8212d84c5b01facdf6c00b4325cdfe0fbc5b3b57be1f457e918eeb8"
+        },
+        {
+          "name": "NA_MathematicsHall_7x5_LOD2_Emissive.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "c930a7b7cc49b5dacfbd976b56449a9e1509e796afac2ead41ba9e720d5a1db8"
+        },
+        {
+          "name": "NA_MathematicsHall_7x5_LOD2_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "c175987b4da75c56c941937f1e370fcde0c71a62ce1866f5c8b7fba52dbedde2"
+        }
+      ]
+    }
+  },
+  "textures": {
+    "NA_MathematicsHall_7x5_BaseColor.png": {
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "sha256": "92e6129d13fead2f4ea8550ea9437b69f0fdf92dd4aad9a8f3a9d25579edf50e",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_MathematicsHall_7x5_Normal.png": {
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "sha256": "5f7b57fd9082698dbeabf173f6e1d3801b94ab89e41e41b85474159fb8fee97c",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_MathematicsHall_7x5_MaskMap.png": {
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "sha256": "4d6b316ade3155853abc459f70eeb7d7287c79a442411da6575d6c345fd4d772",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_MathematicsHall_7x5_ControlMask.png": {
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "sha256": "a551b7190af56b8bf9467aaf191febb740e88ad1db6bded5c459e15c538d2b78",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_MathematicsHall_7x5_Emissive.png": {
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "sha256": "cb422681c06da96083cce3e44a38bc26b34a3673eee72f188111daf35695af89",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_MathematicsHall_7x5_LOD2_MaskMap.png": {
+      "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
+      "sha256": "bf4a80fd201c9ebfbf9e89fcf9a2639b3433d4c948f11bb763845452ab07946b",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_MathematicsHall_7x5_LOD2_ControlMask.png": {
+      "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
+      "sha256": "a618608bc47fee8ada3c0cad651f5f1a6ae94cfedba5824bdc1da77c8e8e5373",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_MathematicsHall_7x5_LOD2_Normal.png": {
+      "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
+      "sha256": "c175987b4da75c56c941937f1e370fcde0c71a62ce1866f5c8b7fba52dbedde2",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_MathematicsHall_7x5_LOD2_Emissive.png": {
+      "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
+      "sha256": "c930a7b7cc49b5dacfbd976b56449a9e1509e796afac2ead41ba9e720d5a1db8",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_MathematicsHall_7x5_LOD2_BaseColor.png": {
+      "source_exact_current_far_archive": "Mathematics_Hall_\u94ed\u724c\u4e0e\u56db\u9762\u6a90\u53e3\u68c0\u67e5\u70b9.zip",
+      "sha256": "7c20b2d0b8212d84c5b01facdf6c00b4325cdfe0fbc5b3b57be1f457e918eeb8",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    }
+  }
+}

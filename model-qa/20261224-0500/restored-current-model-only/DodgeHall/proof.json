@@ -1,0 +1,627 @@
+{
+  "scope": "Exact restored current named source checkpoint, selected actual model files only. LowMemorial sculpture and lamp excluded; no third-party scan or source archive. Model-only, not game/Editor/release.",
+  "repo": "Columbia-CS2-Assets",
+  "family": "DodgeHall",
+  "source_exact_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
+  "source_exact_archive_sha256": "f39a5c7795c8ad384cceef467d68a51cec802d0257375421b02dd7c9a9604b36",
+  "source_member_receipts": {
+    "NA_DodgeHall_9x5.fbx": {
+      "source_exact_sha256": "76e840d2ed77ef9f2bfb80378d7ac8c9ec181338ee0442e8ba716c20d26f2680",
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582"
+    },
+    "NA_DodgeHall_9x5_LOD1.fbx": {
+      "source_exact_sha256": "3b47d36ab826207e6e33a342fa539f252862cf5a3ba57900ece3a887befecbd5",
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582"
+    },
+    "NA_DodgeHall_9x5_Gls.fbx": {
+      "source_exact_sha256": "6751e800df285946e36fe20e73648990f84502ee69bff950eb740c2e9ac9e9f5",
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582"
+    },
+    "NA_DodgeHall_9x5_LOD1_Gls.fbx": {
+      "source_exact_sha256": "31cb3a94c8c96faf0cd4d7a0fc2941e2f477e0f765553556c1855ba78e22204b",
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582"
+    },
+    "NA_DodgeHall_9x5_LOD2_Win.fbx": {
+      "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "dbcaee3e11e0d0930e5a1beb8cb1f6ef9ab89f4d944dd15ed8d19551fa9da0ce"
+    },
+    "NA_DodgeHall_9x5_Win.fbx": {
+      "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "6dd68734ef4df8f76efe166e2d068ff391de103e08dc91f1add912557cf88832"
+    },
+    "NA_DodgeHall_9x5_LOD2.fbx": {
+      "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "49356f069e870e7b71c65deed9018a8c396e68d2881b4fbd1bd0dd36e5351f12"
+    },
+    "NA_DodgeHall_9x5_LOD1_Win.fbx": {
+      "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "57a0914bf4ce2e326788e89ea43c20bf5812dbcdca07c9da93f3d69bf640a55d"
+    }
+  },
+  "source_exact_lineage": {
+    "checkpoint_archive_sha256": "f39a5c7795c8ad384cceef467d68a51cec802d0257375421b02dd7c9a9604b36",
+    "pinned_source_members": {
+      "fbx/split/NA_DodgeHall_9x5.fbx": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/DodgeHall/fbx/split/NA_DodgeHall_9x5.fbx",
+        "sha256": "76e840d2ed77ef9f2bfb80378d7ac8c9ec181338ee0442e8ba716c20d26f2680",
+        "size": 1070492,
+        "source_receipt_exact": true
+      },
+      "fbx/split/NA_DodgeHall_9x5_LOD1.fbx": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/DodgeHall/fbx/split/NA_DodgeHall_9x5_LOD1.fbx",
+        "sha256": "3b47d36ab826207e6e33a342fa539f252862cf5a3ba57900ece3a887befecbd5",
+        "size": 721004,
+        "source_receipt_exact": true
+      },
+      "fbx/split/NA_DodgeHall_9x5_Gls.fbx": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/DodgeHall/fbx/split/NA_DodgeHall_9x5_Gls.fbx",
+        "sha256": "6751e800df285946e36fe20e73648990f84502ee69bff950eb740c2e9ac9e9f5",
+        "size": 40332,
+        "source_receipt_exact": true
+      },
+      "fbx/split/NA_DodgeHall_9x5_LOD1_Gls.fbx": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/DodgeHall/fbx/split/NA_DodgeHall_9x5_LOD1_Gls.fbx",
+        "sha256": "31cb3a94c8c96faf0cd4d7a0fc2941e2f477e0f765553556c1855ba78e22204b",
+        "size": 40332,
+        "source_receipt_exact": true
+      },
+      "textures/NA_DodgeHall_9x5_BaseColor.png": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/DodgeHall/textures/NA_DodgeHall_9x5_BaseColor.png",
+        "sha256": "ad8b5e14652459149e69484418733c2d6e81296ff939849eb6d402b8a910da21",
+        "size": 5007316,
+        "source_receipt_exact": true
+      },
+      "textures/NA_DodgeHall_9x5_Normal.png": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/DodgeHall/textures/NA_DodgeHall_9x5_Normal.png",
+        "sha256": "7b0702d7388d3b69b3b470efda47f377bf530bd43df80db3b7064ac98c8a2f41",
+        "size": 1699444,
+        "source_receipt_exact": true
+      },
+      "textures/NA_DodgeHall_9x5_MaskMap.png": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/DodgeHall/textures/NA_DodgeHall_9x5_MaskMap.png",
+        "sha256": "b89229bae11b0a5968572465e4683376e5477cad90ddd6fc458ee2e9d8cdb8a6",
+        "size": 389779,
+        "source_receipt_exact": true
+      },
+      "textures/NA_DodgeHall_9x5_ControlMask.png": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/DodgeHall/textures/NA_DodgeHall_9x5_ControlMask.png",
+        "sha256": "e21b8b68359babbdee515085eb5759d6de678138f21b132043582943906b2557",
+        "size": 312117,
+        "source_receipt_exact": true
+      },
+      "textures/NA_DodgeHall_9x5_Emissive.png": {
+        "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+        "source": "https://media.githubusercontent.com/media/YansongG-HKU/Columbia-CS2-Assets/98587eeddab6ddf83a0c562efbf449207d633582/DodgeHall/textures/NA_DodgeHall_9x5_Emissive.png",
+        "sha256": "38815855a02fcbbf56080619896f0b5d637575735f80c00a116bf3b97352b717",
+        "size": 306063,
+        "source_receipt_exact": true
+      }
+    },
+    "previous_candidate_far_source_sha256": "49356f069e870e7b71c65deed9018a8c396e68d2881b4fbd1bd0dd36e5351f12",
+    "native_source_public_baseline_receipt": {
+      "near_win": "b243831bc293adb24794ed2ec2feb6e4d3da1fd069b0b66d5be2d2d369731470",
+      "mid_win": "16deefdc47c129c1dc781158dcc57c00dc07bb1998b0df8acddc763c9a3dd69d",
+      "far_body": "01e070d01ee9142ea777bbaf7f499ba79b4753015d4690b5e0e6818fee5883da"
+    }
+  },
+  "far_actual_reopened_backing_probes": 3444,
+  "far_actual_reopened_unsupported": 0,
+  "far_actual_reopened_outside_depth": 0,
+  "far_actual_reopened_backing_depth_m": [
+    0.017996444702288925,
+    0.018003425597762444
+  ],
+  "body_triangles": [
+    37936,
+    22408,
+    696
+  ],
+  "native_win_triangles": [
+    492,
+    492,
+    492
+  ],
+  "components": {
+    "NA_DodgeHall_9x5.fbx": {
+      "triangles": 37936,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "76e840d2ed77ef9f2bfb80378d7ac8c9ec181338ee0442e8ba716c20d26f2680",
+      "output_sha256": "2ba16552bffb05d35aad9b93ac90757198d4a322a6f4d0a258f4f5487bd24501",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 53
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_DodgeHall_9x5_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "ad8b5e14652459149e69484418733c2d6e81296ff939849eb6d402b8a910da21"
+        },
+        {
+          "name": "NA_DodgeHall_9x5_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "38815855a02fcbbf56080619896f0b5d637575735f80c00a116bf3b97352b717"
+        },
+        {
+          "name": "NA_DodgeHall_9x5_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "7b0702d7388d3b69b3b470efda47f377bf530bd43df80db3b7064ac98c8a2f41"
+        }
+      ]
+    },
+    "NA_DodgeHall_9x5_LOD1.fbx": {
+      "triangles": 22408,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "3b47d36ab826207e6e33a342fa539f252862cf5a3ba57900ece3a887befecbd5",
+      "output_sha256": "7e9850c70a48fff844736988351e3805b35d2b2b9be59964c95869af3a611bab",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 53
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_DodgeHall_9x5_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "ad8b5e14652459149e69484418733c2d6e81296ff939849eb6d402b8a910da21"
+        },
+        {
+          "name": "NA_DodgeHall_9x5_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "38815855a02fcbbf56080619896f0b5d637575735f80c00a116bf3b97352b717"
+        },
+        {
+          "name": "NA_DodgeHall_9x5_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "7b0702d7388d3b69b3b470efda47f377bf530bd43df80db3b7064ac98c8a2f41"
+        }
+      ]
+    },
+    "NA_DodgeHall_9x5_Gls.fbx": {
+      "triangles": 276,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "6751e800df285946e36fe20e73648990f84502ee69bff950eb740c2e9ac9e9f5",
+      "output_sha256": "ddca6d74bfdbb71454d0dfb8755ea7b3fe98e9b5ada53ddd713771197b6d354f",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 53
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        }
+      ]
+    },
+    "NA_DodgeHall_9x5_LOD1_Gls.fbx": {
+      "triangles": 276,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "31cb3a94c8c96faf0cd4d7a0fc2941e2f477e0f765553556c1855ba78e22204b",
+      "output_sha256": "c7197845142a5b3bcb4df8354847eed3c80bf27420b38f62385d04fedbe98b5e",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 53
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_BaseColor.png",
+          "bytes": 77
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Emissive.png",
+          "bytes": 76
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_Normal.png",
+          "bytes": 74
+        }
+      ]
+    },
+    "NA_DodgeHall_9x5_LOD2_Win.fbx": {
+      "triangles": 492,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "dbcaee3e11e0d0930e5a1beb8cb1f6ef9ab89f4d944dd15ed8d19551fa9da0ce",
+      "output_sha256": "dbcaee3e11e0d0930e5a1beb8cb1f6ef9ab89f4d944dd15ed8d19551fa9da0ce",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 492,
+        "groups": 235,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_DodgeHall_9x5_Win.fbx": {
+      "triangles": 492,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "6dd68734ef4df8f76efe166e2d068ff391de103e08dc91f1add912557cf88832",
+      "output_sha256": "6dd68734ef4df8f76efe166e2d068ff391de103e08dc91f1add912557cf88832",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 492,
+        "groups": 235,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_DodgeHall_9x5_LOD2.fbx": {
+      "triangles": 696,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "49356f069e870e7b71c65deed9018a8c396e68d2881b4fbd1bd0dd36e5351f12",
+      "output_sha256": "13997367673a60797da8c6f2a8c495a08327ec76c9b79eebd8b0611d8e01a0ec",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 53
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_LOD2_BaseColor.png",
+          "bytes": 82
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_LOD2_Emissive.png",
+          "bytes": 81
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_LOD2_Normal.png",
+          "bytes": 79
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_LOD2_BaseColor.png",
+          "bytes": 82
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_LOD2_BaseColor.png",
+          "bytes": 82
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_LOD2_Emissive.png",
+          "bytes": 81
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_LOD2_Emissive.png",
+          "bytes": 81
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_LOD2_Normal.png",
+          "bytes": 79
+        },
+        {
+          "relative_filename": "NA_DodgeHall_9x5_LOD2_Normal.png",
+          "bytes": 79
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_DodgeHall_9x5_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "29b66b386e1c873762e20ff560b067aed56c8e066ddca0887b63bcc53f186adc"
+        },
+        {
+          "name": "NA_DodgeHall_9x5_LOD2_Emissive.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "2d0a9b2fa0b0cff09c9d1f89289c3fd6f6f18de8a156d2ca8e3ca18b31a23a1f"
+        },
+        {
+          "name": "NA_DodgeHall_9x5_LOD2_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "e0087bb438672b7231292eaa6c738ba604b05e257c137fcae1ca4e8afcb4a45d"
+        }
+      ]
+    },
+    "NA_DodgeHall_9x5_LOD1_Win.fbx": {
+      "triangles": 492,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "57a0914bf4ce2e326788e89ea43c20bf5812dbcdca07c9da93f3d69bf640a55d",
+      "output_sha256": "57a0914bf4ce2e326788e89ea43c20bf5812dbcdca07c9da93f3d69bf640a55d",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 492,
+        "groups": 235,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    }
+  },
+  "textures": {
+    "NA_DodgeHall_9x5_BaseColor.png": {
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "sha256": "ad8b5e14652459149e69484418733c2d6e81296ff939849eb6d402b8a910da21",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_DodgeHall_9x5_Normal.png": {
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "sha256": "7b0702d7388d3b69b3b470efda47f377bf530bd43df80db3b7064ac98c8a2f41",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_DodgeHall_9x5_MaskMap.png": {
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "sha256": "b89229bae11b0a5968572465e4683376e5477cad90ddd6fc458ee2e9d8cdb8a6",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_DodgeHall_9x5_ControlMask.png": {
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "sha256": "e21b8b68359babbdee515085eb5759d6de678138f21b132043582943906b2557",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_DodgeHall_9x5_Emissive.png": {
+      "source_commit": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "sha256": "38815855a02fcbbf56080619896f0b5d637575735f80c00a116bf3b97352b717",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_DodgeHall_9x5_LOD2_MaskMap.png": {
+      "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
+      "sha256": "295069084517c06ef62ae5612cd670262c31647a3d2d5ee1b5fa62dacd0bb9a2",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_DodgeHall_9x5_LOD2_Normal.png": {
+      "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
+      "sha256": "e0087bb438672b7231292eaa6c738ba604b05e257c137fcae1ca4e8afcb4a45d",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_DodgeHall_9x5_LOD2_BaseColor.png": {
+      "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
+      "sha256": "29b66b386e1c873762e20ff560b067aed56c8e066ddca0887b63bcc53f186adc",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_DodgeHall_9x5_LOD2_Emissive.png": {
+      "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
+      "sha256": "2d0a9b2fa0b0cff09c9d1f89289c3fd6f6f18de8a156d2ca8e3ca18b31a23a1f",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_DodgeHall_9x5_LOD2_ControlMask.png": {
+      "source_exact_current_far_archive": "Dodge_Hall_\u5c4b\u9876\u53ca\u9636\u68af\u68c0\u67e5\u70b9.zip",
+      "sha256": "a0b68f2be6be20354761141f6dfb541d89cb6852595bf38e3634d093c352d137",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    }
+  }
+}
