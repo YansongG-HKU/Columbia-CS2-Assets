@@ -1,0 +1,373 @@
+{
+  "scope": "Exact restored current named checkpoint asset candidate; all original split body/Gls archive member SHA match source receipt, native current Win output SHA match same-source previously tested native candidate. Selected files only, no raw archive published. Source type and any prior UV-body derivative explicitly linked. Physical model checks only, not editor/game/runtime/release; props/grass/lighting applicability separate.",
+  "repo": "Columbia-CS2-Assets",
+  "family": "UrisHallPlacement",
+  "source_exact_archive": "UrisHall-10x12-Grid-Lantern-Wall-Lighting-Offline.zip",
+  "source_exact_archive_sha256": "c57ed71b450d387b9ff4628b2ebb1b974586326d4f705a7f0dc08a708686c0a2",
+  "source_member_receipts": {
+    "NA_UrisHallPlacementTrial_10x12.fbx": {
+      "archive_member": "UrisHallPlacement/fbx/split/NA_UrisHallPlacementTrial_10x12.fbx",
+      "source_exact_sha256": "ac603c53e8d0cd33f428cd867153bbd11643b12b293e130461a48e86487f702b",
+      "type": "main",
+      "source_receipt_triangles": 5692
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD1.fbx": {
+      "archive_member": "UrisHallPlacement/fbx/split/NA_UrisHallPlacementTrial_10x12_LOD1.fbx",
+      "source_exact_sha256": "c7e54b236ae95bd2cea74a1ace96f6a91b77b754894e4069681d57e9c113644e",
+      "type": "lod1",
+      "source_receipt_triangles": 4708
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2.fbx": {
+      "archive_member": "UrisHallPlacement/fbx/split/NA_UrisHallPlacementTrial_10x12_LOD2.fbx",
+      "source_exact_sha256": "a639a7fd25868333ec665b51f3c739cdc3417c6265c9862e6712e831ddb4783f",
+      "type": "lod2",
+      "source_receipt_triangles": 296
+    },
+    "NA_UrisHallPlacementTrial_10x12_Win.fbx": {
+      "archive_member": "UrisHallPlacement/fbx/split/NA_UrisHallPlacementTrial_10x12_Win.fbx",
+      "source_exact_sha256": "e91332b62947380809d37663a9d2aba326cb2d4aea917200eff96490c33baf82",
+      "type": "win_main",
+      "source_receipt_triangles": 66,
+      "native_candidate_sha256": "9d30cc00b4f666b204263965fcafab722233ea3aa2ea36f4c57d5e6d7a2be2b2"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD1_Win.fbx": {
+      "archive_member": "UrisHallPlacement/fbx/split/NA_UrisHallPlacementTrial_10x12_LOD1_Win.fbx",
+      "source_exact_sha256": "fa3f857736f00cacdc102244f46a1db48bd20c1a4fc20facaca0508860259d3c",
+      "type": "win_lod1",
+      "source_receipt_triangles": 66,
+      "native_candidate_sha256": "dc405045c5462a60621cc173cc64a0b9e45c0c86aa1d3f9922b4c80f3f38d8e2"
+    },
+    "NA_UrisHallPlacementTrial_10x12_Gls.fbx": {
+      "archive_member": "UrisHallPlacement/fbx/split/NA_UrisHallPlacementTrial_10x12_Gls.fbx",
+      "source_exact_sha256": "ea4e912167cefbb795e3ff78d2f1747bca4423f9a00243d0d61a4496c0cee8ff",
+      "type": "gls_main",
+      "source_receipt_triangles": 72
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD1_Gls.fbx": {
+      "archive_member": "UrisHallPlacement/fbx/split/NA_UrisHallPlacementTrial_10x12_LOD1_Gls.fbx",
+      "source_exact_sha256": "fcee9e2ff5ac43975a947ac0ee6fd2b4c2dd34646bee22d968a920d008b37815",
+      "type": "gls_lod1",
+      "source_receipt_triangles": 72
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2_Win.fbx": {
+      "type": "derived_native_far_win",
+      "native_candidate_sha256": "013331a399b45915c58b9abef5027a110bb18e860d29abe94f33e93503b7b854"
+    }
+  },
+  "original_current_native_source_sha256": {
+    "near_win": "e91332b62947380809d37663a9d2aba326cb2d4aea917200eff96490c33baf82",
+    "mid_win": "fa3f857736f00cacdc102244f46a1db48bd20c1a4fc20facaca0508860259d3c",
+    "far_body": "a639a7fd25868333ec665b51f3c739cdc3417c6265c9862e6712e831ddb4783f"
+  },
+  "native_prior_scope": "exact current verified offline checkpoint; variant kept distinct from current official main",
+  "native_source_group_count": 33,
+  "native_source_supported_groups": 33,
+  "far_actual_reopened_backing_probes": 462,
+  "far_actual_reopened_unsupported": 0,
+  "far_actual_reopened_outside_depth": 0,
+  "far_actual_reopened_backing_depth_m": [
+    0.017995300293146447,
+    0.018007316589104837
+  ],
+  "body_triangles": [
+    5692,
+    4708,
+    296
+  ],
+  "native_win_triangles": [
+    66,
+    66,
+    66
+  ],
+  "components": {
+    "NA_UrisHallPlacementTrial_10x12.fbx": {
+      "triangles": 5692,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "ac603c53e8d0cd33f428cd867153bbd11643b12b293e130461a48e86487f702b",
+      "output_sha256": "ac603c53e8d0cd33f428cd867153bbd11643b12b293e130461a48e86487f702b",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_UrisHallPlacementTrial_10x12_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "1318f23f71c978865f214251e0254626f92a4d1d4df88cbcb87e9f31a425bb8d"
+        },
+        {
+          "name": "NA_UrisHallPlacementTrial_10x12_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "96bb1126f74f49ec92c5045c4ce311c392a667bbbafb76aaa8f802e12b639d48"
+        },
+        {
+          "name": "NA_UrisHallPlacementTrial_10x12_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "8308fad811e5d8c454c4e55cbf2c292f1b239d1433cacfb1617ac270bc21c01b"
+        }
+      ]
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD1.fbx": {
+      "triangles": 4708,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "c7e54b236ae95bd2cea74a1ace96f6a91b77b754894e4069681d57e9c113644e",
+      "output_sha256": "c7e54b236ae95bd2cea74a1ace96f6a91b77b754894e4069681d57e9c113644e",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_UrisHallPlacementTrial_10x12_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "1318f23f71c978865f214251e0254626f92a4d1d4df88cbcb87e9f31a425bb8d"
+        },
+        {
+          "name": "NA_UrisHallPlacementTrial_10x12_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "96bb1126f74f49ec92c5045c4ce311c392a667bbbafb76aaa8f802e12b639d48"
+        },
+        {
+          "name": "NA_UrisHallPlacementTrial_10x12_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "8308fad811e5d8c454c4e55cbf2c292f1b239d1433cacfb1617ac270bc21c01b"
+        }
+      ]
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2.fbx": {
+      "triangles": 296,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "a639a7fd25868333ec665b51f3c739cdc3417c6265c9862e6712e831ddb4783f",
+      "output_sha256": "a639a7fd25868333ec665b51f3c739cdc3417c6265c9862e6712e831ddb4783f",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_UrisHallPlacementTrial_10x12_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "539b0dff552dc3f6b299c622cab3f5c71fdac871d47c0eaaca01aa46a0995b19"
+        },
+        {
+          "name": "NA_UrisHallPlacementTrial_10x12_LOD2_Emissive.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "d0c7f50d200b6c5a3c3acf75336585e5638a70950040d379e5c2c2ba399b8ab6"
+        },
+        {
+          "name": "NA_UrisHallPlacementTrial_10x12_LOD2_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "67789adc184e130b227d85330e31a41081654e87c70f5fac9e62ed7af4f5db67"
+        }
+      ]
+    },
+    "NA_UrisHallPlacementTrial_10x12_Gls.fbx": {
+      "triangles": 72,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "ea4e912167cefbb795e3ff78d2f1747bca4423f9a00243d0d61a4496c0cee8ff",
+      "output_sha256": "ea4e912167cefbb795e3ff78d2f1747bca4423f9a00243d0d61a4496c0cee8ff",
+      "metadata_paths_changed": []
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD1_Gls.fbx": {
+      "triangles": 72,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "fcee9e2ff5ac43975a947ac0ee6fd2b4c2dd34646bee22d968a920d008b37815",
+      "output_sha256": "fcee9e2ff5ac43975a947ac0ee6fd2b4c2dd34646bee22d968a920d008b37815",
+      "metadata_paths_changed": []
+    },
+    "NA_UrisHallPlacementTrial_10x12_Win.fbx": {
+      "triangles": 66,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "9d30cc00b4f666b204263965fcafab722233ea3aa2ea36f4c57d5e6d7a2be2b2",
+      "output_sha256": "9d30cc00b4f666b204263965fcafab722233ea3aa2ea36f4c57d5e6d7a2be2b2",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 66,
+        "groups": 33,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD1_Win.fbx": {
+      "triangles": 66,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "dc405045c5462a60621cc173cc64a0b9e45c0c86aa1d3f9922b4c80f3f38d8e2",
+      "output_sha256": "dc405045c5462a60621cc173cc64a0b9e45c0c86aa1d3f9922b4c80f3f38d8e2",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 66,
+        "groups": 33,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2_Win.fbx": {
+      "triangles": 66,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "013331a399b45915c58b9abef5027a110bb18e860d29abe94f33e93503b7b854",
+      "output_sha256": "013331a399b45915c58b9abef5027a110bb18e860d29abe94f33e93503b7b854",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 66,
+        "groups": 33,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    }
+  },
+  "textures": {
+    "NA_UrisHallPlacementTrial_10x12_BaseColor.png": {
+      "archive_member": "UrisHallPlacement/textures/NA_UrisHallPlacementTrial_10x12_BaseColor.png",
+      "sha256": "1318f23f71c978865f214251e0254626f92a4d1d4df88cbcb87e9f31a425bb8d",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_UrisHallPlacementTrial_10x12_Normal.png": {
+      "archive_member": "UrisHallPlacement/textures/NA_UrisHallPlacementTrial_10x12_Normal.png",
+      "sha256": "8308fad811e5d8c454c4e55cbf2c292f1b239d1433cacfb1617ac270bc21c01b",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_UrisHallPlacementTrial_10x12_MaskMap.png": {
+      "archive_member": "UrisHallPlacement/textures/NA_UrisHallPlacementTrial_10x12_MaskMap.png",
+      "sha256": "6eb31842d1dae7fc111a0ac320ee9cd12560cd4d3be818d32bdcc09f8b5bd511",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_UrisHallPlacementTrial_10x12_ControlMask.png": {
+      "archive_member": "UrisHallPlacement/textures/NA_UrisHallPlacementTrial_10x12_ControlMask.png",
+      "sha256": "d707d23a521009e707bbbae2f4a4443fcde9bb3d7144b87cb6e440083a82cd4e",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_UrisHallPlacementTrial_10x12_Emissive.png": {
+      "archive_member": "UrisHallPlacement/textures/NA_UrisHallPlacementTrial_10x12_Emissive.png",
+      "sha256": "96bb1126f74f49ec92c5045c4ce311c392a667bbbafb76aaa8f802e12b639d48",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2_BaseColor.png": {
+      "archive_member": "UrisHallPlacement/textures/NA_UrisHallPlacementTrial_10x12_LOD2_BaseColor.png",
+      "sha256": "539b0dff552dc3f6b299c622cab3f5c71fdac871d47c0eaaca01aa46a0995b19",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2_Normal.png": {
+      "archive_member": "UrisHallPlacement/textures/NA_UrisHallPlacementTrial_10x12_LOD2_Normal.png",
+      "sha256": "67789adc184e130b227d85330e31a41081654e87c70f5fac9e62ed7af4f5db67",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2_MaskMap.png": {
+      "archive_member": "UrisHallPlacement/textures/NA_UrisHallPlacementTrial_10x12_LOD2_MaskMap.png",
+      "sha256": "a8ee0bb9c51d427d7cc6e084be7386a9048df272e39419da6fbb17ea2f8a80d7",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2_ControlMask.png": {
+      "archive_member": "UrisHallPlacement/textures/NA_UrisHallPlacementTrial_10x12_LOD2_ControlMask.png",
+      "sha256": "4e61396e483f6f8db0def34ee607804823e1c0e7c5f2d357e279b9c5cf5e873e",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2_Emissive.png": {
+      "archive_member": "UrisHallPlacement/textures/NA_UrisHallPlacementTrial_10x12_LOD2_Emissive.png",
+      "sha256": "d0c7f50d200b6c5a3c3acf75336585e5638a70950040d379e5c2c2ba399b8ab6",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    }
+  },
+  "hill_exact_body_derivative": null
+}
