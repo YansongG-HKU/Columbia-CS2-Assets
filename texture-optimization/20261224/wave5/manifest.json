@@ -1,0 +1,49 @@
+{
+  "scope": "Columbia-CS2-Assets-wave5",
+  "repo": "Columbia-CS2-Assets",
+  "assets": 5,
+  "fbx": 33,
+  "source_MB": 51.228556,
+  "optimized_MB": 49.464682,
+  "saved_MB": 1.763874,
+  "png_count_before": 50,
+  "png_count_after": 48,
+  "delta": "Columbia-CS2-Assets-wave5-verified-delta.zip",
+  "delta_sha256": "fec47bf1d5ec1a05154413bba48eaabc174c57d799891d8d1b3620e3b23d613c",
+  "candidate_sha256": "df0b913136c79abfc31bc36f8fc5e419c498420a7d0fc9c10602dbb97db48e48",
+  "verified_members": 88,
+  "parts": [
+    {
+      "repo": "Columbia-CS2-Assets",
+      "name": "Columbia-CS2-Assets-wave5-verified-delta.zip.part01",
+      "path": "outputs/cs2-shared-texture-pilot/wave5-delta-parts/Columbia-CS2-Assets/Columbia-CS2-Assets-wave5-verified-delta.zip.part01",
+      "bytes": 400000,
+      "git_blob_sha": "1d0168dc7078d106d711e39bb8384728a98464fe",
+      "sha256": "a0c1aedc7386f657939ef9acee579f78a76689ae32d3705a78cef72d84a4c94c"
+    },
+    {
+      "repo": "Columbia-CS2-Assets",
+      "name": "Columbia-CS2-Assets-wave5-verified-delta.zip.part02",
+      "path": "outputs/cs2-shared-texture-pilot/wave5-delta-parts/Columbia-CS2-Assets/Columbia-CS2-Assets-wave5-verified-delta.zip.part02",
+      "bytes": 400000,
+      "git_blob_sha": "0237b6161cc530a79f6caef354cfeab49cbd3fc6",
+      "sha256": "ec663510c4d8328ede5894a7e19f93439a0eb75b4c611beeaeeca821c2c3ff0f"
+    },
+    {
+      "repo": "Columbia-CS2-Assets",
+      "name": "Columbia-CS2-Assets-wave5-verified-delta.zip.part03",
+      "path": "outputs/cs2-shared-texture-pilot/wave5-delta-parts/Columbia-CS2-Assets/Columbia-CS2-Assets-wave5-verified-delta.zip.part03",
+      "bytes": 400000,
+      "git_blob_sha": "0de7c9c6bc4c33246bec229146379e6bd951bfd0",
+      "sha256": "15432976b3f0fe4496f91b34aa45b0d77cc300d50e295ddd9fae9678962f7d14"
+    },
+    {
+      "repo": "Columbia-CS2-Assets",
+      "name": "Columbia-CS2-Assets-wave5-verified-delta.zip.part04",
+      "path": "outputs/cs2-shared-texture-pilot/wave5-delta-parts/Columbia-CS2-Assets/Columbia-CS2-Assets-wave5-verified-delta.zip.part04",
+      "bytes": 53709,
+      "git_blob_sha": "fe5482872dfd644e65c109fe4b75a054ac77c6dd",
+      "sha256": "e8c195c90271f4bae863e79293d02a628d198a5857e389b7bedfbf3cd80da79e"
+    }
+  ]
+}
