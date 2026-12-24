@@ -1,0 +1,33 @@
+{
+  "scope": "Columbia-CS2-Assets-lfs-wave",
+  "repo": "Columbia-CS2-Assets",
+  "assets": 2,
+  "fbx": 16,
+  "source_MB": 21.020308,
+  "optimized_MB": 20.040851,
+  "saved_MB": 0.979457,
+  "png_count_before": 20,
+  "png_count_after": 20,
+  "delta": "Columbia-CS2-Assets-lfs-wave-verified-delta.zip",
+  "delta_sha256": "45b86ed7db1a6470fbd993a45ad8183d46b9985628b03f23421a4a167e0fc3d0",
+  "candidate_sha256": "0d4885e9e7770336e367f6b52abfc9b31c0f295263f2d178af4a3bfc6458ac39",
+  "verified_members": 39,
+  "parts": [
+    {
+      "repo": "Columbia-CS2-Assets",
+      "name": "Columbia-CS2-Assets-lfs-wave-verified-delta.zip.part01",
+      "path": "outputs/cs2-shared-texture-pilot/lfs-chi3-delta-parts/Columbia-CS2-Assets/Columbia-CS2-Assets-lfs-wave-verified-delta.zip.part01",
+      "bytes": 400000,
+      "git_blob_sha": "b7241ea6b036bef4a6628ede0da85575b43deb77",
+      "sha256": "bf028330da827076545c6f2329456ebb06a7c256cbc89dc0a5d6ca0d3c42cfec"
+    },
+    {
+      "repo": "Columbia-CS2-Assets",
+      "name": "Columbia-CS2-Assets-lfs-wave-verified-delta.zip.part02",
+      "path": "outputs/cs2-shared-texture-pilot/lfs-chi3-delta-parts/Columbia-CS2-Assets/Columbia-CS2-Assets-lfs-wave-verified-delta.zip.part02",
+      "bytes": 16424,
+      "git_blob_sha": "ebfc1d0a7052024c7812205184a884113a1b3e5e",
+      "sha256": "1bc6e1981730db3e3abe36bdf30e54a3abc888db94711773a2139716958f849a"
+    }
+  ]
+}
