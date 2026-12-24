@@ -1,0 +1,20 @@
+{
+  "source": "outputs/cs2-shared-texture-pilot/Columbia-pack-source.zip",
+  "candidate": "outputs/cs2-shared-texture-pilot/Columbia-pack-lossless.zip",
+  "fbx_sha_exact": 176,
+  "texture_and_alias_equivalence_checks": 437,
+  "idat_only_pixel_checks": 261,
+  "cross_folder_refs_checked": 68,
+  "unique_png_decodes": 276,
+  "role_checks": {
+    "BaseColor": 83,
+    "ControlMask": 89,
+    "Emissive": 90,
+    "MaskMap": 84,
+    "Normal": 91
+  },
+  "case_collisions": 0,
+  "path_escapes": 0,
+  "original_alias_conflicts": [],
+  "scope": "isolated relocated filesystem model-only; actual game importer/runtime NOT tested"
+}

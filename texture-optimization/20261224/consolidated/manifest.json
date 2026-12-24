@@ -1,0 +1,24 @@
+{
+  "repo": "Columbia-CS2-Assets",
+  "baseline_named_fbx_png_bytes": 279869094,
+  "consolidated_named_fbx_png_bytes": 279858296,
+  "additional_savings_bytes": 10798,
+  "candidate_zip_sha256": "3da2e4d5c12bf66746c6028a571d29797c39da55d76abfe4a08a7d46174bf43d",
+  "candidate_zip_bytes": 265100187,
+  "overlay_sha256": "c5a057d192511fc9ac1b8c5ae31ce5f96ed25576b3a948f9fc5d6c13d734979e",
+  "overlay_bytes": 44485,
+  "copy_count": 0,
+  "write_count": 4,
+  "remove_count": 3,
+  "verified_members": 452,
+  "parts": [
+    {
+      "repo": "Columbia-CS2-Assets",
+      "name": "Columbia-pack-consolidated-overlay.zip",
+      "path": "outputs/cs2-shared-texture-pilot/consolidated-parts/Columbia-CS2-Assets/Columbia-pack-consolidated-overlay.zip",
+      "bytes": 44485,
+      "git_blob_sha": "c879ae1333695ba93d7887032da827a61670ca30",
+      "sha256": "c5a057d192511fc9ac1b8c5ae31ce5f96ed25576b3a948f9fc5d6c13d734979e"
+    }
+  ]
+}
