@@ -1,0 +1,40 @@
+[
+  {
+    "scope": "Columbia-CS2-Assets",
+    "assets": 5,
+    "fbx": 41,
+    "png_before": 50,
+    "png_after": 50,
+    "source_MB": 85.795076,
+    "optimized_MB": 82.803256,
+    "saved_MB": 2.99182,
+    "saved_pct": 3.4871698231259796,
+    "delta_MB": 0.893692,
+    "delta_sha256": "ee289c5de853544730625d9da8ad6e961cbc65ed81e5b86eb3937267b2e264c6",
+    "candidate_zip_MB": 79.110254,
+    "candidate_sha256": "dee5358597fbcba72f0eb20b1358c0fc845e452aa602d9407ec217fc1206f486",
+    "candidate": "Columbia-CS2-Assets-direct-lossless-model-candidate.zip",
+    "delta": "Columbia-CS2-Assets-verified-optimization-delta.zip",
+    "delta_rehydration_members_verified": 97,
+    "parts": [
+      {
+        "file": "Columbia-CS2-Assets-verified-optimization-delta.zip.part01",
+        "bytes": 400000,
+        "sha256": "5d8d92f544b5d7575c9ab4c562a0ea5ee13d54b43fe3db84e47f127c57e10c97",
+        "git_blob_sha": "9a17314bdc71b2017c7c6bb75678ccf6513a4f36"
+      },
+      {
+        "file": "Columbia-CS2-Assets-verified-optimization-delta.zip.part02",
+        "bytes": 400000,
+        "sha256": "671dfbe8a5e5589f083022d4debb3c7bfb9689ca3168303c1bd929f2eff3c2d6",
+        "git_blob_sha": "e79f39a57e16bba78238835929bdeaab3ab67a0a"
+      },
+      {
+        "file": "Columbia-CS2-Assets-verified-optimization-delta.zip.part03",
+        "bytes": 93692,
+        "sha256": "7132260d834f9b67e836ad87f9427b8d7d046e93e147a2dbed25864f3e27de31",
+        "git_blob_sha": "1c98fba36f987e9d27bf306d67344cadff26c7c8"
+      }
+    ]
+  }
+]
