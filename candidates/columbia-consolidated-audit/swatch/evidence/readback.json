@@ -1,0 +1,262 @@
+{
+  "NA_HamiltonHall_8x4.fbx": {
+    "folder": "NA_HamiltonHall_8x4",
+    "before_sha256": "39a93447c925d04aa65ee8da611fcd42031b20adc379f7168af73dc411e8b48d",
+    "after_sha256": "9734162364f38dc0cbfb6e066eed29e8e1fbc03c2a044757c64cde836467f0f7",
+    "changed_face_ids": [
+      57276,
+      26013,
+      26011,
+      57274
+    ],
+    "byte_delta": 64,
+    "tree_sha256": "7ac9cbc16c85d7f17b1b2f9c0b76d20ec3fe33959bd657f97a961e01961b8a7d",
+    "readback": {
+      "fbx_version": 7400,
+      "unit_cm": 100.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh": "NA_HamiltonHall_8x4_Base",
+      "triangles": 64262,
+      "bounds_m": [
+        [
+          -32.4,
+          -15.0,
+          -0.0
+        ],
+        [
+          32.4,
+          13.1,
+          30.1
+        ]
+      ],
+      "area_under_1e-10_m2": 0,
+      "uv_layers": 1,
+      "uv_twice_area_under_1e-12": 43192,
+      "uv_bounds": [
+        [
+          0.002314,
+          0.002314
+        ],
+        [
+          0.940891,
+          0.997638
+        ]
+      ],
+      "fbx_images": [
+        "NA_HamiltonHall_8x4_BaseColor.png",
+        "NA_HamiltonHall_8x4_Emissive.png",
+        "NA_HamiltonHall_8x4_Normal.png"
+      ]
+    }
+  },
+  "NA_HamiltonHall_8x4_LOD1.fbx": {
+    "folder": "NA_HamiltonHall_8x4",
+    "before_sha256": "aae09310b2e8551440d5d45a2b7f72e80e2257046fca2846d3b9a5a09f11f318",
+    "after_sha256": "fa2224b467d7facb8cd01fba40272fc8bc266cd478ff77d59bbf68e33c53cc2f",
+    "changed_face_ids": [
+      29424,
+      12939,
+      12937,
+      29422
+    ],
+    "byte_delta": 64,
+    "tree_sha256": "a7f76c27ebd424cb543a79b12f56b47641081822204fa7f58b46c263bfc3ade5",
+    "readback": {
+      "fbx_version": 7400,
+      "unit_cm": 100.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh": "NA_HamiltonHall_8x4_LOD1_Base",
+      "triangles": 34130,
+      "bounds_m": [
+        [
+          -32.4,
+          -15.0,
+          -0.0
+        ],
+        [
+          32.4,
+          13.1,
+          30.1
+        ]
+      ],
+      "area_under_1e-10_m2": 0,
+      "uv_layers": 1,
+      "uv_twice_area_under_1e-12": 21304,
+      "uv_bounds": [
+        [
+          0.002314,
+          0.002314
+        ],
+        [
+          0.911836,
+          0.997638
+        ]
+      ],
+      "fbx_images": [
+        "NA_HamiltonHall_8x4_BaseColor.png",
+        "NA_HamiltonHall_8x4_Emissive.png",
+        "NA_HamiltonHall_8x4_Normal.png"
+      ]
+    }
+  },
+  "NA_PupinHall_8x3.fbx": {
+    "folder": "PupinHall",
+    "before_sha256": "063d0972959a7b29ad59eafb2a8c23b49ec0ae0483e99cb4d6ad4c4f10f3da88",
+    "after_sha256": "665ee661f676b146043bfa91fdc96b614447bbbe2abd2fd1ed55a1f1f7c1ea59",
+    "changed_face_ids": [
+      72300,
+      31139,
+      31141,
+      72302,
+      72839,
+      31678,
+      31680,
+      72841,
+      1104,
+      42193,
+      68969,
+      27808,
+      27806,
+      68967,
+      68034,
+      26873,
+      68298,
+      27137,
+      26871,
+      68032,
+      27135,
+      68296,
+      68771,
+      27610,
+      27608,
+      68769
+    ],
+    "byte_delta": 496,
+    "tree_sha256": "8f52bb6ec7b783e8a4cb6de20b0d0a13f677c68848d5f0cb66bb2d136caab8f0",
+    "readback": {
+      "fbx_version": 7400,
+      "unit_cm": 100.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh": "NA_PupinHall_8x3_Base",
+      "triangles": 82336,
+      "bounds_m": [
+        [
+          -32.0,
+          -12.0,
+          -0.05
+        ],
+        [
+          32.0,
+          12.0,
+          56.65
+        ]
+      ],
+      "area_under_1e-10_m2": 0,
+      "uv_layers": 1,
+      "uv_twice_area_under_1e-12": 10142,
+      "uv_bounds": [
+        [
+          0.002153,
+          0.002153
+        ],
+        [
+          0.997803,
+          0.918936
+        ]
+      ],
+      "fbx_images": [
+        "NA_PupinHall_8x3_BaseColor.png",
+        "NA_PupinHall_8x3_Emissive.png",
+        "NA_PupinHall_8x3_Normal.png"
+      ]
+    }
+  },
+  "NA_PupinHall_8x3_LOD1.fbx": {
+    "folder": "PupinHall",
+    "before_sha256": "bcdcf4c9c12d7a9f2c3860c183174114a98854d61d8d3754cd67d140d3c9b429",
+    "after_sha256": "1536b22cd45f1bfb1ec386da5e319a986541be0641e45c287a243c80f7599e51",
+    "changed_face_ids": [
+      47964,
+      20531,
+      20533,
+      47966,
+      48341,
+      20908,
+      20910,
+      48343,
+      216,
+      27577,
+      45743,
+      18310,
+      18308,
+      45741,
+      45114,
+      17681,
+      45282,
+      17849,
+      17679,
+      45112,
+      17847,
+      45280,
+      45611,
+      18178,
+      18176,
+      45609
+    ],
+    "byte_delta": 480,
+    "tree_sha256": "51c1d250908a9e5f6543518e83544b3d8f0f540b7f25f4d54b6580bba4de911b",
+    "readback": {
+      "fbx_version": 7400,
+      "unit_cm": 100.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mesh": "NA_PupinHall_8x3_LOD1_Base",
+      "triangles": 54880,
+      "bounds_m": [
+        [
+          -32.0,
+          -12.0,
+          -0.05
+        ],
+        [
+          32.0,
+          12.0,
+          56.65
+        ]
+      ],
+      "area_under_1e-10_m2": 0,
+      "uv_layers": 1,
+      "uv_twice_area_under_1e-12": 10142,
+      "uv_bounds": [
+        [
+          0.002153,
+          0.002153
+        ],
+        [
+          0.997803,
+          0.900678
+        ]
+      ],
+      "fbx_images": [
+        "NA_PupinHall_8x3_BaseColor.png",
+        "NA_PupinHall_8x3_Emissive.png",
+        "NA_PupinHall_8x3_Normal.png"
+      ]
+    }
+  }
+}
