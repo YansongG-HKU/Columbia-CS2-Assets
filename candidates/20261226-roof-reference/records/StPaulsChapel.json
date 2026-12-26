@@ -1,0 +1,1188 @@
+{
+ "record": {
+  "asset": "Columbia/StPaulsChapel",
+  "fbx": 8,
+  "png": 10,
+  "body0": 22441,
+  "body1": 15357,
+  "body2": 1604,
+  "all0": 22876,
+  "all1": 15792,
+  "all2": 2286,
+  "changed_files": 5,
+  "source_zip_bytes": 23453062,
+  "zip_bytes": 20206046,
+  "unpacked_bytes": 20650448,
+  "zip_sha256": "46196661c8b4c36e17c2c49431d4e54fe5a586c94346397ef77e5d0db03e7f3c",
+  "reversed_faces_before": 0,
+  "reversed_faces_after": 0,
+  "normal_pixels_B_lt127_before": 12723,
+  "normal_pixels_B_lt127_after": 0,
+  "zmin0": -0.0,
+  "zmin1": -0.0,
+  "zmin2": -0.01399,
+  "zmax0": 35.3,
+  "zmax1": 35.3,
+  "zmax2": 35.3,
+  "plan_gt1_before_m2": 40.25,
+  "plan_gt1_after_m2": 40.25,
+  "iou_min01": 0.999222,
+  "iou_min12": 0.885521,
+  "iou_mean12": 0.934153,
+  "far_side": 1024,
+  "fp16_zero_simulated": 4931,
+  "editor": "NOT_RUN"
+ },
+ "original_zip": {
+  "zip_bytes": 23453062,
+  "zip_sha256": "0ebffc25ee0306fce0c3ac39ae86879798ffb7a49fc6955fa12e23fc69739f1c",
+  "bytes": 23956354
+ },
+ "fbx": {
+  "NA_StPaulsChapelTrial_4x6.fbx": {
+   "sha": "53b9405bc2016616e40cfe9ecca772d520b81d442527772474899c8fa12f5ee0",
+   "bytes": 757788,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_StPaulsChapelTrial_4x6_BaseColor.png",
+    "NA_StPaulsChapelTrial_4x6_Emissive.png",
+    "NA_StPaulsChapelTrial_4x6_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_StPaulsChapelTrial_4x6_Base",
+     22441,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 22441,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 3523,
+   "point": 0,
+   "bounds": [
+    [
+     -15.6,
+     -23.449999,
+     -0.0
+    ],
+    [
+     15.6,
+     21.650002,
+     35.300003
+    ]
+   ],
+   "pos_sha": "3a90700b80a2b6f55170c6a7ab267e82ac3558c2808376a704cbff4a8852dc9d",
+   "normal_sha": "fe8933a04557b3783e9e82a5c5860f6fb030ae2a78ed9d8459012637c8e7e319",
+   "uv_sha": "1aaaec493d7fab09aefede78f022cf7dbb1693d0098fb04a6ddf649bcdd5cd70"
+  },
+  "NA_StPaulsChapelTrial_4x6_Gls.fbx": {
+   "sha": "1e3f2b77c4085bcb05a870e7d445820ea1792465d8673e8b35c026b63477285e",
+   "bytes": 12364,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_StPaulsChapelTrial_4x6_Gls",
+     12,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 12,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     0.0,
+     -2.046009,
+     28.874033
+    ],
+    [
+     1.55,
+     0.600007,
+     31.474031
+    ]
+   ],
+   "pos_sha": "dd4d183dfd8ebd0d96a836187bfec43753531f147c35456e9c908af964dd2414",
+   "normal_sha": "7276ce551a8204119843c82e8f33666f1a432c47e30e2dec99f581c71d91553a",
+   "uv_sha": "d28ac9b1735c610274cbe02d3148949c5d433c2850d3d4fb304f4555c55dec18"
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD1.fbx": {
+   "sha": "225525995a017fd0bc0b22f58d805cf3c03051b6a1f0c108ee2fa5b733549c14",
+   "bytes": 589116,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_StPaulsChapelTrial_4x6_BaseColor.png",
+    "NA_StPaulsChapelTrial_4x6_Emissive.png",
+    "NA_StPaulsChapelTrial_4x6_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_StPaulsChapelTrial_4x6_LOD1_Base",
+     15357,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 15357,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 1403,
+   "point": 0,
+   "bounds": [
+    [
+     -15.6,
+     -23.449999,
+     -0.0
+    ],
+    [
+     15.6,
+     21.650002,
+     35.300003
+    ]
+   ],
+   "pos_sha": "e12acf633dcb62b9ebeb7e9a6d31f02880cd2829ae2dc84d9b2ee0af4b226e5f",
+   "normal_sha": "7483b3811fcca24ba7df7f0996cefcf1afa1413f65c7dd82ef37538b9be81988",
+   "uv_sha": "2322cd9dbd119c4b794fe321ac032b3170a1cfd468ff83c05e14c108b76751e0"
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD1_Gls.fbx": {
+   "sha": "5d7c7727cc04e66d04296096dfc74e849ee1406eefacbdeed52e0c183501730f",
+   "bytes": 12380,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_StPaulsChapelTrial_4x6_LOD1_Gls",
+     12,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 12,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     0.0,
+     -2.046009,
+     28.874033
+    ],
+    [
+     1.55,
+     0.600007,
+     31.474031
+    ]
+   ],
+   "pos_sha": "dd4d183dfd8ebd0d96a836187bfec43753531f147c35456e9c908af964dd2414",
+   "normal_sha": "7276ce551a8204119843c82e8f33666f1a432c47e30e2dec99f581c71d91553a",
+   "uv_sha": "d28ac9b1735c610274cbe02d3148949c5d433c2850d3d4fb304f4555c55dec18"
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD1_Win.fbx": {
+   "sha": "04942baff6cb0b507544a9fcda1f7179ad17a7ce0530010a0a26e90019801de3",
+   "bytes": 26876,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_StPaulsChapelTrial_4x6_LOD1_Win",
+     423,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 423,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -12.48,
+     -20.050001,
+     1.600006
+    ],
+    [
+     12.48,
+     21.270504,
+     23.200005
+    ]
+   ],
+   "pos_sha": "21b18bf86c3326aa89d556e5469957ec507fbf79c727b33283be1ac985f0a39f",
+   "normal_sha": "7fcc4bdacf435fa7c3957b939fbb1b042e54f24f112164c3c245eb1ff0bfee1c",
+   "uv_sha": "450cd64153b14228a868aab3c4e8f7cc6f4cdd808998c3908ab235149f60d2f5"
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2.fbx": {
+   "sha": "6fe8196153098d8b0bfb8e832c6d4ec6f689c081a17e20f71e71d02f4557ad9b",
+   "bytes": 87404,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_StPaulsChapelTrial_4x6_LOD2_BaseColor.png",
+    "NA_StPaulsChapelTrial_4x6_LOD2_Emissive.png",
+    "NA_StPaulsChapelTrial_4x6_LOD2_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_StPaulsChapelTrial_4x6_LOD2_Base",
+     1604,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 1604,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 5,
+   "point": 0,
+   "bounds": [
+    [
+     -12.45,
+     -22.019997,
+     -0.013995
+    ],
+    [
+     12.45,
+     21.650005,
+     35.299999
+    ]
+   ],
+   "pos_sha": "869ed111621bff9763c687ee2166dc175240d13033154f27484c6f1f49b0e2d7",
+   "normal_sha": "d385db7280e1b3fa78c24f75087cc0ade3a5c925c90a53ae1c75de62c84a6022",
+   "uv_sha": "21836369487e7ccf23a18b0429d16c20ea7544d927087b8c73b4b9a267cfa497"
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2_Win.fbx": {
+   "sha": "1e20e16afb604b1cb5a49617cae7f41b8412a4b326416b967e7d11cd5e17f8c0",
+   "bytes": 35484,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_StPaulsChapelTrial_4x6_LOD2_Win",
+     682,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 682,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -12.467999,
+     -20.050001,
+     1.600009
+    ],
+    [
+     12.467999,
+     21.368006,
+     23.200006
+    ]
+   ],
+   "pos_sha": "b45da6445ea18a449da981f2c7d4ce11987b112bd1cde34c404d33c64184089c",
+   "normal_sha": "34651097e9adc6b368b6e5769d6ac2592d8aa14d2274495722012e84a184eaa4",
+   "uv_sha": "247af44dc48e5d0720f8d8c705b110c2a6b1ddfe981e66a0f0e89328a0dac653"
+  },
+  "NA_StPaulsChapelTrial_4x6_Win.fbx": {
+   "sha": "accd4341e3b96ce7483d618957e46feca06391d951e1be6ea8a551cfe43f3fe4",
+   "bytes": 26876,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_StPaulsChapelTrial_4x6_Win",
+     423,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 423,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -12.48,
+     -20.050001,
+     1.600006
+    ],
+    [
+     12.48,
+     21.270504,
+     23.200005
+    ]
+   ],
+   "pos_sha": "21b18bf86c3326aa89d556e5469957ec507fbf79c727b33283be1ac985f0a39f",
+   "normal_sha": "7fcc4bdacf435fa7c3957b939fbb1b042e54f24f112164c3c245eb1ff0bfee1c",
+   "uv_sha": "450cd64153b14228a868aab3c4e8f7cc6f4cdd808998c3908ab235149f60d2f5"
+  }
+ },
+ "png": {
+  "NA_StPaulsChapelTrial_4x6_BaseColor.png": {
+   "mode": "RGB",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "0fcc7544001f81095ef81de8a87e34b049af6fba7230e7137ae17986c583792b"
+  },
+  "NA_StPaulsChapelTrial_4x6_ControlMask.png": {
+   "mode": "RGBA",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "3573d60cb37a957bbdfd5300c9c07b512654099419080626c70dc36e74eadd33"
+  },
+  "NA_StPaulsChapelTrial_4x6_Emissive.png": {
+   "mode": "RGBA",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "85943ce146e0fe3a059601f2aa1b40e3707b11ef85a02f703bb7dbb6e69e191d"
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2_BaseColor.png": {
+   "mode": "RGB",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "f44bc54c091d567d2df5e67623a394e67800fcb0625a4e14ebaa9cf5809936bf"
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2_ControlMask.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "10e64fdd09de054396247031077ad3db24484b7354097699bcad1b3eeadc74a0"
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2_Emissive.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "214cdb25db58786cee8791ea14a6a90fedad3f98c85651ad0414722533e1a20d"
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2_MaskMap.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "41b2b84d3e483de4b4be67f12daf30355c19735790a671d2240a9b539a259188"
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2_Normal.png": {
+   "mode": "RGB",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "d8868c6cbcac8d56c1b0fdaf4bce35f1bd92fb212ac24cc5b0975e92bd3e628d"
+  },
+  "NA_StPaulsChapelTrial_4x6_MaskMap.png": {
+   "mode": "RGBA",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "c96372f0205894d7a45644c2373dc627d4b7fb139ddd8361c1951786b5adf81f"
+  },
+  "NA_StPaulsChapelTrial_4x6_Normal.png": {
+   "mode": "RGB",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "1bd169914091e312a898acf91185bad5a3898f1aed928358a9e5d3a11d079eab"
+  }
+ },
+ "shading": {
+  "NA_StPaulsChapelTrial_4x6.fbx": {
+   "before": {
+    "min_cosine": 0.951511,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 22441
+   },
+   "after": {
+    "min_cosine": 0.951511,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 22441
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_Gls.fbx": {
+   "before": {
+    "min_cosine": 0.980785,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 12
+   },
+   "after": {
+    "min_cosine": 0.980785,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 12
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD1.fbx": {
+   "before": {
+    "min_cosine": 0.923879,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 15357
+   },
+   "after": {
+    "min_cosine": 0.923879,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 15357
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD1_Gls.fbx": {
+   "before": {
+    "min_cosine": 0.980785,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 12
+   },
+   "after": {
+    "min_cosine": 0.980785,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 12
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD1_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 423
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 423
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2.fbx": {
+   "before": {
+    "min_cosine": 0.18045,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 1604
+   },
+   "after": {
+    "min_cosine": 0.18045,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 1604
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 682
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 682
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 423
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 423
+   }
+  }
+ },
+ "normals": {
+  "NA_StPaulsChapelTrial_4x6_LOD2_Normal.png": {
+   "before": {
+    "size": 2048,
+    "minimum_blue": 0,
+    "negative_possible": 172176,
+    "covered_neg": 12723,
+    "covered_total": 641045,
+    "covered_blue0": 4462,
+    "near_axis": 7564,
+    "neutral_black": 0,
+    "within_004": 9150,
+    "examples": [
+     [
+      128,
+      128,
+      35
+     ],
+     [
+      131,
+      124,
+      0
+     ],
+     [
+      126,
+      128,
+      0
+     ],
+     [
+      127,
+      127,
+      0
+     ],
+     [
+      127,
+      127,
+      95
+     ],
+     [
+      158,
+      174,
+      12
+     ]
+    ],
+    "source_sha": "5adf0a21d14548ea83d6ffabe58846de168de7f23c9f7b362d316205dae48360"
+   },
+   "after": {
+    "size": 1024,
+    "minimum_blue": 131,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "d8868c6cbcac8d56c1b0fdaf4bce35f1bd92fb212ac24cc5b0975e92bd3e628d"
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_Normal.png": {
+   "before": {
+    "size": 4096,
+    "minimum_blue": 244,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "1bd169914091e312a898acf91185bad5a3898f1aed928358a9e5d3a11d079eab"
+   },
+   "after": {
+    "size": 4096,
+    "minimum_blue": 244,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "1bd169914091e312a898acf91185bad5a3898f1aed928358a9e5d3a11d079eab"
+   }
+  }
+ },
+ "prior": {
+  "plan_step_m": 0.059656,
+  "bounds_m": [
+   [
+    [
+     -15.6,
+     -23.45,
+     -0.0
+    ],
+    [
+     15.6,
+     21.65,
+     35.3
+    ]
+   ],
+   [
+    [
+     -15.6,
+     -23.45,
+     -0.0
+    ],
+    [
+     15.6,
+     21.65,
+     35.3
+    ]
+   ],
+   [
+    [
+     -12.468,
+     -22.02,
+     -0.01399
+    ],
+    [
+     12.468,
+     21.65001,
+     35.3
+    ]
+   ]
+  ],
+  "ground": [
+   {
+    "bottom_m": -0.0,
+    "top_m": 35.3,
+    "roof_above_2m_m2": 840.7,
+    "observed_bottom_at_or_below_5cm_m2": 139.614,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -0.0,
+    "top_m": 35.3,
+    "roof_above_2m_m2": 840.7,
+    "observed_bottom_at_or_below_5cm_m2": 139.614,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -0.01399,
+    "top_m": 35.27139,
+    "roof_above_2m_m2": 785.367,
+    "observed_bottom_at_or_below_5cm_m2": 775.601,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 840.7,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.28,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 783.86,
+    "roof_iou_above_2m": 0.930717,
+    "roof_abs_p90_m": 0.8472,
+    "delta_gt_1m_m2": 40.25,
+    "only_first_m2": 56.84,
+    "only_second_m2": 1.51
+   },
+   {
+    "pair": "02",
+    "common_m2": 783.86,
+    "roof_iou_above_2m": 0.930717,
+    "roof_abs_p90_m": 0.8473,
+    "delta_gt_1m_m2": 40.31,
+    "only_first_m2": 56.84,
+    "only_second_m2": 1.51
+   }
+  ],
+  "silhouette_min": [
+   0.999222,
+   0.885521
+  ],
+  "silhouette_mean": [
+   0.999678,
+   0.934153
+  ]
+ },
+ "body": {
+  "plan_step_m": 0.059656,
+  "bounds_m": [
+   [
+    [
+     -15.6,
+     -23.45,
+     -0.0
+    ],
+    [
+     15.6,
+     21.65,
+     35.3
+    ]
+   ],
+   [
+    [
+     -15.6,
+     -23.45,
+     -0.0
+    ],
+    [
+     15.6,
+     21.65,
+     35.3
+    ]
+   ],
+   [
+    [
+     -12.45,
+     -22.02,
+     -0.01399
+    ],
+    [
+     12.45,
+     21.65001,
+     35.3
+    ]
+   ]
+  ],
+  "ground": [
+   {
+    "bottom_m": -0.0,
+    "top_m": 35.3,
+    "roof_above_2m_m2": 840.7,
+    "observed_bottom_at_or_below_5cm_m2": 139.614,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -0.0,
+    "top_m": 35.3,
+    "roof_above_2m_m2": 840.7,
+    "observed_bottom_at_or_below_5cm_m2": 139.614,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -0.01399,
+    "top_m": 35.27139,
+    "roof_above_2m_m2": 785.367,
+    "observed_bottom_at_or_below_5cm_m2": 775.601,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 840.7,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.28,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 783.86,
+    "roof_iou_above_2m": 0.930717,
+    "roof_abs_p90_m": 0.8472,
+    "delta_gt_1m_m2": 40.25,
+    "only_first_m2": 56.84,
+    "only_second_m2": 1.51
+   },
+   {
+    "pair": "02",
+    "common_m2": 783.86,
+    "roof_iou_above_2m": 0.930717,
+    "roof_abs_p90_m": 0.8473,
+    "delta_gt_1m_m2": 40.31,
+    "only_first_m2": 56.84,
+    "only_second_m2": 1.51
+   }
+  ],
+  "silhouette_min": [
+   0.999222,
+   0.885521
+  ],
+  "silhouette_mean": [
+   0.999678,
+   0.934153
+  ]
+ },
+ "complete": {
+  "bounds_m": [
+   [
+    [
+     -15.6,
+     -23.45,
+     -0.0
+    ],
+    [
+     15.6,
+     21.65,
+     35.3
+    ]
+   ],
+   [
+    [
+     -15.6,
+     -23.45,
+     -0.0
+    ],
+    [
+     15.6,
+     21.65,
+     35.3
+    ]
+   ],
+   [
+    [
+     -12.468,
+     -22.02,
+     -0.01399
+    ],
+    [
+     12.468,
+     21.65001,
+     35.3
+    ]
+   ]
+  ],
+  "views": [
+   {
+    "az": 0,
+    "el": 0,
+    "step_m": 0.070628,
+    "iou": [
+     1.0,
+     0.956082
+    ],
+    "depth_p90_m": [
+     0.0,
+     4.9884
+    ]
+   },
+   {
+    "az": 45,
+    "el": 0,
+    "step_m": 0.097864,
+    "iou": [
+     0.999598,
+     0.948769
+    ],
+    "depth_p90_m": [
+     0.0,
+     1.1406
+    ]
+   },
+   {
+    "az": 90,
+    "el": 0,
+    "step_m": 0.0902,
+    "iou": [
+     0.999725,
+     0.921071
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "az": 135,
+    "el": 0,
+    "step_m": 0.097864,
+    "iou": [
+     0.999598,
+     0.948795
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.7071
+    ]
+   },
+   {
+    "az": 180,
+    "el": 0,
+    "step_m": 0.070628,
+    "iou": [
+     1.0,
+     0.956082
+    ],
+    "depth_p90_m": [
+     0.0,
+     1.0923
+    ]
+   },
+   {
+    "az": 225,
+    "el": 0,
+    "step_m": 0.097864,
+    "iou": [
+     0.999598,
+     0.948769
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.7071
+    ]
+   },
+   {
+    "az": 270,
+    "el": 0,
+    "step_m": 0.0902,
+    "iou": [
+     0.999725,
+     0.921071
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "az": 315,
+    "el": 0,
+    "step_m": 0.097864,
+    "iou": [
+     0.999598,
+     0.948795
+    ],
+    "depth_p90_m": [
+     0.0,
+     1.1393
+    ]
+   },
+   {
+    "az": 0,
+    "el": 32,
+    "step_m": 0.083772,
+    "iou": [
+     1.0,
+     0.932356
+    ],
+    "depth_p90_m": [
+     0.0,
+     1.2455
+    ]
+   },
+   {
+    "az": 45,
+    "el": 32,
+    "step_m": 0.097864,
+    "iou": [
+     0.999703,
+     0.938927
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.9635
+    ]
+   },
+   {
+    "az": 90,
+    "el": 32,
+    "step_m": 0.0902,
+    "iou": [
+     0.999222,
+     0.912815
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.7737
+    ]
+   },
+   {
+    "az": 135,
+    "el": 32,
+    "step_m": 0.097864,
+    "iou": [
+     0.999416,
+     0.938835
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.7557
+    ]
+   },
+   {
+    "az": 180,
+    "el": 32,
+    "step_m": 0.08356,
+    "iou": [
+     1.0,
+     0.932157
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.7447
+    ]
+   },
+   {
+    "az": 225,
+    "el": 32,
+    "step_m": 0.097864,
+    "iou": [
+     0.999416,
+     0.938816
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.7556
+    ]
+   },
+   {
+    "az": 270,
+    "el": 32,
+    "step_m": 0.0902,
+    "iou": [
+     0.999222,
+     0.912815
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.7737
+    ]
+   },
+   {
+    "az": 315,
+    "el": 32,
+    "step_m": 0.097864,
+    "iou": [
+     0.999703,
+     0.938927
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.9636
+    ]
+   },
+   {
+    "az": 0,
+    "el": 90,
+    "step_m": 0.0902,
+    "iou": [
+     1.0,
+     0.885521
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.8493
+    ]
+   }
+  ],
+  "plan_step_m": 0.059656,
+  "ground": [
+   {
+    "bottom_m": -0.0,
+    "top_m": 35.3,
+    "roof_above_2m_m2": 840.7,
+    "observed_bottom_at_or_below_5cm_m2": 139.614,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -0.0,
+    "top_m": 35.3,
+    "roof_above_2m_m2": 840.7,
+    "observed_bottom_at_or_below_5cm_m2": 139.614,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -0.01399,
+    "top_m": 35.27139,
+    "roof_above_2m_m2": 785.367,
+    "observed_bottom_at_or_below_5cm_m2": 775.601,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 840.7,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.28,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 783.86,
+    "roof_iou_above_2m": 0.930717,
+    "roof_abs_p90_m": 0.8472,
+    "delta_gt_1m_m2": 40.25,
+    "only_first_m2": 56.84,
+    "only_second_m2": 1.51
+   },
+   {
+    "pair": "02",
+    "common_m2": 783.86,
+    "roof_iou_above_2m": 0.930717,
+    "roof_abs_p90_m": 0.8473,
+    "delta_gt_1m_m2": 40.31,
+    "only_first_m2": 56.84,
+    "only_second_m2": 1.51
+   }
+  ]
+ }
+}

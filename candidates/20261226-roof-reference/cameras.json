@@ -1,0 +1,72 @@
+{
+ "Columbia/LowMemorialLibrary": {
+  "day": {
+   "eye": [
+    0.43,
+    -1,
+    0.86
+   ],
+   "frames": [
+    "old1",
+    "old2",
+    "new2"
+   ],
+   "size": 700,
+   "center": [
+    0,
+    0,
+    16
+   ],
+   "scale": 142
+  }
+ },
+ "Columbia/HamiltonHall": {
+  "day": {
+   "eye": [
+    0.52,
+    -1,
+    0.6
+   ],
+   "frames": [
+    "old1",
+    "old2",
+    "new2"
+   ],
+   "size": 700,
+   "center": [
+    0,
+    0,
+    14
+   ],
+   "scale": 84
+  }
+ },
+ "Columbia/LewisohnHall": {
+  "day": {
+   "eye": [
+    0.48,
+    -1,
+    0.5
+   ],
+   "frames": [
+    "old1",
+    "new1"
+   ],
+   "size": 700
+  }
+ },
+ "Columbia/AveryHall": {
+  "day": {
+   "eye": [
+    0.48,
+    -1,
+    0.5
+   ],
+   "frames": [
+    "old1",
+    "new1"
+   ],
+   "size": 700
+  }
+ }
+}

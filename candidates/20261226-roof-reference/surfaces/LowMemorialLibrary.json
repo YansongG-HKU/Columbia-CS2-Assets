@@ -1,0 +1,47 @@
+{
+ "NA_ColumbiaLowLibrary_13x10_LOD2.fbx": {
+  "before": 862,
+  "after": 1222,
+  "removed": 48,
+  "added": 408,
+  "before_topology": {
+   "open_edges": 40,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 40,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "299d6689b79e71a5103749484e57b2748429ab50cdaf8b2a69f03bd395495a4b",
+  "after_sha": "4904fee028e49a0b1daf5dcc957818c366c382dba4264d92abb67a01c1dba50c",
+  "delta_bytes": -416
+ },
+ "cross_topology": {
+  "open_edges": 0,
+  "multiple_owners": 0,
+  "wrong_pair": 0,
+  "repeated_triangles": 0,
+  "collapsed_edges": 0
+ },
+ "details_topology": {
+  "open_edges": 0,
+  "multiple_owners": 0,
+  "wrong_pair": 0,
+  "repeated_triangles": 0,
+  "collapsed_edges": 0
+ },
+ "shading": {
+  "source_sha": "9b6c23d4203177294e9e497584533a77ba55286c1d92a2c060b18372de22c18b",
+  "after_sha": "4904fee028e49a0b1daf5dcc957818c366c382dba4264d92abb67a01c1dba50c",
+  "faces": 904,
+  "negative_faces_before": 208,
+  "negative_corners_before": 305,
+  "delta_bytes": -4832
+ }
+}

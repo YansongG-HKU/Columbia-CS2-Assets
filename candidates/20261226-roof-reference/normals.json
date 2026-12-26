@@ -1,0 +1,26 @@
+{
+ "Columbia/AveryHall/NA_AveryHallTrial_6x4.fbx": {
+  "source_sha": "dcc715825abb291b52f0bb057225d9fed67ebbbdb7383a8f5c3bb7d0395d245d",
+  "after_sha": "a866f5d87a985160693b8eb1bb174f186a261677138cabe679bfbc71edf74ce9",
+  "faces": 32,
+  "negative_faces_before": 32,
+  "negative_corners_before": 96,
+  "delta_bytes": -79600
+ },
+ "Columbia/AveryHall/NA_AveryHallTrial_6x4_LOD1.fbx": {
+  "source_sha": "acdfbb9c8e68f82ff8e33ffd1c35387e3d0730372fdf874d6ccfee748ce12e2e",
+  "after_sha": "ee44fda7ac054ad2f4dc6546c102819f563bc11d9e65fe2de8957cc935bdc1aa",
+  "faces": 48,
+  "negative_faces_before": 48,
+  "negative_corners_before": 80,
+  "delta_bytes": -46448
+ },
+ "Columbia/LewisohnHall/NA_LewisohnHall_6x4_LOD1.fbx": {
+  "source_sha": "bef44f81d1671a4d723280ad07a27f9051afb2fc86b8ef009fe79ae7abdd6d73",
+  "after_sha": "3598fdc79ef8102ab4184e5277c60f5373183a02e1c11754743e053955e19ae8",
+  "faces": 5,
+  "negative_faces_before": 5,
+  "negative_corners_before": 5,
+  "delta_bytes": -27744
+ }
+}
