@@ -1,0 +1,263 @@
+{
+ "files": {
+  "NA_JohnJayHall_8x4_Gls.fbx": {
+   "edited": 104,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15612,
+   "after_bytes": 16156,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.6647185569217426e-09
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.0489096641540517e-08
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 17,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 7.074731911416179e-10
+    },
+    "fp16": {
+     "zero": 104,
+     "small": 104,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_JohnJayHall_8x4_LOD1_Gls.fbx": {
+   "edited": 104,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15628,
+   "after_bytes": 16172,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.6647185569217426e-09
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.0489096641540517e-08
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 17,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 7.074731911416179e-10
+    },
+    "fp16": {
+     "zero": 104,
+     "small": 104,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": null,
+ "fbx": {
+  "NA_JohnJayHall_8x4_Gls.fbx": {
+   "original": {
+    "sha": "f33987e4a609948327fa178f9eb006db367dd187d752ae4d6a38c487f6e38e6d",
+    "bytes": 15612,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_JohnJayHall_8x4_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 104,
+    "point": 0,
+    "bounds": [
+     [
+      -4.84,
+      -14.928252,
+      3.000004
+     ],
+     [
+      4.84,
+      -14.471745,
+      3.500004
+     ]
+    ],
+    "pos_sha": "b24c04d9bf085edce50f3fef5b2524ac7b512ee4e5769e74b3d369b19aaa890c",
+    "normal_sha": "baffae362a9351051be18de02d6929ed5173f2a7530bfd7df47fa5eca5fe2756",
+    "uv_sha": "9e9fbf79a8d6735ec046145dfc3d4dd72c5963ec17e8209f0eea48eb9087dc92"
+   },
+   "after": {
+    "sha": "a722eb36a359d74333518bf4becf6017646d34e6c6a51fdcd7c406d95b023da5",
+    "bytes": 16156,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_JohnJayHall_8x4_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.84,
+      -14.928252,
+      3.000004
+     ],
+     [
+      4.84,
+      -14.471745,
+      3.500004
+     ]
+    ],
+    "pos_sha": "b24c04d9bf085edce50f3fef5b2524ac7b512ee4e5769e74b3d369b19aaa890c",
+    "normal_sha": "baffae362a9351051be18de02d6929ed5173f2a7530bfd7df47fa5eca5fe2756",
+    "uv_sha": "2ce5f11e44c7fa604095ed6641f26ded4f9ea0c8aeba10669358cf8a98957580"
+   }
+  },
+  "NA_JohnJayHall_8x4_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "cf74b50b7d4573fe13e2824a99c6c240a9c7e19af3f981d64b701ffdd78891ec",
+    "bytes": 15628,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_JohnJayHall_8x4_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 104,
+    "point": 0,
+    "bounds": [
+     [
+      -4.84,
+      -14.928252,
+      3.000004
+     ],
+     [
+      4.84,
+      -14.471745,
+      3.500004
+     ]
+    ],
+    "pos_sha": "b24c04d9bf085edce50f3fef5b2524ac7b512ee4e5769e74b3d369b19aaa890c",
+    "normal_sha": "baffae362a9351051be18de02d6929ed5173f2a7530bfd7df47fa5eca5fe2756",
+    "uv_sha": "9e9fbf79a8d6735ec046145dfc3d4dd72c5963ec17e8209f0eea48eb9087dc92"
+   },
+   "after": {
+    "sha": "26c57ba85c03f09e74dae24afa3d6453450881135b7f9caabfe545af7e189844",
+    "bytes": 16172,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_JohnJayHall_8x4_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.84,
+      -14.928252,
+      3.000004
+     ],
+     [
+      4.84,
+      -14.471745,
+      3.500004
+     ]
+    ],
+    "pos_sha": "b24c04d9bf085edce50f3fef5b2524ac7b512ee4e5769e74b3d369b19aaa890c",
+    "normal_sha": "baffae362a9351051be18de02d6929ed5173f2a7530bfd7df47fa5eca5fe2756",
+    "uv_sha": "2ce5f11e44c7fa604095ed6641f26ded4f9ea0c8aeba10669358cf8a98957580"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 7004611,
+   "zip_sha256": "587a3735784aea1b7f8f6e9a14007b160bc9598d1a801a143685758e073624b2",
+   "bytes": 8156295
+  },
+  "after": {
+   "zip_bytes": 7005567,
+   "zip_sha256": "7d24b72a8b86b727007dd98a7edac65f4fb16db8795662f7fc9dc1c39bc936ce",
+   "bytes": 8157383
+  }
+ }
+}

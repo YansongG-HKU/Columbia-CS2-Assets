@@ -1,0 +1,263 @@
+{
+ "files": {
+  "NA_LewisohnHall_6x4_Gls.fbx": {
+   "edited": 23,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15756,
+   "after_bytes": 15740,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 9.30575616564511e-09
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.1920928955078124e-07
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 9.29943411165369e-09
+    },
+    "fp16": {
+     "zero": 23,
+     "small": 23,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_LewisohnHall_6x4_LOD1_Gls.fbx": {
+   "edited": 23,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15756,
+   "after_bytes": 15740,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 9.30575616564511e-09
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.1920928955078124e-07
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 9.29943411165369e-09
+    },
+    "fp16": {
+     "zero": 23,
+     "small": 23,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": null,
+ "fbx": {
+  "NA_LewisohnHall_6x4_Gls.fbx": {
+   "original": {
+    "sha": "c29ae52783b84553c603279d0fc432d4da323af8a778976c03416b0b232ad4d0",
+    "bytes": 15756,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_LewisohnHall_6x4_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 23,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -4.866295,
+      9.7
+     ],
+     [
+      4.28,
+      -4.333703,
+      10.3
+     ]
+    ],
+    "pos_sha": "1bbeb96075444053ceb207044801d794a2b85f0e455863fc03cbfc33de5c3d57",
+    "normal_sha": "3aec9fcae2882a30f069d60130ca15bcf76b9084476462307c3a7268ebb71dc4",
+    "uv_sha": "734bd2975cb21204449f20a608cdb08a487f8240431d1c22faca6ec2cb819e95"
+   },
+   "after": {
+    "sha": "33f90c8174d4363cb6d5b42f26464160d4e50893609913ee73ce9974e6a895ed",
+    "bytes": 15740,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_LewisohnHall_6x4_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -4.866295,
+      9.7
+     ],
+     [
+      4.28,
+      -4.333703,
+      10.3
+     ]
+    ],
+    "pos_sha": "1bbeb96075444053ceb207044801d794a2b85f0e455863fc03cbfc33de5c3d57",
+    "normal_sha": "3aec9fcae2882a30f069d60130ca15bcf76b9084476462307c3a7268ebb71dc4",
+    "uv_sha": "3a3b75dc890ac987015d26683237eeccca288cdc6486023cd85e2690ab5a06ae"
+   }
+  },
+  "NA_LewisohnHall_6x4_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "d25c0fc10578145b878a5f20924a012a4f9e40fd9e5ac137d943d168551b24e4",
+    "bytes": 15756,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_LewisohnHall_6x4_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 23,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -4.866295,
+      9.7
+     ],
+     [
+      4.28,
+      -4.333703,
+      10.3
+     ]
+    ],
+    "pos_sha": "1bbeb96075444053ceb207044801d794a2b85f0e455863fc03cbfc33de5c3d57",
+    "normal_sha": "3aec9fcae2882a30f069d60130ca15bcf76b9084476462307c3a7268ebb71dc4",
+    "uv_sha": "734bd2975cb21204449f20a608cdb08a487f8240431d1c22faca6ec2cb819e95"
+   },
+   "after": {
+    "sha": "551437c8b6eb32788bea8465e64a4a2d06830433856ed4b7d74aa293d4624a5b",
+    "bytes": 15740,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_LewisohnHall_6x4_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -4.866295,
+      9.7
+     ],
+     [
+      4.28,
+      -4.333703,
+      10.3
+     ]
+    ],
+    "pos_sha": "1bbeb96075444053ceb207044801d794a2b85f0e455863fc03cbfc33de5c3d57",
+    "normal_sha": "3aec9fcae2882a30f069d60130ca15bcf76b9084476462307c3a7268ebb71dc4",
+    "uv_sha": "3a3b75dc890ac987015d26683237eeccca288cdc6486023cd85e2690ab5a06ae"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 9598953,
+   "zip_sha256": "dbd8de2f7215b45d084e25ec89a601e26de7fb3f2e136b0c0dff010091c0cac3",
+   "bytes": 10166504
+  },
+  "after": {
+   "zip_bytes": 9598778,
+   "zip_sha256": "770167159798fd054b1c0134b0f634390c09f802e10157cd6dcb2eac27a3d4c1",
+   "bytes": 10166472
+  }
+ }
+}

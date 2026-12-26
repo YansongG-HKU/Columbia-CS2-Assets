@@ -1,0 +1,263 @@
+{
+ "files": {
+  "NA_FurnaldHall_8x5_Gls.fbx": {
+   "edited": 94,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15180,
+   "after_bytes": 15756,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.067262012099946e-08
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.1920928955078124e-07
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 4.072582271419379e-09
+    },
+    "fp16": {
+     "zero": 94,
+     "small": 94,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_FurnaldHall_8x5_LOD1_Gls.fbx": {
+   "edited": 94,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15196,
+   "after_bytes": 15756,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.067262012099946e-08
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.1920928955078124e-07
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 4.072582271419379e-09
+    },
+    "fp16": {
+     "zero": 94,
+     "small": 94,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": null,
+ "fbx": {
+  "NA_FurnaldHall_8x5_Gls.fbx": {
+   "original": {
+    "sha": "fe5d7687081c121ee11a90c50c7f0c2ab343aec6eb60d656f3c2c1b509ed569e",
+    "bytes": 15180,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_FurnaldHall_8x5_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 94,
+    "point": 0,
+    "bounds": [
+     [
+      -4.12,
+      -9.609233,
+      2.850001
+     ],
+     [
+      4.12,
+      -9.190767,
+      3.350001
+     ]
+    ],
+    "pos_sha": "941de78a897d706cbb85412ff502482fed60c1b5bf1ff67f44f374358cf079fa",
+    "normal_sha": "4c84a26f0ca21717a7108f2278164825e7c0986babd12b7b8480d85600b4749d",
+    "uv_sha": "77040649eb97a6467e2113d3997a0d58b2806939928a67a05e01c9bfccf7495f"
+   },
+   "after": {
+    "sha": "d5dad2ef9080959161b86eb11b16682bf2dd96aca45d90ab04d699075195ce2b",
+    "bytes": 15756,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_FurnaldHall_8x5_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.12,
+      -9.609233,
+      2.850001
+     ],
+     [
+      4.12,
+      -9.190767,
+      3.350001
+     ]
+    ],
+    "pos_sha": "941de78a897d706cbb85412ff502482fed60c1b5bf1ff67f44f374358cf079fa",
+    "normal_sha": "4c84a26f0ca21717a7108f2278164825e7c0986babd12b7b8480d85600b4749d",
+    "uv_sha": "de5211e2f8695945a8a84a99060abe3f628dbb4374e8b884ee88fd07969c9cb5"
+   }
+  },
+  "NA_FurnaldHall_8x5_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "d7dee7b637140fa579a6d55dc02f53b379badbcd3bf5e793c2ad806f643c7213",
+    "bytes": 15196,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_FurnaldHall_8x5_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 94,
+    "point": 0,
+    "bounds": [
+     [
+      -4.12,
+      -9.609233,
+      2.850001
+     ],
+     [
+      4.12,
+      -9.190767,
+      3.350001
+     ]
+    ],
+    "pos_sha": "941de78a897d706cbb85412ff502482fed60c1b5bf1ff67f44f374358cf079fa",
+    "normal_sha": "4c84a26f0ca21717a7108f2278164825e7c0986babd12b7b8480d85600b4749d",
+    "uv_sha": "77040649eb97a6467e2113d3997a0d58b2806939928a67a05e01c9bfccf7495f"
+   },
+   "after": {
+    "sha": "0d4f40b08938117771811ae18892009ebc36f5da3e03fd59884be545d74604e7",
+    "bytes": 15756,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_FurnaldHall_8x5_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.12,
+      -9.609233,
+      2.850001
+     ],
+     [
+      4.12,
+      -9.190767,
+      3.350001
+     ]
+    ],
+    "pos_sha": "941de78a897d706cbb85412ff502482fed60c1b5bf1ff67f44f374358cf079fa",
+    "normal_sha": "4c84a26f0ca21717a7108f2278164825e7c0986babd12b7b8480d85600b4749d",
+    "uv_sha": "de5211e2f8695945a8a84a99060abe3f628dbb4374e8b884ee88fd07969c9cb5"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 9877386,
+   "zip_sha256": "6e8f807c9991aba66c216e288c60476507dfce3d386155667b63212d0714af20",
+   "bytes": 10637609
+  },
+  "after": {
+   "zip_bytes": 9878448,
+   "zip_sha256": "7aeba41d44c1251e75066f7aeec8ac4acdcf930f24cbe454a38bd9517fee4740",
+   "bytes": 10638745
+  }
+ }
+}

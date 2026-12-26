@@ -1,0 +1,263 @@
+{
+ "files": {
+  "NA_FayerweatherHall_6x5_Gls.fbx": {
+   "edited": 92,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15132,
+   "after_bytes": 15692,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.1795527039312194e-09
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.960464477539061e-08
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 4.176174073222677e-09
+    },
+    "fp16": {
+     "zero": 92,
+     "small": 92,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_FayerweatherHall_6x5_LOD1_Gls.fbx": {
+   "edited": 92,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15148,
+   "after_bytes": 15708,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.1795527039312194e-09
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.960464477539061e-08
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 4.176174073222677e-09
+    },
+    "fp16": {
+     "zero": 92,
+     "small": 92,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": null,
+ "fbx": {
+  "NA_FayerweatherHall_6x5_Gls.fbx": {
+   "original": {
+    "sha": "18618cf8b5abd56f9f2e8bcdca2abbc6df68a70b397768fa86001599be8a2764",
+    "bytes": 15132,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_FayerweatherHall_6x5_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 92,
+    "point": 0,
+    "bounds": [
+     [
+      -2.22,
+      -12.409231,
+      9.250001
+     ],
+     [
+      2.22,
+      -11.990767,
+      9.750001
+     ]
+    ],
+    "pos_sha": "2415c36c9b166d8aedcba1c6b5ca26849a3581bfee86a3c7ec33900df948a37b",
+    "normal_sha": "ab015f36136cb03661537e9aa18f5d93211e11487ba7ece3854e3635a831556a",
+    "uv_sha": "b371ad04e6b60d06c526fd02735941e6eb665e784eacfe869e7a812238c77a46"
+   },
+   "after": {
+    "sha": "f87e3c8993f622c962993b62cb6bab74483e2e2d7fe10701b756d1b8bf39cab3",
+    "bytes": 15692,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_FayerweatherHall_6x5_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -2.22,
+      -12.409231,
+      9.250001
+     ],
+     [
+      2.22,
+      -11.990767,
+      9.750001
+     ]
+    ],
+    "pos_sha": "2415c36c9b166d8aedcba1c6b5ca26849a3581bfee86a3c7ec33900df948a37b",
+    "normal_sha": "ab015f36136cb03661537e9aa18f5d93211e11487ba7ece3854e3635a831556a",
+    "uv_sha": "aac56d9f38289a534b37e97dde862dfc50fc9ea9b00a3b66506898439738624c"
+   }
+  },
+  "NA_FayerweatherHall_6x5_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "27f45d2e9b8f8a426df3a3781dadf8702f279ce7c5b6e1666c67afc929020347",
+    "bytes": 15148,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_FayerweatherHall_6x5_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 92,
+    "point": 0,
+    "bounds": [
+     [
+      -2.22,
+      -12.409231,
+      9.250001
+     ],
+     [
+      2.22,
+      -11.990767,
+      9.750001
+     ]
+    ],
+    "pos_sha": "2415c36c9b166d8aedcba1c6b5ca26849a3581bfee86a3c7ec33900df948a37b",
+    "normal_sha": "ab015f36136cb03661537e9aa18f5d93211e11487ba7ece3854e3635a831556a",
+    "uv_sha": "b371ad04e6b60d06c526fd02735941e6eb665e784eacfe869e7a812238c77a46"
+   },
+   "after": {
+    "sha": "3d028ef469c33da8f47d7ddd17584d764ac62189dd848881951b97e86309f3f5",
+    "bytes": 15708,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_FayerweatherHall_6x5_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -2.22,
+      -12.409231,
+      9.250001
+     ],
+     [
+      2.22,
+      -11.990767,
+      9.750001
+     ]
+    ],
+    "pos_sha": "2415c36c9b166d8aedcba1c6b5ca26849a3581bfee86a3c7ec33900df948a37b",
+    "normal_sha": "ab015f36136cb03661537e9aa18f5d93211e11487ba7ece3854e3635a831556a",
+    "uv_sha": "aac56d9f38289a534b37e97dde862dfc50fc9ea9b00a3b66506898439738624c"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 11937061,
+   "zip_sha256": "c8d7f13bd326c954f98771f55946a07cb0535066248e5807a4ab5103fbc8bced",
+   "bytes": 12562495
+  },
+  "after": {
+   "zip_bytes": 11938119,
+   "zip_sha256": "519e77db5207e747147437a74c670e42c39807ac9c6759f78c7112cc031c7d82",
+   "bytes": 12563615
+  }
+ }
+}

@@ -1,0 +1,401 @@
+{
+ "files": {
+  "NA_KentHall_8x4_Gls.fbx": {
+   "edited": 112,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 23564,
+   "after_bytes": 24220,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 840,
+     "max_overlap": 1.0955e-08,
+     "min_area": 5.650044876404083e-09
+    },
+    "fp16": {
+     "zero": 40,
+     "small": 40,
+     "intersections": 690,
+     "max_overlap": 5.9605e-08,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_KentHall_8x4_LOD1_Gls.fbx": {
+   "edited": 112,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 23564,
+   "after_bytes": 24236,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 840,
+     "max_overlap": 1.0955e-08,
+     "min_area": 5.650044876404083e-09
+    },
+    "fp16": {
+     "zero": 40,
+     "small": 40,
+     "intersections": 690,
+     "max_overlap": 5.9605e-08,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": {
+  "BaseColor": {
+   "samples": 2240,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.479559
+   ],
+   "mean_abs_255": 0.046882,
+   "gt_one": 0,
+   "encoded_bilinear_alt_max_255": 0.484375,
+   "encoded_bilinear_alt_mean_255": 0.046938203046572646
+  },
+  "ControlMask": {
+   "samples": 2240,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "MaskMap": {
+   "samples": 2240,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "Normal": {
+   "samples": 2240,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "Emissive": {
+   "samples": 2240,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  }
+ },
+ "charts": {
+  "slot_px": 64,
+  "exclusion_px": 64,
+  "point_tris": 0,
+  "source_points": 0,
+  "palette_slots": 0,
+  "gradient_slots": 112,
+  "files": {
+   "NA_KentHall_8x4_Gls.fbx": {
+    "loops": 336,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": false,
+    "edited": 112,
+    "before_zero": 0,
+    "glass": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.0517578125000014e-05
+    }
+   },
+   "NA_KentHall_8x4_LOD1_Gls.fbx": {
+    "loops": 336,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": false,
+    "edited": 112,
+    "before_zero": 0,
+    "glass": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.0517578125000014e-05
+    }
+   }
+  },
+  "textures": {
+   "BaseColor": {
+    "changed_pixels": 458752,
+    "delta_bytes": 87615
+   },
+   "ControlMask": {
+    "changed_pixels": 458752,
+    "delta_bytes": 280
+   },
+   "MaskMap": {
+    "changed_pixels": 458752,
+    "delta_bytes": 669
+   },
+   "Normal": {
+    "changed_pixels": 299008,
+    "delta_bytes": 48388
+   },
+   "Emissive": {
+    "changed_pixels": 458752,
+    "delta_bytes": 380
+   }
+  }
+ },
+ "cycles": {
+  "mean_abs": 0.0,
+  "max_abs": 0,
+  "pixels_greater_5": 0,
+  "image_pixels": 327680
+ },
+ "fbx": {
+  "NA_KentHall_8x4_Gls.fbx": {
+   "original": {
+    "sha": "25ed5e90a7e62f8b5768e1a8979a7f51e1e43178fa25852cd21529bd8b077dc2",
+    "bytes": 23564,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [
+     "NA_KentHall_8x4_BaseColor.png",
+     "NA_KentHall_8x4_Emissive.png",
+     "NA_KentHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_KentHall_8x4_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 40,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -7.566294,
+      7.700001
+     ],
+     [
+      4.28,
+      -7.033703,
+      8.300001
+     ]
+    ],
+    "pos_sha": "9ec79a99b01ce7e623d1495fec4c4de9c98168e1c857bb227e2a017064d6c55a",
+    "normal_sha": "256f5b0aceeea1e8b1ac0f6a7a8dda72640681070b01eccfb8c7f9107637e85a",
+    "uv_sha": "9e140631f4311728909f4ddddb213b6bc9161485c0752e1a514522090b031b48"
+   },
+   "after": {
+    "sha": "78cd75fb908f847cd1e3e6df1a02eb2f585d3d1abd4e0ed4fbb667a38479c217",
+    "bytes": 24220,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [
+     "NA_KentHall_8x4_BaseColor.png",
+     "NA_KentHall_8x4_Emissive.png",
+     "NA_KentHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_KentHall_8x4_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -7.566294,
+      7.700001
+     ],
+     [
+      4.28,
+      -7.033703,
+      8.300001
+     ]
+    ],
+    "pos_sha": "9ec79a99b01ce7e623d1495fec4c4de9c98168e1c857bb227e2a017064d6c55a",
+    "normal_sha": "256f5b0aceeea1e8b1ac0f6a7a8dda72640681070b01eccfb8c7f9107637e85a",
+    "uv_sha": "779471d5f1672a9ad7fd8cb8e5c451230b63e6dd58d96f0131baa11f9411b3de"
+   }
+  },
+  "NA_KentHall_8x4_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "a23b2fbac0adbb5a00dd023ea0af486aa4d82edb921073ba69ea57c8bafdbfa5",
+    "bytes": 23564,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [
+     "NA_KentHall_8x4_BaseColor.png",
+     "NA_KentHall_8x4_Emissive.png",
+     "NA_KentHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_KentHall_8x4_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 40,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -7.566294,
+      7.700001
+     ],
+     [
+      4.28,
+      -7.033703,
+      8.300001
+     ]
+    ],
+    "pos_sha": "9ec79a99b01ce7e623d1495fec4c4de9c98168e1c857bb227e2a017064d6c55a",
+    "normal_sha": "256f5b0aceeea1e8b1ac0f6a7a8dda72640681070b01eccfb8c7f9107637e85a",
+    "uv_sha": "9e140631f4311728909f4ddddb213b6bc9161485c0752e1a514522090b031b48"
+   },
+   "after": {
+    "sha": "38a03580ad217f79b74b63815af58ffa05ad85c15e176a0b7922b5f72b88ebeb",
+    "bytes": 24236,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [
+     "NA_KentHall_8x4_BaseColor.png",
+     "NA_KentHall_8x4_Emissive.png",
+     "NA_KentHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_KentHall_8x4_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -7.566294,
+      7.700001
+     ],
+     [
+      4.28,
+      -7.033703,
+      8.300001
+     ]
+    ],
+    "pos_sha": "9ec79a99b01ce7e623d1495fec4c4de9c98168e1c857bb227e2a017064d6c55a",
+    "normal_sha": "256f5b0aceeea1e8b1ac0f6a7a8dda72640681070b01eccfb8c7f9107637e85a",
+    "uv_sha": "779471d5f1672a9ad7fd8cb8e5c451230b63e6dd58d96f0131baa11f9411b3de"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 9000956,
+   "zip_sha256": "bae804bf8d2ab3ed3cbbd01f4c2cd676a40cc0be73698ab11ddb5540b3933944",
+   "bytes": 9838407
+  },
+  "after": {
+   "zip_bytes": 9154686,
+   "zip_sha256": "7591555904cdf9b52ccaca4111894ff156194a53c40f790811a656a1c570b41d",
+   "bytes": 9977067
+  }
+ }
+}

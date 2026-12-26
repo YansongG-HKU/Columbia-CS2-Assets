@@ -1,0 +1,263 @@
+{
+ "files": {
+  "NA_SchermerhornHall_8x6_Gls.fbx": {
+   "edited": 112,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15340,
+   "after_bytes": 15964,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.1578898667939997e-09
+    },
+    "fp16": {
+     "zero": 93,
+     "small": 93,
+     "intersections": 1,
+     "max_overlap": 1.19209e-07,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_SchermerhornHall_8x6_LOD1_Gls.fbx": {
+   "edited": 112,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15340,
+   "after_bytes": 15980,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.1578898667939997e-09
+    },
+    "fp16": {
+     "zero": 93,
+     "small": 93,
+     "intersections": 1,
+     "max_overlap": 1.19209e-07,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": null,
+ "fbx": {
+  "NA_SchermerhornHall_8x6_Gls.fbx": {
+   "original": {
+    "sha": "9655e1341ccea77aeb2a88412edaaf34dd29b3f7b3bac89f864ff52a8226c3df",
+    "bytes": 15340,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_SchermerhornHall_8x6_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 93,
+    "point": 0,
+    "bounds": [
+     [
+      -2.27,
+      -12.209231,
+      9.250001
+     ],
+     [
+      2.17,
+      -11.790767,
+      9.750001
+     ]
+    ],
+    "pos_sha": "4646afe12c340f2910a4cdc4ab2d1e2b4ff35955bdaee6f5748ef9c5ecff261e",
+    "normal_sha": "2228273d40fad6c5a3fd4fe33d2b57cb2b910f96035263a2010113c904ec72b2",
+    "uv_sha": "78ba3edad68be131f01476f0ad127e86f9612f157e0dac7a6a760f8fcf31d091"
+   },
+   "after": {
+    "sha": "68889dbd4b0c20d4a84e2ce53b276b03b2aa703eff5b585a1c1a61d5e2a1fcd6",
+    "bytes": 15964,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_SchermerhornHall_8x6_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -2.27,
+      -12.209231,
+      9.250001
+     ],
+     [
+      2.17,
+      -11.790767,
+      9.750001
+     ]
+    ],
+    "pos_sha": "4646afe12c340f2910a4cdc4ab2d1e2b4ff35955bdaee6f5748ef9c5ecff261e",
+    "normal_sha": "2228273d40fad6c5a3fd4fe33d2b57cb2b910f96035263a2010113c904ec72b2",
+    "uv_sha": "ac052e91d5c3e351b55a1e6a057c4d46251104c83bff3f48b31ea31198a40116"
+   }
+  },
+  "NA_SchermerhornHall_8x6_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "a0a934a80cb26cf9197880ed5b61f6d986dc7e8fbaa3a8ab2d767a39c06ce382",
+    "bytes": 15340,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_SchermerhornHall_8x6_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 93,
+    "point": 0,
+    "bounds": [
+     [
+      -2.27,
+      -12.209231,
+      9.250001
+     ],
+     [
+      2.17,
+      -11.790767,
+      9.750001
+     ]
+    ],
+    "pos_sha": "4646afe12c340f2910a4cdc4ab2d1e2b4ff35955bdaee6f5748ef9c5ecff261e",
+    "normal_sha": "2228273d40fad6c5a3fd4fe33d2b57cb2b910f96035263a2010113c904ec72b2",
+    "uv_sha": "78ba3edad68be131f01476f0ad127e86f9612f157e0dac7a6a760f8fcf31d091"
+   },
+   "after": {
+    "sha": "1afead98d3e0e9390981c1c2ceeac21859fb0acc4e01924201cd083ff82ba1ef",
+    "bytes": 15980,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_SchermerhornHall_8x6_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -2.27,
+      -12.209231,
+      9.250001
+     ],
+     [
+      2.17,
+      -11.790767,
+      9.750001
+     ]
+    ],
+    "pos_sha": "4646afe12c340f2910a4cdc4ab2d1e2b4ff35955bdaee6f5748ef9c5ecff261e",
+    "normal_sha": "2228273d40fad6c5a3fd4fe33d2b57cb2b910f96035263a2010113c904ec72b2",
+    "uv_sha": "ac052e91d5c3e351b55a1e6a057c4d46251104c83bff3f48b31ea31198a40116"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 12234810,
+   "zip_sha256": "da730fca2f6dce2a3c7530e5c6aff1705615f231ff94c1b9f005eaf4232fba61",
+   "bytes": 12916980
+  },
+  "after": {
+   "zip_bytes": 12235952,
+   "zip_sha256": "0c0d83cf4aa41d2efadf0eb990940e1e28bf4869245451e1a3e65df0c46f1490",
+   "bytes": 12918244
+  }
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "files": {
+  "NA_EarlHall_3x5_Gls.fbx": {
+   "edited": 14,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 14988,
+   "after_bytes": 14940,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.6889289178887366e-08
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.4703483581543e-08
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.6889289178887366e-08
+    },
+    "fp16": {
+     "zero": 14,
+     "small": 14,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_EarlHall_3x5_LOD1_Gls.fbx": {
+   "edited": 14,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 14988,
+   "after_bytes": 14940,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.6889289178887366e-08
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.4703483581543e-08
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.6889289178887366e-08
+    },
+    "fp16": {
+     "zero": 14,
+     "small": 14,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": null,
+ "fbx": {
+  "NA_EarlHall_3x5_Gls.fbx": {
+   "original": {
+    "sha": "64b9fb8018b58dd72f259f23d54737efb5635f905a107225c8a3b1aa5f1753b8",
+    "bytes": 14988,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_EarlHall_3x5_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 14,
+    "point": 0,
+    "bounds": [
+     [
+      -6.44,
+      -19.128254,
+      3.000001
+     ],
+     [
+      6.44,
+      -18.671747,
+      3.500001
+     ]
+    ],
+    "pos_sha": "8954649a1415a94a3b6cb30030b8a00cd49bb30f041ff438e783010981df1dee",
+    "normal_sha": "a99bf09beea6aa5b1d257c220e183f40a25bb87ebb569abd0ecc3ce30f2a7535",
+    "uv_sha": "c7465e732ee6db857652958ad6c6408a9984ec48624c8df56b1edc8b3008bfc6"
+   },
+   "after": {
+    "sha": "0ed4897721bdf33aab683c69a0dd417299d2bed8c6cae23d5c4f273263dd42fb",
+    "bytes": 14940,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_EarlHall_3x5_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -6.44,
+      -19.128254,
+      3.000001
+     ],
+     [
+      6.44,
+      -18.671747,
+      3.500001
+     ]
+    ],
+    "pos_sha": "8954649a1415a94a3b6cb30030b8a00cd49bb30f041ff438e783010981df1dee",
+    "normal_sha": "a99bf09beea6aa5b1d257c220e183f40a25bb87ebb569abd0ecc3ce30f2a7535",
+    "uv_sha": "28c9f966c6deb7fc3d769ed5270187c398467ba2e1e11783ddf980f528755049"
+   }
+  },
+  "NA_EarlHall_3x5_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "119f2e539fced5acbae8bab0d5700c5d906a0cce954c0786c1b8edcf5de3e6f6",
+    "bytes": 14988,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_EarlHall_3x5_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 14,
+    "point": 0,
+    "bounds": [
+     [
+      -6.44,
+      -19.128254,
+      3.000001
+     ],
+     [
+      6.44,
+      -18.671747,
+      3.500001
+     ]
+    ],
+    "pos_sha": "8954649a1415a94a3b6cb30030b8a00cd49bb30f041ff438e783010981df1dee",
+    "normal_sha": "a99bf09beea6aa5b1d257c220e183f40a25bb87ebb569abd0ecc3ce30f2a7535",
+    "uv_sha": "c7465e732ee6db857652958ad6c6408a9984ec48624c8df56b1edc8b3008bfc6"
+   },
+   "after": {
+    "sha": "7a6aa46c0bdd3e9a5a0986ba8bf073da71c8e2aad8ae7675dca84bf4d8f6c3c4",
+    "bytes": 14940,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_EarlHall_3x5_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -6.44,
+      -19.128254,
+      3.000001
+     ],
+     [
+      6.44,
+      -18.671747,
+      3.500001
+     ]
+    ],
+    "pos_sha": "8954649a1415a94a3b6cb30030b8a00cd49bb30f041ff438e783010981df1dee",
+    "normal_sha": "a99bf09beea6aa5b1d257c220e183f40a25bb87ebb569abd0ecc3ce30f2a7535",
+    "uv_sha": "28c9f966c6deb7fc3d769ed5270187c398467ba2e1e11783ddf980f528755049"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 20953364,
+   "zip_sha256": "c0112630e5418dc4839ab75f6bf60e7f5c99af841c9839cce369ca6e76c0434a",
+   "bytes": 21476592
+  },
+  "after": {
+   "zip_bytes": 20953241,
+   "zip_sha256": "31ac95cedcf7afbfabc0649650692ea4c959aa7c9f66bbc00b68055999fa1b0a",
+   "bytes": 21476496
+  }
+ }
+}

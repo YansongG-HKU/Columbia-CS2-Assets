@@ -1,0 +1,401 @@
+{
+ "files": {
+  "NA_PhilosophyHall_6x4_Gls.fbx": {
+   "edited": 112,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 23628,
+   "after_bytes": 24316,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 840,
+     "max_overlap": 1.0958e-08,
+     "min_area": 7.033523985455768e-09
+    },
+    "fp16": {
+     "zero": 104,
+     "small": 104,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_PhilosophyHall_6x4_LOD1_Gls.fbx": {
+   "edited": 112,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 23628,
+   "after_bytes": 24316,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 840,
+     "max_overlap": 1.0958e-08,
+     "min_area": 7.033523985455768e-09
+    },
+    "fp16": {
+     "zero": 104,
+     "small": 104,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": {
+  "BaseColor": {
+   "samples": 2240,
+   "max_abs_255": [
+    0.455078,
+    0.0,
+    0.491275
+   ],
+   "mean_abs_255": 0.066094,
+   "gt_one": 0,
+   "encoded_bilinear_alt_max_255": 0.4942937692005458,
+   "encoded_bilinear_alt_mean_255": 0.06617499643532665
+  },
+  "ControlMask": {
+   "samples": 2240,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "MaskMap": {
+   "samples": 2240,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "Normal": {
+   "samples": 2240,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "Emissive": {
+   "samples": 2240,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  }
+ },
+ "charts": {
+  "slot_px": 64,
+  "exclusion_px": 64,
+  "point_tris": 0,
+  "source_points": 0,
+  "palette_slots": 0,
+  "gradient_slots": 112,
+  "files": {
+   "NA_PhilosophyHall_6x4_Gls.fbx": {
+    "loops": 336,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": false,
+    "edited": 112,
+    "before_zero": 0,
+    "glass": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.0517578125000014e-05
+    }
+   },
+   "NA_PhilosophyHall_6x4_LOD1_Gls.fbx": {
+    "loops": 336,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": false,
+    "edited": 112,
+    "before_zero": 0,
+    "glass": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.0517578125000014e-05
+    }
+   }
+  },
+  "textures": {
+   "BaseColor": {
+    "changed_pixels": 458752,
+    "delta_bytes": 94768
+   },
+   "ControlMask": {
+    "changed_pixels": 458752,
+    "delta_bytes": 340
+   },
+   "MaskMap": {
+    "changed_pixels": 458752,
+    "delta_bytes": 794
+   },
+   "Normal": {
+    "changed_pixels": 225280,
+    "delta_bytes": 51872
+   },
+   "Emissive": {
+    "changed_pixels": 458752,
+    "delta_bytes": 305
+   }
+  }
+ },
+ "cycles": {
+  "mean_abs": 0.0,
+  "max_abs": 0,
+  "pixels_greater_5": 0,
+  "image_pixels": 327680
+ },
+ "fbx": {
+  "NA_PhilosophyHall_6x4_Gls.fbx": {
+   "original": {
+    "sha": "72c32ead321c37c8331868d6597138b7f1e13ee4c02a259a74f45adf354042e3",
+    "bytes": 23628,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [
+     "NA_PhilosophyHall_6x4_BaseColor.png",
+     "NA_PhilosophyHall_6x4_Emissive.png",
+     "NA_PhilosophyHall_6x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_PhilosophyHall_6x4_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 104,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -5.766294,
+      9.700001
+     ],
+     [
+      4.28,
+      -5.233703,
+      10.300001
+     ]
+    ],
+    "pos_sha": "36c2b6602a91f2722f805c3088405ab239cb78261819598868db18445b31ccad",
+    "normal_sha": "62cd89f19a8e3ad384bb7f3d762cfbc29f0f29d5b313ad12a1ba4b4c9a9c498f",
+    "uv_sha": "328f68ba7eee7590ae03a91f5c9605212abf35f2b37f2bed1799781d54d46d4e"
+   },
+   "after": {
+    "sha": "58cec5eab883059abd8406cfd527592a0c1dfc76176d27e54eb066c3c581585d",
+    "bytes": 24316,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [
+     "NA_PhilosophyHall_6x4_BaseColor.png",
+     "NA_PhilosophyHall_6x4_Emissive.png",
+     "NA_PhilosophyHall_6x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_PhilosophyHall_6x4_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -5.766294,
+      9.700001
+     ],
+     [
+      4.28,
+      -5.233703,
+      10.300001
+     ]
+    ],
+    "pos_sha": "36c2b6602a91f2722f805c3088405ab239cb78261819598868db18445b31ccad",
+    "normal_sha": "62cd89f19a8e3ad384bb7f3d762cfbc29f0f29d5b313ad12a1ba4b4c9a9c498f",
+    "uv_sha": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991"
+   }
+  },
+  "NA_PhilosophyHall_6x4_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "97063657000dcf3d487f63552847681ab555343c040e8c7bae0b683fcfa3c4a6",
+    "bytes": 23628,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [
+     "NA_PhilosophyHall_6x4_BaseColor.png",
+     "NA_PhilosophyHall_6x4_Emissive.png",
+     "NA_PhilosophyHall_6x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_PhilosophyHall_6x4_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 104,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -5.766294,
+      9.700001
+     ],
+     [
+      4.28,
+      -5.233703,
+      10.300001
+     ]
+    ],
+    "pos_sha": "36c2b6602a91f2722f805c3088405ab239cb78261819598868db18445b31ccad",
+    "normal_sha": "62cd89f19a8e3ad384bb7f3d762cfbc29f0f29d5b313ad12a1ba4b4c9a9c498f",
+    "uv_sha": "328f68ba7eee7590ae03a91f5c9605212abf35f2b37f2bed1799781d54d46d4e"
+   },
+   "after": {
+    "sha": "070e44663f9316247bee40e84afb82c73828154cfac607e5294d9ad169fca1ff",
+    "bytes": 24316,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [
+     "NA_PhilosophyHall_6x4_BaseColor.png",
+     "NA_PhilosophyHall_6x4_Emissive.png",
+     "NA_PhilosophyHall_6x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_PhilosophyHall_6x4_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -5.766294,
+      9.700001
+     ],
+     [
+      4.28,
+      -5.233703,
+      10.300001
+     ]
+    ],
+    "pos_sha": "36c2b6602a91f2722f805c3088405ab239cb78261819598868db18445b31ccad",
+    "normal_sha": "62cd89f19a8e3ad384bb7f3d762cfbc29f0f29d5b313ad12a1ba4b4c9a9c498f",
+    "uv_sha": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 7721712,
+   "zip_sha256": "843b1639905e5bc9b98ecc4e1aaa2a67dd8c8f2518be12ec7866937fd4a2c32c",
+   "bytes": 8393168
+  },
+  "after": {
+   "zip_bytes": 7881460,
+   "zip_sha256": "6c43cf4db6f731eb78e14bd7962acf85967cc450706e9b697127d755408813aa",
+   "bytes": 8542623
+  }
+ }
+}

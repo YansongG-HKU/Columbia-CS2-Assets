@@ -1,0 +1,617 @@
+{
+ "files": {
+  "NA_HamiltonHall_8x4.fbx": {
+   "edited": 43192,
+   "before": 43188,
+   "after": 0,
+   "near_zero_before": 43192,
+   "near_zero_after": 0,
+   "before_bytes": 1664428,
+   "after_bytes": 1536508
+  },
+  "NA_HamiltonHall_8x4_Gls.fbx": {
+   "edited": 112,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 27900,
+   "after_bytes": 29836,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.0026469371714504e-09
+    },
+    "fp16": {
+     "zero": 108,
+     "small": 108,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_HamiltonHall_8x4_LOD1.fbx": {
+   "edited": 21304,
+   "before": 21300,
+   "after": 0,
+   "near_zero_before": 21304,
+   "near_zero_after": 0,
+   "before_bytes": 994092,
+   "after_bytes": 973852
+  },
+  "NA_HamiltonHall_8x4_LOD1_Gls.fbx": {
+   "edited": 112,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 27900,
+   "after_bytes": 29852,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.0026469371714504e-09
+    },
+    "fp16": {
+     "zero": 108,
+     "small": 108,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": {
+  "BaseColor": {
+   "samples": 647200,
+   "max_abs_255": [
+    0.499986,
+    0.499114,
+    0.49984
+   ],
+   "mean_abs_255": 0.099046,
+   "gt_one": 0,
+   "encoded_bilinear_alt_max_255": 4.986714005470276,
+   "encoded_bilinear_alt_mean_255": 0.09747422629316516
+  },
+  "ControlMask": {
+   "samples": 647200,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "MaskMap": {
+   "samples": 647200,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "Normal": {
+   "samples": 647200,
+   "max_abs_255": [
+    0.499786,
+    0.50053,
+    0.232104
+   ],
+   "mean_abs_255": 0.009509,
+   "gt_one": 0
+  },
+  "Emissive": {
+   "samples": 647200,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  }
+ },
+ "charts": {
+  "slot_px": 64,
+  "exclusion_px": 48,
+  "point_tris": 64488,
+  "source_points": 1839,
+  "palette_slots": 890,
+  "gradient_slots": 120,
+  "files": {
+   "NA_HamiltonHall_8x4.fbx": {
+    "loops": 129576,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": true,
+    "max_basis_error": 4.440892098500626e-16,
+    "edited": 43192,
+    "before_zero": 43188
+   },
+   "NA_HamiltonHall_8x4_Gls.fbx": {
+    "loops": 336,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": true,
+    "max_basis_error": 3.3306690738754696e-16,
+    "edited": 112,
+    "before_zero": 0,
+    "glass": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.0517578125000014e-05
+    }
+   },
+   "NA_HamiltonHall_8x4_LOD1.fbx": {
+    "loops": 63912,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": true,
+    "max_basis_error": 4.440892098500626e-16,
+    "edited": 21304,
+    "before_zero": 21300
+   },
+   "NA_HamiltonHall_8x4_LOD1_Gls.fbx": {
+    "loops": 336,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": true,
+    "max_basis_error": 3.3306690738754696e-16,
+    "edited": 112,
+    "before_zero": 0,
+    "glass": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.0517578125000014e-05
+    }
+   }
+  },
+  "textures": {
+   "BaseColor": {
+    "changed_pixels": 4120551,
+    "delta_bytes": -55202
+   },
+   "ControlMask": {
+    "changed_pixels": 2293760,
+    "delta_bytes": 360
+   },
+   "MaskMap": {
+    "changed_pixels": 2859008,
+    "delta_bytes": 555
+   },
+   "Normal": {
+    "changed_pixels": 3182071,
+    "delta_bytes": -4148
+   },
+   "Emissive": {
+    "changed_pixels": 327680,
+    "delta_bytes": 373
+   }
+  }
+ },
+ "cycles": {
+  "mean_abs": 0.0034403483072916667,
+  "max_abs": 18,
+  "pixels_greater_5": 21,
+  "image_pixels": 327680
+ },
+ "fbx": {
+  "NA_HamiltonHall_8x4.fbx": {
+   "original": {
+    "sha": "9734162364f38dc0cbfb6e066eed29e8e1fbc03c2a044757c64cde836467f0f7",
+    "bytes": 1664428,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_HamiltonHall_8x4_BaseColor.png",
+     "NA_HamiltonHall_8x4_Emissive.png",
+     "NA_HamiltonHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_HamiltonHall_8x4_Base",
+      64262,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 64262,
+    "zero": 0,
+    "bad_uv": 43188,
+    "uv_1e12": 43192,
+    "uv_half_zero": 49210,
+    "point": 43188,
+    "bounds": [
+     [
+      -32.399998,
+      -15.0,
+      -1e-06
+     ],
+     [
+      32.399998,
+      13.100002,
+      30.1
+     ]
+    ],
+    "pos_sha": "5c0c3ce68df6335c8f0d4e0b7e9471093be8185fd3abe69baf2ef24195693bda",
+    "normal_sha": "d38b35b44bc55dd5f301e497a34667411b1b4e5688222bd0f400c4ee00b5e6d9",
+    "uv_sha": "ef26794fd00d18b4a1c3edc087804edc177c685a0a1713fdc0cb43ab83984515"
+   },
+   "after": {
+    "sha": "a37812c12bac03c32a79a50da631277b9f12291213cd6c6a4949716fcb2a81b4",
+    "bytes": 1536508,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_HamiltonHall_8x4_BaseColor.png",
+     "NA_HamiltonHall_8x4_Emissive.png",
+     "NA_HamiltonHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_HamiltonHall_8x4_Base",
+      64262,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 64262,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 6018,
+    "point": 0,
+    "bounds": [
+     [
+      -32.399998,
+      -15.0,
+      -1e-06
+     ],
+     [
+      32.399998,
+      13.100002,
+      30.1
+     ]
+    ],
+    "pos_sha": "5c0c3ce68df6335c8f0d4e0b7e9471093be8185fd3abe69baf2ef24195693bda",
+    "normal_sha": "d38b35b44bc55dd5f301e497a34667411b1b4e5688222bd0f400c4ee00b5e6d9",
+    "uv_sha": "dfe3dcc276ef917645cd16c01288bc5cdcde1a80cdba78eff4697868958931cf"
+   }
+  },
+  "NA_HamiltonHall_8x4_Gls.fbx": {
+   "original": {
+    "sha": "d663ff977b58a2e132ee2088fcd473ddff749bf398889a3359d89a061fb8ed93",
+    "bytes": 27900,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_HamiltonHall_8x4_BaseColor.png",
+     "NA_HamiltonHall_8x4_Emissive.png",
+     "NA_HamiltonHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_HamiltonHall_8x4_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 108,
+    "point": 0,
+    "bounds": [
+     [
+      -3.64,
+      -7.228253,
+      3.0
+     ],
+     [
+      3.64,
+      -6.771746,
+      3.5
+     ]
+    ],
+    "pos_sha": "6ffb71b191e0c64b876530cca2be8b2457df7ca4e247036fba5f3b2100b9a871",
+    "normal_sha": "a16e5f3ddcec36b59addcdb922cbf02b9cdfe4db1c75fe3c2108280169f411b6",
+    "uv_sha": "6fe53ae8c7fa8acab7dc260ac7e0a2a01c2add383ebb2986556d501a51312f9a"
+   },
+   "after": {
+    "sha": "4709125d848a96c4d1907dec1c1f212dd4a0d8215270307359ca30df705700a6",
+    "bytes": 29836,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_HamiltonHall_8x4_BaseColor.png",
+     "NA_HamiltonHall_8x4_Emissive.png",
+     "NA_HamiltonHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_HamiltonHall_8x4_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -3.64,
+      -7.228253,
+      3.0
+     ],
+     [
+      3.64,
+      -6.771746,
+      3.5
+     ]
+    ],
+    "pos_sha": "6ffb71b191e0c64b876530cca2be8b2457df7ca4e247036fba5f3b2100b9a871",
+    "normal_sha": "a16e5f3ddcec36b59addcdb922cbf02b9cdfe4db1c75fe3c2108280169f411b6",
+    "uv_sha": "63511bb776b0aecbc1c6c55be84dd6020b48676875b2bbe2b39922ca03b1d1f4"
+   }
+  },
+  "NA_HamiltonHall_8x4_LOD1.fbx": {
+   "original": {
+    "sha": "fa2224b467d7facb8cd01fba40272fc8bc266cd478ff77d59bbf68e33c53cc2f",
+    "bytes": 994092,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_HamiltonHall_8x4_BaseColor.png",
+     "NA_HamiltonHall_8x4_Emissive.png",
+     "NA_HamiltonHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_HamiltonHall_8x4_LOD1_Base",
+      34130,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 34130,
+    "zero": 0,
+    "bad_uv": 21300,
+    "uv_1e12": 21304,
+    "uv_half_zero": 22740,
+    "point": 21300,
+    "bounds": [
+     [
+      -32.399998,
+      -15.0,
+      -1e-06
+     ],
+     [
+      32.399998,
+      13.100002,
+      30.1
+     ]
+    ],
+    "pos_sha": "09c27f25b85a7b0a655126c85652d52e2ab7309421b39ae47991425df49ece3d",
+    "normal_sha": "00621ebf76718a88020c2fc5b959f8b0f5f6fdc69ffbb89f463fee466c67a3ee",
+    "uv_sha": "c79c9741cc613810de501027653592716c08dab77c55f1235aeebebbaf7e4e23"
+   },
+   "after": {
+    "sha": "518805f991e85d3444fdeeb9f1cdd4c20b56a1a92feb38758f27e6cfaa148656",
+    "bytes": 973852,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_HamiltonHall_8x4_BaseColor.png",
+     "NA_HamiltonHall_8x4_Emissive.png",
+     "NA_HamiltonHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_HamiltonHall_8x4_LOD1_Base",
+      34130,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 34130,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 1436,
+    "point": 0,
+    "bounds": [
+     [
+      -32.399998,
+      -15.0,
+      -1e-06
+     ],
+     [
+      32.399998,
+      13.100002,
+      30.1
+     ]
+    ],
+    "pos_sha": "09c27f25b85a7b0a655126c85652d52e2ab7309421b39ae47991425df49ece3d",
+    "normal_sha": "00621ebf76718a88020c2fc5b959f8b0f5f6fdc69ffbb89f463fee466c67a3ee",
+    "uv_sha": "7e628a83e2321df3647485e220fab6bb7ebb18d0589bdff9147fcc01063f3958"
+   }
+  },
+  "NA_HamiltonHall_8x4_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "e4df2f4a6a6ef243890f3b25379ea1958d060f75d910c7743902ec17092c745b",
+    "bytes": 27900,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_HamiltonHall_8x4_BaseColor.png",
+     "NA_HamiltonHall_8x4_Emissive.png",
+     "NA_HamiltonHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_HamiltonHall_8x4_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 108,
+    "point": 0,
+    "bounds": [
+     [
+      -3.64,
+      -7.228253,
+      3.0
+     ],
+     [
+      3.64,
+      -6.771746,
+      3.5
+     ]
+    ],
+    "pos_sha": "6ffb71b191e0c64b876530cca2be8b2457df7ca4e247036fba5f3b2100b9a871",
+    "normal_sha": "a16e5f3ddcec36b59addcdb922cbf02b9cdfe4db1c75fe3c2108280169f411b6",
+    "uv_sha": "6fe53ae8c7fa8acab7dc260ac7e0a2a01c2add383ebb2986556d501a51312f9a"
+   },
+   "after": {
+    "sha": "3a8b8f5b0798ca13fe0c66b7f874c5fb471094479b479d0adf49ababa3544dde",
+    "bytes": 29852,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_HamiltonHall_8x4_BaseColor.png",
+     "NA_HamiltonHall_8x4_Emissive.png",
+     "NA_HamiltonHall_8x4_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_HamiltonHall_8x4_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -3.64,
+      -7.228253,
+      3.0
+     ],
+     [
+      3.64,
+      -6.771746,
+      3.5
+     ]
+    ],
+    "pos_sha": "6ffb71b191e0c64b876530cca2be8b2457df7ca4e247036fba5f3b2100b9a871",
+    "normal_sha": "a16e5f3ddcec36b59addcdb922cbf02b9cdfe4db1c75fe3c2108280169f411b6",
+    "uv_sha": "63511bb776b0aecbc1c6c55be84dd6020b48676875b2bbe2b39922ca03b1d1f4"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 11275376,
+   "zip_sha256": "0838a973a62f9a49a7bed74dff04ad268552d6edc742ff66b74a5d45648d0c8e",
+   "bytes": 12273248
+  },
+  "after": {
+   "zip_bytes": 11210645,
+   "zip_sha256": "6ad6dae96e5e69daa2c55533ba4e7582bc4de17476a0574e23b10ae75c22c4c8",
+   "bytes": 12070914
+  }
+ }
+}

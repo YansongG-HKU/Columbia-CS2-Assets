@@ -1,0 +1,1154 @@
+{
+ "Columbia/ButlerLibrary/NA_ButlerLibrary_11x7_Gls.fbx": {
+  "before": {
+   "tris": 56,
+   "actual": {
+    "zero": 0,
+    "small": 12,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 8.458655997856103e-10
+   },
+   "fp16": {
+    "zero": 56,
+    "small": 56,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 56,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   }
+  }
+ },
+ "Columbia/ButlerLibrary/NA_ButlerLibrary_11x7_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 56,
+   "actual": {
+    "zero": 0,
+    "small": 12,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 8.458655997856103e-10
+   },
+   "fp16": {
+    "zero": 56,
+    "small": 56,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 56,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   }
+  }
+ },
+ "Columbia/DodgeHall/NA_DodgeHall_9x5_Gls.fbx": {
+  "before": {
+   "tris": 276,
+   "actual": {
+    "zero": 8,
+    "small": 28,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   },
+   "fp16": {
+    "zero": 199,
+    "small": 199,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 276,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/DodgeHall/NA_DodgeHall_9x5_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 276,
+   "actual": {
+    "zero": 8,
+    "small": 28,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   },
+   "fp16": {
+    "zero": 199,
+    "small": 199,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 276,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/EarlHall/NA_EarlHall_3x5_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.6889289178887366e-08
+   },
+   "fp16": {
+    "zero": 14,
+    "small": 14,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.6889289178887366e-08
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.4703483581543e-08
+   }
+  }
+ },
+ "Columbia/EarlHall/NA_EarlHall_3x5_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.6889289178887366e-08
+   },
+   "fp16": {
+    "zero": 14,
+    "small": 14,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.6889289178887366e-08
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.4703483581543e-08
+   }
+  }
+ },
+ "Columbia/FayerweatherHall/NA_FayerweatherHall_6x5_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.176174073222677e-09
+   },
+   "fp16": {
+    "zero": 92,
+    "small": 92,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.1795527039312194e-09
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.960464477539061e-08
+   }
+  }
+ },
+ "Columbia/FayerweatherHall/NA_FayerweatherHall_6x5_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.176174073222677e-09
+   },
+   "fp16": {
+    "zero": 92,
+    "small": 92,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.1795527039312194e-09
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.960464477539061e-08
+   }
+  }
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.072582271419379e-09
+   },
+   "fp16": {
+    "zero": 94,
+    "small": 94,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.067262012099946e-08
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.1920928955078124e-07
+   }
+  }
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.072582271419379e-09
+   },
+   "fp16": {
+    "zero": 94,
+    "small": 94,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.067262012099946e-08
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.1920928955078124e-07
+   }
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.0026469371714504e-09
+   },
+   "fp16": {
+    "zero": 108,
+    "small": 108,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.0026469371714504e-09
+   },
+   "fp16": {
+    "zero": 108,
+    "small": 108,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 17,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 7.074731911416179e-10
+   },
+   "fp16": {
+    "zero": 104,
+    "small": 104,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.6647185569217426e-09
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.0489096641540517e-08
+   }
+  }
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 17,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 7.074731911416179e-10
+   },
+   "fp16": {
+    "zero": 104,
+    "small": 104,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.6647185569217426e-09
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.0489096641540517e-08
+   }
+  }
+ },
+ "Columbia/KentHall/NA_KentHall_8x4_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 840,
+    "max_overlap": 1.0955e-08,
+    "min_area": 5.650044876404083e-09
+   },
+   "fp16": {
+    "zero": 40,
+    "small": 40,
+    "intersections": 690,
+    "max_overlap": 5.9605e-08,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/KentHall/NA_KentHall_8x4_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 840,
+    "max_overlap": 1.0955e-08,
+    "min_area": 5.650044876404083e-09
+   },
+   "fp16": {
+    "zero": 40,
+    "small": 40,
+    "intersections": 690,
+    "max_overlap": 5.9605e-08,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/LernerHall/NA_LernerHallTrial_9x9_Gls.fbx": {
+  "before": {
+   "tris": 2880,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.748271205277322e-06
+   },
+   "fp16": {
+    "zero": 366,
+    "small": 366,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 2880,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.748271205277322e-06
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.6226043701171875e-06
+   }
+  }
+ },
+ "Columbia/LernerHall/NA_LernerHallTrial_9x9_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 2880,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.748271205277322e-06
+   },
+   "fp16": {
+    "zero": 366,
+    "small": 366,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 2880,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.748271205277322e-06
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.6226043701171875e-06
+   }
+  }
+ },
+ "Columbia/LewisohnHall/NA_LewisohnHall_6x4_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 9.29943411165369e-09
+   },
+   "fp16": {
+    "zero": 23,
+    "small": 23,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 9.30575616564511e-09
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.1920928955078124e-07
+   }
+  }
+ },
+ "Columbia/LewisohnHall/NA_LewisohnHall_6x4_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 9.29943411165369e-09
+   },
+   "fp16": {
+    "zero": 23,
+    "small": 23,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 9.30575616564511e-09
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.1920928955078124e-07
+   }
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 80,
+    "small": 80,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   },
+   "fp16": {
+    "zero": 94,
+    "small": 94,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 80,
+    "small": 80,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   },
+   "fp16": {
+    "zero": 94,
+    "small": 94,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 840,
+    "max_overlap": 1.0958e-08,
+    "min_area": 7.033523985455768e-09
+   },
+   "fp16": {
+    "zero": 104,
+    "small": 104,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 840,
+    "max_overlap": 1.0958e-08,
+    "min_area": 7.033523985455768e-09
+   },
+   "fp16": {
+    "zero": 104,
+    "small": 104,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 17,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 9.653474408732862e-10
+   },
+   "fp16": {
+    "zero": 108,
+    "small": 108,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 17,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 9.653474408732862e-10
+   },
+   "fp16": {
+    "zero": 108,
+    "small": 108,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   }
+  }
+ },
+ "Columbia/SchermerhornHall/NA_SchermerhornHall_8x6_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.1578898667939997e-09
+   },
+   "fp16": {
+    "zero": 93,
+    "small": 93,
+    "intersections": 1,
+    "max_overlap": 1.19209e-07,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   }
+  }
+ },
+ "Columbia/SchermerhornHall/NA_SchermerhornHall_8x6_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.1578898667939997e-09
+   },
+   "fp16": {
+    "zero": 93,
+    "small": 93,
+    "intersections": 1,
+    "max_overlap": 1.19209e-07,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 112,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.00012207031250000008
+   }
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_Gls.fbx": {
+  "before": {
+   "tris": 12,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.186795782208268e-06
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.917383193969727e-06
+   }
+  },
+  "after": {
+   "tris": 12,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.186795782208268e-06
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.917383193969727e-06
+   }
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 12,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.186795782208268e-06
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.917383193969727e-06
+   }
+  },
+  "after": {
+   "tris": 12,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.186795782208268e-06
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 4.917383193969727e-06
+   }
+  }
+ },
+ "Columbia/UrisHall/NA_UrisHallPlacementTrial_10x12_Gls.fbx": {
+  "before": {
+   "tris": 72,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.8198052720872484e-08
+   },
+   "fp16": {
+    "zero": 21,
+    "small": 21,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 72,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.8198052720872484e-08
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.960464477539061e-08
+   }
+  }
+ },
+ "Columbia/UrisHall/NA_UrisHallPlacementTrial_10x12_LOD1_Gls.fbx": {
+  "before": {
+   "tris": 72,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.8198052720872484e-08
+   },
+   "fp16": {
+    "zero": 21,
+    "small": 21,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   }
+  },
+  "after": {
+   "tris": 72,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.8198052720872484e-08
+   },
+   "fp16": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.960464477539061e-08
+   }
+  }
+ }
+}

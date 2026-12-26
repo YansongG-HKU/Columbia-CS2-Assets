@@ -1,0 +1,617 @@
+{
+ "files": {
+  "NA_DodgeHall_9x5.fbx": {
+   "edited": 23006,
+   "before": 23006,
+   "after": 0,
+   "near_zero_before": 23006,
+   "near_zero_after": 0,
+   "before_bytes": 1070076,
+   "after_bytes": 973628
+  },
+  "NA_DodgeHall_9x5_Gls.fbx": {
+   "edited": 276,
+   "before": 8,
+   "after": 0,
+   "near_zero_before": 8,
+   "near_zero_after": 0,
+   "before_bytes": 39900,
+   "after_bytes": 55740,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "original_glass": {
+    "tris": 276,
+    "actual": {
+     "zero": 8,
+     "small": 28,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    },
+    "fp16": {
+     "zero": 199,
+     "small": 199,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_DodgeHall_9x5_LOD1.fbx": {
+   "edited": 11714,
+   "before": 11714,
+   "after": 0,
+   "near_zero_before": 11714,
+   "near_zero_after": 0,
+   "before_bytes": 720588,
+   "after_bytes": 711148
+  },
+  "NA_DodgeHall_9x5_LOD1_Gls.fbx": {
+   "edited": 276,
+   "before": 8,
+   "after": 0,
+   "near_zero_before": 8,
+   "near_zero_after": 0,
+   "before_bytes": 39916,
+   "after_bytes": 55756,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.0517578125000014e-05
+   },
+   "original_glass": {
+    "tris": 276,
+    "actual": {
+     "zero": 8,
+     "small": 28,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    },
+    "fp16": {
+     "zero": 199,
+     "small": 199,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": {
+  "BaseColor": {
+   "samples": 352720,
+   "max_abs_255": [
+    0.498211,
+    0.496887,
+    0.498855
+   ],
+   "mean_abs_255": 0.055122,
+   "gt_one": 0,
+   "encoded_bilinear_alt_max_255": 0.5944454669952393,
+   "encoded_bilinear_alt_mean_255": 0.05402016796173983
+  },
+  "ControlMask": {
+   "samples": 352720,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "MaskMap": {
+   "samples": 352720,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "Normal": {
+   "samples": 352720,
+   "max_abs_255": [
+    0.49584,
+    0.499225,
+    0.483613
+   ],
+   "mean_abs_255": 0.000996,
+   "gt_one": 0
+  },
+  "Emissive": {
+   "samples": 352720,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  }
+ },
+ "charts": {
+  "slot_px": 64,
+  "exclusion_px": 64,
+  "point_tris": 34720,
+  "source_points": 15,
+  "palette_slots": 14,
+  "gradient_slots": 276,
+  "files": {
+   "NA_DodgeHall_9x5.fbx": {
+    "loops": 69018,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": true,
+    "max_basis_error": 4.440892098500626e-16,
+    "edited": 23006,
+    "before_zero": 23006
+   },
+   "NA_DodgeHall_9x5_Gls.fbx": {
+    "loops": 828,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": true,
+    "max_basis_error": 4.440892098500626e-16,
+    "edited": 276,
+    "before_zero": 8,
+    "glass": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.0517578125000014e-05
+    }
+   },
+   "NA_DodgeHall_9x5_LOD1.fbx": {
+    "loops": 35142,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": true,
+    "max_basis_error": 4.440892098500626e-16,
+    "edited": 11714,
+    "before_zero": 11714
+   },
+   "NA_DodgeHall_9x5_LOD1_Gls.fbx": {
+    "loops": 828,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": true,
+    "max_basis_error": 4.440892098500626e-16,
+    "edited": 276,
+    "before_zero": 8,
+    "glass": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.0517578125000014e-05
+    }
+   }
+  },
+  "textures": {
+   "BaseColor": {
+    "changed_pixels": 1187840,
+    "delta_bytes": 125794
+   },
+   "ControlMask": {
+    "changed_pixels": 1077248,
+    "delta_bytes": 476
+   },
+   "MaskMap": {
+    "changed_pixels": 1183744,
+    "delta_bytes": 1236
+   },
+   "Normal": {
+    "changed_pixels": 634315,
+    "delta_bytes": 82039
+   },
+   "Emissive": {
+    "changed_pixels": 1130496,
+    "delta_bytes": 664
+   }
+  }
+ },
+ "cycles": {
+  "mean_abs": 0.0009521484375,
+  "max_abs": 6,
+  "pixels_greater_5": 2,
+  "image_pixels": 327680
+ },
+ "fbx": {
+  "NA_DodgeHall_9x5.fbx": {
+   "original": {
+    "sha": "cb82702c5ec060c5e46a163772fd4df34cc6cbc4eccbe22c395bef8c44d3afba",
+    "bytes": 1070076,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_DodgeHall_9x5_BaseColor.png",
+     "NA_DodgeHall_9x5_Emissive.png",
+     "NA_DodgeHall_9x5_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_DodgeHall_9x5_Base",
+      37936,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 37936,
+    "zero": 0,
+    "bad_uv": 23006,
+    "uv_1e12": 23006,
+    "uv_half_zero": 24297,
+    "point": 23006,
+    "bounds": [
+     [
+      -36.0,
+      -20.0,
+      -0.050002
+     ],
+     [
+      36.0,
+      20.0,
+      25.6
+     ]
+    ],
+    "pos_sha": "a90bc75905a66b512209dd9e9d0adda9f7fc807e93a69b40429915c488ee62fa",
+    "normal_sha": "df36af19077f2bb1274d661653d30f4dc2198a8bda346dd9e1cfecf8fcb722da",
+    "uv_sha": "0692e8ea5dd3a0992b43c0b28620a9b01929f37e0e63937dd211fc83ca70f22c"
+   },
+   "after": {
+    "sha": "7035375646b1f7b4adb4a14d2b60d3cad871b1490c77dd59a4d54b6dbcfc946c",
+    "bytes": 973628,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_DodgeHall_9x5_BaseColor.png",
+     "NA_DodgeHall_9x5_Emissive.png",
+     "NA_DodgeHall_9x5_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_DodgeHall_9x5_Base",
+      37936,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 37936,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 1291,
+    "point": 0,
+    "bounds": [
+     [
+      -36.0,
+      -20.0,
+      -0.050002
+     ],
+     [
+      36.0,
+      20.0,
+      25.6
+     ]
+    ],
+    "pos_sha": "a90bc75905a66b512209dd9e9d0adda9f7fc807e93a69b40429915c488ee62fa",
+    "normal_sha": "df36af19077f2bb1274d661653d30f4dc2198a8bda346dd9e1cfecf8fcb722da",
+    "uv_sha": "4c95fd128b127ccea1d329b8ecc20adda4e9cc6e056c02e9b2d07462caa5ec92"
+   }
+  },
+  "NA_DodgeHall_9x5_Gls.fbx": {
+   "original": {
+    "sha": "154a679be95afa1816ed628d520be8c330758871c9bd178b4bad960dfdd11fe7",
+    "bytes": 39900,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_DodgeHall_9x5_BaseColor.png",
+     "NA_DodgeHall_9x5_Emissive.png",
+     "NA_DodgeHall_9x5_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_DodgeHall_9x5_Gls",
+      276,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 276,
+    "zero": 0,
+    "bad_uv": 8,
+    "uv_1e12": 8,
+    "uv_half_zero": 199,
+    "point": 8,
+    "bounds": [
+     [
+      -19.0,
+      -13.009232,
+      1.249999
+     ],
+     [
+      2.22,
+      11.75,
+      9.350001
+     ]
+    ],
+    "pos_sha": "33fd7c80b7e153557b7a085a059514b348ede88f3f519c3e9b8abd87fbdd3f0c",
+    "normal_sha": "e3217e85107d3b64206a9fb045844cbe2561b7292bc4811bb4cb922f070a5ed6",
+    "uv_sha": "c25baf0030e7195c30d40073cab6172e2eb3b942176621498b1e2b286ad40cb8"
+   },
+   "after": {
+    "sha": "fa98fc9aa5f89a319ffe8887934bca6587cc76eede6d95f278195c4b4810235a",
+    "bytes": 55740,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_DodgeHall_9x5_BaseColor.png",
+     "NA_DodgeHall_9x5_Emissive.png",
+     "NA_DodgeHall_9x5_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_DodgeHall_9x5_Gls",
+      276,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 276,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -19.0,
+      -13.009232,
+      1.249999
+     ],
+     [
+      2.22,
+      11.75,
+      9.350001
+     ]
+    ],
+    "pos_sha": "33fd7c80b7e153557b7a085a059514b348ede88f3f519c3e9b8abd87fbdd3f0c",
+    "normal_sha": "e3217e85107d3b64206a9fb045844cbe2561b7292bc4811bb4cb922f070a5ed6",
+    "uv_sha": "1db1f117636b8cc34c555fad900abb7c86fb52f8acbf2fbd06f751465895bae0"
+   }
+  },
+  "NA_DodgeHall_9x5_LOD1.fbx": {
+   "original": {
+    "sha": "4825deccbcd258fef5da2e8c2ea8c4d6bdb334a8434ed9589d74f52576e22959",
+    "bytes": 720588,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_DodgeHall_9x5_BaseColor.png",
+     "NA_DodgeHall_9x5_Emissive.png",
+     "NA_DodgeHall_9x5_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_DodgeHall_9x5_LOD1_Base",
+      22408,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 22408,
+    "zero": 0,
+    "bad_uv": 11714,
+    "uv_1e12": 11714,
+    "uv_half_zero": 12097,
+    "point": 11714,
+    "bounds": [
+     [
+      -36.0,
+      -20.0,
+      -0.050002
+     ],
+     [
+      36.0,
+      20.0,
+      25.6
+     ]
+    ],
+    "pos_sha": "6b24e9fe874ec7c36a4ea6234ddd185ae9e8d949fb5f0c0352ce2ebe8be0fd8d",
+    "normal_sha": "8db0395c6d19a0b24835713797bda97b9a101f64ea27b4f16f2055bb58a0efc4",
+    "uv_sha": "4729f8726502da6fd3a5b28ce386934aad88037fb54b49d269fe56c4b2908d4e"
+   },
+   "after": {
+    "sha": "5d619ab94aaa68235d9d99e71a63af257a6fd4ec5ad32e1046e2afd1dd8f5ea9",
+    "bytes": 711148,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_DodgeHall_9x5_BaseColor.png",
+     "NA_DodgeHall_9x5_Emissive.png",
+     "NA_DodgeHall_9x5_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_DodgeHall_9x5_LOD1_Base",
+      22408,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 22408,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 383,
+    "point": 0,
+    "bounds": [
+     [
+      -36.0,
+      -20.0,
+      -0.050002
+     ],
+     [
+      36.0,
+      20.0,
+      25.6
+     ]
+    ],
+    "pos_sha": "6b24e9fe874ec7c36a4ea6234ddd185ae9e8d949fb5f0c0352ce2ebe8be0fd8d",
+    "normal_sha": "8db0395c6d19a0b24835713797bda97b9a101f64ea27b4f16f2055bb58a0efc4",
+    "uv_sha": "5a02345ddcbf228e873ed14e7a8874aeeed97a6783dbb00bb677b0bd58362d45"
+   }
+  },
+  "NA_DodgeHall_9x5_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "841c03fb126284d9a5da5068636603076d26cc3fb7cf715ec398c8ffb6b41a17",
+    "bytes": 39916,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_DodgeHall_9x5_BaseColor.png",
+     "NA_DodgeHall_9x5_Emissive.png",
+     "NA_DodgeHall_9x5_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_DodgeHall_9x5_LOD1_Gls",
+      276,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 276,
+    "zero": 0,
+    "bad_uv": 8,
+    "uv_1e12": 8,
+    "uv_half_zero": 199,
+    "point": 8,
+    "bounds": [
+     [
+      -19.0,
+      -13.009232,
+      1.249999
+     ],
+     [
+      2.22,
+      11.75,
+      9.350001
+     ]
+    ],
+    "pos_sha": "33fd7c80b7e153557b7a085a059514b348ede88f3f519c3e9b8abd87fbdd3f0c",
+    "normal_sha": "e3217e85107d3b64206a9fb045844cbe2561b7292bc4811bb4cb922f070a5ed6",
+    "uv_sha": "c25baf0030e7195c30d40073cab6172e2eb3b942176621498b1e2b286ad40cb8"
+   },
+   "after": {
+    "sha": "6991b7225a1a3764669618ca18d8d8240b2d3e4a49163d600a4009064f10e5c8",
+    "bytes": 55756,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_DodgeHall_9x5_BaseColor.png",
+     "NA_DodgeHall_9x5_Emissive.png",
+     "NA_DodgeHall_9x5_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_DodgeHall_9x5_LOD1_Gls",
+      276,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 276,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -19.0,
+      -13.009232,
+      1.249999
+     ],
+     [
+      2.22,
+      11.75,
+      9.350001
+     ]
+    ],
+    "pos_sha": "33fd7c80b7e153557b7a085a059514b348ede88f3f519c3e9b8abd87fbdd3f0c",
+    "normal_sha": "e3217e85107d3b64206a9fb045844cbe2561b7292bc4811bb4cb922f070a5ed6",
+    "uv_sha": "1db1f117636b8cc34c555fad900abb7c86fb52f8acbf2fbd06f751465895bae0"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 10283182,
+   "zip_sha256": "3c01004d8494e9c244535d206a4d18573395f5f12f5e364ed403fba9b6359417",
+   "bytes": 10971856
+  },
+  "after": {
+   "zip_bytes": 10520718,
+   "zip_sha256": "ffcf8e4cf8f46c1ea645e34963de941117344a458b154b02b4cb57388a18ea75",
+   "bytes": 11107857
+  }
+ }
+}
