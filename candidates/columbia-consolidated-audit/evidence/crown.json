@@ -1,0 +1,81 @@
+{
+  "source_main_mid_far": [
+    "5506d0c80923b5c90213f1b641198b8aac84461758f714d77af18ad94d73df8b",
+    "f71420b5c56caedde39a14a8725c9d1d1b512b8fb44dcbcd5d6a7fa1ed843c14",
+    "e861a03898192809bd0be2955ab395f80cdfd493b3f5151cb9dcd6f2a7d1143a"
+  ],
+  "removed_triangles": 70,
+  "replacement_triangles": 126,
+  "shared_boundary_edges": 24,
+  "profile_N_radius_height": [
+    [
+      12,
+      2.7,
+      42.15
+    ],
+    [
+      12,
+      2.6,
+      42.9
+    ],
+    [
+      12,
+      1.5384,
+      43.1686
+    ],
+    [
+      8,
+      0.22,
+      43.32
+    ],
+    [
+      8,
+      0.04,
+      43.57
+    ]
+  ],
+  "before_fbx_bytes": 79324,
+  "candidate_fbx_bytes": 95100,
+  "candidate_sha256": "299d6689b79e71a5103749484e57b2748429ab50cdaf8b2a69f03bd395495a4b",
+  "readback": {
+    "fbx_version": 7400,
+    "unit_cm": 100.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mesh": "NA_ColumbiaLowLibrary_13x10_LOD2.001",
+    "triangles": 862,
+    "bounds_m": [
+      [
+        -52.0,
+        -40.0,
+        -2e-05
+      ],
+      [
+        52.0,
+        40.0,
+        43.57
+      ]
+    ],
+    "area_under_1e-10_m2": 0,
+    "uv_layers": 1,
+    "uv_twice_area_under_1e-12": 0,
+    "uv_bounds": [
+      [
+        0.002861,
+        0.002783
+      ],
+      [
+        0.997223,
+        0.99707
+      ]
+    ],
+    "fbx_images": [
+      "NA_ColumbiaLowLibrary_13x10_LOD2_BaseColor.png",
+      "NA_ColumbiaLowLibrary_13x10_LOD2_Emissive.png",
+      "NA_ColumbiaLowLibrary_13x10_LOD2_Normal.png"
+    ]
+  }
+}

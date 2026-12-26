@@ -1,0 +1,69 @@
+{
+  "retained_faces_position_and_uv_checked": 736,
+  "roof_radius_m": 2.6,
+  "roof_vertical_samples": 38656,
+  "mean_absolute_height_delta_vs_LOD1_m": {
+    "main": 0.0,
+    "before": 0.5613053472212373,
+    "after": 0.03636897815329875
+  },
+  "silhouette_mismatch_pixels_vs_LOD1": {
+    "crop_width_m": 10,
+    "center_world_m": [
+      0.0,
+      9.0,
+      42.4
+    ],
+    "pixels": [
+      384,
+      120
+    ],
+    "columns": [
+      "azimuth_deg",
+      "before",
+      "after"
+    ],
+    "rows": [
+      [
+        0,
+        4256,
+        1752
+      ],
+      [
+        45,
+        4256,
+        1556
+      ],
+      [
+        90,
+        4256,
+        1752
+      ],
+      [
+        135,
+        4252,
+        1600
+      ],
+      [
+        180,
+        4256,
+        1752
+      ],
+      [
+        225,
+        4256,
+        1556
+      ],
+      [
+        270,
+        4256,
+        1752
+      ],
+      [
+        315,
+        4252,
+        1600
+      ]
+    ]
+  }
+}
