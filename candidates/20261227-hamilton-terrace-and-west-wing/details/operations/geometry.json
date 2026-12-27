@@ -1,0 +1,233 @@
+{
+ "changes": {
+  "attic_reseat": 47,
+  "west_to_east": 16,
+  "portals_to_side_bays": 2
+ },
+ "allocated_at_1024": [
+  [
+   362,
+   127
+  ],
+  [
+   487,
+   332
+  ],
+  [
+   525,
+   332
+  ]
+ ],
+ "layers": {
+  "0": {
+   "before": 738,
+   "after": 744,
+   "removed": 738,
+   "added": 744,
+   "before_topology": {
+    "open_edges": 1476,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 1488,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "c640ae1145277608f07bdea6a327aead87618e1dc3bdd21994376fa581576209",
+   "after_sha": "99692647a269041f23fe8e4aa6fa1bea875ab435b2c91787e9d60f56141dd055",
+   "delta_bytes": -128,
+   "glass": {
+    "before": 112,
+    "after": 112,
+    "removed": 112,
+    "added": 112,
+    "before_topology": {
+     "open_edges": 0,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 0,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "3f202a0015e0084198bd7f99aabe52245d72e366adbd1a70fcca12fdde1743ad",
+    "after_sha": "b8a14d98c1f0c12f35bf75138147326d0a8bb6ba1211c9e55d29944143088e3e",
+    "delta_bytes": -512
+   }
+  },
+  "1": {
+   "before": 738,
+   "after": 744,
+   "removed": 738,
+   "added": 744,
+   "before_topology": {
+    "open_edges": 1476,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 1488,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "98f30afd647e381a5bf81a1764cb5eca2535191350ce919d4be8ff2624f308de",
+   "after_sha": "c557cf14e59e311b0ce9e01a50ad842f47524fafe4807a01053a032feb1108ee",
+   "delta_bytes": -128,
+   "glass": {
+    "before": 112,
+    "after": 112,
+    "removed": 112,
+    "added": 112,
+    "before_topology": {
+     "open_edges": 0,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 0,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "1a3a4cf602734670d5bbf96d5380f8fc6e5a8adb6e9887d49f45a9b8ac8121b5",
+    "after_sha": "1b294ebe62b006d87f5c2f50d7c16c5a909536d03a9cf7fe5adc866d703f2065",
+    "delta_bytes": -496
+   }
+  },
+  "2": {
+   "before": 738,
+   "after": 744,
+   "removed": 738,
+   "added": 744,
+   "before_topology": {
+    "open_edges": 1476,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 1488,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "b75c96a55cca4b45df45cc97dd5afeaa0a83c93d98ddda8d81ff817c48a7b3fe",
+   "after_sha": "b26036a66f36a81a62aac42422838089f2ff0fc6fb5340269425a0d3179b62d3",
+   "delta_bytes": -4544
+  }
+ },
+ "f4": {
+  "zero": 0,
+  "small": 0,
+  "intersections": 0,
+  "max_overlap": 0.0,
+  "min_area": 0.0003467038186215633
+ },
+ "f2": {
+  "zero": 0,
+  "small": 0,
+  "intersections": 0,
+  "max_overlap": 0.0,
+  "min_area": 0.00034427642822265614
+ },
+ "levels": [
+  {
+   "operations": {
+    "underside": 2,
+    "internal_quoins": 60,
+    "wing_courses": 14,
+    "dentils": 381,
+    "buried_dentils": 23,
+    "buried_brackets": 165,
+    "eave_returns": 8,
+    "reveals": 2076,
+    "transoms": 644,
+    "attic": 376,
+    "clerestory_parts": 27,
+    "portals": 27,
+    "wall_lamp_base": 2,
+    "lamp": 12,
+    "column_winding": 576
+   },
+   "mesh": {
+    "before": 64262,
+    "after": 60586,
+    "removed": 44688,
+    "added": 41012,
+    "before_topology": {
+     "open_edges": 8,
+     "multiple_owners": 1004,
+     "wrong_pair": 384,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 0,
+     "multiple_owners": 993,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "a37812c12bac03c32a79a50da631277b9f12291213cd6c6a4949716fcb2a81b4",
+    "after_sha": "d69b4967b34530fe6f6a1b5106ab7fea38ef607bca8afc0582742d3190c19d9d",
+    "delta_bytes": -6944
+   }
+  },
+  {
+   "operations": {
+    "underside": 2,
+    "wing_courses": 7,
+    "eave_returns": 8,
+    "reveals": 1432,
+    "attic": 235,
+    "clerestory_parts": 15,
+    "portals": 9,
+    "wall_lamp_base": 2,
+    "lamp": 12,
+    "column_winding": 288
+   },
+   "mesh": {
+    "before": 34130,
+    "after": 34006,
+    "removed": 25546,
+    "added": 25422,
+    "before_topology": {
+     "open_edges": 8,
+     "multiple_owners": 764,
+     "wrong_pair": 192,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 0,
+     "multiple_owners": 806,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "518805f991e85d3444fdeeb9f1cdd4c20b56a1a92feb38758f27e6cfaa148656",
+    "after_sha": "771d6df3dfd036ad66c811ecb328dbc714a4d65cb3e91c0298ec94332c0768b6",
+    "delta_bytes": 55024
+   }
+  }
+ ]
+}
