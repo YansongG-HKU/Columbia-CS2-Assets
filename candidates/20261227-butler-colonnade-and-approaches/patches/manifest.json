@@ -1,0 +1,149 @@
+{
+ "zlib": "1.3.2",
+ "assets": {
+  "Columbia/ButlerLibrary": {
+   "base": "NA_ButlerLibrary_11x7",
+   "original": {
+    "NA_ButlerLibrary_11x7.fbx": "f6be090de772c910e78a78adaa618bc943eb032871035d8072c93bd1d0fce6a5",
+    "NA_ButlerLibrary_11x7_BaseColor.png": "a59cc449f0cae2da09f252f9564d2a9cb604b8eb2c8740d9f263007f92c3f331",
+    "NA_ButlerLibrary_11x7_ControlMask.png": "338bda22c8fba74a89c6a8588cfb954f4c2ab4714ae66bc4736c3d29cbedf855",
+    "NA_ButlerLibrary_11x7_Emissive.png": "c711020ae48959362c6c8677a1e438623a7da2d8490bf3f46542b88a6b3cea43",
+    "NA_ButlerLibrary_11x7_Gls.fbx": "0429fd596dc90d2697cc75c73543ce43923f8638317863d54d0efe97e66d21d1",
+    "NA_ButlerLibrary_11x7_Gra.fbx": "088c170b5d701152583b77e9f8156fdcc9b67068e4b66e4572d017d8e36c0791",
+    "NA_ButlerLibrary_11x7_LOD1.fbx": "ae1936ac872fb7e478e966ca76dd59edaeecfc5e43e8e93a8f60b82b68127b7e",
+    "NA_ButlerLibrary_11x7_LOD1_Gls.fbx": "e5a914551ce10375ca521c7ae54ed623ad8b98ceeb4cec16f2b8b8792c0d8d00",
+    "NA_ButlerLibrary_11x7_LOD1_Gra.fbx": "3e7fd4e28dd41a605156cc507d48a588190ece1300c19b0ff988956ce28a917d",
+    "NA_ButlerLibrary_11x7_LOD1_Win.fbx": "fb6ac0d3a5bc5021e2d9556ff52729f351eaec1002aeb1f56c19041aadbf30b0",
+    "NA_ButlerLibrary_11x7_LOD2.fbx": "0e6884038acbdff7a2e009616b37d9de731676cc217c033544059ced009d862c",
+    "NA_ButlerLibrary_11x7_LOD2_BaseColor.png": "8c1678a478bda68a04b6697c73e4e77778d07c57cd8e9c177f3cb3928bacd381",
+    "NA_ButlerLibrary_11x7_LOD2_ControlMask.png": "a3661cca56b606ecd52573119341dea1cf2d02f37acc4aa5ab7bd32530cbc421",
+    "NA_ButlerLibrary_11x7_LOD2_Emissive.png": "633b6f5ea5dd97b44380a8740e84ba82d76e9fbd2b4163e63412e56e7236d15f",
+    "NA_ButlerLibrary_11x7_LOD2_Gra.fbx": "305dd5e9a075cfdcccc391fab8b626dda7bb05f9e900cd1aea66e9fb62efa5aa",
+    "NA_ButlerLibrary_11x7_LOD2_MaskMap.png": "66ba1c1799e46b0bff08d22422ac05dab7ccdde99c3b5effa23dec97d68f2362",
+    "NA_ButlerLibrary_11x7_LOD2_Normal.png": "dc0e4933f8ba98eafa33039627fccbb13892bbe3ab26e1ff7880d5a4c56bf881",
+    "NA_ButlerLibrary_11x7_LOD2_Win.fbx": "e429ac90f0dd9279fdc654c8fcbd36c8ba0ca790e5ea1ca5e45d822446725829",
+    "NA_ButlerLibrary_11x7_MaskMap.png": "f4886b3f077bcecfc79e78f47348388e96859e31d160275e65272c90326c7937",
+    "NA_ButlerLibrary_11x7_Normal.png": "d659b5db2cbaba347ec972d5867b511d743d8218b8c81a5922e779d7f81309df",
+    "NA_ButlerLibrary_11x7_Win.fbx": "4fc7f72f0706b0e7800db444ef68bad6bcdf3ceb6bb36258222dceb19da52105",
+    "settings.json": "3705d80682f75354a35607c175995a7912671fe81130125c2f43c21cbd5afc4c"
+   },
+   "final": {
+    "NA_ButlerLibrary_11x7.fbx": "a9b85b3c44e3c74f1735ded865b8981e674ed36cfffada8138027b2e84a2fe0d",
+    "NA_ButlerLibrary_11x7_BaseColor.png": "6f12ef215732defb57475f2fac8e930d477a15d701c52c445de4d96f38566278",
+    "NA_ButlerLibrary_11x7_ControlMask.png": "b8076196b31343069fd8d3afd7611694410f9e05b67a8b96157b47bf76a9ef3c",
+    "NA_ButlerLibrary_11x7_Emissive.png": "b16e0cbc6b7da099a522fa557f6ac8de5617cfe33cc4dfad339eabbf87b97ec7",
+    "NA_ButlerLibrary_11x7_Gls.fbx": "484f4bdc64b9fac0f1a7032d0b5ea0fbb22684dadeab190a01a9bab60fc3bce8",
+    "NA_ButlerLibrary_11x7_Gra.fbx": "088c170b5d701152583b77e9f8156fdcc9b67068e4b66e4572d017d8e36c0791",
+    "NA_ButlerLibrary_11x7_LOD1.fbx": "befb869d095f2b906025894de952671ac8e112bc6de608f0b6e75740d6fe0093",
+    "NA_ButlerLibrary_11x7_LOD1_Gls.fbx": "763b12d5dc791ba29512c63a6308473383924c166d225d28d95361ad1c4054cc",
+    "NA_ButlerLibrary_11x7_LOD1_Gra.fbx": "3e7fd4e28dd41a605156cc507d48a588190ece1300c19b0ff988956ce28a917d",
+    "NA_ButlerLibrary_11x7_LOD1_Win.fbx": "9cff7cbaff87bbb53190e964a0e62e2abe078753dfaba758986e4ea06b4796fe",
+    "NA_ButlerLibrary_11x7_LOD2.fbx": "0949d0f1c94b54fbabb27ca7d3f3465df2ff9df25d8cdebad87ccbc169ac48e1",
+    "NA_ButlerLibrary_11x7_LOD2_BaseColor.png": "3a94172b6cf2b1bc8913158db16227d11242d3bc7da3cbe0777f8005ae7ffc8b",
+    "NA_ButlerLibrary_11x7_LOD2_ControlMask.png": "9c23133f0834af11c6fde34875fe1ce78df45008172d1cf446e33acd10731793",
+    "NA_ButlerLibrary_11x7_LOD2_Emissive.png": "7f039723c18fa5c5c5c7a3c94f7804a882f8de7608b2577d6496c222691ededb",
+    "NA_ButlerLibrary_11x7_LOD2_Gra.fbx": "305dd5e9a075cfdcccc391fab8b626dda7bb05f9e900cd1aea66e9fb62efa5aa",
+    "NA_ButlerLibrary_11x7_LOD2_MaskMap.png": "09eec0e13773986dd3952a5059507db9c8f96e733bdd7ae3756d7d5219413557",
+    "NA_ButlerLibrary_11x7_LOD2_Normal.png": "3ca58603f0d4570e721cd264c7db68fa5961ce2c903c0efce9996369ac94faae",
+    "NA_ButlerLibrary_11x7_LOD2_Win.fbx": "8ad1cc2c57997d89415d8277f9badc3d90432488da782a228298b302ca63592b",
+    "NA_ButlerLibrary_11x7_MaskMap.png": "33780507f5052e97a789e70b7b748ad1cf7df76e4a02d9507e3e44bf2008965d",
+    "NA_ButlerLibrary_11x7_Normal.png": "baab811ce5d3a1ae2f90a0981a21b5db734cb481bc3fcbf749c7e28571f7aac6",
+    "NA_ButlerLibrary_11x7_Win.fbx": "e773e491a669cf9deeda213f463f5020fad80c7bb233809f005afcfcf9736716",
+    "settings.json": "3705d80682f75354a35607c175995a7912671fe81130125c2f43c21cbd5afc4c"
+   },
+   "patches": {
+    "NA_ButlerLibrary_11x7.fbx": {
+     "delta_sha256": "af1409c9a21b0cf16f1dc444169f18b3395a6cd8512b154ab69b6780713fbe9d",
+     "delta_bytes": 1588654,
+     "bytes": 2191068
+    },
+    "NA_ButlerLibrary_11x7_BaseColor.png": {
+     "delta_sha256": "d4195122807c1f014fa1f979b990fcaf84f58fa270a42f4cc78b4be970498e20",
+     "delta_bytes": 1222062,
+     "bytes": 3121687
+    },
+    "NA_ButlerLibrary_11x7_ControlMask.png": {
+     "delta_sha256": "26a651a9ca1d3fb6996800982f64eb2f87c2a752cf3b7a84cb38a8247398164b",
+     "delta_bytes": 5162,
+     "bytes": 79060
+    },
+    "NA_ButlerLibrary_11x7_Emissive.png": {
+     "delta_sha256": "8c408fd54fb6ad04f2c36287b7d8fec1c2197492bf37621ceb02e630b77396c2",
+     "delta_bytes": 2195,
+     "bytes": 76039
+    },
+    "NA_ButlerLibrary_11x7_Gls.fbx": {
+     "delta_sha256": "d6bc58924522734967076b64b1bd2f80c94c531d56e2d594abca78f567638bdf",
+     "delta_bytes": 4398,
+     "bytes": 13260
+    },
+    "NA_ButlerLibrary_11x7_LOD1.fbx": {
+     "delta_sha256": "472cadc4a503e14f70bd40742702865e2b66c8f5baf165ac362a1da8a1e4827a",
+     "delta_bytes": 822864,
+     "bytes": 1273804
+    },
+    "NA_ButlerLibrary_11x7_LOD1_Gls.fbx": {
+     "delta_sha256": "5b1854b5f6372618d7fd84dcf8d1ea36f29c0fe9143b70881e246e0e19719037",
+     "delta_bytes": 4403,
+     "bytes": 13276
+    },
+    "NA_ButlerLibrary_11x7_LOD1_Win.fbx": {
+     "delta_sha256": "884e9714aee5a839d2a4b2fd61a89220efa1b0824b22e62109ad5225da1717af",
+     "delta_bytes": 19683,
+     "bytes": 38732
+    },
+    "NA_ButlerLibrary_11x7_LOD2.fbx": {
+     "delta_sha256": "2df439b821ea7c8909834305de2260504618d6e18a6d393ace058757dd04074a",
+     "delta_bytes": 19314,
+     "bytes": 36476
+    },
+    "NA_ButlerLibrary_11x7_LOD2_BaseColor.png": {
+     "delta_sha256": "8f22076ae1baf49da24fc48bab60eba27bd13d7b43585c98b2a70655b3f085c7",
+     "delta_bytes": 464446,
+     "bytes": 477270
+    },
+    "NA_ButlerLibrary_11x7_LOD2_ControlMask.png": {
+     "delta_sha256": "96d3b1d0883e98c75abdf3c7ce8bc8e916b2fe25acd9fa92abb4c0ff99e6f72c",
+     "delta_bytes": 12668,
+     "bytes": 17209
+    },
+    "NA_ButlerLibrary_11x7_LOD2_Emissive.png": {
+     "delta_sha256": "db59c1cdcec75ee43851eb6f66325fdbcd5f7c74cdb80afdb0b4c4dbd4919af9",
+     "delta_bytes": 6236,
+     "bytes": 11028
+    },
+    "NA_ButlerLibrary_11x7_LOD2_MaskMap.png": {
+     "delta_sha256": "4506968b295ed801f0295139ce10937181153aebd55b46362354bcc643e3dd61",
+     "delta_bytes": 15786,
+     "bytes": 20877
+    },
+    "NA_ButlerLibrary_11x7_LOD2_Normal.png": {
+     "delta_sha256": "67ca61987c41d8102f6a481bcb2b2aa5b5244edf39bd520a30608ea2dc9287cd",
+     "delta_bytes": 89861,
+     "bytes": 94274
+    },
+    "NA_ButlerLibrary_11x7_LOD2_Win.fbx": {
+     "delta_sha256": "1248fb895bf66beb100cb04e952c8d7301e833a7f88b8ee42dec685f607e25a7",
+     "delta_bytes": 19936,
+     "bytes": 38444
+    },
+    "NA_ButlerLibrary_11x7_MaskMap.png": {
+     "delta_sha256": "b58bbfd539357818a8990c65e072a909a74fd05423a98e6f6dfcddb88bda368e",
+     "delta_bytes": 21319,
+     "bytes": 93096
+    },
+    "NA_ButlerLibrary_11x7_Normal.png": {
+     "delta_sha256": "301fcf8eaa55b9e60fba568e63f94d0d5c627b05d821a8c203bebb98605dd33b",
+     "delta_bytes": 641283,
+     "bytes": 1188704
+    },
+    "NA_ButlerLibrary_11x7_Win.fbx": {
+     "delta_sha256": "73cdc4673d693a19042a79f90aaa59596ea6b2b09f99c9c96d3b43e336f84aad",
+     "delta_bytes": 19606,
+     "bytes": 38716
+    }
+   },
+   "removed": []
+  }
+ }
+}

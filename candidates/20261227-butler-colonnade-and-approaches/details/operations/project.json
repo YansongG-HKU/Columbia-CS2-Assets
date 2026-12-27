@@ -1,0 +1,238 @@
+{
+ "atlas": {
+  "side": 1024,
+  "px_m": 3.0007,
+  "charts": 235,
+  "gutter_px": 6,
+  "occupied_height": 1024,
+  "texels_min": 6,
+  "empty_triangles": 0,
+  "actual": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "texels_min_half": 6,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "moved": 0,
+  "minimum_texels": 6,
+  "live": 468243
+ },
+ "nearest": 10496,
+ "projection": {
+  "attic": {
+   "samples": 122698,
+   "fallback": 1230,
+   "m_p50_90_99": [
+    0.05,
+    0.050004,
+    0.495004
+   ]
+  },
+  "band": {
+   "samples": 21255,
+   "fallback": 6445,
+   "m_p50_90_99": [
+    0.119993,
+    1.563262,
+    2.080864
+   ]
+  },
+  "base": {
+   "samples": 15282,
+   "fallback": 28,
+   "m_p50_90_99": [
+    3e-06,
+    0.180006,
+    0.319908
+   ]
+  },
+  "border": {
+   "samples": 1896,
+   "fallback": 0,
+   "m_p50_90_99": [
+    4e-06,
+    0.040004,
+    0.040004
+   ]
+  },
+  "column": {
+   "samples": 13160,
+   "fallback": 1679,
+   "m_p50_90_99": [
+    0.046382,
+    0.133266,
+    0.459197
+   ]
+  },
+  "cornice": {
+   "samples": 7260,
+   "fallback": 992,
+   "m_p50_90_99": [
+    6e-06,
+    0.38802,
+    1.113627
+   ]
+  },
+  "door": {
+   "samples": 10768,
+   "fallback": 23,
+   "m_p50_90_99": [
+    2e-06,
+    0.22,
+    0.22
+   ]
+  },
+  "foot": {
+   "samples": 53040,
+   "fallback": 481,
+   "m_p50_90_99": [
+    3e-06,
+    5e-06,
+    8e-06
+   ]
+  },
+  "parapet": {
+   "samples": 7216,
+   "fallback": 6,
+   "m_p50_90_99": [
+    7e-06,
+    0.050006,
+    0.052005
+   ]
+  },
+  "penthouse": {
+   "samples": 13092,
+   "fallback": 64,
+   "m_p50_90_99": [
+    2e-06,
+    0.2,
+    0.200005
+   ]
+  },
+  "pier": {
+   "samples": 6688,
+   "fallback": 76,
+   "m_p50_90_99": [
+    2e-06,
+    0.079999,
+    0.359996
+   ]
+  },
+  "plant": {
+   "samples": 926,
+   "fallback": 0,
+   "m_p50_90_99": [
+    3e-06,
+    6e-06,
+    7e-06
+   ]
+  },
+  "slope": {
+   "samples": 6044,
+   "fallback": 414,
+   "m_p50_90_99": [
+    4e-06,
+    6e-06,
+    1.31252
+   ]
+  },
+  "turf": {
+   "samples": 624,
+   "fallback": 0,
+   "m_p50_90_99": [
+    1e-06,
+    2e-06,
+    3e-06
+   ]
+  },
+  "wall": {
+   "samples": 184238,
+   "fallback": 10462,
+   "m_p50_90_99": [
+    3e-06,
+    0.280005,
+    0.45
+   ]
+  },
+  "wing": {
+   "samples": 4056,
+   "fallback": 1488,
+   "m_p50_90_99": [
+    0.020001,
+    0.320004,
+    1.132519
+   ]
+  }
+ },
+ "body": {
+  "before": 500,
+  "after": 500,
+  "before_topology": {
+   "open_edges": 28,
+   "multiple_owners": 3,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 251,
+   "multiple_owners": 3,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "0e6884038acbdff7a2e009616b37d9de731676cc217c033544059ced009d862c",
+  "after_sha": "0949d0f1c94b54fbabb27ca7d3f3465df2ff9df25d8cdebad87ccbc169ac48e1",
+  "delta_bytes": -39536
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "3a94172b6cf2b1bc8913158db16227d11242d3bc7da3cbe0777f8005ae7ffc8b",
+   "bytes": 477270,
+   "delta": -120114
+  },
+  "ControlMask": {
+   "sha": "9c23133f0834af11c6fde34875fe1ce78df45008172d1cf446e33acd10731793",
+   "bytes": 17209,
+   "delta": -186529
+  },
+  "MaskMap": {
+   "sha": "09eec0e13773986dd3952a5059507db9c8f96e733bdd7ae3756d7d5219413557",
+   "bytes": 20877,
+   "delta": -149457
+  },
+  "Normal": {
+   "sha": "3ca58603f0d4570e721cd264c7db68fa5961ce2c903c0efce9996369ac94faae",
+   "bytes": 94274,
+   "delta": -205612
+  },
+  "Emissive": {
+   "sha": "7f039723c18fa5c5c5c7a3c94f7804a882f8de7608b2577d6496c222691ededb",
+   "bytes": 11028,
+   "delta": -5943
+  }
+ }
+}

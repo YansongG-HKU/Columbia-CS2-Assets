@@ -1,0 +1,153 @@
+{
+ "asset": "Columbia/ButlerLibrary",
+ "scope": "Opaque body horizontal bar screen, 37 points, 4 directions. Does not establish a detached assembly or justify deletion.",
+ "levels": [
+  {
+   "candidates": 483,
+   "marks": [
+    {
+     "start_face": 11500,
+     "count": 10,
+     "low": [
+      -29.85,
+      -23.05,
+      28.7
+     ],
+     "high": [
+      29.85,
+      -22.5,
+      28.9
+     ],
+     "fraction_open_24cm": 0.8649,
+     "median_below_m": 2.62,
+     "matching_at_lower_z": [],
+     "span_m": 59.7
+    },
+    {
+     "start_face": 0,
+     "count": 12,
+     "low": [
+      -29.77,
+      -24.54,
+      1.15
+     ],
+     "high": [
+      29.77,
+      -24.5,
+      1.19
+     ],
+     "fraction_open_24cm": 0.973,
+     "median_below_m": 0.65,
+     "matching_at_lower_z": [],
+     "span_m": 59.54
+    },
+    {
+     "start_face": 12,
+     "count": 12,
+     "low": [
+      -29.77,
+      -24.54,
+      2.39
+     ],
+     "high": [
+      29.77,
+      -24.5,
+      2.43
+     ],
+     "fraction_open_24cm": 0.9189,
+     "median_below_m": 0.58,
+     "matching_at_lower_z": [
+      1.15,
+      1.77
+     ],
+     "span_m": 59.54
+    },
+    {
+     "start_face": 18,
+     "count": 12,
+     "low": [
+      -29.77,
+      -24.54,
+      3.01
+     ],
+     "high": [
+      29.77,
+      -24.5,
+      3.05
+     ],
+     "fraction_open_24cm": 0.9189,
+     "median_below_m": 0.58,
+     "matching_at_lower_z": [
+      1.15,
+      1.77,
+      2.39
+     ],
+     "span_m": 59.54
+    },
+    {
+     "start_face": 34290,
+     "count": 12,
+     "low": [
+      -2.1,
+      27.0,
+      4.6
+     ],
+     "high": [
+      2.1,
+      27.625,
+      4.9
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 0.7,
+     "matching_at_lower_z": [],
+     "span_m": 4.2
+    }
+   ]
+  },
+  {
+   "candidates": 475,
+   "marks": [
+    {
+     "start_face": 4016,
+     "count": 10,
+     "low": [
+      -29.85,
+      -23.05,
+      28.7
+     ],
+     "high": [
+      29.85,
+      -22.5,
+      28.9
+     ],
+     "fraction_open_24cm": 0.8649,
+     "median_below_m": 2.62,
+     "matching_at_lower_z": [],
+     "span_m": 59.7
+    },
+    {
+     "start_face": 15002,
+     "count": 12,
+     "low": [
+      -2.1,
+      27.0,
+      4.6
+     ],
+     "high": [
+      2.1,
+      27.625,
+      4.9
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 0.7,
+     "matching_at_lower_z": [],
+     "span_m": 4.2
+    }
+   ]
+  },
+  {
+   "candidates": 0,
+   "marks": []
+  }
+ ]
+}
