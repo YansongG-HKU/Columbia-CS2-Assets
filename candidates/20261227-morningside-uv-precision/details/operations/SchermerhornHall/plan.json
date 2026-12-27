@@ -1,0 +1,46 @@
+{
+ "verified": true,
+ "issues": 0,
+ "source": "uvPlanB",
+ "settings": [
+  {
+   "island": 8,
+   "iteration": 17,
+   "join": 0,
+   "score": 1.68212890625
+  },
+  {
+   "island": 14,
+   "iteration": 15,
+   "join": 0,
+   "score": 0.60107421875
+  }
+ ],
+ "projection": [
+  {
+   "tier": 1,
+   "sampled_m2": 846.9745559,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 4.209114168318706e-09
+  },
+  {
+   "tier": 2,
+   "sampled_m2": 840.3744767,
+   "unmatched_m2": 3.3856132,
+   "old_different_m2": 19.9483276,
+   "new_different_m2": 19.9483276,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 66.8835597,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 7.681968173300913e-05
+  }
+ ],
+ "max_change_px_4096": 1.68212890625
+}

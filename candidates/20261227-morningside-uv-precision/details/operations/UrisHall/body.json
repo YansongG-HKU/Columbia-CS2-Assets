@@ -1,0 +1,70 @@
+{
+ "total": 10496,
+ "touched": 5234,
+ "unique": 192,
+ "slots": {
+  "20x20": 140,
+  "20x444": 2,
+  "20x172": 4,
+  "20x764": 22,
+  "20x36": 22,
+  "36x20": 2
+ },
+ "padding": 6,
+ "levels": {
+  "0": {
+   "adjusted": 3056,
+   "tangent_max_abs": 0,
+   "after": "5c162125634087f044e5a4b021efe11a51a55381d5c19a1325758de20b7710c9",
+   "before": "02ddcda83a267334cc6d2fac8de118a1fa0e08ef539cce5ab576ddebc78f1627"
+  },
+  "1": {
+   "adjusted": 2178,
+   "tangent_max_abs": 0,
+   "after": "32625516db3a334b4f8173a2638e4566c7b6559acbb8d76586e800e0c13000a3",
+   "before": "6e6ee0495eff8d9acdbee707ed4d63f7398cba179b2cf44dd17790cd20973458"
+  }
+ },
+ "colors": {
+  "BaseColor": {
+   "p95": 0.3973,
+   "max": 1.866,
+   "affected": 0,
+   "max_mean": 0.5567,
+   "worst_donor_px": 778.156,
+   "delta_bytes": -361732
+  },
+  "ControlMask": {
+   "p95": 0.0,
+   "max": 0.0,
+   "affected": 0,
+   "max_mean": 0.0,
+   "worst_donor_px": 1.618,
+   "delta_bytes": 182
+  },
+  "MaskMap": {
+   "p95": 0.0,
+   "max": 0.0,
+   "affected": 0,
+   "max_mean": 0.0,
+   "worst_donor_px": 4.302,
+   "delta_bytes": 290
+  },
+  "Normal": {
+   "p95": 0.2666,
+   "max": 1.1159,
+   "affected": 0,
+   "max_mean": 0.4372,
+   "worst_donor_px": 778.156,
+   "delta_bytes": -335553
+  },
+  "Emissive": {
+   "p95": 0.0,
+   "max": 0.0,
+   "affected": 0,
+   "max_mean": 0.0,
+   "worst_donor_px": 1.618,
+   "delta_bytes": 92
+  }
+ }
+}

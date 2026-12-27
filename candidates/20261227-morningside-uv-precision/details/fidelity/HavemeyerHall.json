@@ -1,0 +1,432 @@
+{
+ "fbx": {
+  "NA_HavemeyerHall_8x8.fbx": {
+   "role": "body",
+   "triangles": 72504,
+   "edited": 55210,
+   "risk_before": 55210,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.99410091759637
+  },
+  "NA_HavemeyerHall_8x8_LOD1.fbx": {
+   "role": "body",
+   "triangles": 40260,
+   "edited": 27820,
+   "risk_before": 27820,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.99410091759637
+  },
+  "NA_HavemeyerHall_8x8_LOD1_Win.fbx": {
+   "role": "Win",
+   "triangles": 939,
+   "edited": 78,
+   "risk_before": 9,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.00023937225341796875,
+   "before": {
+    "n": 939,
+    "risky": 9,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 7.826038106450996e-08
+    },
+    "simulated": {
+     "zero": 3,
+     "small": 3,
+     "intersections": 6,
+     "max_overlap": 2.38419e-07,
+     "min_area": 0.0
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 939,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 7.826038106450996e-08
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 8.940696716308602e-08
+    },
+    "coincident": 0
+   }
+  },
+  "NA_HavemeyerHall_8x8_LOD2.fbx": {
+   "role": "body",
+   "triangles": 500,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0
+  },
+  "NA_HavemeyerHall_8x8_LOD2_Win.fbx": {
+   "role": "Win",
+   "triangles": 1024,
+   "edited": 128,
+   "risk_before": 16,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.00023937225341796875,
+   "before": {
+    "n": 1024,
+    "risky": 16,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.2685131828570328e-09
+    },
+    "simulated": {
+     "zero": 9,
+     "small": 10,
+     "intersections": 9,
+     "max_overlap": 2.38419e-07,
+     "min_area": 0.0
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 1024,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.2685131828570328e-09
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 4.06e-10,
+     "min_area": 7.97444954514502e-09
+    },
+    "coincident": 0
+   }
+  },
+  "NA_HavemeyerHall_8x8_Win.fbx": {
+   "role": "Win",
+   "triangles": 939,
+   "edited": 78,
+   "risk_before": 9,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.00023937225341796875,
+   "before": {
+    "n": 939,
+    "risky": 9,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 7.826038106450996e-08
+    },
+    "simulated": {
+     "zero": 3,
+     "small": 3,
+     "intersections": 6,
+     "max_overlap": 2.38419e-07,
+     "min_area": 0.0
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 939,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 7.826038106450996e-08
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 8.940696716308602e-08
+    },
+    "coincident": 0
+   }
+  }
+ },
+ "maps": {
+  "NA_HavemeyerHall_8x8_BaseColor.png": {
+   "level0_pixel_changes": 2925120,
+   "dimensions": [
+    4096,
+    4096,
+    3
+   ],
+   "mode": "RGB",
+   "changed": {
+    "n": 830300,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.2757523,
+    "p95": 0.344915,
+    "maximum": 0.497655
+   },
+   "half_vs_native_before": {
+    "n": 830300,
+    "over1": 82301,
+    "over3": 26793,
+    "over8": 5688,
+    "mean": 0.4860974,
+    "p95": 2.132241,
+    "maximum": 38.750984
+   },
+   "half_vs_native_after": {
+    "n": 830300,
+    "over1": 2647,
+    "over3": 712,
+    "over8": 204,
+    "mean": 0.2946822,
+    "p95": 0.386628,
+    "maximum": 20.529621
+   },
+   "stationary": {
+    "n": 297340,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_HavemeyerHall_8x8_ControlMask.png": {
+   "level0_pixel_changes": 204424,
+   "dimensions": [
+    4096,
+    4096,
+    4
+   ],
+   "mode": "RGBA",
+   "changed": {
+    "n": 830300,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_before": {
+    "n": 830300,
+    "over1": 20,
+    "over3": 20,
+    "over8": 20,
+    "mean": 0.000288,
+    "p95": 0.0,
+    "maximum": 11.973877
+   },
+   "half_vs_native_after": {
+    "n": 830300,
+    "over1": 20,
+    "over3": 20,
+    "over8": 20,
+    "mean": 0.0002238,
+    "p95": 0.0,
+    "maximum": 9.307251
+   },
+   "stationary": {
+    "n": 297340,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_HavemeyerHall_8x8_MaskMap.png": {
+   "level0_pixel_changes": 916992,
+   "dimensions": [
+    4096,
+    4096,
+    4
+   ],
+   "mode": "RGBA",
+   "changed": {
+    "n": 830300,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_before": {
+    "n": 830300,
+    "over1": 20,
+    "over3": 0,
+    "over8": 0,
+    "mean": 3.61e-05,
+    "p95": 0.0,
+    "maximum": 1.502604
+   },
+   "half_vs_native_after": {
+    "n": 830300,
+    "over1": 20,
+    "over3": 0,
+    "over8": 0,
+    "mean": 2.81e-05,
+    "p95": 0.0,
+    "maximum": 1.167969
+   },
+   "stationary": {
+    "n": 297340,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_HavemeyerHall_8x8_Normal.png": {
+   "level0_pixel_changes": 1180702,
+   "dimensions": [
+    4096,
+    4096,
+    3
+   ],
+   "mode": "RGB",
+   "changed": {
+    "n": 830300,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0235464,
+    "p95": 0.231014,
+    "maximum": 0.499105
+   },
+   "half_vs_native_before": {
+    "n": 830300,
+    "over1": 14149,
+    "over3": 102,
+    "over8": 0,
+    "mean": 0.0615325,
+    "p95": 0.483421,
+    "maximum": 3.929308
+   },
+   "half_vs_native_after": {
+    "n": 830300,
+    "over1": 95,
+    "over3": 4,
+    "over8": 0,
+    "mean": 0.0244271,
+    "p95": 0.235407,
+    "maximum": 3.842256
+   },
+   "stationary": {
+    "n": 297340,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_HavemeyerHall_8x8_Emissive.png": {
+   "level0_pixel_changes": 800,
+   "dimensions": [
+    4096,
+    4096,
+    4
+   ],
+   "mode": "RGBA",
+   "changed": {
+    "n": 830300,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_before": {
+    "n": 830300,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_after": {
+    "n": 830300,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "stationary": {
+    "n": 297340,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  }
+ },
+ "projection": [
+  {
+   "tier": 1,
+   "sampled_m2": 1332.4906986,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 1.4057642827580707e-09
+  },
+  {
+   "tier": 2,
+   "sampled_m2": 1328.955499,
+   "unmatched_m2": 0.0588411,
+   "old_different_m2": 13.6189788,
+   "new_different_m2": 13.6189788,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 88.5468691,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 4.168706053014892e-05
+  }
+ ],
+ "scope": "Blender readback; identical positions, indices, normals, units and PNG references. Bilinear level-zero samples at 10 barycentric positions per face. Errors are max channel absolute deltas on 0..255. sRGB filtered in linear light. Half precision is a robustness simulation."
+}

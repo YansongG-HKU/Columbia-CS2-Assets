@@ -1,0 +1,92 @@
+{
+ "asset": "Columbia/PupinHall",
+ "scope": "Opaque body horizontal bar screen, 37 points, 4 directions. Does not establish a detached assembly or justify deletion.",
+ "levels": [
+  {
+   "candidates": 93,
+   "marks": [
+    {
+     "start_face": 1110,
+     "count": 12,
+     "low": [
+      -13.9,
+      6.0,
+      48.5
+     ],
+     "high": [
+      -13.405,
+      9.9,
+      48.7
+     ],
+     "fraction_open_24cm": 0.8649,
+     "median_below_m": 47.7,
+     "matching_at_lower_z": [],
+     "span_m": 3.9
+    },
+    {
+     "start_face": 1224,
+     "count": 12,
+     "low": [
+      13.505,
+      6.0,
+      48.5
+     ],
+     "high": [
+      14.0,
+      9.9,
+      48.7
+     ],
+     "fraction_open_24cm": 0.8649,
+     "median_below_m": 47.7,
+     "matching_at_lower_z": [],
+     "span_m": 3.9
+    }
+   ]
+  },
+  {
+   "candidates": 93,
+   "marks": [
+    {
+     "start_face": 222,
+     "count": 12,
+     "low": [
+      -13.9,
+      6.0,
+      48.5
+     ],
+     "high": [
+      -13.405,
+      9.9,
+      48.7
+     ],
+     "fraction_open_24cm": 0.8649,
+     "median_below_m": 47.7,
+     "matching_at_lower_z": [],
+     "span_m": 3.9
+    },
+    {
+     "start_face": 258,
+     "count": 12,
+     "low": [
+      13.505,
+      6.0,
+      48.5
+     ],
+     "high": [
+      14.0,
+      9.9,
+      48.7
+     ],
+     "fraction_open_24cm": 0.8649,
+     "median_below_m": 47.7,
+     "matching_at_lower_z": [],
+     "span_m": 3.9
+    }
+   ]
+  },
+  {
+   "candidates": 1,
+   "marks": []
+  }
+ ]
+}

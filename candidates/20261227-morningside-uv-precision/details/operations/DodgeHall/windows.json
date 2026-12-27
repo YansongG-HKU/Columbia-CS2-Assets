@@ -1,0 +1,173 @@
+{
+ "role": "Win",
+ "source": "uvPlanR",
+ "levels": {
+  "NA_DodgeHall_9x5_Win.fbx": {
+   "source": "6dd68734ef4df8f76efe166e2d068ff391de103e08dc91f1add912557cf88832",
+   "changes": 13,
+   "loops": 39,
+   "max_displacement": 9.113550186157227e-05,
+   "before": {
+    "n": 492,
+    "risky": 2,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.3850078580144327e-06
+    },
+    "simulated": {
+     "zero": 2,
+     "small": 2,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 492,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.3850077940655865e-06
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 4.529953002929687e-06
+    },
+    "coincident": 0
+   },
+   "new": "520f8067d4592d48b4f9f80b75cb13d6e5895db7072b5924245b54c1ddeaa95d"
+  },
+  "NA_DodgeHall_9x5_LOD1_Win.fbx": {
+   "source": "57a0914bf4ce2e326788e89ea43c20bf5812dbcdca07c9da93f3d69bf640a55d",
+   "changes": 13,
+   "loops": 39,
+   "max_displacement": 9.113550186157227e-05,
+   "before": {
+    "n": 492,
+    "risky": 2,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.3850078580144327e-06
+    },
+    "simulated": {
+     "zero": 2,
+     "small": 2,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 492,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.3850077940655865e-06
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 4.529953002929687e-06
+    },
+    "coincident": 0
+   },
+   "new": "15d9b83b8399f142c03dd4c05121eb34ccba113adfa984c5b1f366474900de42"
+  },
+  "NA_DodgeHall_9x5_LOD2_Win.fbx": {
+   "source": "dbcaee3e11e0d0930e5a1beb8cb1f6ef9ab89f4d944dd15ed8d19551fa9da0ce",
+   "changes": 13,
+   "loops": 39,
+   "max_displacement": 9.113550186157227e-05,
+   "before": {
+    "n": 492,
+    "risky": 2,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.3850078580144327e-06
+    },
+    "simulated": {
+     "zero": 2,
+     "small": 2,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 492,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.3850077940655865e-06
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 4.529953002929687e-06
+    },
+    "coincident": 0
+   },
+   "new": "75db57b36dab36c636afea9186245792ed454d91d778ec772eb03daa8131a0d3"
+  }
+ },
+ "projection": [
+  {
+   "tier": 1,
+   "sampled_m2": 737.8504549,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 3.3950620093037287e-12
+  },
+  {
+   "tier": 2,
+   "sampled_m2": 737.8504709,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 4.75308681302522e-12
+  }
+ ]
+}

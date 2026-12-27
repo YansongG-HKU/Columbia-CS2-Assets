@@ -1,0 +1,308 @@
+{
+ "asset": "Columbia/FayerweatherHall",
+ "scope": "Opaque body horizontal bar screen, 37 points, 4 directions. Does not establish a detached assembly or justify deletion.",
+ "levels": [
+  {
+   "candidates": 50,
+   "marks": [
+    {
+     "start_face": 273,
+     "count": 12,
+     "low": [
+      -12.4,
+      -7.805,
+      23.3
+     ],
+     "high": [
+      12.4,
+      -7.2,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 24.8
+    },
+    {
+     "start_face": 2229,
+     "count": 12,
+     "low": [
+      -12.4,
+      10.2,
+      23.3
+     ],
+     "high": [
+      12.4,
+      10.805,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 24.8
+    },
+    {
+     "start_face": 9681,
+     "count": 12,
+     "low": [
+      -23.305,
+      -6.7,
+      23.3
+     ],
+     "high": [
+      -22.7,
+      10.1,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 16.8
+    },
+    {
+     "start_face": 15207,
+     "count": 12,
+     "low": [
+      22.7,
+      -6.9,
+      23.3
+     ],
+     "high": [
+      23.305,
+      9.9,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 16.8
+    },
+    {
+     "start_face": 6285,
+     "count": 12,
+     "low": [
+      -22.8,
+      -7.205,
+      23.3
+     ],
+     "high": [
+      -12.2,
+      -6.6,
+      23.5
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 10.6
+    },
+    {
+     "start_face": 7851,
+     "count": 12,
+     "low": [
+      -22.8,
+      10.0,
+      23.3
+     ],
+     "high": [
+      -12.2,
+      10.605,
+      23.5
+     ],
+     "fraction_open_24cm": 0.9189,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 10.6
+    },
+    {
+     "start_face": 12075,
+     "count": 12,
+     "low": [
+      12.2,
+      -7.405,
+      23.3
+     ],
+     "high": [
+      22.8,
+      -6.8,
+      23.5
+     ],
+     "fraction_open_24cm": 0.9189,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 10.6
+    },
+    {
+     "start_face": 13641,
+     "count": 12,
+     "low": [
+      12.2,
+      9.8,
+      23.3
+     ],
+     "high": [
+      22.8,
+      10.405,
+      23.5
+     ],
+     "fraction_open_24cm": 0.9189,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 10.6
+    }
+   ]
+  },
+  {
+   "candidates": 50,
+   "marks": [
+    {
+     "start_face": 129,
+     "count": 12,
+     "low": [
+      -12.4,
+      -7.805,
+      23.3
+     ],
+     "high": [
+      12.4,
+      -7.2,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 24.8
+    },
+    {
+     "start_face": 1095,
+     "count": 12,
+     "low": [
+      -12.4,
+      10.2,
+      23.3
+     ],
+     "high": [
+      12.4,
+      10.805,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 24.8
+    },
+    {
+     "start_face": 4557,
+     "count": 12,
+     "low": [
+      -23.305,
+      -6.7,
+      23.3
+     ],
+     "high": [
+      -22.7,
+      10.1,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 16.8
+    },
+    {
+     "start_face": 7449,
+     "count": 12,
+     "low": [
+      22.7,
+      -6.9,
+      23.3
+     ],
+     "high": [
+      23.305,
+      9.9,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 16.8
+    },
+    {
+     "start_face": 2955,
+     "count": 12,
+     "low": [
+      -22.8,
+      -7.205,
+      23.3
+     ],
+     "high": [
+      -12.2,
+      -6.6,
+      23.5
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 10.6
+    },
+    {
+     "start_face": 3747,
+     "count": 12,
+     "low": [
+      -22.8,
+      10.0,
+      23.3
+     ],
+     "high": [
+      -12.2,
+      10.605,
+      23.5
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 10.6
+    },
+    {
+     "start_face": 5865,
+     "count": 12,
+     "low": [
+      12.2,
+      -7.405,
+      23.3
+     ],
+     "high": [
+      22.8,
+      -6.8,
+      23.5
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 10.6
+    },
+    {
+     "start_face": 6657,
+     "count": 12,
+     "low": [
+      12.2,
+      9.8,
+      23.3
+     ],
+     "high": [
+      22.8,
+      10.405,
+      23.5
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 11.75,
+     "matching_at_lower_z": [],
+     "span_m": 10.6
+    }
+   ]
+  },
+  {
+   "candidates": 5,
+   "marks": []
+  }
+ ]
+}

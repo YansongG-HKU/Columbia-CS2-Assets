@@ -1,0 +1,173 @@
+{
+ "role": "Win",
+ "source": "uvPlanR",
+ "levels": {
+  "NA_LernerHallTrial_9x9_Win.fbx": {
+   "source": "02d9c54af0a87f2e5597696654af56737daf3d709a1eab9588f62f7a1976431d",
+   "changes": 4,
+   "loops": 12,
+   "max_displacement": 0.00018596649169921875,
+   "before": {
+    "n": 950,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.2443990272004157e-05
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.2516975402832036e-05
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 950,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.2443990178301317e-05
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.2516975402832036e-05
+    },
+    "coincident": 0
+   },
+   "new": "b6ff8bd3024cc826c5f13ec54f4467b2e4781e6cbba0d2d68b796f9384f50b67"
+  },
+  "NA_LernerHallTrial_9x9_LOD1_Win.fbx": {
+   "source": "535b6ab3e3fb0014edb0a6c0322fe7379c4b4aa793a31d29481a52377fba5bae",
+   "changes": 4,
+   "loops": 12,
+   "max_displacement": 0.00018596649169921875,
+   "before": {
+    "n": 950,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.2443990272004157e-05
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.2516975402832036e-05
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 950,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.2443990178301317e-05
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.2516975402832036e-05
+    },
+    "coincident": 0
+   },
+   "new": "a0a4ea2451d6e7aa90bb10f049630efb1d6f6a19de0de9d48d06f9e608470113"
+  },
+  "NA_LernerHallTrial_9x9_LOD2_Win.fbx": {
+   "source": "e7dc63acca7aea2b38785948a627bfd58e71f656650117d1b52d74a43ca2355d",
+   "changes": 10,
+   "loops": 30,
+   "max_displacement": 0.00018596649169921875,
+   "before": {
+    "n": 1153,
+    "risky": 2,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 2.2e-11,
+     "min_area": 4.8299547472652193e-08
+    },
+    "simulated": {
+     "zero": 2,
+     "small": 2,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 1153,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 2.2e-11,
+     "min_area": 4.829954747265217e-08
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 5.960464477539061e-08
+    },
+    "coincident": 0
+   },
+   "new": "9a0e3d0319e4e2b679169036a3e8b0630286bd41970fe14f1197e1f57fcc489e"
+  }
+ },
+ "projection": [
+  {
+   "tier": 1,
+   "sampled_m2": 1746.6518569,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 6.545874953189923e-12
+  },
+  {
+   "tier": 2,
+   "sampled_m2": 1746.6518878,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 4.530214847697778e-08
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "body_only": true,
+ "note": "Broad phase + triangle separating axes. Above z=0.01 in local metres. Includes unsupported trim, contained surfaces, deliberate offsets, and touching only through auxiliary layers. Areas count both visible and hidden triangle surfaces.",
+ "levels": [
+  [
+   {
+    "projected_separation_m": 0.001,
+    "groups": 3,
+    "above": 2,
+    "high_big": 2,
+    "high_summed_m2": 22.6144,
+    "largest": [
+     {
+      "first": 2855,
+      "faces": 132,
+      "area_m2": 11.30722,
+      "lo": [
+       -4.37,
+       -8.1,
+       14.8
+      ],
+      "hi": [
+       -2.23,
+       -7.81,
+       18.15
+      ]
+     },
+     {
+      "first": 2657,
+      "faces": 132,
+      "area_m2": 11.30721,
+      "lo": [
+       2.23,
+       -8.1,
+       14.8
+      ],
+      "hi": [
+       4.37,
+       -7.81,
+       18.15
+      ]
+     }
+    ]
+   },
+   {
+    "projected_separation_m": 0.055,
+    "groups": 1,
+    "above": 0,
+    "high_big": 0,
+    "high_summed_m2": 0.0,
+    "largest": []
+   }
+  ],
+  [
+   {
+    "projected_separation_m": 0.001,
+    "groups": 3,
+    "above": 2,
+    "high_big": 2,
+    "high_summed_m2": 18.5536,
+    "largest": [
+     {
+      "first": 1577,
+      "faces": 84,
+      "area_m2": 9.27681,
+      "lo": [
+       -4.37,
+       -8.1,
+       14.8
+      ],
+      "hi": [
+       -2.23,
+       -7.81,
+       18.15
+      ]
+     },
+     {
+      "first": 1451,
+      "faces": 84,
+      "area_m2": 9.2768,
+      "lo": [
+       2.23,
+       -8.1,
+       14.8
+      ],
+      "hi": [
+       4.37,
+       -7.81,
+       18.15
+      ]
+     }
+    ]
+   },
+   {
+    "projected_separation_m": 0.055,
+    "groups": 1,
+    "above": 0,
+    "high_big": 0,
+    "high_summed_m2": 0.0,
+    "largest": []
+   }
+  ],
+  [
+   {
+    "projected_separation_m": 0.001,
+    "groups": 1,
+    "above": 0,
+    "high_big": 0,
+    "high_summed_m2": 0.0,
+    "largest": []
+   },
+   {
+    "projected_separation_m": 0.055,
+    "groups": 1,
+    "above": 0,
+    "high_big": 0,
+    "high_summed_m2": 0.0,
+    "largest": []
+   }
+  ]
+ ]
+}

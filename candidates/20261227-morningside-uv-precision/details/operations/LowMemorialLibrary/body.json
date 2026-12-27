@@ -1,0 +1,107 @@
+{
+ "total": 87271,
+ "touched": 27180,
+ "unique": 19690,
+ "slots": {
+  "14x14": 4449,
+  "28x18": 3,
+  "18x18": 26,
+  "32x32": 2,
+  "28x14": 13,
+  "40x18": 1,
+  "24x104": 1,
+  "28x40": 1,
+  "24x56": 1,
+  "40x20": 1,
+  "40x24": 1,
+  "72x28": 1,
+  "72x18": 1,
+  "56x24": 1,
+  "32x28": 1,
+  "24x72": 1,
+  "14x40": 5,
+  "20x20": 10,
+  "18x24": 17,
+  "20x18": 8,
+  "18x32": 2,
+  "18x14": 4,
+  "14x56": 9,
+  "14x16": 27,
+  "14x24": 6,
+  "24x28": 4,
+  "18x28": 5,
+  "14x18": 1,
+  "16x14": 8,
+  "14x28": 3209,
+  "14x136": 4,
+  "24x18": 6,
+  "18x20": 5,
+  "14x32": 6,
+  "24x24": 1,
+  "14x72": 2,
+  "40x14": 2,
+  "24x14": 49,
+  "20x24": 3,
+  "14x20": 2
+ },
+ "padding": 4,
+ "levels": {
+  "0": {
+   "adjusted": 19198,
+   "tangent_max_abs": 1.5424189703239222e-12,
+   "after": "8b59d0fae71612de76bdbf0e5754f392a994849635b971449c5a75101c0ae2a9",
+   "before": "870692f31700f393ea6a463694bbcf647e3b6acdb0c33e31f870b5ff3357c74e"
+  },
+  "1": {
+   "adjusted": 7982,
+   "tangent_max_abs": 1.5424189703239222e-12,
+   "after": "e99ba588acf0502c8634dd9a32eec914b6b4d42f57832a71c7d38f840c91adaf",
+   "before": "b296c5adf6751cf38447f0384c5934fb52a2659fa1593c95901d2c7c995406ff"
+  }
+ },
+ "colors": {
+  "BaseColor": {
+   "p95": 0.5135,
+   "max": 4.5203,
+   "affected": 26,
+   "max_mean": 1.0836,
+   "worst_donor_px": 12.438,
+   "delta_bytes": 890236
+  },
+  "ControlMask": {
+   "p95": 0.0,
+   "max": 0.4564,
+   "affected": 0,
+   "max_mean": 0.2278,
+   "worst_donor_px": 18.313,
+   "delta_bytes": 4084
+  },
+  "MaskMap": {
+   "p95": 0.0,
+   "max": 0.7252,
+   "affected": 0,
+   "max_mean": 0.5343,
+   "worst_donor_px": 0.977,
+   "delta_bytes": 8242
+  },
+  "Normal": {
+   "p95": 0.2575,
+   "max": 5.4555,
+   "affected": 20,
+   "max_mean": 1.5161,
+   "worst_donor_px": 12.437,
+   "delta_bytes": 627309
+  },
+  "Emissive": {
+   "p95": 0.0,
+   "max": 0.0,
+   "affected": 0,
+   "max_mean": 0.0,
+   "worst_donor_px": 4.06,
+   "delta_bytes": 292
+  }
+ },
+ "local": 11791,
+ "extra": 7899,
+ "local_px_max": 1.133958
+}

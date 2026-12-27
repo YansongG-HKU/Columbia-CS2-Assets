@@ -1,0 +1,95 @@
+{
+ "total": 37538,
+ "touched": 4828,
+ "unique": 2222,
+ "slots": {
+  "42x16": 218,
+  "16x16": 37,
+  "18x16": 1,
+  "20x20": 2,
+  "16x26": 6,
+  "16x362": 5,
+  "16x250": 11,
+  "20x298": 2,
+  "20x442": 1,
+  "58x16": 3,
+  "42x20": 2,
+  "16x42": 122,
+  "16x74": 9,
+  "16x170": 32,
+  "26x16": 3,
+  "26x20": 2,
+  "20x26": 10,
+  "30x26": 2,
+  "26x22": 1,
+  "26x30": 2,
+  "20x34": 3,
+  "16x106": 7,
+  "16x202": 4,
+  "16x20": 5,
+  "16x30": 14,
+  "74x18": 1,
+  "16x34": 4,
+  "74x16": 10
+ },
+ "padding": 5,
+ "levels": {
+  "0": {
+   "adjusted": 3450,
+   "tangent_max_abs": 0,
+   "after": "d7991c98b7ade1eb2d4944be9004791eb83fa628f35eb45aac340e00b2e128af",
+   "before": "0467039d451465dd888e2f08eb7053d64a7306eb0d4b44f0e75dde2cf2c1834e"
+  },
+  "1": {
+   "adjusted": 1378,
+   "tangent_max_abs": 0,
+   "after": "6ef224f6cac9b119964a4100f92d943796a4f66b8427878e36aef88cfaadbe79",
+   "before": "f5ff679d6990511c504f5b3e96288a322ae6a74a17cdb186c49871f001307f01"
+  }
+ },
+ "colors": {
+  "BaseColor": {
+   "p95": 0.5841,
+   "max": 4.1245,
+   "affected": 1,
+   "max_mean": 0.8343,
+   "worst_donor_px": 47.594,
+   "delta_bytes": -50963
+  },
+  "ControlMask": {
+   "p95": 0.0,
+   "max": 0.0,
+   "affected": 0,
+   "max_mean": 0.0,
+   "worst_donor_px": 10.501,
+   "delta_bytes": 1755
+  },
+  "MaskMap": {
+   "p95": 0.0,
+   "max": 0.0,
+   "affected": 0,
+   "max_mean": 0.0,
+   "worst_donor_px": 8.61,
+   "delta_bytes": 2238
+  },
+  "Normal": {
+   "p95": 0.2574,
+   "max": 10.8678,
+   "affected": 25,
+   "max_mean": 1.73,
+   "worst_donor_px": 1306.657,
+   "delta_bytes": -131790
+  },
+  "Emissive": {
+   "p95": 0.0,
+   "max": 0.0,
+   "affected": 0,
+   "max_mean": 0.0,
+   "worst_donor_px": 10.501,
+   "delta_bytes": 61
+  }
+ },
+ "local": 1703,
+ "extra": 519,
+ "local_px_max": 1.4464375
+}

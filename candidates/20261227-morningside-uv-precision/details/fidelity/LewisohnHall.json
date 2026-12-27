@@ -1,0 +1,441 @@
+{
+ "fbx": {
+  "NA_LewisohnHall_6x4.fbx": {
+   "role": "body",
+   "triangles": 37682,
+   "edited": 22144,
+   "risk_before": 22144,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.802490234375
+  },
+  "NA_LewisohnHall_6x4_Gls.fbx": {
+   "role": "Gls",
+   "triangles": 112,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0
+  },
+  "NA_LewisohnHall_6x4_LOD1.fbx": {
+   "role": "body",
+   "triangles": 16932,
+   "edited": 7002,
+   "risk_before": 7002,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.802490234375
+  },
+  "NA_LewisohnHall_6x4_LOD1_Gls.fbx": {
+   "role": "Gls",
+   "triangles": 112,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0
+  },
+  "NA_LewisohnHall_6x4_LOD1_Win.fbx": {
+   "role": "Win",
+   "triangles": 431,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0,
+   "before": {
+    "n": 431,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.3543152597383921e-05
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.4211982488632207e-05
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 431,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.3543152597383921e-05
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.4211982488632207e-05
+    },
+    "coincident": 0
+   }
+  },
+  "NA_LewisohnHall_6x4_LOD2.fbx": {
+   "role": "body",
+   "triangles": 500,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0
+  },
+  "NA_LewisohnHall_6x4_LOD2_Win.fbx": {
+   "role": "Win",
+   "triangles": 431,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0,
+   "before": {
+    "n": 431,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.3543152597383921e-05
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.4211982488632207e-05
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 431,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.3543152597383921e-05
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.4211982488632207e-05
+    },
+    "coincident": 0
+   }
+  },
+  "NA_LewisohnHall_6x4_Win.fbx": {
+   "role": "Win",
+   "triangles": 431,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0,
+   "before": {
+    "n": 431,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.3543152597383921e-05
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.4211982488632207e-05
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 431,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.3543152597383921e-05
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.4211982488632207e-05
+    },
+    "coincident": 0
+   }
+  }
+ },
+ "maps": {
+  "NA_LewisohnHall_6x4_BaseColor.png": {
+   "level0_pixel_changes": 1697952,
+   "dimensions": [
+    4096,
+    4096,
+    3
+   ],
+   "mode": "RGB",
+   "changed": {
+    "n": 291460,
+    "over1": 2,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.3104898,
+    "p95": 0.457306,
+    "maximum": 1.629832
+   },
+   "half_vs_native_before": {
+    "n": 291460,
+    "over1": 5949,
+    "over3": 1238,
+    "over8": 173,
+    "mean": 0.1419735,
+    "p95": 0.298831,
+    "maximum": 20.039633
+   },
+   "half_vs_native_after": {
+    "n": 291460,
+    "over1": 1154,
+    "over3": 257,
+    "over8": 21,
+    "mean": 0.3731698,
+    "p95": 0.52208,
+    "maximum": 13.829449
+   },
+   "stationary": {
+    "n": 254680,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_LewisohnHall_6x4_ControlMask.png": {
+   "level0_pixel_changes": 276812,
+   "dimensions": [
+    4096,
+    4096,
+    4
+   ],
+   "mode": "RGBA",
+   "changed": {
+    "n": 291460,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 3.5e-06,
+    "p95": 0.0,
+    "maximum": 0.340942
+   },
+   "half_vs_native_before": {
+    "n": 291460,
+    "over1": 25,
+    "over3": 15,
+    "over8": 15,
+    "mean": 0.0019997,
+    "p95": 0.0,
+    "maximum": 98.519897
+   },
+   "half_vs_native_after": {
+    "n": 291460,
+    "over1": 23,
+    "over3": 23,
+    "over8": 22,
+    "mean": 0.0032636,
+    "p95": 0.0,
+    "maximum": 50.842285
+   },
+   "stationary": {
+    "n": 254680,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_LewisohnHall_6x4_MaskMap.png": {
+   "level0_pixel_changes": 402336,
+   "dimensions": [
+    4096,
+    4096,
+    4
+   ],
+   "mode": "RGBA",
+   "changed": {
+    "n": 291460,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 2.37e-05,
+    "p95": 0.0,
+    "maximum": 0.336792
+   },
+   "half_vs_native_before": {
+    "n": 291460,
+    "over1": 25,
+    "over3": 22,
+    "over8": 1,
+    "mean": 0.0004538,
+    "p95": 0.0,
+    "maximum": 10.045166
+   },
+   "half_vs_native_after": {
+    "n": 291460,
+    "over1": 51,
+    "over3": 30,
+    "over8": 20,
+    "mean": 0.0011418,
+    "p95": 0.0,
+    "maximum": 11.667644
+   },
+   "stationary": {
+    "n": 254680,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_LewisohnHall_6x4_Normal.png": {
+   "level0_pixel_changes": 827095,
+   "dimensions": [
+    4096,
+    4096,
+    3
+   ],
+   "mode": "RGB",
+   "changed": {
+    "n": 291460,
+    "over1": 4,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0033436,
+    "p95": 0.0,
+    "maximum": 2.544424
+   },
+   "half_vs_native_before": {
+    "n": 291460,
+    "over1": 2557,
+    "over3": 1235,
+    "over8": 204,
+    "mean": 0.0392345,
+    "p95": 0.0,
+    "maximum": 15.508834
+   },
+   "half_vs_native_after": {
+    "n": 291460,
+    "over1": 579,
+    "over3": 262,
+    "over8": 26,
+    "mean": 0.0110131,
+    "p95": 0.0,
+    "maximum": 13.010204
+   },
+   "stationary": {
+    "n": 254680,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_LewisohnHall_6x4_Emissive.png": {
+   "level0_pixel_changes": 0,
+   "dimensions": [
+    4096,
+    4096,
+    4
+   ],
+   "mode": "RGBA",
+   "changed": {
+    "n": 291460,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_before": {
+    "n": 291460,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_after": {
+    "n": 291460,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  }
+ },
+ "projection": [
+  {
+   "tier": 1,
+   "sampled_m2": 556.5674868,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 0.0
+  },
+  {
+   "tier": 2,
+   "sampled_m2": 556.5674868,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 0.0
+  }
+ ],
+ "scope": "Blender readback; identical positions, indices, normals, units and PNG references. Bilinear level-zero samples at 10 barycentric positions per face. Errors are max channel absolute deltas on 0..255. sRGB filtered in linear light. Half precision is a robustness simulation."
+}

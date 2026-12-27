@@ -1,0 +1,441 @@
+{
+ "fbx": {
+  "NA_StPaulsChapelTrial_4x6.fbx": {
+   "role": "body",
+   "triangles": 22201,
+   "edited": 3450,
+   "risk_before": 3450,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.9935665130615234
+  },
+  "NA_StPaulsChapelTrial_4x6_Gls.fbx": {
+   "role": "Gls",
+   "triangles": 12,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD1.fbx": {
+   "role": "body",
+   "triangles": 15337,
+   "edited": 1378,
+   "risk_before": 1378,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.9935665130615234
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD1_Gls.fbx": {
+   "role": "Gls",
+   "triangles": 12,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD1_Win.fbx": {
+   "role": "Win",
+   "triangles": 423,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0,
+   "before": {
+    "n": 423,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.3120785748176344e-06
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.0728836059570317e-06
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 423,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.3120785748176344e-06
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.0728836059570317e-06
+    },
+    "coincident": 0
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2.fbx": {
+   "role": "body",
+   "triangles": 500,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD2_Win.fbx": {
+   "role": "Win",
+   "triangles": 423,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0,
+   "before": {
+    "n": 423,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.3120785748176344e-06
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.0728836059570317e-06
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 423,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.3120785748176344e-06
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.0728836059570317e-06
+    },
+    "coincident": 0
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_Win.fbx": {
+   "role": "Win",
+   "triangles": 423,
+   "edited": 0,
+   "risk_before": 0,
+   "risk_after": 0,
+   "same_position_normals_indices": true,
+   "unrounded_uv_max_delta": 0.0,
+   "before": {
+    "n": 423,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.3120785748176344e-06
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.0728836059570317e-06
+    },
+    "coincident": 0
+   },
+   "after": {
+    "n": 423,
+    "risky": 0,
+    "cells": 0,
+    "actual": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.3120785748176344e-06
+    },
+    "simulated": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.0728836059570317e-06
+    },
+    "coincident": 0
+   }
+  }
+ },
+ "maps": {
+  "NA_StPaulsChapelTrial_4x6_BaseColor.png": {
+   "level0_pixel_changes": 578446,
+   "dimensions": [
+    4096,
+    4096,
+    3
+   ],
+   "mode": "RGB",
+   "changed": {
+    "n": 48280,
+    "over1": 409,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.1378768,
+    "p95": 0.533907,
+    "maximum": 2.261147
+   },
+   "half_vs_native_before": {
+    "n": 48280,
+    "over1": 11735,
+    "over3": 4687,
+    "over8": 1805,
+    "mean": 1.2122791,
+    "p95": 6.078472,
+    "maximum": 36.488907
+   },
+   "half_vs_native_after": {
+    "n": 48280,
+    "over1": 8653,
+    "over3": 1816,
+    "over8": 202,
+    "mean": 0.6373269,
+    "p95": 2.547719,
+    "maximum": 28.662868
+   },
+   "stationary": {
+    "n": 327100,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_ControlMask.png": {
+   "level0_pixel_changes": 228972,
+   "dimensions": [
+    4096,
+    4096,
+    4
+   ],
+   "mode": "RGBA",
+   "changed": {
+    "n": 48280,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_before": {
+    "n": 48280,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_after": {
+    "n": 48280,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "stationary": {
+    "n": 327100,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_MaskMap.png": {
+   "level0_pixel_changes": 321488,
+   "dimensions": [
+    4096,
+    4096,
+    4
+   ],
+   "mode": "RGBA",
+   "changed": {
+    "n": 48280,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_before": {
+    "n": 48280,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_after": {
+    "n": 48280,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "stationary": {
+    "n": 327100,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_Normal.png": {
+   "level0_pixel_changes": 410666,
+   "dimensions": [
+    4096,
+    4096,
+    3
+   ],
+   "mode": "RGB",
+   "changed": {
+    "n": 48280,
+    "over1": 236,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0525868,
+    "p95": 0.303988,
+    "maximum": 2.729717
+   },
+   "half_vs_native_before": {
+    "n": 48280,
+    "over1": 3594,
+    "over3": 1578,
+    "over8": 750,
+    "mean": 0.4670061,
+    "p95": 1.584382,
+    "maximum": 41.797512
+   },
+   "half_vs_native_after": {
+    "n": 48280,
+    "over1": 2798,
+    "over3": 973,
+    "over8": 414,
+    "mean": 0.3227642,
+    "p95": 1.14214,
+    "maximum": 36.737339
+   },
+   "stationary": {
+    "n": 327100,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_Emissive.png": {
+   "level0_pixel_changes": 0,
+   "dimensions": [
+    4096,
+    4096,
+    4
+   ],
+   "mode": "RGBA",
+   "changed": {
+    "n": 48280,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_before": {
+    "n": 48280,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   },
+   "half_vs_native_after": {
+    "n": 48280,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+   }
+  }
+ },
+ "projection": [
+  {
+   "tier": 1,
+   "sampled_m2": 260.8409049,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 0.0
+  },
+  {
+   "tier": 2,
+   "sampled_m2": 260.8409008,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 0.0
+  }
+ ],
+ "scope": "Blender readback; identical positions, indices, normals, units and PNG references. Bilinear level-zero samples at 10 barycentric positions per face. Errors are max channel absolute deltas on 0..255. sRGB filtered in linear light. Half precision is a robustness simulation."
+}

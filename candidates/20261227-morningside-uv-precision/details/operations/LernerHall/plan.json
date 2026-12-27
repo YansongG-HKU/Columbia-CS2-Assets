@@ -1,0 +1,114 @@
+{
+ "verified": true,
+ "before": 2,
+ "islands": 2,
+ "missed": [],
+ "bound": 0.0002978515625,
+ "translations": [
+  {
+   "component": 27,
+   "delta": [
+    0.0,
+    -0.00017571449279785156
+   ],
+   "faces": 8
+  },
+  {
+   "component": 223,
+   "delta": [
+    0.0,
+    0.00018596649169921875
+   ],
+   "faces": 10
+  }
+ ],
+ "levels": {
+  "NA_LernerHallTrial_9x9_LOD1_Win.fbx": {
+   "n": 950,
+   "risky": 0,
+   "cells": 0,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.2443990178301317e-05
+   },
+   "simulated": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.2516975402832036e-05
+   },
+   "coincident": 0
+  },
+  "NA_LernerHallTrial_9x9_LOD2_Win.fbx": {
+   "n": 1153,
+   "risky": 0,
+   "cells": 0,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 2.2e-11,
+    "min_area": 4.829954747265217e-08
+   },
+   "simulated": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.960464477539061e-08
+   },
+   "coincident": 0
+  },
+  "NA_LernerHallTrial_9x9_Win.fbx": {
+   "n": 950,
+   "risky": 0,
+   "cells": 0,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.2443990178301317e-05
+   },
+   "simulated": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.2516975402832036e-05
+   },
+   "coincident": 0
+  }
+ },
+ "max_change_px_4096": 0.76171875,
+ "projection": [
+  {
+   "tier": 1,
+   "sampled_m2": 1746.6518569,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 6.545874953189923e-12
+  },
+  {
+   "tier": 2,
+   "sampled_m2": 1746.6518878,
+   "unmatched_m2": 0.0,
+   "old_different_m2": 0.0,
+   "new_different_m2": 0.0,
+   "lost_m2": 0.0,
+   "gained_m2": 0.0,
+   "over_10ppm_m2": 0.0,
+   "shift_100ppm_m2": 0.0,
+   "max_change": 4.530214847697778e-08
+  }
+ ]
+}
