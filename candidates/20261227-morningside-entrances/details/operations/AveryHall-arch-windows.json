@@ -1,0 +1,389 @@
+[
+ {
+  "anchors": {
+   "63": {
+    "x": -4.51,
+    "head_of_cover_m": 7.14,
+    "opaque_boxes_by_tier": [
+     [
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      11299,
+      11300,
+      11301,
+      11302,
+      11303,
+      11304
+     ],
+     [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      5597,
+      5598,
+      5599,
+      5600,
+      5601,
+      5602
+     ]
+    ]
+   },
+   "83": {
+    "x": 0.25,
+    "head_of_cover_m": 6.9972,
+    "opaque_boxes_by_tier": [
+     [
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      11369,
+      11370,
+      11371,
+      11372,
+      11373,
+      11374
+     ],
+     [
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      5661,
+      5662,
+      5663,
+      5664,
+      5665,
+      5666
+     ]
+    ]
+   },
+   "103": {
+    "x": 5.01,
+    "head_of_cover_m": 7.14,
+    "opaque_boxes_by_tier": [
+     [
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      11439,
+      11440,
+      11441,
+      11442,
+      11443,
+      11444
+     ],
+     [
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      5725,
+      5726,
+      5727,
+      5728,
+      5729,
+      5730
+     ]
+    ]
+   }
+  },
+  "mesh": {
+   "before": 432,
+   "after": 435,
+   "removed": 48,
+   "added": 51,
+   "before_topology": {
+    "open_edges": 582,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 585,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "01448215b193b64e9f2c978e08e9b98f2a53f655e0dc5125c311b66869b26a1a",
+   "after_sha": "f9411bb9e1466c0cbc2a648ffb15b9eeb902a11ed670547c2947918cb4eb124f",
+   "delta_bytes": -2272
+  }
+ },
+ {
+  "anchors": {
+   "63": {
+    "x": -4.51,
+    "head_of_cover_m": 7.14,
+    "opaque_boxes_by_tier": [
+     [
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      11299,
+      11300,
+      11301,
+      11302,
+      11303,
+      11304
+     ],
+     [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      5597,
+      5598,
+      5599,
+      5600,
+      5601,
+      5602
+     ]
+    ]
+   },
+   "83": {
+    "x": 0.25,
+    "head_of_cover_m": 6.9972,
+    "opaque_boxes_by_tier": [
+     [
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      11369,
+      11370,
+      11371,
+      11372,
+      11373,
+      11374
+     ],
+     [
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      5661,
+      5662,
+      5663,
+      5664,
+      5665,
+      5666
+     ]
+    ]
+   },
+   "103": {
+    "x": 5.01,
+    "head_of_cover_m": 7.14,
+    "opaque_boxes_by_tier": [
+     [
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      11439,
+      11440,
+      11441,
+      11442,
+      11443,
+      11444
+     ],
+     [
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      5725,
+      5726,
+      5727,
+      5728,
+      5729,
+      5730
+     ]
+    ]
+   }
+  },
+  "mesh": {
+   "before": 432,
+   "after": 435,
+   "removed": 48,
+   "added": 51,
+   "before_topology": {
+    "open_edges": 582,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 585,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "3d98c6b52514ddc64ab52bcc5a21bc6d6ec955dabd6ae6671e9d632d34a87081",
+   "after_sha": "4cc794bfcc87deb4c591304018827d180305a2334b03006304dd59ee74d5f1f7",
+   "delta_bytes": -2272
+  }
+ },
+ {
+  "anchors": {
+   "63": {
+    "x": -4.51,
+    "head_of_cover_m": 7.14,
+    "opaque_boxes_by_tier": [
+     [
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      11299,
+      11300,
+      11301,
+      11302,
+      11303,
+      11304
+     ],
+     [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      5597,
+      5598,
+      5599,
+      5600,
+      5601,
+      5602
+     ]
+    ]
+   },
+   "83": {
+    "x": 0.25,
+    "head_of_cover_m": 6.9972,
+    "opaque_boxes_by_tier": [
+     [
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      11369,
+      11370,
+      11371,
+      11372,
+      11373,
+      11374
+     ],
+     [
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      5661,
+      5662,
+      5663,
+      5664,
+      5665,
+      5666
+     ]
+    ]
+   },
+   "103": {
+    "x": 5.01,
+    "head_of_cover_m": 7.14,
+    "opaque_boxes_by_tier": [
+     [
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      11439,
+      11440,
+      11441,
+      11442,
+      11443,
+      11444
+     ],
+     [
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      5725,
+      5726,
+      5727,
+      5728,
+      5729,
+      5730
+     ]
+    ]
+   }
+  },
+  "mesh": {
+   "before": 432,
+   "after": 435,
+   "removed": 48,
+   "added": 51,
+   "before_topology": {
+    "open_edges": 582,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 585,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "67d04565a4fcf388529b593c35c94281d74be2e318fbd39fa5c7b1f437ebdcc9",
+   "after_sha": "7a49bc067e886e1d911156ba543623fd68220c19b0cffaf8a883b4ff9ee366aa",
+   "delta_bytes": 304
+  }
+ }
+]

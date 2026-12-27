@@ -1,0 +1,20 @@
+{
+ "before_sha": "0fcc7544001f81095ef81de8a87e34b049af6fba7230e7137ae17986c583792b",
+ "sha": "3288dad306ea60116c2206a8ca04e24ed0a0fff88e7edb5d0568c64dbb520be9",
+ "size_change": -39032,
+ "median_original_rgb": [
+  116,
+  120,
+  87
+ ],
+ "median_existing_far_rgb": [
+  87,
+  91,
+  95
+ ],
+ "prior_dark_samples": 45,
+ "faces_per_tier": 234,
+ "covered_centers": 5101,
+ "with_gutters": 7116,
+ "other_covered": 0
+}

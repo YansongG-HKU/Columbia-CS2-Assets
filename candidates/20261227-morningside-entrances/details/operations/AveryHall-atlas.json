@@ -1,0 +1,100 @@
+[
+ {
+  "triangles": 26237,
+  "bounds": [
+   0.0004296302795410156,
+   0.99951171875
+  ],
+  "exact_half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 5.960464477539061e-08
+  },
+  "min_centres": 2,
+  "input_no_centres": 21259,
+  "input_black_centre": 12805,
+  "input_black_area_m2": 308.84919,
+  "input_small_area_uv": 6560,
+  "reprojected": 924,
+  "palette_groups": {
+   "(74, 88, 92)": 1161,
+   "(204, 198, 180)": 22936,
+   "(96, 100, 96)": 1208,
+   "(116, 147, 135)": 8
+  },
+  "fresh_tiles": 6022,
+  "basis": {
+   "loops": 78711,
+   "min_area": 5.960464477539063e-08,
+   "has_explicit_basis": false
+  },
+  "atlas": {
+   "charts": 3817,
+   "extent": [
+    2601,
+    2601
+   ],
+   "repair": 11445,
+   "metrics": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 1.0699903185695805e-09
+   }
+  },
+  "albedo_bytes": 520242,
+  "albedo_sha": "6c2f0e190a36e2d6dfbbbe3f7415c306995cfebb39ab1211fe8f87ca036838ad"
+ },
+ {
+  "triangles": 14781,
+  "bounds": [
+   0.0004296302795410156,
+   0.99951171875
+  ],
+  "exact_half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 5.960464477539061e-08
+  },
+  "min_centres": 2,
+  "input_no_centres": 10687,
+  "input_black_centre": 4409,
+  "input_black_area_m2": 125.6416,
+  "input_small_area_uv": 696,
+  "reprojected": 756,
+  "palette_groups": {
+   "(74, 88, 92)": 1161,
+   "(204, 198, 180)": 11648,
+   "(96, 100, 96)": 1208,
+   "(116, 147, 135)": 8
+  },
+  "fresh_tiles": 4232,
+  "basis": {
+   "loops": 44343,
+   "min_area": 5.960464477539063e-08,
+   "has_explicit_basis": false
+  },
+  "atlas": {
+   "charts": 2341,
+   "extent": [
+    2476,
+    2479
+   ],
+   "repair": 3994,
+   "metrics": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.433910933381409e-09
+   }
+  },
+  "albedo_bytes": 571358,
+  "albedo_sha": "bd9fb21d16515635e2d6b47bb7f2af546baab54850ae36a11bdb84f1ff283fc7"
+ }
+]

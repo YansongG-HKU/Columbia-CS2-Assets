@@ -1,0 +1,232 @@
+{
+ "atlas": {
+  "charts": 138,
+  "extent": [
+   1174,
+   1167
+  ],
+  "repair": 0,
+  "metrics": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 4.515589186127046e-06
+  },
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 3.814697265625001e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 4.515589186127046e-06
+  },
+  "moved": 0,
+  "minimum_texels": 3,
+  "live": 608944
+ },
+ "paths_clip": {
+  "texels": 20713,
+  "visible": 4574
+ },
+ "balustrade_clip": {
+  "texels": 20425,
+  "visible": 2793
+ },
+ "nearest": 75645,
+ "projection": {
+  "apse": {
+   "samples": 43336,
+   "fallback": 1340,
+   "m_p50_90_99": [
+    0.117784,
+    3.400155,
+    5.676421
+   ]
+  },
+  "arms": {
+   "samples": 87243,
+   "fallback": 29721,
+   "m_p50_90_99": [
+    3e-06,
+    0.869103,
+    3.229658
+   ]
+  },
+  "balustrade": {
+   "samples": 20425,
+   "fallback": 17054,
+   "m_p50_90_99": [
+    0.374637,
+    1.632186,
+    2.595086
+   ]
+  },
+  "beam": {
+   "samples": 24992,
+   "fallback": 3611,
+   "m_p50_90_99": [
+    5e-06,
+    0.15,
+    0.750005
+   ]
+  },
+  "columns": {
+   "samples": 5561,
+   "fallback": 105,
+   "m_p50_90_99": [
+    0.038335,
+    0.161525,
+    0.300621
+   ]
+  },
+  "dome": {
+   "samples": 57452,
+   "fallback": 4936,
+   "m_p50_90_99": [
+    0.055002,
+    0.233008,
+    0.527189
+   ]
+  },
+  "east": {
+   "samples": 71820,
+   "fallback": 2398,
+   "m_p50_90_99": [
+    0.037111,
+    0.258523,
+    0.499997
+   ]
+  },
+  "finial": {
+   "samples": 361,
+   "fallback": 137,
+   "m_p50_90_99": [
+    0.120444,
+    0.189663,
+    0.801198
+   ]
+  },
+  "nave": {
+   "samples": 164799,
+   "fallback": 5351,
+   "m_p50_90_99": [
+    1e-06,
+    0.245,
+    0.410163
+   ]
+  },
+  "paths": {
+   "samples": 20713,
+   "fallback": 16139,
+   "m_p50_90_99": [
+    0.369123,
+    0.980996,
+    1.128943
+   ]
+  },
+  "piers": {
+   "samples": 19808,
+   "fallback": 1204,
+   "m_p50_90_99": [
+    1e-06,
+    0.050005,
+    0.676018
+   ]
+  },
+  "stairs": {
+   "samples": 20868,
+   "fallback": 1126,
+   "m_p50_90_99": [
+    4e-06,
+    0.014999,
+    0.716431
+   ]
+  },
+  "west": {
+   "samples": 71566,
+   "fallback": 4057,
+   "m_p50_90_99": [
+    0.005272,
+    0.244999,
+    0.500004
+   ]
+  }
+ },
+ "body": {
+  "before": 1604,
+  "after": 500,
+  "before_topology": {
+   "open_edges": 0,
+   "multiple_owners": 20,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 0,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "6fe8196153098d8b0bfb8e832c6d4ec6f689c081a17e20f71e71d02f4557ad9b",
+  "after_sha": "4ebb289babff8fce75dadd81e12702d91e4aafc8be909ce7847ceed7643b7eac",
+  "delta_bytes": -53536
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "2961f79a4426a43aa16d0ae01c671be5cd1b741f8c1b2c5fb18f00a771b1ae28",
+   "bytes": 819285,
+   "delta": 267052
+  },
+  "ControlMask": {
+   "sha": "8b37f616e7572cc79421cdf9084e6774edd8b84c9540d1190a4ac5885e4d82f9",
+   "bytes": 29271,
+   "delta": 21637
+  },
+  "MaskMap": {
+   "sha": "1546a6ce9af30cce6a0570ff7c3d5ebd4d9c403798f49d6afef89e7703d94fdd",
+   "bytes": 30933,
+   "delta": 24300
+  },
+  "Normal": {
+   "sha": "f8039733fad0998f5fe31a8bd621c6aa2589f90723b0d2e63c5c687112227dbc",
+   "bytes": 536111,
+   "delta": -69186
+  },
+  "Emissive": {
+   "sha": "8144e8a70495b14e4373ed6cccf36cec7f680e8fb7b8f4229a567e81095cd5d1",
+   "bytes": 15707,
+   "delta": 9122
+  }
+ },
+ "moulding_shadows": 16073,
+ "win": {
+  "before": 682,
+  "after": 423,
+  "before_topology": {
+   "open_edges": 546,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 499,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "1e20e16afb604b1cb5a49617cae7f41b8412a4b326416b967e7d11cd5e17f8c0",
+  "after_sha": "932212657bee554f65699d8a5dc4345d33b4c80e2741fb0ddd34a76e62ff95e6",
+  "delta_bytes": -9568
+ }
+}

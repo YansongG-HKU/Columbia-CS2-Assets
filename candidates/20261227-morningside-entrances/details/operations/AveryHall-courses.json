@@ -1,0 +1,48 @@
+[
+ {
+  "before": 26261,
+  "after": 26237,
+  "removed": 1496,
+  "added": 1472,
+  "before_topology": {
+   "open_edges": 1273,
+   "multiple_owners": 7,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 1273,
+   "multiple_owners": 3,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "a866f5d87a985160693b8eb1bb174f186a261677138cabe679bfbc71edf74ce9",
+  "after_sha": "ad09b581758d72d44bc274b5b6574172cf79d1dd0302d3c69d3127faf5d370d4",
+  "delta_bytes": -4208
+ },
+ {
+  "before": 14805,
+  "after": 14781,
+  "removed": 1304,
+  "added": 1280,
+  "before_topology": {
+   "open_edges": 1177,
+   "multiple_owners": 7,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 1177,
+   "multiple_owners": 3,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "ee44fda7ac054ad2f4dc6546c102819f563bc11d9e65fe2de8957cc935bdc1aa",
+  "after_sha": "326511a84722b78938041e6a681ac93d022e20b91bf6e2908dea6e0d0cb78c42",
+  "delta_bytes": -7696
+ }
+]
