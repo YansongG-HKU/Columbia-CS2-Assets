@@ -1,0 +1,71 @@
+[
+ {
+  "operations": {
+   "embedded_gables": 3,
+   "arch_course": 1,
+   "quoin_course": 8,
+   "wing_quoin": 24,
+   "cornice": 8,
+   "finial": 1,
+   "side_reveals": 4,
+   "sash_crossings": 125,
+   "tilted": 16
+  },
+  "mesh": {
+   "before": 22912,
+   "after": 22888,
+   "removed": 2162,
+   "added": 2138,
+   "before_topology": {
+    "open_edges": 0,
+    "multiple_owners": 356,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 0,
+    "multiple_owners": 356,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "8779938e6b8cc88690a3e62ca055fd37ce9883619a4330bc2a3dae94939ab0a1",
+   "after_sha": "32515a5956aa3b7ece73e5e8794b8010f35e433eda13ffae05a56ce8d46c997f",
+   "delta_bytes": -59520
+  }
+ },
+ {
+  "operations": {
+   "embedded_gables": 3,
+   "arch_course": 1,
+   "cornice": 8,
+   "finial": 1,
+   "side_reveals": 4,
+   "tilted": 16
+  },
+  "mesh": {
+   "before": 15148,
+   "after": 15124,
+   "removed": 262,
+   "added": 238,
+   "before_topology": {
+    "open_edges": 0,
+    "multiple_owners": 204,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 0,
+    "multiple_owners": 204,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "060229eeac12eea9bd98cf4f2e76442329b389077a078d1aa39dad4be7beb887",
+   "after_sha": "541bea8b201c54c1a4063381693b03ca325b87f993282c052073157ac37f2ec5",
+   "delta_bytes": -40016
+  }
+ }
+]

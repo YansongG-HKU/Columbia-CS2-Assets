@@ -1,0 +1,48 @@
+{
+ "prior": [
+  {
+   "column_rays": 2108,
+   "hits_at_capital": 0,
+   "unfilled": 2108,
+   "lower_door_rays": 4949,
+   "stone_course_first_y_minus_14_9": 2803
+  },
+  {
+   "column_rays": 2108,
+   "hits_at_capital": 0,
+   "unfilled": 2108,
+   "lower_door_rays": 4949,
+   "stone_course_first_y_minus_14_9": 4949
+  },
+  {
+   "column_rays": 2108,
+   "hits_at_capital": 2108,
+   "unfilled": 0,
+   "lower_door_rays": 4949,
+   "stone_course_first_y_minus_14_9": 0
+  }
+ ],
+ "candidate": [
+  {
+   "column_rays": 2108,
+   "hits_at_capital": 2108,
+   "unfilled": 0,
+   "lower_door_rays": 4949,
+   "stone_course_first_y_minus_14_9": 0
+  },
+  {
+   "column_rays": 2108,
+   "hits_at_capital": 2108,
+   "unfilled": 0,
+   "lower_door_rays": 4949,
+   "stone_course_first_y_minus_14_9": 0
+  },
+  {
+   "column_rays": 2108,
+   "hits_at_capital": 2108,
+   "unfilled": 0,
+   "lower_door_rays": 4949,
+   "stone_course_first_y_minus_14_9": 0
+  }
+ ]
+}

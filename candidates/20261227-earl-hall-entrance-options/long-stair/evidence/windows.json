@@ -1,0 +1,76 @@
+{
+ "Columbia/EarlHall": {
+  "window_faces": [
+   140,
+   140,
+   140
+  ],
+  "bindings": {},
+  "pairs": {
+   "1": {
+    "triangles": [
+     140,
+     140
+    ],
+    "same_topology": true,
+    "identical_triangle_uv": true,
+    "same_uv_set": true,
+    "same_corner_uv": true,
+    "unique_uv": [
+     258,
+     258
+    ],
+    "corner_distance_m": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "corners_gt_2cm": [
+     0,
+     0
+    ],
+    "max_ordered_point_distance_m": 0.0,
+    "max_ordered_uv_change": 0.0
+   },
+   "2": {
+    "triangles": [
+     140,
+     140
+    ],
+    "same_topology": true,
+    "identical_triangle_uv": true,
+    "same_uv_set": true,
+    "same_corner_uv": true,
+    "unique_uv": [
+     258,
+     258
+    ],
+    "corner_distance_m": [
+     [
+      3e-06,
+      5e-06,
+      6e-06
+     ],
+     [
+      3e-06,
+      5e-06,
+      6e-06
+     ]
+    ],
+    "corners_gt_2cm": [
+     0,
+     0
+    ],
+    "max_ordered_point_distance_m": 5.6e-06,
+    "max_ordered_uv_change": 0.0
+   }
+  }
+ }
+}

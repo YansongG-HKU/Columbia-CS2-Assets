@@ -1,0 +1,73 @@
+{
+ "Columbia/EarlHall": {
+  "front": {
+   "center": [
+    0.0,
+    -13.0,
+    10.579999923706055
+   ],
+   "scale": 38.0,
+   "eye": [
+    0.18,
+    -1,
+    0.21
+   ],
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "size": 931,
+   "prior": "NA_EarlHall_3x5"
+  },
+  "high": {
+   "center": [
+    0.0,
+    -0.30000001192092896,
+    15.0
+   ],
+   "scale": 62.0,
+   "eye": [
+    -0.81,
+    -1,
+    0.64
+   ],
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "size": 942,
+   "prior": "NA_EarlHall_3x5"
+  },
+  "run": {
+   "center": [
+    0.0,
+    -17.860000610351562,
+    4.599999904632568
+   ],
+   "scale": 21.8,
+   "eye": [
+    0.74,
+    -1,
+    0.44
+   ],
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "size": 912,
+   "prior": "NA_EarlHall_3x5"
+  }
+ }
+}

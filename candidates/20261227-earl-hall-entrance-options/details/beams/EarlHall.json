@@ -1,0 +1,92 @@
+{
+ "asset": "Columbia/EarlHall",
+ "scope": "Opaque body horizontal bar screen, 37 points, 4 directions. Does not establish a detached assembly or justify deletion.",
+ "levels": [
+  {
+   "candidates": 29,
+   "marks": [
+    {
+     "start_face": 7799,
+     "count": 12,
+     "low": [
+      -9.35,
+      1.7,
+      2.75
+     ],
+     "high": [
+      -8.95,
+      5.2,
+      3.0
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": null,
+     "matching_at_lower_z": [],
+     "span_m": 3.5
+    },
+    {
+     "start_face": 8688,
+     "count": 12,
+     "low": [
+      8.95,
+      1.7,
+      2.75
+     ],
+     "high": [
+      9.35,
+      5.2,
+      3.0
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": null,
+     "matching_at_lower_z": [],
+     "span_m": 3.5
+    }
+   ]
+  },
+  {
+   "candidates": 19,
+   "marks": [
+    {
+     "start_face": 5275,
+     "count": 12,
+     "low": [
+      -9.35,
+      1.7,
+      2.75
+     ],
+     "high": [
+      -8.95,
+      5.2,
+      3.0
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": null,
+     "matching_at_lower_z": [],
+     "span_m": 3.5
+    },
+    {
+     "start_face": 5984,
+     "count": 12,
+     "low": [
+      8.95,
+      1.7,
+      2.75
+     ],
+     "high": [
+      9.35,
+      5.2,
+      3.0
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": null,
+     "matching_at_lower_z": [],
+     "span_m": 3.5
+    }
+   ]
+  },
+  {
+   "candidates": 0,
+   "marks": []
+  }
+ ]
+}

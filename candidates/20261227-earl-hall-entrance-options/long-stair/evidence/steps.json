@@ -1,0 +1,520 @@
+{
+ "scope": "3x6 separate 22-rise option",
+ "levels": [
+  {
+   "after": {
+    "topology": {
+     "open_edges": 0,
+     "multiple_owners": 358,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "triangles": 23100,
+    "extent_m": [
+     [
+      -11.5,
+      -23.052,
+      -0.0
+     ],
+     [
+      11.5,
+      20.6,
+      34.816
+     ]
+    ],
+    "disconnected_groups_above_grade": 0,
+    "exposed_plate_centers": 0,
+    "exposed_pairs_m2": 0.0,
+    "window": {
+     "stations": 560,
+     "first_outward": 149,
+     "outward_lt_0_7m": 145,
+     "missed_back": 0,
+     "below_1mm": 0,
+     "deep_20cm": 0,
+     "in_front_area_weighted_m2": 59.4286,
+     "backing_distance_m_p0_p50_p100": [
+      0.009997,
+      0.059999,
+      0.092898
+     ]
+    },
+    "fine_window": {
+     "stations": 9240,
+     "first_outward": 215,
+     "outward_lt_0_7m": 135,
+     "missed_back": 0,
+     "below_1mm": 0,
+     "deep_20cm": 0,
+     "in_front_area_weighted_m2": 8.6778,
+     "backing_distance_m_p0_p50_p100": [
+      0.009998,
+      0.06,
+      0.099823
+     ]
+    }
+   },
+   "max_window_xyz_delta_m": 0.0,
+   "tread_count": 22,
+   "levels_m": [
+    0.153,
+    0.306,
+    0.459,
+    0.612,
+    0.765,
+    0.918,
+    1.071,
+    1.224,
+    1.377,
+    1.53,
+    1.683,
+    1.836,
+    1.989,
+    2.142,
+    2.295,
+    2.448,
+    2.601,
+    2.754,
+    2.907,
+    3.06,
+    3.213,
+    3.366
+   ],
+   "flight": {
+    "samples": 18810,
+    "min_max_m": [
+     0.1530017,
+     3.3660009
+    ],
+    "max_abs_error_m": 1.7e-06
+   },
+   "landing": {
+    "samples": 1287,
+    "min_max_m": [
+     3.3660008,
+     3.3660008
+    ],
+    "max_abs_error_m": 8e-07
+   },
+   "wings": [
+    {
+     "samples": 1539,
+     "min_max_m": [
+      1.7200015,
+      1.7200018
+     ],
+     "max_abs_error_m": 1.8e-06
+    },
+    {
+     "samples": 1539,
+     "min_max_m": [
+      2.9400013,
+      2.9400015
+     ],
+     "max_abs_error_m": 1.5e-06
+    },
+    {
+     "samples": 1296,
+     "min_max_m": [
+      4.0800008,
+      4.0800013
+     ],
+     "max_abs_error_m": 1.3e-06
+    },
+    {
+     "samples": 1539,
+     "min_max_m": [
+      1.7200015,
+      1.7200018
+     ],
+     "max_abs_error_m": 1.8e-06
+    },
+    {
+     "samples": 1539,
+     "min_max_m": [
+      2.9400013,
+      2.9400015
+     ],
+     "max_abs_error_m": 1.5e-06
+    },
+    {
+     "samples": 1296,
+     "min_max_m": [
+      4.0800008,
+      4.0800013
+     ],
+     "max_abs_error_m": 1.3e-06
+    }
+   ],
+   "continuous_column_rays": 8404,
+   "door_rays": 5589,
+   "door_y_min_max_m": [
+    -11.973,
+    -11.928
+   ],
+   "lamps": {
+    "unseated_glass_groups": 0,
+    "exposed_body_glass_centers": 0,
+    "glass_triangles": 112,
+    "bounds_m": [
+     [
+      -5.5,
+      -15.50825,
+      7.08
+     ],
+     [
+      5.5,
+      -15.05175,
+      7.58
+     ]
+    ]
+   }
+  },
+  {
+   "after": {
+    "topology": {
+     "open_edges": 0,
+     "multiple_owners": 206,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "triangles": 15336,
+    "extent_m": [
+     [
+      -11.5,
+      -23.052,
+      -0.0
+     ],
+     [
+      11.5,
+      20.6,
+      34.816
+     ]
+    ],
+    "disconnected_groups_above_grade": 0,
+    "exposed_plate_centers": 0,
+    "exposed_pairs_m2": 0.0,
+    "window": {
+     "stations": 560,
+     "first_outward": 6,
+     "outward_lt_0_7m": 0,
+     "missed_back": 0,
+     "below_1mm": 0,
+     "deep_20cm": 0,
+     "in_front_area_weighted_m2": 2.4478,
+     "backing_distance_m_p0_p50_p100": [
+      0.02,
+      0.06,
+      0.092898
+     ]
+    },
+    "fine_window": {
+     "stations": 9240,
+     "first_outward": 195,
+     "outward_lt_0_7m": 115,
+     "missed_back": 0,
+     "below_1mm": 0,
+     "deep_20cm": 0,
+     "in_front_area_weighted_m2": 5.8337,
+     "backing_distance_m_p0_p50_p100": [
+      0.009998,
+      0.06,
+      0.099823
+     ]
+    }
+   },
+   "max_window_xyz_delta_m": 0.0,
+   "tread_count": 22,
+   "levels_m": [
+    0.153,
+    0.306,
+    0.459,
+    0.612,
+    0.765,
+    0.918,
+    1.071,
+    1.224,
+    1.377,
+    1.53,
+    1.683,
+    1.836,
+    1.989,
+    2.142,
+    2.295,
+    2.448,
+    2.601,
+    2.754,
+    2.907,
+    3.06,
+    3.213,
+    3.366
+   ],
+   "flight": {
+    "samples": 18810,
+    "min_max_m": [
+     0.1530017,
+     3.3660009
+    ],
+    "max_abs_error_m": 1.7e-06
+   },
+   "landing": {
+    "samples": 1287,
+    "min_max_m": [
+     3.3660008,
+     3.3660008
+    ],
+    "max_abs_error_m": 8e-07
+   },
+   "wings": [
+    {
+     "samples": 1539,
+     "min_max_m": [
+      1.7200015,
+      1.7200018
+     ],
+     "max_abs_error_m": 1.8e-06
+    },
+    {
+     "samples": 1539,
+     "min_max_m": [
+      2.9400013,
+      2.9400015
+     ],
+     "max_abs_error_m": 1.5e-06
+    },
+    {
+     "samples": 1296,
+     "min_max_m": [
+      4.0800008,
+      4.0800013
+     ],
+     "max_abs_error_m": 1.3e-06
+    },
+    {
+     "samples": 1539,
+     "min_max_m": [
+      1.7200015,
+      1.7200018
+     ],
+     "max_abs_error_m": 1.8e-06
+    },
+    {
+     "samples": 1539,
+     "min_max_m": [
+      2.9400013,
+      2.9400015
+     ],
+     "max_abs_error_m": 1.5e-06
+    },
+    {
+     "samples": 1296,
+     "min_max_m": [
+      4.0800008,
+      4.0800013
+     ],
+     "max_abs_error_m": 1.3e-06
+    }
+   ],
+   "continuous_column_rays": 8404,
+   "door_rays": 5589,
+   "door_y_min_max_m": [
+    -11.928,
+    -11.928
+   ],
+   "lamps": {
+    "unseated_glass_groups": 0,
+    "exposed_body_glass_centers": 0,
+    "glass_triangles": 112,
+    "bounds_m": [
+     [
+      -5.5,
+      -15.50825,
+      7.08
+     ],
+     [
+      5.5,
+      -15.05175,
+      7.58
+     ]
+    ]
+   }
+  },
+  {
+   "after": {
+    "topology": {
+     "open_edges": 200,
+     "multiple_owners": 2,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "triangles": 500,
+    "extent_m": [
+     [
+      -11.5,
+      -23.0,
+      -0.0
+     ],
+     [
+      11.5,
+      20.586,
+      34.816
+     ]
+    ],
+    "disconnected_groups_above_grade": 0,
+    "exposed_plate_centers": 0,
+    "exposed_pairs_m2": 0.0,
+    "window": {
+     "stations": 560,
+     "first_outward": 6,
+     "outward_lt_0_7m": 0,
+     "missed_back": 0,
+     "below_1mm": 0,
+     "deep_20cm": 0,
+     "in_front_area_weighted_m2": 2.4478,
+     "backing_distance_m_p0_p50_p100": [
+      0.02627,
+      0.06,
+      0.060006
+     ]
+    },
+    "fine_window": {
+     "stations": 9240,
+     "first_outward": 80,
+     "outward_lt_0_7m": 0,
+     "missed_back": 0,
+     "below_1mm": 0,
+     "deep_20cm": 0,
+     "in_front_area_weighted_m2": 1.978,
+     "backing_distance_m_p0_p50_p100": [
+      0.025662,
+      0.06,
+      0.060006
+     ]
+    }
+   },
+   "max_window_xyz_delta_m": 5.25e-06,
+   "tread_count": 22,
+   "levels_m": [
+    0.153,
+    0.306,
+    0.459,
+    0.612,
+    0.765,
+    0.918,
+    1.071,
+    1.224,
+    1.377,
+    1.53,
+    1.683,
+    1.836,
+    1.989,
+    2.142,
+    2.295,
+    2.448,
+    2.601,
+    2.754,
+    2.907,
+    3.06,
+    3.213,
+    3.366
+   ],
+   "flight": {
+    "samples": 18810,
+    "min_max_m": [
+     0.1530037,
+     3.3660023
+    ],
+    "max_abs_error_m": 3.7e-06
+   },
+   "landing": {
+    "samples": 1287,
+    "min_max_m": [
+     3.3660018,
+     3.366002
+    ],
+    "max_abs_error_m": 2e-06
+   },
+   "wings": [
+    {
+     "samples": 1539,
+     "min_max_m": [
+      1.7200032,
+      1.7200037
+     ],
+     "max_abs_error_m": 3.7e-06
+    },
+    {
+     "samples": 1539,
+     "min_max_m": [
+      2.9400027,
+      2.9400034
+     ],
+     "max_abs_error_m": 3.4e-06
+    },
+    {
+     "samples": 1296,
+     "min_max_m": [
+      4.0800023,
+      4.0800027
+     ],
+     "max_abs_error_m": 2.7e-06
+    },
+    {
+     "samples": 1539,
+     "min_max_m": [
+      1.7200032,
+      1.7200037
+     ],
+     "max_abs_error_m": 3.7e-06
+    },
+    {
+     "samples": 1539,
+     "min_max_m": [
+      2.9400027,
+      2.9400034
+     ],
+     "max_abs_error_m": 3.4e-06
+    },
+    {
+     "samples": 1296,
+     "min_max_m": [
+      4.0800023,
+      4.0800027
+     ],
+     "max_abs_error_m": 2.7e-06
+    }
+   ],
+   "continuous_column_rays": 8404,
+   "door_rays": 5589,
+   "door_y_min_max_m": [
+    -11.83365,
+    -11.8
+   ]
+  }
+ ],
+ "visible_windows": [
+  {
+   "iou": 0.79251,
+   "pixels": [
+    89430,
+    112844
+   ],
+   "lost": 0.0,
+   "gained": 0.20749,
+   "matched_views": 16
+  },
+  {
+   "iou": 0.843895,
+   "pixels": [
+    112844,
+    132962
+   ],
+   "lost": 0.003066,
+   "gained": 0.153909,
+   "matched_views": 16
+  }
+ ]
+}

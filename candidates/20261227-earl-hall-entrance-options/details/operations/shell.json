@@ -1,0 +1,164 @@
+{
+ "detail": {
+  "base": {
+   "start": 0,
+   "triangles": 34,
+   "topology": {
+    "open_edges": 12,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "wall": {
+   "start": 34,
+   "triangles": 24,
+   "topology": {
+    "open_edges": 24,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "roof": {
+   "start": 58,
+   "triangles": 16,
+   "topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "drum": {
+   "start": 74,
+   "triangles": 48,
+   "topology": {
+    "open_edges": 24,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "dome": {
+   "start": 122,
+   "triangles": 44,
+   "topology": {
+    "open_edges": 20,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "lantern": {
+   "start": 166,
+   "triangles": 48,
+   "topology": {
+    "open_edges": 8,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "spike": {
+   "start": 214,
+   "triangles": 4,
+   "topology": {
+    "open_edges": 4,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "portico": {
+   "start": 218,
+   "triangles": 36,
+   "topology": {
+    "open_edges": 24,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "gable": {
+   "start": 254,
+   "triangles": 8,
+   "topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "column": {
+   "start": 262,
+   "triangles": 80,
+   "topology": {
+    "open_edges": 40,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "steps": {
+   "start": 342,
+   "triangles": 68,
+   "topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "border": {
+   "start": 410,
+   "triangles": 48,
+   "topology": {
+    "open_edges": 16,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "lamp": {
+   "start": 458,
+   "triangles": 42,
+   "topology": {
+    "open_edges": 6,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  }
+ },
+ "surface": {
+  "samples": 560,
+  "total_m2": 206.3888,
+  "no_match_m2": 0.0,
+  "deeper_than_20cm_m2": 0.0,
+  "coplanar_within_1mm_m2": 0.0,
+  "behind_by_1cm_m2": 0.0,
+  "near_backing_within_5cm_m2": 0.0
+ },
+ "triangles": 500,
+ "topology": {
+  "open_edges": 114,
+  "multiple_owners": 0,
+  "wrong_pair": 0,
+  "repeated_triangles": 0,
+  "collapsed_edges": 0
+ }
+}

@@ -1,0 +1,176 @@
+[
+ {
+  "layer": "",
+  "level": 0,
+  "relocated_lamp_components": 12,
+  "retained_borders": 2,
+  "mesh": {
+   "before": 22888,
+   "after": 23100,
+   "removed": 22888,
+   "added": 23100,
+   "before_topology": {
+    "open_edges": 0,
+    "multiple_owners": 356,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 0,
+    "multiple_owners": 358,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "c7784d6efd61a273523ab7a3b76495a258b230be9e37951c5314c12e512e70c9",
+   "after_sha": "1fc3f66448d350041af924c3cbc81db7fd17b9ee3f6f39a9680f12b15eb7d68c",
+   "delta_bytes": 103280
+  }
+ },
+ {
+  "layer": "_Win",
+  "level": 0,
+  "relocated_lamp_components": 0,
+  "retained_borders": 0,
+  "mesh": {
+   "before": 140,
+   "after": 140,
+   "removed": 140,
+   "added": 140,
+   "before_topology": {
+    "open_edges": 258,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 258,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "d142ebdf0ef169abcb7df78dec92a3fd28f5c16ccf85a8f81ab0b6ba1b653952",
+   "after_sha": "8c637d7098e483dd3bc44eb017bea3f231ca40c9bde278c287fe2e947b946498",
+   "delta_bytes": 208
+  }
+ },
+ {
+  "layer": "_Gls",
+  "level": 0,
+  "relocated_lamp_components": 2,
+  "retained_borders": 0,
+  "mesh": {
+   "before": 112,
+   "after": 112,
+   "removed": 112,
+   "added": 112,
+   "before_topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "0ed4897721bdf33aab683c69a0dd417299d2bed8c6cae23d5c4f273263dd42fb",
+   "after_sha": "fb0d7b6b623e4eb053a1db7a3baf26d3e8e5de2bdbd8ed551fa69c90d204a4a8",
+   "delta_bytes": 16
+  }
+ },
+ {
+  "layer": "",
+  "level": 1,
+  "relocated_lamp_components": 12,
+  "retained_borders": 2,
+  "mesh": {
+   "before": 15124,
+   "after": 15336,
+   "removed": 15124,
+   "added": 15336,
+   "before_topology": {
+    "open_edges": 0,
+    "multiple_owners": 204,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 0,
+    "multiple_owners": 206,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "061a644aedc14bcac8b61044124b00747bda4b0976d3d8a4245ee3e0413e67e1",
+   "after_sha": "d805b8ee3e438893ecec9fae944a69b01878ad29d5d203480ad412e7b73e29f9",
+   "delta_bytes": 78640
+  }
+ },
+ {
+  "layer": "_Win",
+  "level": 1,
+  "relocated_lamp_components": 0,
+  "retained_borders": 0,
+  "mesh": {
+   "before": 140,
+   "after": 140,
+   "removed": 140,
+   "added": 140,
+   "before_topology": {
+    "open_edges": 258,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 258,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "6d5b3e5d9b626a927f5dd0f35a5f1ff9b7bac7afcc6f57d2fb7f6b9a34541217",
+   "after_sha": "25aac0349c04d6c7ed02946da432bffb164f6246c39b5eb42afa7ef5659df8bb",
+   "delta_bytes": 224
+  }
+ },
+ {
+  "layer": "_Gls",
+  "level": 1,
+  "relocated_lamp_components": 2,
+  "retained_borders": 0,
+  "mesh": {
+   "before": 112,
+   "after": 112,
+   "removed": 112,
+   "added": 112,
+   "before_topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "7a6aa46c0bdd3e9a5a0986ba8bf073da71c8e2aad8ae7675dca84bf4d8f6c3c4",
+   "after_sha": "cee9ebd9fc3e3acbca64cb34cb011932de22783b9e7b41f5bcfcb30c7e77837b",
+   "delta_bytes": 32
+  }
+ }
+]

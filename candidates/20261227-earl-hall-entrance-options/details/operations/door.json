@@ -1,0 +1,30 @@
+[
+ {
+  "abaci": 4,
+  "recess": 1,
+  "panels": 6,
+  "mesh": {
+   "before": "52851cdabc2d59893eb1e37dc70c398a6ce097864d099d8b9a8fec9981fa0e0e",
+   "after": "c7784d6efd61a273523ab7a3b76495a258b230be9e37951c5314c12e512e70c9",
+   "moved_vertices": 68,
+   "largest_displacement_m": 0.0600003,
+   "normals_updated": 0,
+   "triangles": 22888,
+   "byte_change": 0
+  }
+ },
+ {
+  "abaci": 4,
+  "recess": 1,
+  "panels": 0,
+  "mesh": {
+   "before": "e347f9393df3038376b9b99c82e7717947cce8dd73d30589578d42648d4bb135",
+   "after": "061a644aedc14bcac8b61044124b00747bda4b0976d3d8a4245ee3e0413e67e1",
+   "moved_vertices": 20,
+   "largest_displacement_m": 0.0600003,
+   "normals_updated": 0,
+   "triangles": 15124,
+   "byte_change": 16
+  }
+ }
+]
