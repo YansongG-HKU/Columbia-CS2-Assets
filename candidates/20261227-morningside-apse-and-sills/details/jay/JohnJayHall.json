@@ -1,0 +1,123 @@
+{
+ "asset": "Columbia/JohnJayHall",
+ "stairs": {
+  "centers": 1470,
+  "first_middle_last_and_intermediate_m": [
+   [
+    0.160004,
+    0.320004,
+    0.480003,
+    0.640003,
+    0.800003,
+    0.960003
+   ],
+   [
+    0.160004,
+    0.320004,
+    0.480003,
+    0.640003,
+    0.800003,
+    0.960003
+   ],
+   [
+    6e-06,
+    6e-06,
+    6e-06,
+    6e-06,
+    6e-06,
+    5e-06
+   ],
+   [
+    0.160003,
+    0.320003,
+    0.480002,
+    0.640003,
+    0.800002,
+    0.960002
+   ]
+  ],
+  "walking_line_n": 411,
+  "before_m": [
+   0.553574,
+   0.479998,
+   0.959998,
+   0.959998
+  ],
+  "after_m": [
+   0.027079,
+   0.020837,
+   0.073742,
+   0.079628
+  ]
+ },
+ "planting": [
+  {
+   "n": 19393,
+   "inner_count": 13543,
+   "prior_delta_m": [
+    0.093964,
+    0.099998,
+    0.099998,
+    0.099998
+   ],
+   "new_delta_m": [
+    0.006034,
+    1e-06,
+    0.019999,
+    0.019999
+   ]
+  },
+  {
+   "n": 19393,
+   "inner_count": 13543,
+   "prior_delta_m": [
+    0.093964,
+    0.099998,
+    0.099998,
+    0.099998
+   ],
+   "new_delta_m": [
+    0.006034,
+    1e-06,
+    0.019999,
+    0.019999
+   ]
+  }
+ ],
+ "high_roof_count": 176980,
+ "roof_max_change_m": 0.0,
+ "maps": {
+  "BaseColor": {
+   "old_surface_samples": 3192,
+   "max_channel_delta": 0.0,
+   "touched_pixels": 48068
+  },
+  "ControlMask": {
+   "old_surface_samples": 3192,
+   "max_channel_delta": 0.0,
+   "touched_pixels": 29513
+  },
+  "MaskMap": {
+   "old_surface_samples": 3192,
+   "max_channel_delta": 0.0,
+   "touched_pixels": 48096
+  },
+  "Normal": {
+   "old_surface_samples": 3192,
+   "max_channel_delta": 0.0,
+   "touched_pixels": 46502
+  },
+  "Emissive": {
+   "old_surface_samples": 3192,
+   "max_channel_delta": 0.0,
+   "touched_pixels": 1497
+  }
+ },
+ "summary_fields": [
+  "mean",
+  "median",
+  "p95",
+  "max"
+ ],
+ "limit": "No real-world validation of the stair level or claim of a five-arch entrance. Distant normals and projection checked offline."
+}

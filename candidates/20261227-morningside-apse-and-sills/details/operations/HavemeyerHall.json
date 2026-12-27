@@ -1,0 +1,176 @@
+{
+ "columns_m": [
+  [
+   1.01,
+   -0.095
+  ],
+  [
+   1.15,
+   -0.067
+  ],
+  [
+   1.26,
+   -0.049
+  ],
+  [
+   1.32,
+   -0.045
+  ]
+ ],
+ "old_plan": [
+  [
+   10.2,
+   7.4
+  ],
+  [
+   9.2827,
+   10.2893
+  ],
+  [
+   6.6706,
+   12.7387
+  ],
+  [
+   2.7613,
+   14.3753
+  ],
+  [
+   -1.85,
+   14.95
+  ],
+  [
+   -6.4613,
+   14.3753
+  ],
+  [
+   -10.3706,
+   12.7387
+  ],
+  [
+   -12.9827,
+   10.2893
+  ],
+  [
+   -13.9,
+   7.4
+  ]
+ ],
+ "new_plan": [
+  [
+   10.2,
+   7.4
+  ],
+  [
+   9.781,
+   9.434
+  ],
+  [
+   8.43933111882607,
+   11.35058042014776
+  ],
+  [
+   6.625576522610036,
+   12.764898016978544
+  ],
+  [
+   4.571820037832534,
+   13.795691622269711
+  ],
+  [
+   2.1577435296654803,
+   14.518626344575928
+  ],
+  [
+   -0.53,
+   14.905000762939453
+  ],
+  [
+   -3.17,
+   14.905000762939453
+  ],
+  [
+   -5.857743537847262,
+   14.518626376671172
+  ],
+  [
+   -8.271820025002537,
+   13.795691584200888
+  ],
+  [
+   -10.325576478810792,
+   12.764897954564956
+  ],
+  [
+   -12.139331161437717,
+   11.350580468549564
+  ],
+  [
+   -12.947283068024841,
+   10.280108147030294
+  ],
+  [
+   -13.161842813877907,
+   9.995833467590385
+  ],
+  [
+   -13.85786157642428,
+   8.099532362232006
+  ],
+  [
+   -13.9,
+   7.4
+  ]
+ ],
+ "levels_m": [
+  0.0,
+  20.012
+ ],
+ "apse_columns": 6,
+ "body": {
+  "before": 500,
+  "after": 500,
+  "removed": 32,
+  "added": 32,
+  "before_topology": {
+   "open_edges": 180,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 208,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "f1df53f0541f1b867300ca650888c0f7897fc8e5a88fa8c33d4988635f275b40",
+  "after_sha": "6dc00e93547d83645e6843007e3600bf80b1d082d74265e5f6ffe249a150e89c",
+  "delta_bytes": -2080
+ },
+ "panes": {
+  "before": 1024,
+  "after": 935,
+  "removed": 191,
+  "added": 102,
+  "before_topology": {
+   "open_edges": 1826,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 1797,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "b6e9c6410270ac6bd70da8d13ea3a7ca7b8e0fe376b9466b7ba26f0471f2b8bf",
+  "after_sha": "65bf2cd7285204247f511203d87107399189a346fce54f0a9b83afa63799c191",
+  "delta_bytes": -4240
+ },
+ "scope": "Existing UV seam, LOD0 reveals merged only in the far silhouette. Other geometry, maps and settings untouched."
+}

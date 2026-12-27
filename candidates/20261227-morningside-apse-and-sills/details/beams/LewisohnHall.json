@@ -1,0 +1,200 @@
+{
+ "asset": "Columbia/LewisohnHall",
+ "scope": "Opaque body horizontal bar screen, 37 points, 4 directions. Does not establish a detached assembly or justify deletion.",
+ "levels": [
+  {
+   "candidates": 77,
+   "marks": [
+    {
+     "start_face": 18308,
+     "count": 12,
+     "low": [
+      -24.0,
+      -10.05,
+      7.4
+     ],
+     "high": [
+      -1.5,
+      -9.5,
+      7.55
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 1.0,
+     "matching_at_lower_z": [],
+     "span_m": 22.5
+    },
+    {
+     "start_face": 18320,
+     "count": 12,
+     "low": [
+      1.5,
+      -10.05,
+      7.4
+     ],
+     "high": [
+      24.0,
+      -9.5,
+      7.55
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 1.0,
+     "matching_at_lower_z": [],
+     "span_m": 22.5
+    },
+    {
+     "start_face": 2166,
+     "count": 12,
+     "low": [
+      -22.755,
+      -3.1,
+      23.3
+     ],
+     "high": [
+      -22.15,
+      14.7,
+      23.5
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 2.15,
+     "matching_at_lower_z": [],
+     "span_m": 17.8
+    },
+    {
+     "start_face": 1806,
+     "count": 12,
+     "low": [
+      22.15,
+      -3.1,
+      23.3
+     ],
+     "high": [
+      22.755,
+      14.7,
+      23.5
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 2.15,
+     "matching_at_lower_z": [],
+     "span_m": 17.8
+    }
+   ]
+  },
+  {
+   "candidates": 77,
+   "marks": [
+    {
+     "start_face": 16496,
+     "count": 12,
+     "low": [
+      -22.25,
+      -3.605,
+      23.3
+     ],
+     "high": [
+      22.25,
+      -3.0,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 2.15,
+     "matching_at_lower_z": [],
+     "span_m": 44.5
+    },
+    {
+     "start_face": 16514,
+     "count": 12,
+     "low": [
+      -22.25,
+      14.6,
+      23.3
+     ],
+     "high": [
+      22.25,
+      15.205,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 2.15,
+     "matching_at_lower_z": [],
+     "span_m": 44.5
+    },
+    {
+     "start_face": 16596,
+     "count": 12,
+     "low": [
+      -24.0,
+      -10.05,
+      7.4
+     ],
+     "high": [
+      -1.5,
+      -9.5,
+      7.55
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 1.0,
+     "matching_at_lower_z": [],
+     "span_m": 22.5
+    },
+    {
+     "start_face": 16608,
+     "count": 12,
+     "low": [
+      1.5,
+      -10.05,
+      7.4
+     ],
+     "high": [
+      24.0,
+      -9.5,
+      7.55
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 1.0,
+     "matching_at_lower_z": [],
+     "span_m": 22.5
+    },
+    {
+     "start_face": 12,
+     "count": 12,
+     "low": [
+      -22.755,
+      -3.1,
+      23.3
+     ],
+     "high": [
+      -22.15,
+      14.7,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 2.15,
+     "matching_at_lower_z": [],
+     "span_m": 17.8
+    },
+    {
+     "start_face": 0,
+     "count": 12,
+     "low": [
+      22.15,
+      -3.1,
+      23.3
+     ],
+     "high": [
+      22.755,
+      14.7,
+      23.5
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 2.15,
+     "matching_at_lower_z": [],
+     "span_m": 17.8
+    }
+   ]
+  },
+  {
+   "candidates": 2,
+   "marks": []
+  }
+ ]
+}

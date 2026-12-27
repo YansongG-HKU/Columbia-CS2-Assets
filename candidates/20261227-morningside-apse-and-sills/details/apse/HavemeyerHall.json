@@ -1,0 +1,115 @@
+{
+ "asset": "Columbia/HavemeyerHall",
+ "arc_profile": {
+  "radial_count": 1441,
+  "fields": [
+   "mean_absolute_m",
+   "median_m",
+   "p95_m",
+   "max_m"
+  ],
+  "prior": [
+   0.0865983,
+   0.0905964,
+   0.1619657,
+   0.2231359
+  ],
+  "new": [
+   0.0296305,
+   0.0282783,
+   0.0635459,
+   0.0954268
+  ]
+ },
+ "joined_surfaces": {
+  "base": {
+   "z": 0,
+   "missing_m2": 0.0,
+   "triangles": 2
+  },
+  "underside": {
+   "z": 20.0,
+   "missing_m2": 0.0,
+   "triangles": 14
+  },
+  "rim_inset_m": [
+   0.012002,
+   0.011997
+  ],
+  "rear_samples": 129731,
+  "min_rear_cover_m": 0.15,
+  "new_footprint_m2": 141.740969
+ },
+ "windows": {
+  "four_point_count": 3740,
+  "min_max_backing_m": [
+   0.01798625730574131,
+   0.018012528052926063
+  ],
+  "arc_full_perimeter_count": 5610,
+  "arc_clearance": [
+   0.017999151721596718,
+   0.018001260235905647
+  ],
+  "earlier_far_to_near": {
+   "samples": 4096,
+   "area_m2": 1329.0143,
+   "no_match_m2": 0.0588,
+   "different_uv_m2": 13.619,
+   "small_uv_difference_m2": 74.9279,
+   "uv_error_p95": 5.34e-05,
+   "offset_m_p95": 0.10801
+  },
+  "far_to_near": {
+   "samples": 3740,
+   "area_m2": 1328.4832,
+   "no_match_m2": 0.0,
+   "different_uv_m2": 0.0,
+   "small_uv_difference_m2": 0.633,
+   "uv_error_p95": 2e-07,
+   "offset_m_p95": 0.10801
+  },
+  "near_to_far": {
+   "samples": 3756,
+   "area_m2": 1332.4907,
+   "no_match_m2": 4.0075,
+   "different_uv_m2": 0.0,
+   "small_uv_difference_m2": 0.5812,
+   "uv_error_p95": 2e-07,
+   "offset_m_p95": 0.10801
+  }
+ },
+ "front_fanlight_normal_only": [
+  {
+   "level": 0,
+   "rays": 715,
+   "straight_out_unblocked": 0,
+   "first_distance_m": [
+    0.484001,
+    0.485001,
+    0.485003
+   ]
+  },
+  {
+   "level": 1,
+   "rays": 715,
+   "straight_out_unblocked": 0,
+   "first_distance_m": [
+    0.484001,
+    0.485001,
+    0.485003
+   ]
+  },
+  {
+   "level": 2,
+   "rays": 715,
+   "straight_out_unblocked": 0,
+   "first_distance_m": [
+    0.09,
+    0.090002,
+    0.090002
+   ]
+  }
+ ],
+ "interpretation": "Reverse projection has a separate front fanlight under the existing portico. No physical visibility through glass is inferred."
+}

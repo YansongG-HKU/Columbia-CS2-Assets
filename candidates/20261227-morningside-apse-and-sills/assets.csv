@@ -1,0 +1,5 @@
+asset,fbx,files_changed,zip_before,zip_after,zip_sha256,unpacked,body0,body1,old_body2,body2,all2,single_uv_tiny,half_uv_zero_simulated,old_mid_far_z_over_1m_m2,mid_far_z_over_1m_m2,min_silhouette_iou_12,editor
+Columbia/HavemeyerHall,6,2,7103176,7097211,50daad94f92f4a25b6ce840870694aff97a546dc5492e7bae1e55dc4511fc106,7757340,72504,40260,500,500,1435,0,0,3.45,3.45,0.995233,NOT_RUN
+Columbia/SchermerhornHall,8,2,8255460,8249148,29f274c279591e801fa387b0374b63db78ded449614d79e38aadb87225c468f1,8793343,48424,26714,500,500,1115,0,0,0.23,0.23,0.994124,NOT_RUN
+Columbia/JohnJayHall,8,6,6731141,6645503,d312e95d81435fa52c0606099c3cd2ec4901d879bd4a1fc19663516c2dcea7bd,7573892,90944,59260,460,500,2028,0,0,3.74,3.74,0.992533,NOT_RUN
+Columbia/LewisohnHall,8,1,8704396,8702118,e5d90593036abd48ad4cc871cca9805cd3bf25adbafe7a884ea9bf0df7fb0083,9196997,37682,16932,500,500,931,0,0,0.68,0.68,0.982823,NOT_RUN
