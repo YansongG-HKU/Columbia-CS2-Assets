@@ -1,0 +1,720 @@
+{
+ "registration": [
+  {
+   "implemented_bounds_and_level_m": [
+    -21.31,
+    -33.63,
+    -16.63,
+    -27.7,
+    16.34
+   ],
+   "implemented_m2": 27.7524,
+   "control_m2": 30.6885
+  },
+  {
+   "implemented_bounds_and_level_m": [
+    15.7,
+    -33.63,
+    20.33,
+    -27.23,
+    16.35
+   ],
+   "implemented_m2": 29.632,
+   "control_m2": 31.8742
+  },
+  {
+   "implemented_bounds_and_level_m": [
+    -25.1,
+    6.94,
+    23.76,
+    12.84,
+    11.17
+   ],
+   "implemented_m2": 288.274,
+   "control_m2": 353.564
+  }
+ ],
+ "body": {
+  "NA_UrisHallPlacementTrial_10x12.fbx": {
+   "changes": {
+    "replaced_source_ids": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     36,
+     38,
+     40,
+     42,
+     44,
+     46,
+     48,
+     50,
+     52,
+     54,
+     56,
+     58,
+     60,
+     62,
+     64,
+     66,
+     68
+    ],
+    "new_faces": 71,
+    "added_uv": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 8.700450472465258e-06
+    },
+    "added_uv_fp16": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 9.154900908470156e-06
+    }
+   },
+   "model": {
+    "before": 5692,
+    "after": 5740,
+    "before_topology": {
+     "open_edges": 0,
+     "multiple_owners": 164,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 0,
+     "multiple_owners": 164,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "61eb7645cdf8f393b90785b621f6bfc0ac2b767c8fc1aa134ce88f9ff6375117",
+    "after_sha": "02ddcda83a267334cc6d2fac8de118a1fa0e08ef539cce5ab576ddebc78f1627",
+    "delta_bytes": -21280
+   }
+  },
+  "NA_UrisHallPlacementTrial_10x12_LOD1.fbx": {
+   "changes": {
+    "replaced_source_ids": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     36,
+     38,
+     40,
+     42,
+     44,
+     46,
+     48,
+     50,
+     52,
+     54,
+     56,
+     58,
+     60,
+     62,
+     64,
+     66,
+     68
+    ],
+    "new_faces": 71,
+    "added_uv": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 8.700450472465258e-06
+    },
+    "added_uv_fp16": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 9.154900908470156e-06
+    }
+   },
+   "model": {
+    "before": 4708,
+    "after": 4756,
+    "before_topology": {
+     "open_edges": 0,
+     "multiple_owners": 164,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 0,
+     "multiple_owners": 164,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "7a0a4a68896e60f55578718323bf8c1797f81849feefa87280cccc7eb648e79d",
+    "after_sha": "6e6ee0495eff8d9acdbee707ed4d63f7398cba179b2cf44dd17790cd20973458",
+    "delta_bytes": -16512
+   }
+  },
+  "NA_UrisHallPlacementTrial_10x12_LOD2.fbx": {
+   "changes": {
+    "replaced_source_ids": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     64,
+     66,
+     68,
+     70,
+     72,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     88,
+     90,
+     92,
+     94,
+     96
+    ],
+    "new_faces": 71,
+    "added_uv": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.337961295668547e-05
+    },
+    "added_uv_fp16": {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.512948751449584e-05
+    }
+   },
+   "model": {
+    "before": 296,
+    "after": 344,
+    "before_topology": {
+     "open_edges": 0,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 0,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "fa5a511cbbec1990407c58854e8d6a2e685c2b3d78fe318c6c699320e9491a74",
+    "after_sha": "258dc86784e1a49b365cf075f3fb9f5c5ffedac574d0fba0f7e6273a8bad1f8c",
+    "delta_bytes": -256
+   }
+  }
+ },
+ "texture": {
+  "0": {
+   "images": {
+    "BaseColor": {
+     "changed_pixels": 393214,
+     "delta_bytes": -57936,
+     "source_sha": "1318f23f71c978865f214251e0254626f92a4d1d4df88cbcb87e9f31a425bb8d",
+     "final_sha": "94067b0de2cb1b8d7390e8c35bc2b8ea5a04508424adcee5bc2d19aa5a37f754"
+    },
+    "ControlMask": {
+     "changed_pixels": 360448,
+     "delta_bytes": 363,
+     "source_sha": "1790e550322b246bf6f09e5e89b61264b33a15f24723479957206f372f659070",
+     "final_sha": "f551e9314e7d4714e62c9d01e765a2984eb1418fac3bcb6c82662ab7694680e1"
+    },
+    "MaskMap": {
+     "changed_pixels": 360448,
+     "delta_bytes": 530,
+     "source_sha": "ba01a6afbd7102d3af8c310b9cf3d92e3f992a25808d6ce84c4a5da364c581b9",
+     "final_sha": "f09a020317f631cb0b6961f46a9e6aa7666f0bd61fcf0a903f36bdba035c4af7"
+    },
+    "Normal": {
+     "changed_pixels": 341809,
+     "delta_bytes": 137624,
+     "source_sha": "8308fad811e5d8c454c4e55cbf2c292f1b239d1433cacfb1617ac270bc21c01b",
+     "final_sha": "53ddc0acfc04b84496d3e0d860f4fc0fac3eeb653a6f585f7e553cc310cc096d"
+    },
+    "Emissive": {
+     "changed_pixels": 0,
+     "delta_bytes": 0,
+     "source_sha": "1d26af5e8ef51e52524764ef878339756ff6a46e42ce9593d61db85b8caf92c3",
+     "final_sha": "1d26af5e8ef51e52524764ef878339756ff6a46e42ce9593d61db85b8caf92c3"
+    }
+   },
+   "charts": [
+    {
+     "side": 384,
+     "xy": [
+      16,
+      3696
+     ],
+     "extent": [
+      68.6,
+      47.3
+     ],
+     "min_texel_centers": 359
+    },
+    {
+     "side": 128,
+     "xy": [
+      400,
+      3952
+     ],
+     "extent": [
+      4.68,
+      5.93
+     ],
+     "min_texel_centers": 6441
+    },
+    {
+     "side": 64,
+     "xy": [
+      16,
+      3632
+     ],
+     "extent": [
+      4.68,
+      2.04
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 64,
+     "xy": [
+      80,
+      3632
+     ],
+     "extent": [
+      5.93,
+      2.04
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 64,
+     "xy": [
+      16,
+      3568
+     ],
+     "extent": [
+      4.68,
+      2.04
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 64,
+     "xy": [
+      528,
+      4016
+     ],
+     "extent": [
+      5.93,
+      2.04
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 128,
+     "xy": [
+      400,
+      3824
+     ],
+     "extent": [
+      4.63,
+      6.4
+     ],
+     "min_texel_centers": 6441
+    },
+    {
+     "side": 64,
+     "xy": [
+      144,
+      3632
+     ],
+     "extent": [
+      4.63,
+      2.05
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 64,
+     "xy": [
+      80,
+      3568
+     ],
+     "extent": [
+      6.4,
+      2.05
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 64,
+     "xy": [
+      16,
+      3504
+     ],
+     "extent": [
+      4.63,
+      2.05
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 64,
+     "xy": [
+      592,
+      4016
+     ],
+     "extent": [
+      6.4,
+      2.05
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 384,
+     "xy": [
+      528,
+      3632
+     ],
+     "extent": [
+      49.92,
+      33.87
+     ],
+     "min_texel_centers": 121
+    },
+    {
+     "side": 128,
+     "xy": [
+      208,
+      3568
+     ],
+     "extent": [
+      48.86,
+      5.9
+     ],
+     "min_texel_centers": 6441
+    },
+    {
+     "side": 64,
+     "xy": [
+      144,
+      3568
+     ],
+     "extent": [
+      48.86,
+      2.59
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 64,
+     "xy": [
+      80,
+      3504
+     ],
+     "extent": [
+      5.9,
+      2.59
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 64,
+     "xy": [
+      16,
+      3440
+     ],
+     "extent": [
+      48.86,
+      2.59
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 64,
+     "xy": [
+      656,
+      4016
+     ],
+     "extent": [
+      5.9,
+      2.59
+     ],
+     "min_texel_centers": 1225
+    }
+   ],
+   "side": 4096,
+   "gap_from_original_pixels": 10
+  },
+  "2": {
+   "images": {
+    "BaseColor": {
+     "changed_pixels": 98292,
+     "delta_bytes": -78841,
+     "source_sha": "539b0dff552dc3f6b299c622cab3f5c71fdac871d47c0eaaca01aa46a0995b19",
+     "final_sha": "567d22c83f4824caf880f31a7ded695c1643b9222531af134be1938664f85dcb"
+    },
+    "ControlMask": {
+     "changed_pixels": 90784,
+     "delta_bytes": 481,
+     "source_sha": "cbd24041256e6dbcd4e5012204dd109537962aa65bee68ca2ba8264707bbe2d8",
+     "final_sha": "b76aaa35217cd4bcead38f3e948d3957a80d1174761f19ad9d4655507cbd1ab0"
+    },
+    "MaskMap": {
+     "changed_pixels": 90784,
+     "delta_bytes": 173,
+     "source_sha": "e004ceb4a15f3ecd80abe1107475c49fa8e0ef123538c11064c5dfe8beb74478",
+     "final_sha": "48bf95483244a55726a1f6ed9f8e7c1d92b6fe4513f8eb9745cb539e476564e2"
+    },
+    "Normal": {
+     "changed_pixels": 82057,
+     "delta_bytes": -16435,
+     "source_sha": "4c7e685881c3a10266994cd286de9cfc34c47110083ae14b1527e03a3f4b5b49",
+     "final_sha": "8d579789e8f2a8c9ea58dd25b27221f28ac6ff4699e919d1251581824e4967d0"
+    },
+    "Emissive": {
+     "changed_pixels": 0,
+     "delta_bytes": 0,
+     "source_sha": "e9aa2aca26a8bc8822727b6ce0ee0502d1118c1416dd57e7eb63c46155f8e6f4",
+     "final_sha": "e9aa2aca26a8bc8822727b6ce0ee0502d1118c1416dd57e7eb63c46155f8e6f4"
+    }
+   },
+   "charts": [
+    {
+     "side": 192,
+     "xy": [
+      16,
+      816
+     ],
+     "extent": [
+      68.6,
+      47.33
+     ],
+     "min_texel_centers": 90
+    },
+    {
+     "side": 64,
+     "xy": [
+      208,
+      944
+     ],
+     "extent": [
+      4.68,
+      5.93
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 32,
+     "xy": [
+      16,
+      784
+     ],
+     "extent": [
+      4.68,
+      2.04
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 32,
+     "xy": [
+      48,
+      784
+     ],
+     "extent": [
+      5.93,
+      2.04
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 32,
+     "xy": [
+      16,
+      752
+     ],
+     "extent": [
+      4.68,
+      2.04
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 32,
+     "xy": [
+      272,
+      976
+     ],
+     "extent": [
+      5.93,
+      2.04
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 64,
+     "xy": [
+      208,
+      880
+     ],
+     "extent": [
+      4.63,
+      6.4
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 32,
+     "xy": [
+      80,
+      784
+     ],
+     "extent": [
+      4.63,
+      2.05
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 32,
+     "xy": [
+      48,
+      752
+     ],
+     "extent": [
+      6.4,
+      2.05
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 32,
+     "xy": [
+      16,
+      720
+     ],
+     "extent": [
+      4.63,
+      2.05
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 32,
+     "xy": [
+      304,
+      976
+     ],
+     "extent": [
+      6.4,
+      2.05
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 192,
+     "xy": [
+      272,
+      784
+     ],
+     "extent": [
+      49.92,
+      33.87
+     ],
+     "min_texel_centers": 35
+    },
+    {
+     "side": 64,
+     "xy": [
+      112,
+      752
+     ],
+     "extent": [
+      48.86,
+      5.9
+     ],
+     "min_texel_centers": 1225
+    },
+    {
+     "side": 32,
+     "xy": [
+      80,
+      752
+     ],
+     "extent": [
+      48.86,
+      2.59
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 32,
+     "xy": [
+      48,
+      720
+     ],
+     "extent": [
+      5.9,
+      2.59
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 32,
+     "xy": [
+      16,
+      688
+     ],
+     "extent": [
+      48.86,
+      2.59
+     ],
+     "min_texel_centers": 153
+    },
+    {
+     "side": 32,
+     "xy": [
+      336,
+      976
+     ],
+     "extent": [
+      5.9,
+      2.59
+     ],
+     "min_texel_centers": 153
+    }
+   ],
+   "side": 1024,
+   "gap_from_original_pixels": 10
+  }
+ }
+}

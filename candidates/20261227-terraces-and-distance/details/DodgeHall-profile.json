@@ -1,0 +1,50 @@
+{
+ "meta": {
+  "parapets": [
+   31.45,
+   -13.8,
+   6.0,
+   1.6,
+   0.45
+  ]
+ },
+ "stats": {
+  "mid": {
+   "score": 0.8822574,
+   "iou_mean": 0.99648,
+   "worst": 0.986325,
+   "top": 1.0,
+   "depth_gt1": 0.002292,
+   "floor_m": 0.0,
+   "peak_m": 0.0,
+   "triangles": 932
+  },
+  "old_far": {
+   "score": 0.8816956,
+   "iou_mean": 0.998411,
+   "worst": 0.989792,
+   "top": 1.0,
+   "depth_gt1": 0.029053,
+   "floor_m": 0.0,
+   "peak_m": 0.0,
+   "triangles": 932
+  },
+  "win_delta": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "win_pair": {
+   "iou": 1.0,
+   "pixels": [
+    28127,
+    28127
+   ],
+   "lost": 0.0,
+   "gained": 0.0,
+   "matched_views": 16
+  },
+  "value": 1.41127476
+ }
+}

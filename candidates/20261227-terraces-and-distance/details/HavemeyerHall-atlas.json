@@ -1,0 +1,107 @@
+{
+ "original_faces": 557,
+ "reduced_faces": 500,
+ "same_triangle_count": 332,
+ "atlas": {
+  "charts": 168,
+  "extent": [
+   1129,
+   1118
+  ],
+  "repair": 1,
+  "metrics": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 3.868787601390975e-07
+  },
+  "small_reallocated": 43,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 6.556510925292968e-07
+  },
+  "final": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 8.705163407896058e-07
+  }
+ },
+ "reproject": {
+  "samples": 662141,
+  "original_triangle_samples": 327232,
+  "nearest_fallback": 29654,
+  "distance_m_p50_p90_p99_max": [
+   0.0,
+   0.0,
+   0.79383,
+   3.10861
+  ],
+  "source_distant_fraction": 0.0274277,
+  "source_opposed_fraction": 0.0028725,
+  "minimum_texels": 2,
+  "from_lod1_samples": 21928,
+  "from_lod1_distance_p90": 0.499999,
+  "final_distance_gt25cm_fraction": 0.0124037,
+  "final_opposed_fraction": 0.0001027,
+  "padding": 7,
+  "roles": {
+   "BaseColor": {
+    "sha": "8210284fb9c90d148855bf68a6d1cef05baa172060c22c1c6a1f71a497724eb4",
+    "delta_bytes": -96151,
+    "original_size": 1024,
+    "side": 1024
+   },
+   "ControlMask": {
+    "sha": "a5ed26b0149d5fa15a452d668aa6b94409c0d06695cf6bb9b297337bfbe8c371",
+    "delta_bytes": 189478,
+    "original_size": 1024,
+    "side": 1024
+   },
+   "MaskMap": {
+    "sha": "f05d9a551c0fb47ff257ca162d2ca6452152b86583d0fb25ef15348d77453666",
+    "delta_bytes": 94502,
+    "original_size": 1024,
+    "side": 1024
+   },
+   "Normal": {
+    "sha": "109e36c61d88c6e139727d103613b113dae6f7773a0a8d822577e0fd1ff3ae8b",
+    "delta_bytes": -88700,
+    "original_size": 1024,
+    "side": 1024
+   },
+   "Emissive": {
+    "sha": "b10e1f1a99939827c1fc9e135503c9d3e246b704657cbc4b49ab72e31316da35",
+    "delta_bytes": 12729,
+    "original_size": 1024,
+    "side": 1024
+   }
+  }
+ },
+ "model": {
+  "before": 557,
+  "after": 500,
+  "before_topology": {
+   "open_edges": 7,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 180,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "0abb31d15bb2af910ec169b254183c968a49ffc3466b6bd630cf51b48798a843",
+  "after_sha": "f1df53f0541f1b867300ca650888c0f7897fc8e5a88fa8c33d4988635f275b40",
+  "delta_bytes": 11984
+ }
+}
