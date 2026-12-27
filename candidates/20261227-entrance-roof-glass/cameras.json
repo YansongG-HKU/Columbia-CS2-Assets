@@ -1,0 +1,182 @@
+{
+ "Columbia/DodgeHall": {
+  "glass": {
+   "view": {
+    "frames": [
+     "old0",
+     "new0",
+     "old1",
+     "new1"
+    ],
+    "eye": [
+     0.53,
+     -1,
+     0.49
+    ],
+    "size": 640
+   },
+   "framing": {
+    "center": [
+     4.76837158203125e-07,
+     -1.7285346984863281e-06,
+     12.775003433227539
+    ],
+    "scale": 85.64297485351562
+   },
+   "changed_pixels_under_fixed_shader": [
+    0,
+    0
+   ]
+  }
+ },
+ "Columbia/HamiltonHall": {
+  "glass": {
+   "view": {
+    "frames": [
+     "old0",
+     "new0",
+     "old1",
+     "new1"
+    ],
+    "eye": [
+     0.53,
+     -1,
+     0.49
+    ],
+    "size": 640
+   },
+   "framing": {
+    "center": [
+     8.344650268554688e-07,
+     -0.9499999284744263,
+     15.050003051757812
+    ],
+    "scale": 73.23117248535156
+   },
+   "changed_pixels_under_fixed_shader": [
+    0,
+    0
+   ]
+  }
+ },
+ "Columbia/KentHall": {
+  "glass": {
+   "view": {
+    "frames": [
+     "old0",
+     "new0",
+     "old1",
+     "new1"
+    ],
+    "eye": [
+     0.53,
+     -1,
+     0.49
+    ],
+    "size": 640
+   },
+   "framing": {
+    "center": [
+     -4.76837158203125e-07,
+     1.1920928955078125e-07,
+     12.775002479553223
+    ],
+    "scale": 75.03868347167969
+   },
+   "changed_pixels_under_fixed_shader": [
+    0,
+    0
+   ]
+  }
+ },
+ "Columbia/MathematicsHall": {
+  "glass": {
+   "view": {
+    "frames": [
+     "old0",
+     "new0",
+     "old1",
+     "new1"
+    ],
+    "eye": [
+     0.53,
+     -1,
+     0.49
+    ],
+    "size": 640
+   },
+   "framing": {
+    "center": [
+     1.1920928955078125e-07,
+     -2.682209014892578e-07,
+     13.075002670288086
+    ],
+    "scale": 70.94031921386718
+   },
+   "changed_pixels_under_fixed_shader": [
+    0,
+    0
+   ]
+  }
+ },
+ "Columbia/PhilosophyHall": {
+  "glass": {
+   "view": {
+    "frames": [
+     "old0",
+     "new0",
+     "old1",
+     "new1"
+    ],
+    "eye": [
+     0.53,
+     -1,
+     0.49
+    ],
+    "size": 640
+   },
+   "framing": {
+    "center": [
+     -4.76837158203125e-07,
+     1.4603137969970703e-06,
+     14.475004196166992
+    ],
+    "scale": 60.87024087905884
+   },
+   "changed_pixels_under_fixed_shader": [
+    0,
+    0
+   ]
+  }
+ },
+ "Columbia/PupinHall": {
+  "glass": {
+   "view": {
+    "frames": [
+     "old0",
+     "new0",
+     "old1",
+     "new1"
+    ],
+    "eye": [
+     0.53,
+     -1,
+     0.49
+    ],
+    "size": 640
+   },
+   "framing": {
+    "center": [
+     -1.1920928955078125e-06,
+     3.5762786865234375e-07,
+     28.300006866455078
+    ],
+    "scale": 94.07544813156129
+   },
+   "changed_pixels_under_fixed_shader": [
+    0,
+    0
+   ]
+  }
+ }
+}

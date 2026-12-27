@@ -1,0 +1,1577 @@
+{
+ "input_head": "8cdc0e4ea05a4785e52a75d5a440583b1f45f1c5",
+ "zip_old": {
+  "zip_bytes": 7881460,
+  "zip_sha256": "6c43cf4db6f731eb78e14bd7962acf85967cc450706e9b697127d755408813aa",
+  "bytes": 8542623
+ },
+ "zip_new": {
+  "zip_bytes": 7877904,
+  "zip_sha256": "71e2f77ad18dc71fc8eb2db58ec162e6d16e1ca024dbeca50f8e75ab55bf6ddc",
+  "bytes": 8525599
+ },
+ "old_readback": {
+  "NA_PhilosophyHall_6x4.fbx": {
+   "sha": "21e1b59b900dcce5eebc8dc9784e7f22fe4ec8b0740f3e856903dddba8e5c7b9",
+   "bytes": 848364,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PhilosophyHall_6x4_BaseColor.png",
+    "NA_PhilosophyHall_6x4_Emissive.png",
+    "NA_PhilosophyHall_6x4_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_Base",
+     43254,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 43254,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 3700,
+   "point": 0,
+   "bounds": [
+    [
+     -24.0,
+     -16.0,
+     -0.050003
+    ],
+    [
+     24.0,
+     16.0,
+     29.0
+    ]
+   ],
+   "pos_sha": "64710d931cf39d2fae507843d4552dc69d28c94f3a76f707775d715d0d6a6afb",
+   "normal_sha": "15231c8d5cf1605571636d037ab5ab7c52d2f2493a42f9309f4dffb229ff1429",
+   "uv_sha": "cb1e62ce8536dd81596da425322960fde39bfedbb7d15332245e13ce4b2dea30"
+  },
+  "NA_PhilosophyHall_6x4_Gls.fbx": {
+   "sha": "58cec5eab883059abd8406cfd527592a0c1dfc76176d27e54eb066c3c581585d",
+   "bytes": 24316,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PhilosophyHall_6x4_BaseColor.png",
+    "NA_PhilosophyHall_6x4_Emissive.png",
+    "NA_PhilosophyHall_6x4_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_Gls",
+     112,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 112,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -4.28,
+     -5.766294,
+     9.700001
+    ],
+    [
+     4.28,
+     -5.233703,
+     10.300001
+    ]
+   ],
+   "pos_sha": "36c2b6602a91f2722f805c3088405ab239cb78261819598868db18445b31ccad",
+   "normal_sha": "62cd89f19a8e3ad384bb7f3d762cfbc29f0f29d5b313ad12a1ba4b4c9a9c498f",
+   "uv_sha": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991"
+  },
+  "NA_PhilosophyHall_6x4_LOD1.fbx": {
+   "sha": "1b316b11293f929aeef511b552d4fe3e2f596e342716258430d88f63a242157a",
+   "bytes": 518348,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PhilosophyHall_6x4_BaseColor.png",
+    "NA_PhilosophyHall_6x4_Emissive.png",
+    "NA_PhilosophyHall_6x4_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_LOD1_Base",
+     24282,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 24282,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 664,
+   "point": 0,
+   "bounds": [
+    [
+     -24.0,
+     -16.0,
+     -0.050003
+    ],
+    [
+     24.0,
+     16.0,
+     29.0
+    ]
+   ],
+   "pos_sha": "799e6acbd935e65b8f5d6015bc8f079f21c90bf0f3bcbb158168dfc6cfcb1b29",
+   "normal_sha": "0d498d19a9f1608e1bc7a7dd78ded651fa9a297789e2d4c0a6b3e8e5f3faa7c2",
+   "uv_sha": "260d234bf91ec6fa69d08c6e651fc7918758647bf9bfa2ec63b7b2fdd82228f2"
+  },
+  "NA_PhilosophyHall_6x4_LOD1_Gls.fbx": {
+   "sha": "070e44663f9316247bee40e84afb82c73828154cfac607e5294d9ad169fca1ff",
+   "bytes": 24316,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PhilosophyHall_6x4_BaseColor.png",
+    "NA_PhilosophyHall_6x4_Emissive.png",
+    "NA_PhilosophyHall_6x4_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_LOD1_Gls",
+     112,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 112,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -4.28,
+     -5.766294,
+     9.700001
+    ],
+    [
+     4.28,
+     -5.233703,
+     10.300001
+    ]
+   ],
+   "pos_sha": "36c2b6602a91f2722f805c3088405ab239cb78261819598868db18445b31ccad",
+   "normal_sha": "62cd89f19a8e3ad384bb7f3d762cfbc29f0f29d5b313ad12a1ba4b4c9a9c498f",
+   "uv_sha": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991"
+  },
+  "NA_PhilosophyHall_6x4_LOD1_Win.fbx": {
+   "sha": "0c7cbf17f2451ca032f0c42523cf47acfc6d0b2a13192fe0535d111728665633",
+   "bytes": 33260,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_LOD1_Win",
+     527,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 527,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -22.690001,
+     -3.959999,
+     1.499993
+    ],
+    [
+     22.690001,
+     14.844002,
+     24.750002
+    ]
+   ],
+   "pos_sha": "db7ad2a820f92b1272dc1a96955772d7affa1582e1055c87763a5c70914dcb81",
+   "normal_sha": "9ed2a806510ba6742db97945cdfca0e0471e26a2567c1c97ecb7824ff0662ba2",
+   "uv_sha": "34c28203971be3cc0c3999dbdb95bd3b9eb4bba2525069c224d3e5b7b1d27dd4"
+  },
+  "NA_PhilosophyHall_6x4_LOD2.fbx": {
+   "sha": "dc68434aaa11b916f4f61cb86c66d43eaf003e53d81e936c216d05d997f810e5",
+   "bytes": 104780,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [
+    "NA_PhilosophyHall_6x4_LOD2_BaseColor.png",
+    "NA_PhilosophyHall_6x4_LOD2_Emissive.png",
+    "NA_PhilosophyHall_6x4_LOD2_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_LOD2",
+     1000,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 1000,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 6,
+   "point": 0,
+   "bounds": [
+    [
+     -23.999128,
+     -15.946516,
+     -0.050005
+    ],
+    [
+     24.002413,
+     15.949548,
+     29.007675
+    ]
+   ],
+   "pos_sha": "aa073a73a65f27a6d674fa6304e7ddee3313e4f27ffd7b1ed8813a894168bbc3",
+   "normal_sha": "f8d5e4352872be099d3cde87527a30c87c258b1ecd5491415b74c616b81170a4",
+   "uv_sha": "5b2df01953f95af2d9c9d8e1ac0c788de29c6f4ee1e077ec52cad983c388c8bd"
+  },
+  "NA_PhilosophyHall_6x4_LOD2_Win.fbx": {
+   "sha": "c3552fd08918221a3de9a56c708c33901f63812b7a3ddecff59be7448bd61531",
+   "bytes": 41852,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_LOD2_Win",
+     662,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 662,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 3,
+   "point": 0,
+   "bounds": [
+    [
+     -22.735512,
+     -4.213196,
+     1.499991
+    ],
+    [
+     22.72261,
+     15.065853,
+     24.750002
+    ]
+   ],
+   "pos_sha": "e3ee9b07fd12b4689bb2fe5269dc296f8ab64d8c4f80b13562e506945112fec1",
+   "normal_sha": "a20c8c38f6ade270297e1598c4b048f0e5c794b2c4134e47d3887aaad55328d0",
+   "uv_sha": "feb79139c3cca0dc0425a09483e2f4920f7bf4ca8b6203fb50e8aeb041db7e88"
+  },
+  "NA_PhilosophyHall_6x4_Win.fbx": {
+   "sha": "9dc29f6f2d4db1b3209c6fe28f3dc4b99d79299a0429271e7f8499a3b802d955",
+   "bytes": 33244,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_Win",
+     527,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 527,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -22.690001,
+     -3.959999,
+     1.499993
+    ],
+    [
+     22.690001,
+     14.844002,
+     24.750002
+    ]
+   ],
+   "pos_sha": "db7ad2a820f92b1272dc1a96955772d7affa1582e1055c87763a5c70914dcb81",
+   "normal_sha": "9ed2a806510ba6742db97945cdfca0e0471e26a2567c1c97ecb7824ff0662ba2",
+   "uv_sha": "34c28203971be3cc0c3999dbdb95bd3b9eb4bba2525069c224d3e5b7b1d27dd4"
+  }
+ },
+ "new_readback": {
+  "NA_PhilosophyHall_6x4.fbx": {
+   "sha": "21e1b59b900dcce5eebc8dc9784e7f22fe4ec8b0740f3e856903dddba8e5c7b9",
+   "bytes": 848364,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PhilosophyHall_6x4_BaseColor.png",
+    "NA_PhilosophyHall_6x4_Emissive.png",
+    "NA_PhilosophyHall_6x4_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_Base",
+     43254,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 43254,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 3700,
+   "point": 0,
+   "bounds": [
+    [
+     -24.0,
+     -16.0,
+     -0.050003
+    ],
+    [
+     24.0,
+     16.0,
+     29.0
+    ]
+   ],
+   "pos_sha": "64710d931cf39d2fae507843d4552dc69d28c94f3a76f707775d715d0d6a6afb",
+   "normal_sha": "15231c8d5cf1605571636d037ab5ab7c52d2f2493a42f9309f4dffb229ff1429",
+   "uv_sha": "cb1e62ce8536dd81596da425322960fde39bfedbb7d15332245e13ce4b2dea30"
+  },
+  "NA_PhilosophyHall_6x4_Gls.fbx": {
+   "sha": "8e32a3ca5a0975752eb38408005286eefa5275819a48a47d090217b5ea29f7d4",
+   "bytes": 15804,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_Gls",
+     112,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 112,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -4.28,
+     -5.766294,
+     9.700001
+    ],
+    [
+     4.28,
+     -5.233703,
+     10.300001
+    ]
+   ],
+   "pos_sha": "36c2b6602a91f2722f805c3088405ab239cb78261819598868db18445b31ccad",
+   "normal_sha": "62cd89f19a8e3ad384bb7f3d762cfbc29f0f29d5b313ad12a1ba4b4c9a9c498f",
+   "uv_sha": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991"
+  },
+  "NA_PhilosophyHall_6x4_LOD1.fbx": {
+   "sha": "1b316b11293f929aeef511b552d4fe3e2f596e342716258430d88f63a242157a",
+   "bytes": 518348,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PhilosophyHall_6x4_BaseColor.png",
+    "NA_PhilosophyHall_6x4_Emissive.png",
+    "NA_PhilosophyHall_6x4_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_LOD1_Base",
+     24282,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 24282,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 664,
+   "point": 0,
+   "bounds": [
+    [
+     -24.0,
+     -16.0,
+     -0.050003
+    ],
+    [
+     24.0,
+     16.0,
+     29.0
+    ]
+   ],
+   "pos_sha": "799e6acbd935e65b8f5d6015bc8f079f21c90bf0f3bcbb158168dfc6cfcb1b29",
+   "normal_sha": "0d498d19a9f1608e1bc7a7dd78ded651fa9a297789e2d4c0a6b3e8e5f3faa7c2",
+   "uv_sha": "260d234bf91ec6fa69d08c6e651fc7918758647bf9bfa2ec63b7b2fdd82228f2"
+  },
+  "NA_PhilosophyHall_6x4_LOD1_Gls.fbx": {
+   "sha": "28e6f8e753dbdf168c9cf13572c00355af0269406032a5790c547214e67941b8",
+   "bytes": 15804,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_LOD1_Gls",
+     112,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 112,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -4.28,
+     -5.766294,
+     9.700001
+    ],
+    [
+     4.28,
+     -5.233703,
+     10.300001
+    ]
+   ],
+   "pos_sha": "36c2b6602a91f2722f805c3088405ab239cb78261819598868db18445b31ccad",
+   "normal_sha": "62cd89f19a8e3ad384bb7f3d762cfbc29f0f29d5b313ad12a1ba4b4c9a9c498f",
+   "uv_sha": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991"
+  },
+  "NA_PhilosophyHall_6x4_LOD1_Win.fbx": {
+   "sha": "0c7cbf17f2451ca032f0c42523cf47acfc6d0b2a13192fe0535d111728665633",
+   "bytes": 33260,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_LOD1_Win",
+     527,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 527,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -22.690001,
+     -3.959999,
+     1.499993
+    ],
+    [
+     22.690001,
+     14.844002,
+     24.750002
+    ]
+   ],
+   "pos_sha": "db7ad2a820f92b1272dc1a96955772d7affa1582e1055c87763a5c70914dcb81",
+   "normal_sha": "9ed2a806510ba6742db97945cdfca0e0471e26a2567c1c97ecb7824ff0662ba2",
+   "uv_sha": "34c28203971be3cc0c3999dbdb95bd3b9eb4bba2525069c224d3e5b7b1d27dd4"
+  },
+  "NA_PhilosophyHall_6x4_LOD2.fbx": {
+   "sha": "dc68434aaa11b916f4f61cb86c66d43eaf003e53d81e936c216d05d997f810e5",
+   "bytes": 104780,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [
+    "NA_PhilosophyHall_6x4_LOD2_BaseColor.png",
+    "NA_PhilosophyHall_6x4_LOD2_Emissive.png",
+    "NA_PhilosophyHall_6x4_LOD2_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_LOD2",
+     1000,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 1000,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 6,
+   "point": 0,
+   "bounds": [
+    [
+     -23.999128,
+     -15.946516,
+     -0.050005
+    ],
+    [
+     24.002413,
+     15.949548,
+     29.007675
+    ]
+   ],
+   "pos_sha": "aa073a73a65f27a6d674fa6304e7ddee3313e4f27ffd7b1ed8813a894168bbc3",
+   "normal_sha": "f8d5e4352872be099d3cde87527a30c87c258b1ecd5491415b74c616b81170a4",
+   "uv_sha": "5b2df01953f95af2d9c9d8e1ac0c788de29c6f4ee1e077ec52cad983c388c8bd"
+  },
+  "NA_PhilosophyHall_6x4_LOD2_Win.fbx": {
+   "sha": "c3552fd08918221a3de9a56c708c33901f63812b7a3ddecff59be7448bd61531",
+   "bytes": 41852,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_LOD2_Win",
+     662,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 662,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 3,
+   "point": 0,
+   "bounds": [
+    [
+     -22.735512,
+     -4.213196,
+     1.499991
+    ],
+    [
+     22.72261,
+     15.065853,
+     24.750002
+    ]
+   ],
+   "pos_sha": "e3ee9b07fd12b4689bb2fe5269dc296f8ab64d8c4f80b13562e506945112fec1",
+   "normal_sha": "a20c8c38f6ade270297e1598c4b048f0e5c794b2c4134e47d3887aaad55328d0",
+   "uv_sha": "feb79139c3cca0dc0425a09483e2f4920f7bf4ca8b6203fb50e8aeb041db7e88"
+  },
+  "NA_PhilosophyHall_6x4_Win.fbx": {
+   "sha": "9dc29f6f2d4db1b3209c6fe28f3dc4b99d79299a0429271e7f8499a3b802d955",
+   "bytes": 33244,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PhilosophyHall_6x4_Win",
+     527,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 527,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -22.690001,
+     -3.959999,
+     1.499993
+    ],
+    [
+     22.690001,
+     14.844002,
+     24.750002
+    ]
+   ],
+   "pos_sha": "db7ad2a820f92b1272dc1a96955772d7affa1582e1055c87763a5c70914dcb81",
+   "normal_sha": "9ed2a806510ba6742db97945cdfca0e0471e26a2567c1c97ecb7824ff0662ba2",
+   "uv_sha": "34c28203971be3cc0c3999dbdb95bd3b9eb4bba2525069c224d3e5b7b1d27dd4"
+  }
+ },
+ "shading": {
+  "NA_PhilosophyHall_6x4.fbx": {
+   "min_cosine": 0.926159,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 43254
+  },
+  "NA_PhilosophyHall_6x4_Gls.fbx": {
+   "min_cosine": 0.991532,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 112
+  },
+  "NA_PhilosophyHall_6x4_LOD1.fbx": {
+   "min_cosine": 0.926159,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 24282
+  },
+  "NA_PhilosophyHall_6x4_LOD1_Gls.fbx": {
+   "min_cosine": 0.991532,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 112
+  },
+  "NA_PhilosophyHall_6x4_LOD1_Win.fbx": {
+   "min_cosine": 1.0,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 527
+  },
+  "NA_PhilosophyHall_6x4_LOD2.fbx": {
+   "min_cosine": 0.99987,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 1000
+  },
+  "NA_PhilosophyHall_6x4_LOD2_Win.fbx": {
+   "min_cosine": 1.0,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 662
+  },
+  "NA_PhilosophyHall_6x4_Win.fbx": {
+   "min_cosine": 1.0,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 527
+  }
+ },
+ "maps": {
+  "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_Normal.png": {
+   "size": 4096,
+   "minimum_blue": 250,
+   "negative_possible": 0,
+   "covered_neg": 0,
+   "source_sha": "1ceba4a07af2affc7f38a3ca173886b4e13185be5da756d982fdc84a9e5cdca5"
+  },
+  "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_LOD2_Normal.png": {
+   "size": 1024,
+   "minimum_blue": 143,
+   "negative_possible": 0,
+   "covered_neg": 0,
+   "source_sha": "bad9b12ab5575e29c5bc4569a548a19df70c1e8786565adecb51aa2434949ca4"
+  }
+ },
+ "shader": {
+  "window_faces": [
+   527,
+   527,
+   662
+  ],
+  "bindings": {},
+  "pairs": {
+   "1": {
+    "triangles": [
+     527,
+     527
+    ],
+    "same_topology": true,
+    "identical_triangle_uv": true,
+    "same_uv_set": true,
+    "same_corner_uv": true,
+    "unique_uv": [
+     999,
+     999
+    ],
+    "corner_distance_m": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "corners_gt_2cm": [
+     0,
+     0
+    ],
+    "max_ordered_point_distance_m": 0.0,
+    "max_ordered_uv_change": 0.0
+   },
+   "2": {
+    "triangles": [
+     527,
+     662
+    ],
+    "same_topology": false,
+    "identical_triangle_uv": false,
+    "same_uv_set": false,
+    "same_corner_uv": false,
+    "unique_uv": [
+     999,
+     1094
+    ],
+    "corner_distance_m": [
+     [
+      0.078056,
+      0.204069,
+      0.253159
+     ],
+     [
+      0.090355,
+      0.771209,
+      2.428553
+     ]
+    ],
+    "corners_gt_2cm": [
+     1474,
+     1877
+    ]
+   }
+  }
+ },
+ "window_probes": {
+  "to_main": [
+   {
+    "samples": 2108,
+    "area_m2": 645.9516,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   },
+   {
+    "samples": 2648,
+    "area_m2": 646.3867,
+    "no_match_m2": 1.6208,
+    "different_uv_m2": 18.081,
+    "small_uv_difference_m2": 15.9391,
+    "uv_error_p95": 0.0002128,
+    "offset_m_p95": 0.20407
+   }
+  ],
+  "from_main": [
+   {
+    "samples": 2108,
+    "area_m2": 645.9516,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   },
+   {
+    "samples": 2108,
+    "area_m2": 645.9516,
+    "no_match_m2": 2.07,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 1e-07,
+    "offset_m_p95": 0.20407
+   }
+  ],
+  "support": [
+   {
+    "samples": 2108,
+    "total_m2": 645.9516,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 215.0813,
+    "near_backing_within_5cm_m2": 2.04
+   },
+   {
+    "samples": 2108,
+    "total_m2": 645.9516,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 2.58,
+    "near_backing_within_5cm_m2": 2.04
+   },
+   {
+    "samples": 2648,
+    "total_m2": 646.3867,
+    "no_match_m2": 0.0489,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 0.0,
+    "near_backing_within_5cm_m2": 407.9505
+   }
+  ],
+  "visible": [
+   {
+    "iou": 0.794889,
+    "pixels": [
+     150598,
+     189458
+    ],
+    "lost": 0.0,
+    "gained": 0.205111,
+    "matched_views": 16
+   },
+   {
+    "iou": 0.855966,
+    "pixels": [
+     189458,
+     219558
+    ],
+    "lost": 0.004333,
+    "gained": 0.140833,
+    "matched_views": 16
+   }
+  ]
+ },
+ "before": {
+  "bounds_m": [
+   [
+    [
+     -24.0,
+     -16.0,
+     -0.05
+    ],
+    [
+     24.0,
+     16.0,
+     29.0
+    ]
+   ],
+   [
+    [
+     -24.0,
+     -16.0,
+     -0.05
+    ],
+    [
+     24.0,
+     16.0,
+     29.0
+    ]
+   ],
+   [
+    [
+     -23.99913,
+     -15.94652,
+     -0.05001
+    ],
+    [
+     24.00241,
+     15.94955,
+     29.00768
+    ]
+   ]
+  ],
+  "views": [
+   {
+    "az": 0,
+    "el": 0,
+    "step_m": 0.096005,
+    "iou": [
+     0.999958,
+     0.995375
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1627
+    ]
+   },
+   {
+    "az": 45,
+    "el": 0,
+    "step_m": 0.113137,
+    "iou": [
+     0.999961,
+     0.996011
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2159
+    ]
+   },
+   {
+    "az": 90,
+    "el": 0,
+    "step_m": 0.064,
+    "iou": [
+     0.998578,
+     0.982217
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.171
+    ]
+   },
+   {
+    "az": 135,
+    "el": 0,
+    "step_m": 0.113137,
+    "iou": [
+     0.999961,
+     0.997947
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2295
+    ]
+   },
+   {
+    "az": 180,
+    "el": 0,
+    "step_m": 0.096005,
+    "iou": [
+     0.999958,
+     0.995375
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1734
+    ]
+   },
+   {
+    "az": 225,
+    "el": 0,
+    "step_m": 0.113137,
+    "iou": [
+     0.999961,
+     0.995924
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2359
+    ]
+   },
+   {
+    "az": 270,
+    "el": 0,
+    "step_m": 0.064,
+    "iou": [
+     0.998578,
+     0.982217
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2073
+    ]
+   },
+   {
+    "az": 315,
+    "el": 0,
+    "step_m": 0.113137,
+    "iou": [
+     0.999961,
+     0.99786
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2279
+    ]
+   },
+   {
+    "az": 0,
+    "el": 32,
+    "step_m": 0.096005,
+    "iou": [
+     1.0,
+     0.994221
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2124
+    ]
+   },
+   {
+    "az": 45,
+    "el": 32,
+    "step_m": 0.113137,
+    "iou": [
+     0.999973,
+     0.993876
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2504
+    ]
+   },
+   {
+    "az": 90,
+    "el": 32,
+    "step_m": 0.096097,
+    "iou": [
+     1.0,
+     0.9913
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2301
+    ]
+   },
+   {
+    "az": 135,
+    "el": 32,
+    "step_m": 0.113137,
+    "iou": [
+     0.99996,
+     0.994777
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2426
+    ]
+   },
+   {
+    "az": 180,
+    "el": 32,
+    "step_m": 0.096005,
+    "iou": [
+     1.0,
+     0.993659
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1898
+    ]
+   },
+   {
+    "az": 225,
+    "el": 32,
+    "step_m": 0.113137,
+    "iou": [
+     0.99996,
+     0.993647
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2404
+    ]
+   },
+   {
+    "az": 270,
+    "el": 32,
+    "step_m": 0.096094,
+    "iou": [
+     1.0,
+     0.988191
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.216
+    ]
+   },
+   {
+    "az": 315,
+    "el": 32,
+    "step_m": 0.113137,
+    "iou": [
+     0.999973,
+     0.995442
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2459
+    ]
+   },
+   {
+    "az": 0,
+    "el": 90,
+    "step_m": 0.096005,
+    "iou": [
+     1.0,
+     0.994012
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.125
+    ]
+   }
+  ],
+  "plan_step_m": 0.063495,
+  "ground": [
+   {
+    "bottom_m": -0.05,
+    "top_m": 29.0,
+    "roof_above_2m_m2": 1291.764,
+    "observed_bottom_at_or_below_5cm_m2": 1536.154,
+    "observed_bottom_below_minus_5cm_m2": 768.077
+   },
+   {
+    "bottom_m": -0.05,
+    "top_m": 29.0,
+    "roof_above_2m_m2": 1291.764,
+    "observed_bottom_at_or_below_5cm_m2": 1536.154,
+    "observed_bottom_below_minus_5cm_m2": 768.077
+   },
+   {
+    "bottom_m": -0.05001,
+    "top_m": 29.00609,
+    "roof_above_2m_m2": 1275.44,
+    "observed_bottom_at_or_below_5cm_m2": 1530.059,
+    "observed_bottom_below_minus_5cm_m2": 1530.059
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 1291.76,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 1274.95,
+    "roof_iou_above_2m": 0.986606,
+    "roof_abs_p90_m": 0.104,
+    "delta_gt_1m_m2": 12.83,
+    "only_first_m2": 16.82,
+    "only_second_m2": 0.49
+   },
+   {
+    "pair": "02",
+    "common_m2": 1274.95,
+    "roof_iou_above_2m": 0.986606,
+    "roof_abs_p90_m": 0.104,
+    "delta_gt_1m_m2": 12.83,
+    "only_first_m2": 16.82,
+    "only_second_m2": 0.49
+   }
+  ]
+ },
+ "after": {
+  "bounds_m": [
+   [
+    [
+     -24.0,
+     -16.0,
+     -0.05
+    ],
+    [
+     24.0,
+     16.0,
+     29.0
+    ]
+   ],
+   [
+    [
+     -24.0,
+     -16.0,
+     -0.05
+    ],
+    [
+     24.0,
+     16.0,
+     29.0
+    ]
+   ],
+   [
+    [
+     -23.99913,
+     -15.94652,
+     -0.05001
+    ],
+    [
+     24.00241,
+     15.94955,
+     29.00768
+    ]
+   ]
+  ],
+  "views": [
+   {
+    "az": 0,
+    "el": 0,
+    "step_m": 0.096005,
+    "iou": [
+     0.999958,
+     0.995375
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1627
+    ]
+   },
+   {
+    "az": 45,
+    "el": 0,
+    "step_m": 0.113137,
+    "iou": [
+     0.999961,
+     0.996011
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2159
+    ]
+   },
+   {
+    "az": 90,
+    "el": 0,
+    "step_m": 0.064,
+    "iou": [
+     0.998578,
+     0.982217
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.171
+    ]
+   },
+   {
+    "az": 135,
+    "el": 0,
+    "step_m": 0.113137,
+    "iou": [
+     0.999961,
+     0.997947
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2295
+    ]
+   },
+   {
+    "az": 180,
+    "el": 0,
+    "step_m": 0.096005,
+    "iou": [
+     0.999958,
+     0.995375
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1734
+    ]
+   },
+   {
+    "az": 225,
+    "el": 0,
+    "step_m": 0.113137,
+    "iou": [
+     0.999961,
+     0.995924
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2359
+    ]
+   },
+   {
+    "az": 270,
+    "el": 0,
+    "step_m": 0.064,
+    "iou": [
+     0.998578,
+     0.982217
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2073
+    ]
+   },
+   {
+    "az": 315,
+    "el": 0,
+    "step_m": 0.113137,
+    "iou": [
+     0.999961,
+     0.99786
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2279
+    ]
+   },
+   {
+    "az": 0,
+    "el": 32,
+    "step_m": 0.096005,
+    "iou": [
+     1.0,
+     0.994221
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2124
+    ]
+   },
+   {
+    "az": 45,
+    "el": 32,
+    "step_m": 0.113137,
+    "iou": [
+     0.999973,
+     0.993876
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2504
+    ]
+   },
+   {
+    "az": 90,
+    "el": 32,
+    "step_m": 0.096097,
+    "iou": [
+     1.0,
+     0.9913
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2301
+    ]
+   },
+   {
+    "az": 135,
+    "el": 32,
+    "step_m": 0.113137,
+    "iou": [
+     0.99996,
+     0.994777
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2426
+    ]
+   },
+   {
+    "az": 180,
+    "el": 32,
+    "step_m": 0.096005,
+    "iou": [
+     1.0,
+     0.993659
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1898
+    ]
+   },
+   {
+    "az": 225,
+    "el": 32,
+    "step_m": 0.113137,
+    "iou": [
+     0.99996,
+     0.993647
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2404
+    ]
+   },
+   {
+    "az": 270,
+    "el": 32,
+    "step_m": 0.096094,
+    "iou": [
+     1.0,
+     0.988191
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.216
+    ]
+   },
+   {
+    "az": 315,
+    "el": 32,
+    "step_m": 0.113137,
+    "iou": [
+     0.999973,
+     0.995442
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2459
+    ]
+   },
+   {
+    "az": 0,
+    "el": 90,
+    "step_m": 0.096005,
+    "iou": [
+     1.0,
+     0.994012
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.125
+    ]
+   }
+  ],
+  "plan_step_m": 0.063495,
+  "ground": [
+   {
+    "bottom_m": -0.05,
+    "top_m": 29.0,
+    "roof_above_2m_m2": 1291.764,
+    "observed_bottom_at_or_below_5cm_m2": 1536.154,
+    "observed_bottom_below_minus_5cm_m2": 768.077
+   },
+   {
+    "bottom_m": -0.05,
+    "top_m": 29.0,
+    "roof_above_2m_m2": 1291.764,
+    "observed_bottom_at_or_below_5cm_m2": 1536.154,
+    "observed_bottom_below_minus_5cm_m2": 768.077
+   },
+   {
+    "bottom_m": -0.05001,
+    "top_m": 29.00609,
+    "roof_above_2m_m2": 1275.44,
+    "observed_bottom_at_or_below_5cm_m2": 1530.059,
+    "observed_bottom_below_minus_5cm_m2": 1530.059
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 1291.76,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 1274.95,
+    "roof_iou_above_2m": 0.986606,
+    "roof_abs_p90_m": 0.104,
+    "delta_gt_1m_m2": 12.83,
+    "only_first_m2": 16.82,
+    "only_second_m2": 0.49
+   },
+   {
+    "pair": "02",
+    "common_m2": 1274.95,
+    "roof_iou_above_2m": 0.986606,
+    "roof_abs_p90_m": 0.104,
+    "delta_gt_1m_m2": 12.83,
+    "only_first_m2": 16.82,
+    "only_second_m2": 0.49
+   }
+  ]
+ },
+ "editor": "NOT_RUN"
+}
