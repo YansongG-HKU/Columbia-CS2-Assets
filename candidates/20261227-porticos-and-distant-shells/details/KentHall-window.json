@@ -1,0 +1,95 @@
+{
+ "before": 505,
+ "after": 505,
+ "before_topology": {
+  "open_edges": 999,
+  "multiple_owners": 0,
+  "wrong_pair": 0,
+  "repeated_triangles": 0,
+  "collapsed_edges": 0
+ },
+ "after_topology": {
+  "open_edges": 999,
+  "multiple_owners": 0,
+  "wrong_pair": 0,
+  "repeated_triangles": 0,
+  "collapsed_edges": 0
+ },
+ "before_sha": "09689e4444613fb2684734ccdd165b33652e397301f64d4bd902b4183639982f",
+ "after_sha": "e4d90ed98b8303bc954e588bfa51368c3d1a32caa6ca7046f36d9507408a48de",
+ "delta_bytes": -3088,
+ "clipped_m2": 3.960001039505073,
+ "changed": [
+  226,
+  227,
+  280,
+  281,
+  282,
+  283,
+  411,
+  412,
+  174,
+  175,
+  433,
+  434
+ ],
+ "pilasters": [
+  [
+   [
+    -2.85,
+    -5.95,
+    5.5
+   ],
+   [
+    -1.95,
+    -5.7,
+    15.0
+   ]
+  ],
+  [
+   [
+    1.95,
+    -5.95,
+    5.5
+   ],
+   [
+    2.85,
+    -5.7,
+    15.0
+   ]
+  ],
+  [
+   [
+    -2.85,
+    -5.95,
+    5.5
+   ],
+   [
+    -1.95,
+    -5.7,
+    15.0
+   ]
+  ],
+  [
+   [
+    1.95,
+    -5.95,
+    5.5
+   ],
+   [
+    2.85,
+    -5.7,
+    15.0
+   ]
+  ]
+ ],
+ "mid_light_check": {
+  "samples": 2020,
+  "area_m2": 753.2673,
+  "no_match_m2": 0.0,
+  "different_uv_m2": 0.0,
+  "small_uv_difference_m2": 0.0,
+  "uv_error_p95": 1e-07,
+  "offset_m_p95": 0.0
+ }
+}
