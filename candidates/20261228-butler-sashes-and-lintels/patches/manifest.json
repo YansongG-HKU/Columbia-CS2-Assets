@@ -1,0 +1,79 @@
+{
+ "zlib": "1.3.2",
+ "assets": {
+  "Columbia/ButlerLibrary": {
+   "base": "NA_ButlerLibrary_11x7",
+   "original": {
+    "NA_ButlerLibrary_11x7.fbx": "a9b85b3c44e3c74f1735ded865b8981e674ed36cfffada8138027b2e84a2fe0d",
+    "NA_ButlerLibrary_11x7_BaseColor.png": "6f12ef215732defb57475f2fac8e930d477a15d701c52c445de4d96f38566278",
+    "NA_ButlerLibrary_11x7_ControlMask.png": "b8076196b31343069fd8d3afd7611694410f9e05b67a8b96157b47bf76a9ef3c",
+    "NA_ButlerLibrary_11x7_Emissive.png": "b16e0cbc6b7da099a522fa557f6ac8de5617cfe33cc4dfad339eabbf87b97ec7",
+    "NA_ButlerLibrary_11x7_Gls.fbx": "484f4bdc64b9fac0f1a7032d0b5ea0fbb22684dadeab190a01a9bab60fc3bce8",
+    "NA_ButlerLibrary_11x7_Gra.fbx": "088c170b5d701152583b77e9f8156fdcc9b67068e4b66e4572d017d8e36c0791",
+    "NA_ButlerLibrary_11x7_LOD1.fbx": "befb869d095f2b906025894de952671ac8e112bc6de608f0b6e75740d6fe0093",
+    "NA_ButlerLibrary_11x7_LOD1_Gls.fbx": "763b12d5dc791ba29512c63a6308473383924c166d225d28d95361ad1c4054cc",
+    "NA_ButlerLibrary_11x7_LOD1_Gra.fbx": "3e7fd4e28dd41a605156cc507d48a588190ece1300c19b0ff988956ce28a917d",
+    "NA_ButlerLibrary_11x7_LOD1_Win.fbx": "9cff7cbaff87bbb53190e964a0e62e2abe078753dfaba758986e4ea06b4796fe",
+    "NA_ButlerLibrary_11x7_LOD2.fbx": "0949d0f1c94b54fbabb27ca7d3f3465df2ff9df25d8cdebad87ccbc169ac48e1",
+    "NA_ButlerLibrary_11x7_LOD2_BaseColor.png": "3a94172b6cf2b1bc8913158db16227d11242d3bc7da3cbe0777f8005ae7ffc8b",
+    "NA_ButlerLibrary_11x7_LOD2_ControlMask.png": "9c23133f0834af11c6fde34875fe1ce78df45008172d1cf446e33acd10731793",
+    "NA_ButlerLibrary_11x7_LOD2_Emissive.png": "7f039723c18fa5c5c5c7a3c94f7804a882f8de7608b2577d6496c222691ededb",
+    "NA_ButlerLibrary_11x7_LOD2_Gra.fbx": "305dd5e9a075cfdcccc391fab8b626dda7bb05f9e900cd1aea66e9fb62efa5aa",
+    "NA_ButlerLibrary_11x7_LOD2_MaskMap.png": "09eec0e13773986dd3952a5059507db9c8f96e733bdd7ae3756d7d5219413557",
+    "NA_ButlerLibrary_11x7_LOD2_Normal.png": "3ca58603f0d4570e721cd264c7db68fa5961ce2c903c0efce9996369ac94faae",
+    "NA_ButlerLibrary_11x7_LOD2_Win.fbx": "8ad1cc2c57997d89415d8277f9badc3d90432488da782a228298b302ca63592b",
+    "NA_ButlerLibrary_11x7_MaskMap.png": "33780507f5052e97a789e70b7b748ad1cf7df76e4a02d9507e3e44bf2008965d",
+    "NA_ButlerLibrary_11x7_Normal.png": "baab811ce5d3a1ae2f90a0981a21b5db734cb481bc3fcbf749c7e28571f7aac6",
+    "NA_ButlerLibrary_11x7_Win.fbx": "e773e491a669cf9deeda213f463f5020fad80c7bb233809f005afcfcf9736716",
+    "settings.json": "3705d80682f75354a35607c175995a7912671fe81130125c2f43c21cbd5afc4c"
+   },
+   "final": {
+    "NA_ButlerLibrary_11x7.fbx": "e6c20b185f51d77975c5c8aca7a0ed6aece0f312e187a4971700c939417bf982",
+    "NA_ButlerLibrary_11x7_BaseColor.png": "6f12ef215732defb57475f2fac8e930d477a15d701c52c445de4d96f38566278",
+    "NA_ButlerLibrary_11x7_ControlMask.png": "b8076196b31343069fd8d3afd7611694410f9e05b67a8b96157b47bf76a9ef3c",
+    "NA_ButlerLibrary_11x7_Emissive.png": "b16e0cbc6b7da099a522fa557f6ac8de5617cfe33cc4dfad339eabbf87b97ec7",
+    "NA_ButlerLibrary_11x7_Gls.fbx": "484f4bdc64b9fac0f1a7032d0b5ea0fbb22684dadeab190a01a9bab60fc3bce8",
+    "NA_ButlerLibrary_11x7_Gra.fbx": "088c170b5d701152583b77e9f8156fdcc9b67068e4b66e4572d017d8e36c0791",
+    "NA_ButlerLibrary_11x7_LOD1.fbx": "befb869d095f2b906025894de952671ac8e112bc6de608f0b6e75740d6fe0093",
+    "NA_ButlerLibrary_11x7_LOD1_Gls.fbx": "763b12d5dc791ba29512c63a6308473383924c166d225d28d95361ad1c4054cc",
+    "NA_ButlerLibrary_11x7_LOD1_Gra.fbx": "3e7fd4e28dd41a605156cc507d48a588190ece1300c19b0ff988956ce28a917d",
+    "NA_ButlerLibrary_11x7_LOD1_Win.fbx": "f51047a521bd601deab11f1b3115c4da65dc162a8c96cc2efd30e78697536d7a",
+    "NA_ButlerLibrary_11x7_LOD2.fbx": "0949d0f1c94b54fbabb27ca7d3f3465df2ff9df25d8cdebad87ccbc169ac48e1",
+    "NA_ButlerLibrary_11x7_LOD2_BaseColor.png": "3a94172b6cf2b1bc8913158db16227d11242d3bc7da3cbe0777f8005ae7ffc8b",
+    "NA_ButlerLibrary_11x7_LOD2_ControlMask.png": "9c23133f0834af11c6fde34875fe1ce78df45008172d1cf446e33acd10731793",
+    "NA_ButlerLibrary_11x7_LOD2_Emissive.png": "7f039723c18fa5c5c5c7a3c94f7804a882f8de7608b2577d6496c222691ededb",
+    "NA_ButlerLibrary_11x7_LOD2_Gra.fbx": "305dd5e9a075cfdcccc391fab8b626dda7bb05f9e900cd1aea66e9fb62efa5aa",
+    "NA_ButlerLibrary_11x7_LOD2_MaskMap.png": "09eec0e13773986dd3952a5059507db9c8f96e733bdd7ae3756d7d5219413557",
+    "NA_ButlerLibrary_11x7_LOD2_Normal.png": "3ca58603f0d4570e721cd264c7db68fa5961ce2c903c0efce9996369ac94faae",
+    "NA_ButlerLibrary_11x7_LOD2_Win.fbx": "9b8de7219647611d2f2bfda5a4f21c4a602878c303a095193e70edbf4c0a936d",
+    "NA_ButlerLibrary_11x7_MaskMap.png": "33780507f5052e97a789e70b7b748ad1cf7df76e4a02d9507e3e44bf2008965d",
+    "NA_ButlerLibrary_11x7_Normal.png": "baab811ce5d3a1ae2f90a0981a21b5db734cb481bc3fcbf749c7e28571f7aac6",
+    "NA_ButlerLibrary_11x7_Win.fbx": "6262919f64506ec5232e33ac01fb1864af81a086e772093f4cb06e606ea1844e",
+    "settings.json": "3705d80682f75354a35607c175995a7912671fe81130125c2f43c21cbd5afc4c"
+   },
+   "patches": {
+    "NA_ButlerLibrary_11x7.fbx": {
+     "bytes": 2216252,
+     "delta_bytes": 2216313,
+     "delta_sha256": "24eb7d0ae0a836e476e37e2a66d24dac81aac606dbbab25b51c4e20ee73cd350"
+    },
+    "NA_ButlerLibrary_11x7_LOD1_Win.fbx": {
+     "bytes": 38716,
+     "delta_bytes": 38729,
+     "delta_sha256": "46b345b678af0fccd830ebee96f10f3d2d62a6dd02e0ed81da1b753c8ae1bdf5"
+    },
+    "NA_ButlerLibrary_11x7_LOD2_Win.fbx": {
+     "bytes": 38444,
+     "delta_bytes": 38457,
+     "delta_sha256": "e284b5942897ec5863f28ed1c575a1d346dc77825b871ed1c0d25fae6008b2ba"
+    },
+    "NA_ButlerLibrary_11x7_Win.fbx": {
+     "bytes": 38716,
+     "delta_bytes": 38729,
+     "delta_sha256": "636c22b95a318a8384eac7cc8c06366fedc17cdd464710bc08a0f3beb92ff50b"
+    }
+   },
+   "removed": []
+  }
+ }
+}
