@@ -1,0 +1,640 @@
+{
+  "head": "138b3038637cb9a1d5f0d892c051846ae4938643",
+  "bytes": 295088,
+  "verified": 26,
+  "unchanged": 12,
+  "sources": {
+    "NA_DodgeHall_9x5_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-qa/20261224-0500/restored-current-model-only/DodgeHall/fbx/split/NA_DodgeHall_9x5_Gls.fbx",
+          "sha256": "ddca6d74bfdbb71454d0dfb8755ea7b3fe98e9b5ada53ddd713771197b6d354f",
+          "bytes": 40332,
+          "git": "8a86a82db53b043486e30c1b53fe3dec850b6744"
+        }
+      ],
+      "sha256": "ddca6d74bfdbb71454d0dfb8755ea7b3fe98e9b5ada53ddd713771197b6d354f",
+      "bytes": 40332,
+      "arrays": [
+        "88824c35e0e0b6c6eab0e98dc99f62b1f748b566a9cbb02d136e58cf47b39faf",
+        "6d9fe454567eed7770e7a7947120885662f3bb320b854d71b2f9f0fa6a88d7c2",
+        "0f1a4cc58f7bb8454210d861229955f1e98965483f17209ac31fb17c160eeae1",
+        "4f076b1700e1f0d3e719a67cf3f88587a473a8fe7d01641475bc25e8fdaddf6a",
+        "b09ec415eb52b89664b76b51f6482d883f0201a0a895da78376990ff1fa211b3",
+        "1529333afca6b143e4fa87da398a0dde7dba370b6d7c927e430e5057970af0ab",
+        "34e010c9d6088ff9e3ef34ad64b72a820a6b1b1e0b70e863e6a100dbe189b29d",
+        "c3bb2b2ac5820f2c2c63e2c78d61abadeb8c0220ec07c93260bd2248e05370e1",
+        "2beb1e142fc034ad0608ffce89c9b0795fc05243c9b5b95cbab596da74215f63",
+        "2ca4c7139294538476f63d872cc3bee9f523dbba5708acef0d67ddba9ef80c8d"
+      ],
+      "identical_to_first_manifest_input": false
+    },
+    "NA_DodgeHall_9x5_LOD1_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-qa/20261224-0500/restored-current-model-only/DodgeHall/fbx/split/NA_DodgeHall_9x5_LOD1_Gls.fbx",
+          "sha256": "c7197845142a5b3bcb4df8354847eed3c80bf27420b38f62385d04fedbe98b5e",
+          "bytes": 40332,
+          "git": "98a6298fd17a5cbd5f03ad837e7735cf4b22e69c"
+        }
+      ],
+      "sha256": "c7197845142a5b3bcb4df8354847eed3c80bf27420b38f62385d04fedbe98b5e",
+      "bytes": 40332,
+      "arrays": [
+        "88824c35e0e0b6c6eab0e98dc99f62b1f748b566a9cbb02d136e58cf47b39faf",
+        "6d9fe454567eed7770e7a7947120885662f3bb320b854d71b2f9f0fa6a88d7c2",
+        "0f1a4cc58f7bb8454210d861229955f1e98965483f17209ac31fb17c160eeae1",
+        "4f076b1700e1f0d3e719a67cf3f88587a473a8fe7d01641475bc25e8fdaddf6a",
+        "b09ec415eb52b89664b76b51f6482d883f0201a0a895da78376990ff1fa211b3",
+        "1529333afca6b143e4fa87da398a0dde7dba370b6d7c927e430e5057970af0ab",
+        "34e010c9d6088ff9e3ef34ad64b72a820a6b1b1e0b70e863e6a100dbe189b29d",
+        "c3bb2b2ac5820f2c2c63e2c78d61abadeb8c0220ec07c93260bd2248e05370e1",
+        "2beb1e142fc034ad0608ffce89c9b0795fc05243c9b5b95cbab596da74215f63",
+        "2ca4c7139294538476f63d872cc3bee9f523dbba5708acef0d67ddba9ef80c8d"
+      ],
+      "identical_to_first_manifest_input": false
+    },
+    "NA_HamiltonHall_8x4_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-stage/20261224/columbia-followup/HamiltonHall/HamiltonHall-columbia-followup-model.zip.part001",
+          "sha256": "281abe4fe87767aa0a11fcfc862be919c107100196d7aeec175ee9bf5376ce4d",
+          "bytes": 4194304,
+          "git": "836b32ccb3aefa9f5678b754449210c345e95eef"
+        },
+        {
+          "path": "model-stage/20261224/columbia-followup/HamiltonHall/HamiltonHall-columbia-followup-model.zip.part002",
+          "sha256": "3e0a6c5d64efe6f2ab66952649e9cfef9af0f4ba67b771e432159f04abdbfa53",
+          "bytes": 4194304,
+          "git": "1b7e206c91baf7c7ea5a7180812c63915356344d"
+        },
+        {
+          "path": "model-stage/20261224/columbia-followup/HamiltonHall/HamiltonHall-columbia-followup-model.zip.part003",
+          "sha256": "7c35248252018cf11bb58cc63a2477483a0cd56f170c0e74b7c7997264fcd2b9",
+          "bytes": 2593885,
+          "git": "e15869a4f24943ee5571476411f0f5d684105c08"
+        }
+      ],
+      "member": "model/NA_HamiltonHall_8x4_Gls.fbx",
+      "sha256": "d663ff977b58a2e132ee2088fcd473ddff749bf398889a3359d89a061fb8ed93",
+      "bytes": 27900,
+      "arrays": [
+        "ae935f50452e7dc265855cfd01361e3e5640728d3ae2632c3ce3a3bbdf332237",
+        "fd4f8e85e3453516b05c16016b89a6c7160fcb5069111d71932d0c5851431867",
+        "0b08274666301f69d2731870e31b41a11a81a73bb28eae162f0650068dccd470",
+        "048903f411201d8465f4f3ab464a044473c3c6bb049f43fc827b91ad05f95fe1",
+        "50eeb075e63f75f452ce7786c5f634e2962bcf261a5d1f50705678f99b760dc6",
+        "82e4a65306f2648110449d6735195f342b18595f744f8d6295821a4b509f20a6",
+        "720893b6df0913b7172dd79bc372db44ba71c5e932a639c748d6f0cb63bf7096",
+        "300a3b95769c00164c92e795753091aaf4be74686b7f28fcba83fb8d25ef7983",
+        "641dfc6ddb21b94713243cd2e1c7a3293bb2dd1c1be6de53f96e8f9e13610292",
+        "a95de0d8d98ee9925f2498813a7389885d3454ee8f4d3d160321b0e654acbc8c"
+      ],
+      "identical_to_first_manifest_input": true
+    },
+    "NA_HamiltonHall_8x4_LOD1_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-stage/20261224/columbia-followup/HamiltonHall/HamiltonHall-columbia-followup-model.zip.part001",
+          "sha256": "281abe4fe87767aa0a11fcfc862be919c107100196d7aeec175ee9bf5376ce4d",
+          "bytes": 4194304,
+          "git": "836b32ccb3aefa9f5678b754449210c345e95eef"
+        },
+        {
+          "path": "model-stage/20261224/columbia-followup/HamiltonHall/HamiltonHall-columbia-followup-model.zip.part002",
+          "sha256": "3e0a6c5d64efe6f2ab66952649e9cfef9af0f4ba67b771e432159f04abdbfa53",
+          "bytes": 4194304,
+          "git": "1b7e206c91baf7c7ea5a7180812c63915356344d"
+        },
+        {
+          "path": "model-stage/20261224/columbia-followup/HamiltonHall/HamiltonHall-columbia-followup-model.zip.part003",
+          "sha256": "7c35248252018cf11bb58cc63a2477483a0cd56f170c0e74b7c7997264fcd2b9",
+          "bytes": 2593885,
+          "git": "e15869a4f24943ee5571476411f0f5d684105c08"
+        }
+      ],
+      "member": "model/NA_HamiltonHall_8x4_LOD1_Gls.fbx",
+      "sha256": "e4df2f4a6a6ef243890f3b25379ea1958d060f75d910c7743902ec17092c745b",
+      "bytes": 27900,
+      "arrays": [
+        "ae935f50452e7dc265855cfd01361e3e5640728d3ae2632c3ce3a3bbdf332237",
+        "fd4f8e85e3453516b05c16016b89a6c7160fcb5069111d71932d0c5851431867",
+        "0b08274666301f69d2731870e31b41a11a81a73bb28eae162f0650068dccd470",
+        "048903f411201d8465f4f3ab464a044473c3c6bb049f43fc827b91ad05f95fe1",
+        "50eeb075e63f75f452ce7786c5f634e2962bcf261a5d1f50705678f99b760dc6",
+        "82e4a65306f2648110449d6735195f342b18595f744f8d6295821a4b509f20a6",
+        "720893b6df0913b7172dd79bc372db44ba71c5e932a639c748d6f0cb63bf7096",
+        "300a3b95769c00164c92e795753091aaf4be74686b7f28fcba83fb8d25ef7983",
+        "641dfc6ddb21b94713243cd2e1c7a3293bb2dd1c1be6de53f96e8f9e13610292",
+        "a95de0d8d98ee9925f2498813a7389885d3454ee8f4d3d160321b0e654acbc8c"
+      ],
+      "identical_to_first_manifest_input": true
+    },
+    "NA_KentHall_8x4_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-stage/20261224/columbia-followup/KentHall/KentHall-columbia-followup-model.zip.part001",
+          "sha256": "92f0c59d33c969f6b754f67dfc5dad4416eee4e366901596ad26be14b1f194e2",
+          "bytes": 4194304,
+          "git": "bd3d21f2f4ae1239e9867cba108e308e4535fb91"
+        },
+        {
+          "path": "model-stage/20261224/columbia-followup/KentHall/KentHall-columbia-followup-model.zip.part002",
+          "sha256": "79c485347d969a68f9f223e7d8c776045cf2f90224ee6c2257e89219ff3ad6fd",
+          "bytes": 4194304,
+          "git": "2075cfe243589a986788c43ab150496d5c3ce789"
+        },
+        {
+          "path": "model-stage/20261224/columbia-followup/KentHall/KentHall-columbia-followup-model.zip.part003",
+          "sha256": "80fdca47f3ed6fc03820e2623f214f4dd409f6752e25670d06a685a7ce4ede8e",
+          "bytes": 690845,
+          "git": "3fcae57e49100d8f4127c52285b8697d9f820b1d"
+        }
+      ],
+      "member": "model/NA_KentHall_8x4_Gls.fbx",
+      "sha256": "8ff9608165d44a8267c930e6e27b694938f80f8554093506a0b9f6a53330c965",
+      "bytes": 23772,
+      "arrays": [
+        "7e624a66d11f616555dd6c136159dd124ee295401d1e45ca2cd937f2a46b727a",
+        "c293a90f37bac0beada3744107ab646c901615b74cb35bf71cee1528b2edd4d9",
+        "84a900f4338205d9d0325cd9a4fa42ad1fbfe0133a7e2d92a425a2cbbf1aa771",
+        "2e89d823f91c70b6148d2b7b5a561b0c0bd4641ee837dee8db54c60294854e97",
+        "317d22141725ca4772314f3e5591c3341475c942e2fd05646e868a3b9cb3d8aa",
+        "2dfcab5447677d113828d67dd14eb41472cf4b5aabb1ed7840cf9ea150598b59",
+        "6bd5c87dc6c9d95f6746480a78bb64931c3a60980f32bd7135e305955bd52d2f"
+      ],
+      "identical_to_first_manifest_input": false
+    },
+    "NA_KentHall_8x4_LOD1_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-stage/20261224/columbia-followup/KentHall/KentHall-columbia-followup-model.zip.part001",
+          "sha256": "92f0c59d33c969f6b754f67dfc5dad4416eee4e366901596ad26be14b1f194e2",
+          "bytes": 4194304,
+          "git": "bd3d21f2f4ae1239e9867cba108e308e4535fb91"
+        },
+        {
+          "path": "model-stage/20261224/columbia-followup/KentHall/KentHall-columbia-followup-model.zip.part002",
+          "sha256": "79c485347d969a68f9f223e7d8c776045cf2f90224ee6c2257e89219ff3ad6fd",
+          "bytes": 4194304,
+          "git": "2075cfe243589a986788c43ab150496d5c3ce789"
+        },
+        {
+          "path": "model-stage/20261224/columbia-followup/KentHall/KentHall-columbia-followup-model.zip.part003",
+          "sha256": "80fdca47f3ed6fc03820e2623f214f4dd409f6752e25670d06a685a7ce4ede8e",
+          "bytes": 690845,
+          "git": "3fcae57e49100d8f4127c52285b8697d9f820b1d"
+        }
+      ],
+      "member": "model/NA_KentHall_8x4_LOD1_Gls.fbx",
+      "sha256": "e49013ad6ffcbb90f39abf3dd24a5687cec31d7bed12e31baf4f59f31cf170e7",
+      "bytes": 23788,
+      "arrays": [
+        "7e624a66d11f616555dd6c136159dd124ee295401d1e45ca2cd937f2a46b727a",
+        "c293a90f37bac0beada3744107ab646c901615b74cb35bf71cee1528b2edd4d9",
+        "84a900f4338205d9d0325cd9a4fa42ad1fbfe0133a7e2d92a425a2cbbf1aa771",
+        "2e89d823f91c70b6148d2b7b5a561b0c0bd4641ee837dee8db54c60294854e97",
+        "317d22141725ca4772314f3e5591c3341475c942e2fd05646e868a3b9cb3d8aa",
+        "2dfcab5447677d113828d67dd14eb41472cf4b5aabb1ed7840cf9ea150598b59",
+        "6bd5c87dc6c9d95f6746480a78bb64931c3a60980f32bd7135e305955bd52d2f"
+      ],
+      "identical_to_first_manifest_input": false
+    },
+    "NA_MathematicsHall_7x5_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-qa/20261224-0500/restored-current-model-only/MathematicsHall/fbx/split/NA_MathematicsHall_7x5_Gls.fbx",
+          "sha256": "674ec45521b29df07b0963e0fd56853845db217bb5b8cead53c1eb065a7556e6",
+          "bytes": 27116,
+          "git": "347b9bd5cca18dc6d404010af417f0e349757c7b"
+        }
+      ],
+      "sha256": "674ec45521b29df07b0963e0fd56853845db217bb5b8cead53c1eb065a7556e6",
+      "bytes": 27116,
+      "arrays": [
+        "663d0430bbdf0582f50e078c964674c829d513207fa18c3e1ede71e93b6292b3",
+        "c94f0b81de118cd550906f0ed7767917f241528ff4a3d0d579bcab4c96ae84a9",
+        "ff6f1f8ebebab9f0c81912d44be95c4a1194c34c8252e3611dff977b70d420e0",
+        "048903f411201d8465f4f3ab464a044473c3c6bb049f43fc827b91ad05f95fe1",
+        "bd8cd9d0fdd2cd93b3a28e520ed4954adb1c1f1c8e608aeafdbb9534b9b3c866",
+        "fdfb7d4d66c65e8422608a88e2ac863ac0a425300a8edb722a962761100d4fde",
+        "09b012fa2b32a7c91f051158d612c7c95624b1272c090830700f37f1e0bd156e",
+        "2a6555375295aeb9eb2484f34bee919864b3e63177f8eea178fe8f1b593e418e",
+        "9bdf89efd78c77d999d641fd4e89713b1e02b88ee70b9487d8ffce53a6c5c824",
+        "b913f2fb1e38cf222a5cde08f07e1a5a79c74412fbcf7d0c94b5058ec5e3c54e"
+      ],
+      "identical_to_first_manifest_input": false
+    },
+    "NA_MathematicsHall_7x5_LOD1_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-qa/20261224-0500/restored-current-model-only/MathematicsHall/fbx/split/NA_MathematicsHall_7x5_LOD1_Gls.fbx",
+          "sha256": "80baa9cd08e11b6676331c76b0b4c3df08907b9f83052dd55185f4d5ef90e96a",
+          "bytes": 27116,
+          "git": "fbde43c3ae4dddedd6c015f8d9e5b6380cb524b2"
+        }
+      ],
+      "sha256": "80baa9cd08e11b6676331c76b0b4c3df08907b9f83052dd55185f4d5ef90e96a",
+      "bytes": 27116,
+      "arrays": [
+        "663d0430bbdf0582f50e078c964674c829d513207fa18c3e1ede71e93b6292b3",
+        "c94f0b81de118cd550906f0ed7767917f241528ff4a3d0d579bcab4c96ae84a9",
+        "ff6f1f8ebebab9f0c81912d44be95c4a1194c34c8252e3611dff977b70d420e0",
+        "048903f411201d8465f4f3ab464a044473c3c6bb049f43fc827b91ad05f95fe1",
+        "bd8cd9d0fdd2cd93b3a28e520ed4954adb1c1f1c8e608aeafdbb9534b9b3c866",
+        "fdfb7d4d66c65e8422608a88e2ac863ac0a425300a8edb722a962761100d4fde",
+        "09b012fa2b32a7c91f051158d612c7c95624b1272c090830700f37f1e0bd156e",
+        "2a6555375295aeb9eb2484f34bee919864b3e63177f8eea178fe8f1b593e418e",
+        "9bdf89efd78c77d999d641fd4e89713b1e02b88ee70b9487d8ffce53a6c5c824",
+        "b913f2fb1e38cf222a5cde08f07e1a5a79c74412fbcf7d0c94b5058ec5e3c54e"
+      ],
+      "identical_to_first_manifest_input": false
+    },
+    "NA_PhilosophyHall_6x4_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-stage/20261224/columbia-followup/PhilosophyHall/PhilosophyHall-columbia-followup-model.zip.part001",
+          "sha256": "054cd73d259824a78fcdd91456de8077bf275c1fc0ee426a2240998c9097d267",
+          "bytes": 4194304,
+          "git": "4c0dc4ea22378961273ee8ba05963a368b51d866"
+        },
+        {
+          "path": "model-stage/20261224/columbia-followup/PhilosophyHall/PhilosophyHall-columbia-followup-model.zip.part002",
+          "sha256": "20b3b1192a7f9dc91e163067acbd66b271698ba169353b918851e78289bcc923",
+          "bytes": 3595355,
+          "git": "de89887af3868956c0e6f1414188dfab2ddd525d"
+        }
+      ],
+      "member": "model/NA_PhilosophyHall_6x4_Gls.fbx",
+      "sha256": "ca40f2614fd48b4d2cd68e4d2617adc74dbfda0bcb0bb610a3878b465a3799c5",
+      "bytes": 23836,
+      "arrays": [
+        "0a1d62659ef2fa173ddb3e183f24f55033376b2ce45a2788b2b4898209f0eab6",
+        "c293a90f37bac0beada3744107ab646c901615b74cb35bf71cee1528b2edd4d9",
+        "84a900f4338205d9d0325cd9a4fa42ad1fbfe0133a7e2d92a425a2cbbf1aa771",
+        "bb6a0496f62905cdd9a2b36b042bc71f7eca6967605623ff2c3d63e9d0623b90",
+        "ae821c98281686f8efb71af6798cd4bac69eadc306d1db37717508a8a5b87f57",
+        "cf95a0fa7d2611f8e9a11cdd16fa0558a206b9255e3e455f0504ccf2b4eed8d9",
+        "9589bfc73847cff9a253942758818518b584726540af7a3937a252d6da0fbbb8"
+      ],
+      "identical_to_first_manifest_input": false
+    },
+    "NA_PhilosophyHall_6x4_LOD1_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-stage/20261224/columbia-followup/PhilosophyHall/PhilosophyHall-columbia-followup-model.zip.part001",
+          "sha256": "054cd73d259824a78fcdd91456de8077bf275c1fc0ee426a2240998c9097d267",
+          "bytes": 4194304,
+          "git": "4c0dc4ea22378961273ee8ba05963a368b51d866"
+        },
+        {
+          "path": "model-stage/20261224/columbia-followup/PhilosophyHall/PhilosophyHall-columbia-followup-model.zip.part002",
+          "sha256": "20b3b1192a7f9dc91e163067acbd66b271698ba169353b918851e78289bcc923",
+          "bytes": 3595355,
+          "git": "de89887af3868956c0e6f1414188dfab2ddd525d"
+        }
+      ],
+      "member": "model/NA_PhilosophyHall_6x4_LOD1_Gls.fbx",
+      "sha256": "7c6854cdc1b6dc46e6bcccebbff95270bf8caf5d547b2e71b808e07ba5de740c",
+      "bytes": 23852,
+      "arrays": [
+        "0a1d62659ef2fa173ddb3e183f24f55033376b2ce45a2788b2b4898209f0eab6",
+        "c293a90f37bac0beada3744107ab646c901615b74cb35bf71cee1528b2edd4d9",
+        "84a900f4338205d9d0325cd9a4fa42ad1fbfe0133a7e2d92a425a2cbbf1aa771",
+        "bb6a0496f62905cdd9a2b36b042bc71f7eca6967605623ff2c3d63e9d0623b90",
+        "ae821c98281686f8efb71af6798cd4bac69eadc306d1db37717508a8a5b87f57",
+        "cf95a0fa7d2611f8e9a11cdd16fa0558a206b9255e3e455f0504ccf2b4eed8d9",
+        "9589bfc73847cff9a253942758818518b584726540af7a3937a252d6da0fbbb8"
+      ],
+      "identical_to_first_manifest_input": false
+    },
+    "NA_PupinHall_8x3_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-qa/20261224-0500/restored-current-model-only/PupinHall/fbx/split/NA_PupinHall_8x3_Gls.fbx",
+          "sha256": "fa42f5766d929b28f8defed5a2a94966c68861d8518afef98eb6f930d9c76fda",
+          "bytes": 28940,
+          "git": "01b51b14914cb4e2b834902a91ade1872fbec015"
+        }
+      ],
+      "sha256": "fa42f5766d929b28f8defed5a2a94966c68861d8518afef98eb6f930d9c76fda",
+      "bytes": 28940,
+      "arrays": [
+        "495f353794468e36e9a9f00532dece6e377aa50bf4ad548d5bf11d7665177bf5",
+        "a325dbf25bf816201a8663df82b9918ddf905c60625daaa135bf5fd4cfb49cfc",
+        "cf40219043f2bd2edf004ff5e36370537fef4de5a2f75a15c7de655260735f1d",
+        "048903f411201d8465f4f3ab464a044473c3c6bb049f43fc827b91ad05f95fe1",
+        "ddc3b6d6fbbfec1e2c50762353d6906fc330ff7ea1e3471d7c8269080388e19e",
+        "7c7d7115f15e9c9b7521d53f5933a7df641ab6c50237c036a0dc10a46c340b04",
+        "ed88227f54c04b588ff334e0b86a0a71e312ca1123c7ac310dd03c478399ec3d",
+        "a48bcd6acc54f5863d8aa711d1b789c1c6e31b271da1c7625cbca84ea243a604",
+        "90656eb53a0ce63fd1155b2e92c586c69c98b58c5b2267ac5a3073909020ec66",
+        "a29b63617a4b58e4f5efd2f4ce938285e2f60ec1e929ee84a82024f5ead2caf8"
+      ],
+      "identical_to_first_manifest_input": false
+    },
+    "NA_PupinHall_8x3_LOD1_Gls.fbx": {
+      "inputs": [
+        {
+          "path": "model-qa/20261224-0500/restored-current-model-only/PupinHall/fbx/split/NA_PupinHall_8x3_LOD1_Gls.fbx",
+          "sha256": "f34a1e01b901a16c40fbbf6f5a702470542eb48c27dcf45e58cdba8d198a4c74",
+          "bytes": 28956,
+          "git": "89f781406a6d9fab537cc7cc80c6b42c714f2915"
+        }
+      ],
+      "sha256": "f34a1e01b901a16c40fbbf6f5a702470542eb48c27dcf45e58cdba8d198a4c74",
+      "bytes": 28956,
+      "arrays": [
+        "495f353794468e36e9a9f00532dece6e377aa50bf4ad548d5bf11d7665177bf5",
+        "a325dbf25bf816201a8663df82b9918ddf905c60625daaa135bf5fd4cfb49cfc",
+        "cf40219043f2bd2edf004ff5e36370537fef4de5a2f75a15c7de655260735f1d",
+        "048903f411201d8465f4f3ab464a044473c3c6bb049f43fc827b91ad05f95fe1",
+        "ddc3b6d6fbbfec1e2c50762353d6906fc330ff7ea1e3471d7c8269080388e19e",
+        "7c7d7115f15e9c9b7521d53f5933a7df641ab6c50237c036a0dc10a46c340b04",
+        "ed88227f54c04b588ff334e0b86a0a71e312ca1123c7ac310dd03c478399ec3d",
+        "a48bcd6acc54f5863d8aa711d1b789c1c6e31b271da1c7625cbca84ea243a604",
+        "90656eb53a0ce63fd1155b2e92c586c69c98b58c5b2267ac5a3073909020ec66",
+        "a29b63617a4b58e4f5efd2f4ce938285e2f60ec1e929ee84a82024f5ead2caf8"
+      ],
+      "identical_to_first_manifest_input": false
+    }
+  },
+  "measurements": [
+    {
+      "asset": "Columbia/DodgeHall",
+      "file": "NA_DodgeHall_9x5_Gls.fbx",
+      "literalBytes": 12312,
+      "triangles": 276,
+      "uv32": "1db1f117636b8cc34c555fad900abb7c86fb52f8acbf2fbd06f751465895bae0",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "87e898aec6972219d8c3db9e6f692ab505e1a092b78e957e9e953af5e31b22b3",
+      "bytes": 47340,
+      "arrays": [
+        "88824c35e0e0b6c6eab0e98dc99f62b1f748b566a9cbb02d136e58cf47b39faf",
+        "6d9fe454567eed7770e7a7947120885662f3bb320b854d71b2f9f0fa6a88d7c2",
+        "0f1a4cc58f7bb8454210d861229955f1e98965483f17209ac31fb17c160eeae1",
+        "4f076b1700e1f0d3e719a67cf3f88587a473a8fe7d01641475bc25e8fdaddf6a",
+        "b09ec415eb52b89664b76b51f6482d883f0201a0a895da78376990ff1fa211b3",
+        "1529333afca6b143e4fa87da398a0dde7dba370b6d7c927e430e5057970af0ab",
+        "5e80e4a3c6f3ef9112dbaa690fe28b01edc40a04389e9c8d9a46bf54f97783f6",
+        "10c0afedf80e8b6641e44e819610f4fe96aec18054598286f80105d515453185",
+        "3ae84de77f558e6bf6591597ac6907d3e7689610c14be128b70ae79e8b0cda0a",
+        "5dd61399403985b36667198a03dea25d1a15cdeca40abbec1215d1fb0eee28e0"
+      ]
+    },
+    {
+      "asset": "Columbia/DodgeHall",
+      "file": "NA_DodgeHall_9x5_LOD1_Gls.fbx",
+      "literalBytes": 12328,
+      "triangles": 276,
+      "uv32": "1db1f117636b8cc34c555fad900abb7c86fb52f8acbf2fbd06f751465895bae0",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "f1e1d75e0c8570e481302cf51e65cd4815dfef9afd57c37292fc4f0e0eabe26c",
+      "bytes": 47356,
+      "arrays": [
+        "88824c35e0e0b6c6eab0e98dc99f62b1f748b566a9cbb02d136e58cf47b39faf",
+        "6d9fe454567eed7770e7a7947120885662f3bb320b854d71b2f9f0fa6a88d7c2",
+        "0f1a4cc58f7bb8454210d861229955f1e98965483f17209ac31fb17c160eeae1",
+        "4f076b1700e1f0d3e719a67cf3f88587a473a8fe7d01641475bc25e8fdaddf6a",
+        "b09ec415eb52b89664b76b51f6482d883f0201a0a895da78376990ff1fa211b3",
+        "1529333afca6b143e4fa87da398a0dde7dba370b6d7c927e430e5057970af0ab",
+        "5e80e4a3c6f3ef9112dbaa690fe28b01edc40a04389e9c8d9a46bf54f97783f6",
+        "10c0afedf80e8b6641e44e819610f4fe96aec18054598286f80105d515453185",
+        "3ae84de77f558e6bf6591597ac6907d3e7689610c14be128b70ae79e8b0cda0a",
+        "5dd61399403985b36667198a03dea25d1a15cdeca40abbec1215d1fb0eee28e0"
+      ]
+    },
+    {
+      "asset": "Columbia/HamiltonHall",
+      "file": "NA_HamiltonHall_8x4_Gls.fbx",
+      "literalBytes": 12287,
+      "triangles": 112,
+      "uv32": "63511bb776b0aecbc1c6c55be84dd6020b48676875b2bbe2b39922ca03b1d1f4",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "b8a14d98c1f0c12f35bf75138147326d0a8bb6ba1211c9e55d29944143088e3e",
+      "bytes": 20860,
+      "arrays": [
+        "ca671d38569f5bdc0227e4c011d4df99f0d6299c39aee3054b7b71a35e65f242",
+        "f553409231655ae9fafd8896e8d017461a2d1547c3fd33cb05fa00b4544578b6",
+        "0b08274666301f69d2731870e31b41a11a81a73bb28eae162f0650068dccd470",
+        "5c55c8f4db4010ba9203d83536d0609856af8c847ac039e37e7dde8fbd574b61",
+        "a9bde81f91598cfbe4fd58d4ca9073c0a7d8d05ef748b8d09e14a61d4c4e2dcd",
+        "e3ebacdb0e4659ed8da91a0d496787aee1490ce9c7fc049763f4f6a3425b9b0b",
+        "559d670832daa895423c06aa3a1543e023d8815e7482f83d863533ffad2070ec",
+        "53b7438f2cd3b9e3d8241f82af0206fcf4c4c43a0085bbc4b0f69cd9ba5b79f5",
+        "8d252eba61f8f6ab66e57e84ad2373e2d3c22df4a12e73ed975c992fdc172560",
+        "bfe41fa6216a31dc1c436f484ea45c4349f195c2dd1fa2db1b40af433d571c3d"
+      ]
+    },
+    {
+      "asset": "Columbia/HamiltonHall",
+      "file": "NA_HamiltonHall_8x4_LOD1_Gls.fbx",
+      "literalBytes": 12303,
+      "triangles": 112,
+      "uv32": "63511bb776b0aecbc1c6c55be84dd6020b48676875b2bbe2b39922ca03b1d1f4",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "1b294ebe62b006d87f5c2f50d7c16c5a909536d03a9cf7fe5adc866d703f2065",
+      "bytes": 20876,
+      "arrays": [
+        "ca671d38569f5bdc0227e4c011d4df99f0d6299c39aee3054b7b71a35e65f242",
+        "f553409231655ae9fafd8896e8d017461a2d1547c3fd33cb05fa00b4544578b6",
+        "0b08274666301f69d2731870e31b41a11a81a73bb28eae162f0650068dccd470",
+        "5c55c8f4db4010ba9203d83536d0609856af8c847ac039e37e7dde8fbd574b61",
+        "a9bde81f91598cfbe4fd58d4ca9073c0a7d8d05ef748b8d09e14a61d4c4e2dcd",
+        "e3ebacdb0e4659ed8da91a0d496787aee1490ce9c7fc049763f4f6a3425b9b0b",
+        "559d670832daa895423c06aa3a1543e023d8815e7482f83d863533ffad2070ec",
+        "53b7438f2cd3b9e3d8241f82af0206fcf4c4c43a0085bbc4b0f69cd9ba5b79f5",
+        "8d252eba61f8f6ab66e57e84ad2373e2d3c22df4a12e73ed975c992fdc172560",
+        "bfe41fa6216a31dc1c436f484ea45c4349f195c2dd1fa2db1b40af433d571c3d"
+      ]
+    },
+    {
+      "asset": "Columbia/KentHall",
+      "file": "NA_KentHall_8x4_Gls.fbx",
+      "literalBytes": 11435,
+      "triangles": 112,
+      "uv32": "779471d5f1672a9ad7fd8cb8e5c451230b63e6dd58d96f0131baa11f9411b3de",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "d37bbde935d8b04ad8cb8181b71afbc42315bf0b1771b137dfe53e86e58c3b15",
+      "bytes": 15852,
+      "arrays": [
+        "7e624a66d11f616555dd6c136159dd124ee295401d1e45ca2cd937f2a46b727a",
+        "c293a90f37bac0beada3744107ab646c901615b74cb35bf71cee1528b2edd4d9",
+        "84a900f4338205d9d0325cd9a4fa42ad1fbfe0133a7e2d92a425a2cbbf1aa771",
+        "2e89d823f91c70b6148d2b7b5a561b0c0bd4641ee837dee8db54c60294854e97",
+        "317d22141725ca4772314f3e5591c3341475c942e2fd05646e868a3b9cb3d8aa",
+        "b88c67fe02b7e2eaa13fd23cbbe1dd2a45b961a0ad6629fe68b1524368361ac4",
+        "8b112ae89d3d23806f4df90d96b20694f99fd01d24d9fb4d58a36ab6abf065b1"
+      ]
+    },
+    {
+      "asset": "Columbia/KentHall",
+      "file": "NA_KentHall_8x4_LOD1_Gls.fbx",
+      "literalBytes": 11435,
+      "triangles": 112,
+      "uv32": "779471d5f1672a9ad7fd8cb8e5c451230b63e6dd58d96f0131baa11f9411b3de",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "1d2799a3a72ca4f792ea8d7753597d0945b4e240fd95bfc649cf0d960c004fb0",
+      "bytes": 15852,
+      "arrays": [
+        "7e624a66d11f616555dd6c136159dd124ee295401d1e45ca2cd937f2a46b727a",
+        "c293a90f37bac0beada3744107ab646c901615b74cb35bf71cee1528b2edd4d9",
+        "84a900f4338205d9d0325cd9a4fa42ad1fbfe0133a7e2d92a425a2cbbf1aa771",
+        "2e89d823f91c70b6148d2b7b5a561b0c0bd4641ee837dee8db54c60294854e97",
+        "317d22141725ca4772314f3e5591c3341475c942e2fd05646e868a3b9cb3d8aa",
+        "b88c67fe02b7e2eaa13fd23cbbe1dd2a45b961a0ad6629fe68b1524368361ac4",
+        "8b112ae89d3d23806f4df90d96b20694f99fd01d24d9fb4d58a36ab6abf065b1"
+      ]
+    },
+    {
+      "asset": "Columbia/MathematicsHall",
+      "file": "NA_MathematicsHall_7x5_Gls.fbx",
+      "literalBytes": 12343,
+      "triangles": 112,
+      "uv32": "be037cb357c272fb6d14740c4e42d10b5df10e94703f5308b08b9f2abaa43dd0",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "b05047e5154981f76f40c32b1b1a915bb72dc22fb266dc7bdf57c22fc50b4502",
+      "bytes": 22620,
+      "arrays": [
+        "663d0430bbdf0582f50e078c964674c829d513207fa18c3e1ede71e93b6292b3",
+        "c94f0b81de118cd550906f0ed7767917f241528ff4a3d0d579bcab4c96ae84a9",
+        "ff6f1f8ebebab9f0c81912d44be95c4a1194c34c8252e3611dff977b70d420e0",
+        "048903f411201d8465f4f3ab464a044473c3c6bb049f43fc827b91ad05f95fe1",
+        "bd8cd9d0fdd2cd93b3a28e520ed4954adb1c1f1c8e608aeafdbb9534b9b3c866",
+        "fdfb7d4d66c65e8422608a88e2ac863ac0a425300a8edb722a962761100d4fde",
+        "bd37b387f68719a97d40b7d2990eecd75f53a4b1f2c0b7cb8a22ec762d192405",
+        "ea5f9234be5a5aec3c024edaed5c3540d8aa3a28f9b914dfe7ea2756f861eb5c",
+        "4b2f2137c958fe47d40ffb0298d4cd6daa39dbda4fff828b4c0c5510fa6d37c7",
+        "7aff933ea32002980f731870338dbc7569e802ee839fc9eab60dbddfab0bd67b"
+      ]
+    },
+    {
+      "asset": "Columbia/MathematicsHall",
+      "file": "NA_MathematicsHall_7x5_LOD1_Gls.fbx",
+      "literalBytes": 12343,
+      "triangles": 112,
+      "uv32": "be037cb357c272fb6d14740c4e42d10b5df10e94703f5308b08b9f2abaa43dd0",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "79f84101dca094a5831135827f2e357c7c67e029c6b29a632459fb82c68338ac",
+      "bytes": 22620,
+      "arrays": [
+        "663d0430bbdf0582f50e078c964674c829d513207fa18c3e1ede71e93b6292b3",
+        "c94f0b81de118cd550906f0ed7767917f241528ff4a3d0d579bcab4c96ae84a9",
+        "ff6f1f8ebebab9f0c81912d44be95c4a1194c34c8252e3611dff977b70d420e0",
+        "048903f411201d8465f4f3ab464a044473c3c6bb049f43fc827b91ad05f95fe1",
+        "bd8cd9d0fdd2cd93b3a28e520ed4954adb1c1f1c8e608aeafdbb9534b9b3c866",
+        "fdfb7d4d66c65e8422608a88e2ac863ac0a425300a8edb722a962761100d4fde",
+        "bd37b387f68719a97d40b7d2990eecd75f53a4b1f2c0b7cb8a22ec762d192405",
+        "ea5f9234be5a5aec3c024edaed5c3540d8aa3a28f9b914dfe7ea2756f861eb5c",
+        "4b2f2137c958fe47d40ffb0298d4cd6daa39dbda4fff828b4c0c5510fa6d37c7",
+        "7aff933ea32002980f731870338dbc7569e802ee839fc9eab60dbddfab0bd67b"
+      ]
+    },
+    {
+      "asset": "Columbia/PhilosophyHall",
+      "file": "NA_PhilosophyHall_6x4_Gls.fbx",
+      "literalBytes": 11453,
+      "triangles": 112,
+      "uv32": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "8e32a3ca5a0975752eb38408005286eefa5275819a48a47d090217b5ea29f7d4",
+      "bytes": 15804,
+      "arrays": [
+        "0a1d62659ef2fa173ddb3e183f24f55033376b2ce45a2788b2b4898209f0eab6",
+        "c293a90f37bac0beada3744107ab646c901615b74cb35bf71cee1528b2edd4d9",
+        "84a900f4338205d9d0325cd9a4fa42ad1fbfe0133a7e2d92a425a2cbbf1aa771",
+        "bb6a0496f62905cdd9a2b36b042bc71f7eca6967605623ff2c3d63e9d0623b90",
+        "ae821c98281686f8efb71af6798cd4bac69eadc306d1db37717508a8a5b87f57",
+        "53cdaf86f6c8f0baafae41470803b2a4ec98b655cc509e7de6b6d0e243380943",
+        "761bdaae05e7831c2acc6997f94df484d201bcf62d265ddd00d9d9f7574a8778"
+      ]
+    },
+    {
+      "asset": "Columbia/PhilosophyHall",
+      "file": "NA_PhilosophyHall_6x4_LOD1_Gls.fbx",
+      "literalBytes": 11453,
+      "triangles": 112,
+      "uv32": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "28e6f8e753dbdf168c9cf13572c00355af0269406032a5790c547214e67941b8",
+      "bytes": 15804,
+      "arrays": [
+        "0a1d62659ef2fa173ddb3e183f24f55033376b2ce45a2788b2b4898209f0eab6",
+        "c293a90f37bac0beada3744107ab646c901615b74cb35bf71cee1528b2edd4d9",
+        "84a900f4338205d9d0325cd9a4fa42ad1fbfe0133a7e2d92a425a2cbbf1aa771",
+        "bb6a0496f62905cdd9a2b36b042bc71f7eca6967605623ff2c3d63e9d0623b90",
+        "ae821c98281686f8efb71af6798cd4bac69eadc306d1db37717508a8a5b87f57",
+        "53cdaf86f6c8f0baafae41470803b2a4ec98b655cc509e7de6b6d0e243380943",
+        "761bdaae05e7831c2acc6997f94df484d201bcf62d265ddd00d9d9f7574a8778"
+      ]
+    },
+    {
+      "asset": "Columbia/PupinHall",
+      "file": "NA_PupinHall_8x3_Gls.fbx",
+      "literalBytes": 12325,
+      "triangles": 112,
+      "uv32": "bbc01d9827e75ed748af353248b7b7b689784babee6da1a873d4dbce0da657d7",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "2d9ee423f5c908155a582f5444990403b8cc82aa2e6736fc261451c37f3c8d52",
+      "bytes": 25052,
+      "arrays": [
+        "495f353794468e36e9a9f00532dece6e377aa50bf4ad548d5bf11d7665177bf5",
+        "a325dbf25bf816201a8663df82b9918ddf905c60625daaa135bf5fd4cfb49cfc",
+        "cf40219043f2bd2edf004ff5e36370537fef4de5a2f75a15c7de655260735f1d",
+        "048903f411201d8465f4f3ab464a044473c3c6bb049f43fc827b91ad05f95fe1",
+        "ddc3b6d6fbbfec1e2c50762353d6906fc330ff7ea1e3471d7c8269080388e19e",
+        "7c7d7115f15e9c9b7521d53f5933a7df641ab6c50237c036a0dc10a46c340b04",
+        "ff9ec7b01ce5dabab2520255669a34849919ff144444606bb2638e2fa9733e99",
+        "21983a43f7f5f5b0aea141253385ad37dc7d31950f681e7b3ac31bc1284286ae",
+        "8840b53e5827bae867ebfe03ad35b0a2c63271f391d8e4c7a48163b523028a64",
+        "29fe67aabf7d1ce273a5c8dcd9e0260a76b5e89bedab33164af34e170c2fde7d"
+      ]
+    },
+    {
+      "asset": "Columbia/PupinHall",
+      "file": "NA_PupinHall_8x3_LOD1_Gls.fbx",
+      "literalBytes": 12325,
+      "triangles": 112,
+      "uv32": "bbc01d9827e75ed748af353248b7b7b689784babee6da1a873d4dbce0da657d7",
+      "flat": 0,
+      "halfFlat": 0,
+      "reverse": 0,
+      "sha256": "5af71d5eed49fa2c70a101e0ee1844fa0985abc4b82ab99e62fa57a7ab3b601b",
+      "bytes": 25052,
+      "arrays": [
+        "495f353794468e36e9a9f00532dece6e377aa50bf4ad548d5bf11d7665177bf5",
+        "a325dbf25bf816201a8663df82b9918ddf905c60625daaa135bf5fd4cfb49cfc",
+        "cf40219043f2bd2edf004ff5e36370537fef4de5a2f75a15c7de655260735f1d",
+        "048903f411201d8465f4f3ab464a044473c3c6bb049f43fc827b91ad05f95fe1",
+        "ddc3b6d6fbbfec1e2c50762353d6906fc330ff7ea1e3471d7c8269080388e19e",
+        "7c7d7115f15e9c9b7521d53f5933a7df641ab6c50237c036a0dc10a46c340b04",
+        "ff9ec7b01ce5dabab2520255669a34849919ff144444606bb2638e2fa9733e99",
+        "21983a43f7f5f5b0aea141253385ad37dc7d31950f681e7b3ac31bc1284286ae",
+        "8840b53e5827bae867ebfe03ad35b0a2c63271f391d8e4c7a48163b523028a64",
+        "29fe67aabf7d1ce273a5c8dcd9e0260a76b5e89bedab33164af34e170c2fde7d"
+      ]
+    }
+  ]
+}
