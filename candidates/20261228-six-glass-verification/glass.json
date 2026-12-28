@@ -1,0 +1,2541 @@
+{
+ "baseline": "20261227-morningside-apse-and-sills",
+ "records": [
+  {
+   "asset": "Columbia/DodgeHall",
+   "file": "NA_DodgeHall_9x5_Gls.fbx",
+   "reference": "20261227-morningside-uv-precision",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "fa98fc9aa5f89a319ffe8887934bca6587cc76eede6d95f278195c4b4810235a",
+     "bytes": 55740,
+     "delta": "ba1478be5df2eb13ee4f02da888a228b2147188f1ce4ec060dd1a16dad4ef547",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_DodgeHall_9x5_BaseColor.png",
+       "NA_DodgeHall_9x5_Emissive.png",
+       "NA_DodgeHall_9x5_Normal.png"
+      ],
+      "model": "NA_DodgeHall_9x5_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 148,
+      "indices": 828,
+      "uv_indices": 828,
+      "arrays": 10
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "87e898aec6972219d8c3db9e6f692ab505e1a092b78e957e9e953af5e31b22b3",
+     "bytes": 47340,
+     "delta": "fdd552288920c23d7ba124479c4299ce5c77aa9b8959773389efcab7f719eeb7",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_DodgeHall_9x5_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 148,
+      "indices": 828,
+      "uv_indices": 828,
+      "arrays": 10
+     }
+    }
+   ],
+   "active": {
+    "sha": "87e898aec6972219d8c3db9e6f692ab505e1a092b78e957e9e953af5e31b22b3",
+    "bytes": 47340,
+    "version": 7400,
+    "units_cm": 100,
+    "images": [],
+    "objects": [
+     [
+      "NA_DodgeHall_9x5_Gls",
+      276,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 276,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -19,
+      -13.009232,
+      1.249999
+     ],
+     [
+      2.22,
+      11.75,
+      9.350001
+     ]
+    ],
+    "pos_sha": "33fd7c80b7e153557b7a085a059514b348ede88f3f519c3e9b8abd87fbdd3f0c",
+    "normal_sha": "e3217e85107d3b64206a9fb045844cbe2561b7292bc4811bb4cb922f070a5ed6",
+    "uv_sha": "1db1f117636b8cc34c555fad900abb7c86fb52f8acbf2fbd06f751465895bae0"
+   },
+   "zip": {
+    "zip_bytes": 9584802,
+    "zip_sha256": "8def023c7a1539f27bb2628d58684c11303ac8e31577341f574b4f9d7148e1cc",
+    "bytes": 10134829
+   }
+  },
+  {
+   "asset": "Columbia/DodgeHall",
+   "file": "NA_DodgeHall_9x5_LOD1_Gls.fbx",
+   "reference": "20261227-morningside-uv-precision",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "6991b7225a1a3764669618ca18d8d8240b2d3e4a49163d600a4009064f10e5c8",
+     "bytes": 55756,
+     "delta": "1f43a47600764d46878f7933647431bfa89fedbabdd59b71739255a0d8f0adc8",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_DodgeHall_9x5_BaseColor.png",
+       "NA_DodgeHall_9x5_Emissive.png",
+       "NA_DodgeHall_9x5_Normal.png"
+      ],
+      "model": "NA_DodgeHall_9x5_LOD1_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 148,
+      "indices": 828,
+      "uv_indices": 828,
+      "arrays": 10
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "f1e1d75e0c8570e481302cf51e65cd4815dfef9afd57c37292fc4f0e0eabe26c",
+     "bytes": 47356,
+     "delta": "abd98a461186c59bbeaca6429698d94d1160658e1df8d3dbeca64e94777b5b77",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_DodgeHall_9x5_LOD1_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 148,
+      "indices": 828,
+      "uv_indices": 828,
+      "arrays": 10
+     }
+    }
+   ],
+   "active": {
+    "sha": "f1e1d75e0c8570e481302cf51e65cd4815dfef9afd57c37292fc4f0e0eabe26c",
+    "bytes": 47356,
+    "version": 7400,
+    "units_cm": 100,
+    "images": [],
+    "objects": [
+     [
+      "NA_DodgeHall_9x5_LOD1_Gls",
+      276,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 276,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -19,
+      -13.009232,
+      1.249999
+     ],
+     [
+      2.22,
+      11.75,
+      9.350001
+     ]
+    ],
+    "pos_sha": "33fd7c80b7e153557b7a085a059514b348ede88f3f519c3e9b8abd87fbdd3f0c",
+    "normal_sha": "e3217e85107d3b64206a9fb045844cbe2561b7292bc4811bb4cb922f070a5ed6",
+    "uv_sha": "1db1f117636b8cc34c555fad900abb7c86fb52f8acbf2fbd06f751465895bae0"
+   },
+   "zip": {
+    "zip_bytes": 9584802,
+    "zip_sha256": "8def023c7a1539f27bb2628d58684c11303ac8e31577341f574b4f9d7148e1cc",
+    "bytes": 10134829
+   }
+  },
+  {
+   "asset": "Columbia/HamiltonHall",
+   "file": "NA_HamiltonHall_8x4_Gls.fbx",
+   "reference": "20261227-hamilton-terrace-and-west-wing",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "4709125d848a96c4d1907dec1c1f212dd4a0d8215270307359ca30df705700a6",
+     "bytes": 29836,
+     "delta": "81053319e6e5ec030d00be0fb8ba038dd97f699e04ca7d8c8fab9fcdac30a4e4",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_HamiltonHall_8x4_BaseColor.png",
+       "NA_HamiltonHall_8x4_Emissive.png",
+       "NA_HamiltonHall_8x4_Normal.png"
+      ],
+      "model": "NA_HamiltonHall_8x4_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "3f202a0015e0084198bd7f99aabe52245d72e366adbd1a70fcca12fdde1743ad",
+     "bytes": 21372,
+     "delta": "c84975c6e6a2136f75ad207a1b4d23f9022c29bfaff2f28074392c0bb5cd80df",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_HamiltonHall_8x4_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    },
+    {
+     "stage": "20261227-hamilton-terrace-and-west-wing",
+     "sha": "b8a14d98c1f0c12f35bf75138147326d0a8bb6ba1211c9e55d29944143088e3e",
+     "bytes": 20860,
+     "delta": "307d913f49b277c6aef860b7f1a42c2f88533152b92bd921b477e3a71c1df340",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_HamiltonHall_8x4_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    }
+   ],
+   "active": {
+    "sha": "b8a14d98c1f0c12f35bf75138147326d0a8bb6ba1211c9e55d29944143088e3e",
+    "bytes": 20860,
+    "version": 7400,
+    "units_cm": 100,
+    "images": [],
+    "objects": [
+     [
+      "NA_HamiltonHall_8x4_Gls",
+      112,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -5.43,
+      -5.148253,
+      3
+     ],
+     [
+      5.43,
+      -4.691746,
+      3.5
+     ]
+    ],
+    "pos_sha": "acb07eaabf58b9226197df9c4a542deaa7e4542eaae74e6e973f7e84d32b9e9a",
+    "normal_sha": "12ac50f93d66109f6b3dbde3ab731b04f34faa53858b7e90bfbf1ecb2b339fad",
+    "uv_sha": "63511bb776b0aecbc1c6c55be84dd6020b48676875b2bbe2b39922ca03b1d1f4"
+   },
+   "zip": {
+    "zip_bytes": 6872522,
+    "zip_sha256": "ec38a45ef003562b34a867a7b60c91dde56009c1dcba7f47903444ee3148b54d",
+    "bytes": 7537959
+   }
+  },
+  {
+   "asset": "Columbia/HamiltonHall",
+   "file": "NA_HamiltonHall_8x4_LOD1_Gls.fbx",
+   "reference": "20261227-hamilton-terrace-and-west-wing",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "3a8b8f5b0798ca13fe0c66b7f874c5fb471094479b479d0adf49ababa3544dde",
+     "bytes": 29852,
+     "delta": "6e6d038f4552f8b84f2161a1526ba1378fdb293fbc205063d9061c2dc95ecbb9",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_HamiltonHall_8x4_BaseColor.png",
+       "NA_HamiltonHall_8x4_Emissive.png",
+       "NA_HamiltonHall_8x4_Normal.png"
+      ],
+      "model": "NA_HamiltonHall_8x4_LOD1_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "1a3a4cf602734670d5bbf96d5380f8fc6e5a8adb6e9887d49f45a9b8ac8121b5",
+     "bytes": 21372,
+     "delta": "48a98ed9c236835810cd2cbb793ec45eb8cf7d6e2c18cea56c4e24e177589db8",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_HamiltonHall_8x4_LOD1_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    },
+    {
+     "stage": "20261227-hamilton-terrace-and-west-wing",
+     "sha": "1b294ebe62b006d87f5c2f50d7c16c5a909536d03a9cf7fe5adc866d703f2065",
+     "bytes": 20876,
+     "delta": "fa19e1b94e56a9111775225bcf2e48564534e0af99558f3adca924dd9cd45eb0",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_HamiltonHall_8x4_LOD1_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    }
+   ],
+   "active": {
+    "sha": "1b294ebe62b006d87f5c2f50d7c16c5a909536d03a9cf7fe5adc866d703f2065",
+    "bytes": 20876,
+    "version": 7400,
+    "units_cm": 100,
+    "images": [],
+    "objects": [
+     [
+      "NA_HamiltonHall_8x4_LOD1_Gls",
+      112,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -5.43,
+      -5.148253,
+      3
+     ],
+     [
+      5.43,
+      -4.691746,
+      3.5
+     ]
+    ],
+    "pos_sha": "acb07eaabf58b9226197df9c4a542deaa7e4542eaae74e6e973f7e84d32b9e9a",
+    "normal_sha": "12ac50f93d66109f6b3dbde3ab731b04f34faa53858b7e90bfbf1ecb2b339fad",
+    "uv_sha": "63511bb776b0aecbc1c6c55be84dd6020b48676875b2bbe2b39922ca03b1d1f4"
+   },
+   "zip": {
+    "zip_bytes": 6872522,
+    "zip_sha256": "ec38a45ef003562b34a867a7b60c91dde56009c1dcba7f47903444ee3148b54d",
+    "bytes": 7537959
+   }
+  },
+  {
+   "asset": "Columbia/KentHall",
+   "file": "NA_KentHall_8x4_Gls.fbx",
+   "reference": "20261227-morningside-uv-precision",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "78cd75fb908f847cd1e3e6df1a02eb2f585d3d1abd4e0ed4fbb667a38479c217",
+     "bytes": 24220,
+     "delta": "3572292471d077f3b0cbcd4f3aebcac4b7da74d20e81586986b84ab53298a51b",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_KentHall_8x4_BaseColor.png",
+       "NA_KentHall_8x4_Emissive.png",
+       "NA_KentHall_8x4_Normal.png"
+      ],
+      "model": "NA_KentHall_8x4_Gls",
+      "units_cm": 1,
+      "scale": [
+       100,
+       100,
+       100
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       -90.00000933466734,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 7
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "d37bbde935d8b04ad8cb8181b71afbc42315bf0b1771b137dfe53e86e58c3b15",
+     "bytes": 15852,
+     "delta": "2d413bd0786fb36e624dfa048f962a2fd662453721b38b60274bf1e63b6a500e",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_KentHall_8x4_Gls",
+      "units_cm": 1,
+      "scale": [
+       100,
+       100,
+       100
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       -90.00000933466734,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 7
+     }
+    }
+   ],
+   "active": {
+    "sha": "d37bbde935d8b04ad8cb8181b71afbc42315bf0b1771b137dfe53e86e58c3b15",
+    "bytes": 15852,
+    "version": 7400,
+    "units_cm": 1,
+    "images": [],
+    "objects": [
+     [
+      "NA_KentHall_8x4_Gls",
+      112,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -7.566294,
+      7.700001
+     ],
+     [
+      4.28,
+      -7.033703,
+      8.300001
+     ]
+    ],
+    "pos_sha": "9ec79a99b01ce7e623d1495fec4c4de9c98168e1c857bb227e2a017064d6c55a",
+    "normal_sha": "256f5b0aceeea1e8b1ac0f6a7a8dda72640681070b01eccfb8c7f9107637e85a",
+    "uv_sha": "779471d5f1672a9ad7fd8cb8e5c451230b63e6dd58d96f0131baa11f9411b3de"
+   },
+   "zip": {
+    "zip_bytes": 9165140,
+    "zip_sha256": "02de46ef2b5a3b84c28b483e238e5abd2b3b53998ed9ee8cfdf9324e9b52d697",
+    "bytes": 9792611
+   }
+  },
+  {
+   "asset": "Columbia/KentHall",
+   "file": "NA_KentHall_8x4_LOD1_Gls.fbx",
+   "reference": "20261227-morningside-uv-precision",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "38a03580ad217f79b74b63815af58ffa05ad85c15e176a0b7922b5f72b88ebeb",
+     "bytes": 24236,
+     "delta": "fdafebb70f7ac6e7e77de7947668736d3211d24408bb0b121121160b40a4f158",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_KentHall_8x4_BaseColor.png",
+       "NA_KentHall_8x4_Emissive.png",
+       "NA_KentHall_8x4_Normal.png"
+      ],
+      "model": "NA_KentHall_8x4_LOD1_Gls",
+      "units_cm": 1,
+      "scale": [
+       100,
+       100,
+       100
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       -90.00000933466734,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 7
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "1d2799a3a72ca4f792ea8d7753597d0945b4e240fd95bfc649cf0d960c004fb0",
+     "bytes": 15852,
+     "delta": "aff3ac8bcb421395266094a1ebe2dc1d59cd6f13ad6ae0e7d05f0eab1e3f81c6",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_KentHall_8x4_LOD1_Gls",
+      "units_cm": 1,
+      "scale": [
+       100,
+       100,
+       100
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       -90.00000933466734,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 7
+     }
+    }
+   ],
+   "active": {
+    "sha": "1d2799a3a72ca4f792ea8d7753597d0945b4e240fd95bfc649cf0d960c004fb0",
+    "bytes": 15852,
+    "version": 7400,
+    "units_cm": 1,
+    "images": [],
+    "objects": [
+     [
+      "NA_KentHall_8x4_LOD1_Gls",
+      112,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -7.566294,
+      7.700001
+     ],
+     [
+      4.28,
+      -7.033703,
+      8.300001
+     ]
+    ],
+    "pos_sha": "9ec79a99b01ce7e623d1495fec4c4de9c98168e1c857bb227e2a017064d6c55a",
+    "normal_sha": "256f5b0aceeea1e8b1ac0f6a7a8dda72640681070b01eccfb8c7f9107637e85a",
+    "uv_sha": "779471d5f1672a9ad7fd8cb8e5c451230b63e6dd58d96f0131baa11f9411b3de"
+   },
+   "zip": {
+    "zip_bytes": 9165140,
+    "zip_sha256": "02de46ef2b5a3b84c28b483e238e5abd2b3b53998ed9ee8cfdf9324e9b52d697",
+    "bytes": 9792611
+   }
+  },
+  {
+   "asset": "Columbia/MathematicsHall",
+   "file": "NA_MathematicsHall_7x5_Gls.fbx",
+   "reference": "20261227-morningside-uv-precision",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "6a4e89d459b9279feb4c103ada7f083bb304c5ffae4ef6c07f79c81d61010695",
+     "bytes": 31148,
+     "delta": "66d7a7d0e19aa648e4018155e2cbdb106e31b411b00131d3689f265b35794e9e",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_MathematicsHall_7x5_BaseColor.png",
+       "NA_MathematicsHall_7x5_Emissive.png",
+       "NA_MathematicsHall_7x5_Normal.png"
+      ],
+      "model": "NA_MathematicsHall_7x5_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "b05047e5154981f76f40c32b1b1a915bb72dc22fb266dc7bdf57c22fc50b4502",
+     "bytes": 22620,
+     "delta": "b3ca1816c202ae364c5af554cca036c2da5b9af886e264f50c692c426e05e1c6",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_MathematicsHall_7x5_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    }
+   ],
+   "active": {
+    "sha": "b05047e5154981f76f40c32b1b1a915bb72dc22fb266dc7bdf57c22fc50b4502",
+    "bytes": 22620,
+    "version": 7400,
+    "units_cm": 100,
+    "images": [],
+    "objects": [
+     [
+      "NA_MathematicsHall_7x5_Gls",
+      112,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.12,
+      -8.459232,
+      2.850001
+     ],
+     [
+      4.12,
+      -8.040768,
+      3.350001
+     ]
+    ],
+    "pos_sha": "079ae46588d7c6186a405636762c908dd5f7b5e907ae0e4ffe1d2263b443def4",
+    "normal_sha": "999f47960e9d4590e7ffd257bfe946794273d11b3cf947fe2293b4c4e17c81d7",
+    "uv_sha": "be037cb357c272fb6d14740c4e42d10b5df10e94703f5308b08b9f2abaa43dd0"
+   },
+   "zip": {
+    "zip_bytes": 9885438,
+    "zip_sha256": "9194476b88f7abdb086216c213265fc25f204b9c642d5a0691c055aac214171e",
+    "bytes": 10415632
+   }
+  },
+  {
+   "asset": "Columbia/MathematicsHall",
+   "file": "NA_MathematicsHall_7x5_LOD1_Gls.fbx",
+   "reference": "20261227-morningside-uv-precision",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "08fc1bdf450ade6fef3bb7b5aa45e672f6006d73d8c79692554be110d54acfc8",
+     "bytes": 31164,
+     "delta": "89038e2e25e3bea0ef22998e08ca1e1003fb6c26575cb96b074e4f8ce3b70e71",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_MathematicsHall_7x5_BaseColor.png",
+       "NA_MathematicsHall_7x5_Emissive.png",
+       "NA_MathematicsHall_7x5_Normal.png"
+      ],
+      "model": "NA_MathematicsHall_7x5_LOD1_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "79f84101dca094a5831135827f2e357c7c67e029c6b29a632459fb82c68338ac",
+     "bytes": 22620,
+     "delta": "0fec6a093fe1e5b1c0f0b4bf03959a3c4ccefca55ff123e9fd1f886577ba01ba",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_MathematicsHall_7x5_LOD1_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    }
+   ],
+   "active": {
+    "sha": "79f84101dca094a5831135827f2e357c7c67e029c6b29a632459fb82c68338ac",
+    "bytes": 22620,
+    "version": 7400,
+    "units_cm": 100,
+    "images": [],
+    "objects": [
+     [
+      "NA_MathematicsHall_7x5_LOD1_Gls",
+      112,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.12,
+      -8.459232,
+      2.850001
+     ],
+     [
+      4.12,
+      -8.040768,
+      3.350001
+     ]
+    ],
+    "pos_sha": "079ae46588d7c6186a405636762c908dd5f7b5e907ae0e4ffe1d2263b443def4",
+    "normal_sha": "999f47960e9d4590e7ffd257bfe946794273d11b3cf947fe2293b4c4e17c81d7",
+    "uv_sha": "be037cb357c272fb6d14740c4e42d10b5df10e94703f5308b08b9f2abaa43dd0"
+   },
+   "zip": {
+    "zip_bytes": 9885438,
+    "zip_sha256": "9194476b88f7abdb086216c213265fc25f204b9c642d5a0691c055aac214171e",
+    "bytes": 10415632
+   }
+  },
+  {
+   "asset": "Columbia/PhilosophyHall",
+   "file": "NA_PhilosophyHall_6x4_Gls.fbx",
+   "reference": "20261227-morningside-uv-precision",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "58cec5eab883059abd8406cfd527592a0c1dfc76176d27e54eb066c3c581585d",
+     "bytes": 24316,
+     "delta": "266966b5b29c46b8e98f7e38323782b571dde6c965cfad6a827a43ed94bdee49",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_PhilosophyHall_6x4_BaseColor.png",
+       "NA_PhilosophyHall_6x4_Emissive.png",
+       "NA_PhilosophyHall_6x4_Normal.png"
+      ],
+      "model": "NA_PhilosophyHall_6x4_Gls",
+      "units_cm": 1,
+      "scale": [
+       100,
+       100,
+       100
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       -90.00000933466734,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 7
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "8e32a3ca5a0975752eb38408005286eefa5275819a48a47d090217b5ea29f7d4",
+     "bytes": 15804,
+     "delta": "9d453e2e1736cd7ec19219c860f2c1c33db0a7906e5247bed2426707349059b1",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_PhilosophyHall_6x4_Gls",
+      "units_cm": 1,
+      "scale": [
+       100,
+       100,
+       100
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       -90.00000933466734,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 7
+     }
+    }
+   ],
+   "active": {
+    "sha": "8e32a3ca5a0975752eb38408005286eefa5275819a48a47d090217b5ea29f7d4",
+    "bytes": 15804,
+    "version": 7400,
+    "units_cm": 1,
+    "images": [],
+    "objects": [
+     [
+      "NA_PhilosophyHall_6x4_Gls",
+      112,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -5.766294,
+      9.700001
+     ],
+     [
+      4.28,
+      -5.233703,
+      10.300001
+     ]
+    ],
+    "pos_sha": "36c2b6602a91f2722f805c3088405ab239cb78261819598868db18445b31ccad",
+    "normal_sha": "62cd89f19a8e3ad384bb7f3d762cfbc29f0f29d5b313ad12a1ba4b4c9a9c498f",
+    "uv_sha": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991"
+   },
+   "zip": {
+    "zip_bytes": 7547075,
+    "zip_sha256": "5065591d75d59864d1997235d45afb95531531d8cb511ddb35c9815c92ce68a7",
+    "bytes": 8059226
+   }
+  },
+  {
+   "asset": "Columbia/PhilosophyHall",
+   "file": "NA_PhilosophyHall_6x4_LOD1_Gls.fbx",
+   "reference": "20261227-morningside-uv-precision",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "070e44663f9316247bee40e84afb82c73828154cfac607e5294d9ad169fca1ff",
+     "bytes": 24316,
+     "delta": "52a71c681034e51455941e92f5b54db15799a0cdf985e5e4e9be98132022dbfa",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_PhilosophyHall_6x4_BaseColor.png",
+       "NA_PhilosophyHall_6x4_Emissive.png",
+       "NA_PhilosophyHall_6x4_Normal.png"
+      ],
+      "model": "NA_PhilosophyHall_6x4_LOD1_Gls",
+      "units_cm": 1,
+      "scale": [
+       100,
+       100,
+       100
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       -90.00000933466734,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 7
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "28e6f8e753dbdf168c9cf13572c00355af0269406032a5790c547214e67941b8",
+     "bytes": 15804,
+     "delta": "3825755c8a285502cf965d943d85383c95a008f18d2717875679315b0e271368",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_PhilosophyHall_6x4_LOD1_Gls",
+      "units_cm": 1,
+      "scale": [
+       100,
+       100,
+       100
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       -90.00000933466734,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 7
+     }
+    }
+   ],
+   "active": {
+    "sha": "28e6f8e753dbdf168c9cf13572c00355af0269406032a5790c547214e67941b8",
+    "bytes": 15804,
+    "version": 7400,
+    "units_cm": 1,
+    "images": [],
+    "objects": [
+     [
+      "NA_PhilosophyHall_6x4_LOD1_Gls",
+      112,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.28,
+      -5.766294,
+      9.700001
+     ],
+     [
+      4.28,
+      -5.233703,
+      10.300001
+     ]
+    ],
+    "pos_sha": "36c2b6602a91f2722f805c3088405ab239cb78261819598868db18445b31ccad",
+    "normal_sha": "62cd89f19a8e3ad384bb7f3d762cfbc29f0f29d5b313ad12a1ba4b4c9a9c498f",
+    "uv_sha": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991"
+   },
+   "zip": {
+    "zip_bytes": 7547075,
+    "zip_sha256": "5065591d75d59864d1997235d45afb95531531d8cb511ddb35c9815c92ce68a7",
+    "bytes": 8059226
+   }
+  },
+  {
+   "asset": "Columbia/PupinHall",
+   "file": "NA_PupinHall_8x3_Gls.fbx",
+   "reference": "20261227-morningside-uv-precision",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "dfc902ba21550a47efc03dc5223d1663ecb1076e201e4b9327eee1aec79078a3",
+     "bytes": 33452,
+     "delta": "33a44ad1132b56d6a2b216d45b33fa93eb55d3300ae28dba6baed55c8c7218e7",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_PupinHall_8x3_BaseColor.png",
+       "NA_PupinHall_8x3_Emissive.png",
+       "NA_PupinHall_8x3_Normal.png"
+      ],
+      "model": "NA_PupinHall_8x3_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "2d9ee423f5c908155a582f5444990403b8cc82aa2e6736fc261451c37f3c8d52",
+     "bytes": 25052,
+     "delta": "905b4c18ed01d8a98caa613a3544b9e09eff91ae0651190dba15937b03f28d9a",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_PupinHall_8x3_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    }
+   ],
+   "active": {
+    "sha": "2d9ee423f5c908155a582f5444990403b8cc82aa2e6736fc261451c37f3c8d52",
+    "bytes": 25052,
+    "version": 7400,
+    "units_cm": 100,
+    "images": [],
+    "objects": [
+     [
+      "NA_PupinHall_8x3_Gls",
+      112,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.84,
+      -11.428253,
+      3.000001
+     ],
+     [
+      4.84,
+      -10.971746,
+      3.500001
+     ]
+    ],
+    "pos_sha": "7c7ccaba15e711e1885d65ebf210eaa6582f5b6f5bf925330a449fbcd0f3d02c",
+    "normal_sha": "a05970630ea261077d534b941e056f2f177e523a84191fa5cccf9ae594fd5f94",
+    "uv_sha": "bbc01d9827e75ed748af353248b7b7b689784babee6da1a873d4dbce0da657d7"
+   },
+   "zip": {
+    "zip_bytes": 7630271,
+    "zip_sha256": "f6b92627c01f0e86f8f135a201578820aab4fae885af10e9c003c1e9cbc6474b",
+    "bytes": 8528791
+   }
+  },
+  {
+   "asset": "Columbia/PupinHall",
+   "file": "NA_PupinHall_8x3_LOD1_Gls.fbx",
+   "reference": "20261227-morningside-uv-precision",
+   "chain": [
+    {
+     "stage": "20261226-roof-reference",
+     "sha": "23c170bd098553dc2ecf29ed38cdffd647bf787cb901346ffd4b09712139cdcf",
+     "bytes": 33452,
+     "delta": "e260ba5fef7fd61369e2c5907163bbb2705f1fc645fbc7b0bb971bba8488a049",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model",
+       "Material",
+       "Texture",
+       "Video"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1,
+       "Material": 1,
+       "Texture": 3,
+       "Video": 3
+      },
+      "material": [
+       "Material",
+       "Texture",
+       "Video",
+       "LayerElementMaterial",
+       "LayerElementMaterial",
+       "Material",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Texture",
+       "FileName",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename",
+       "Video",
+       "Filename",
+       "RelativeFilename"
+      ],
+      "files": [
+       "NA_PupinHall_8x3_BaseColor.png",
+       "NA_PupinHall_8x3_Emissive.png",
+       "NA_PupinHall_8x3_Normal.png"
+      ],
+      "model": "NA_PupinHall_8x3_LOD1_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    },
+    {
+     "stage": "20261227-entrance-roof-glass",
+     "sha": "5af71d5eed49fa2c70a101e0ee1844fa0985abc4b82ab99e62fa57a7ab3b601b",
+     "bytes": 25052,
+     "delta": "20cf3d667531bee21ee93d206281fb2b4af39ebf0a50a6351120560951c80431",
+     "metadata": {
+      "version": 7400,
+      "definitions": [
+       "GlobalSettings",
+       "Geometry",
+       "Model"
+      ],
+      "byType": {
+       "Geometry": 1,
+       "Model": 1
+      },
+      "material": [],
+      "files": [],
+      "model": "NA_PupinHall_8x3_LOD1_Gls",
+      "units_cm": 100,
+      "scale": [
+       1,
+       1,
+       1
+      ],
+      "metres": [
+       1,
+       1,
+       1
+      ],
+      "rotation": [
+       0,
+       0,
+       0
+      ],
+      "axes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "vertices": 60,
+      "indices": 336,
+      "uv_indices": 336,
+      "arrays": 10
+     }
+    }
+   ],
+   "active": {
+    "sha": "5af71d5eed49fa2c70a101e0ee1844fa0985abc4b82ab99e62fa57a7ab3b601b",
+    "bytes": 25052,
+    "version": 7400,
+    "units_cm": 100,
+    "images": [],
+    "objects": [
+     [
+      "NA_PupinHall_8x3_LOD1_Gls",
+      112,
+      [
+       1,
+       1,
+       1
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.84,
+      -11.428253,
+      3.000001
+     ],
+     [
+      4.84,
+      -10.971746,
+      3.500001
+     ]
+    ],
+    "pos_sha": "7c7ccaba15e711e1885d65ebf210eaa6582f5b6f5bf925330a449fbcd0f3d02c",
+    "normal_sha": "a05970630ea261077d534b941e056f2f177e523a84191fa5cccf9ae594fd5f94",
+    "uv_sha": "bbc01d9827e75ed748af353248b7b7b689784babee6da1a873d4dbce0da657d7"
+   },
+   "zip": {
+    "zip_bytes": 7630271,
+    "zip_sha256": "f6b92627c01f0e86f8f135a201578820aab4fae885af10e9c003c1e9cbc6474b",
+    "bytes": 8528791
+   }
+  }
+ ],
+ "measured": [
+  {
+   "asset": "Columbia/HamiltonHall",
+   "file": "NA_HamiltonHall_8x4_Gls.fbx",
+   "literalBytes": 12287,
+   "triangles": 112,
+   "uv32": "63511bb776b0aecbc1c6c55be84dd6020b48676875b2bbe2b39922ca03b1d1f4",
+   "flat": 0,
+   "halfFlat": 0,
+   "reverse": 0
+  },
+  {
+   "asset": "Columbia/HamiltonHall",
+   "file": "NA_HamiltonHall_8x4_LOD1_Gls.fbx",
+   "literalBytes": 12303,
+   "triangles": 112,
+   "uv32": "63511bb776b0aecbc1c6c55be84dd6020b48676875b2bbe2b39922ca03b1d1f4",
+   "flat": 0,
+   "halfFlat": 0,
+   "reverse": 0
+  },
+  {
+   "asset": "Columbia/KentHall",
+   "file": "NA_KentHall_8x4_Gls.fbx",
+   "literalBytes": 11435,
+   "triangles": 112,
+   "uv32": "779471d5f1672a9ad7fd8cb8e5c451230b63e6dd58d96f0131baa11f9411b3de",
+   "flat": 0,
+   "halfFlat": 0,
+   "reverse": 0
+  },
+  {
+   "asset": "Columbia/KentHall",
+   "file": "NA_KentHall_8x4_LOD1_Gls.fbx",
+   "literalBytes": 11435,
+   "triangles": 112,
+   "uv32": "779471d5f1672a9ad7fd8cb8e5c451230b63e6dd58d96f0131baa11f9411b3de",
+   "flat": 0,
+   "halfFlat": 0,
+   "reverse": 0
+  },
+  {
+   "asset": "Columbia/PhilosophyHall",
+   "file": "NA_PhilosophyHall_6x4_Gls.fbx",
+   "literalBytes": 11453,
+   "triangles": 112,
+   "uv32": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991",
+   "flat": 0,
+   "halfFlat": 0,
+   "reverse": 0
+  },
+  {
+   "asset": "Columbia/PhilosophyHall",
+   "file": "NA_PhilosophyHall_6x4_LOD1_Gls.fbx",
+   "literalBytes": 11453,
+   "triangles": 112,
+   "uv32": "ac73ca68f974ed5405dffaf9d5b640ee2862a76bbae847b36ede54aee8a5a991",
+   "flat": 0,
+   "halfFlat": 0,
+   "reverse": 0
+  }
+ ]
+}
