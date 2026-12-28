@@ -1,0 +1,1402 @@
+{
+ "source": "4261037ade8f036537c33c7c577a3631dae928b9",
+ "assets": {
+  "Columbia/AveryHall": {
+   "asset": "Columbia/AveryHall",
+   "stage": "20261227-morningside-entrances",
+   "base": "NA_AveryHallTrial_6x4",
+   "ref": {
+    "NA_AveryHallTrial_6x4.fbx": {
+     "sha": "bfb374a6e4920339f82af64d87ec7222eccd7c69c78a9a5de76a74bc3df26596",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1254540,
+     "triangles": 26237,
+     "z": [
+      -0.238003,
+      26.222561
+     ],
+     "images": [
+      "NA_AveryHallTrial_6x4_BaseColor.png",
+      "NA_AveryHallTrial_6x4_Emissive.png",
+      "NA_AveryHallTrial_6x4_Normal.png"
+     ],
+     "uv_sha": "c499e3a8b70e468d39e3f0fe6deb535f7e0a2f44a546d5244dbb4cb76cff1896",
+     "uv_half_zero": 0
+    },
+    "NA_AveryHallTrial_6x4_LOD1.fbx": {
+     "sha": "b2aa8bf49aa7fee8c09f283cce2c866c006d0a4ebef97ace65a9422867353ebe",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 684044,
+     "triangles": 14781,
+     "z": [
+      -0.238003,
+      26.222561
+     ],
+     "images": [
+      "NA_AveryHallTrial_6x4_Emissive.png",
+      "NA_AveryHallTrial_6x4_LOD1_BaseColor.png",
+      "NA_AveryHallTrial_6x4_Normal.png"
+     ],
+     "uv_sha": "345c58fbe7523576ec05776ff2c7d2db00b99863f44eee4288ef7fdc344cb4e4",
+     "uv_half_zero": 0
+    },
+    "NA_AveryHallTrial_6x4_LOD2.fbx": {
+     "sha": "d4ebef0b4ecdfb9491d2d048fbf7d6911d1b25cc8e2f56411390d6cc55090a4b",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 34204,
+     "triangles": 500,
+     "z": [
+      -0.238002,
+      26.222561
+     ],
+     "images": [
+      "NA_AveryHallTrial_6x4_LOD2_BaseColor.png",
+      "NA_AveryHallTrial_6x4_LOD2_Emissive.png",
+      "NA_AveryHallTrial_6x4_LOD2_Normal.png"
+     ],
+     "uv_sha": "16ca7f94866efdaa03e54a1eb91420ec7455c327b7d36444dc6aab50e8c6c0c3",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "9f48887b6a5b9782d19911f47a452a59c8b3432eb85d6d9dc95381bbdaaa1f59"
+  },
+  "Columbia/DodgeHall": {
+   "asset": "Columbia/DodgeHall",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_DodgeHall_9x5",
+   "ref": {
+    "NA_DodgeHall_9x5.fbx": {
+     "sha": "439d193806b9dbabe306cb8e20197289f382368469b8db831f0996b313f28074",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 979884,
+     "triangles": 37936,
+     "z": [
+      -0.050002,
+      25.6
+     ],
+     "images": [
+      "NA_DodgeHall_9x5_BaseColor.png",
+      "NA_DodgeHall_9x5_Emissive.png",
+      "NA_DodgeHall_9x5_Normal.png"
+     ],
+     "uv_sha": "c3fdeb48f3fe9f669d1c345b088b9acee44131b49a25efa3927944211ad8eb55",
+     "uv_half_zero": 0
+    },
+    "NA_DodgeHall_9x5_LOD1.fbx": {
+     "sha": "756865acf16e4ffbef5a6ab53038f52905f414162ffa206188689df3e36776d9",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 712524,
+     "triangles": 22408,
+     "z": [
+      -0.050002,
+      25.6
+     ],
+     "images": [
+      "NA_DodgeHall_9x5_BaseColor.png",
+      "NA_DodgeHall_9x5_Emissive.png",
+      "NA_DodgeHall_9x5_Normal.png"
+     ],
+     "uv_sha": "48dde21562048d5e98f3dd1ffe78ca71f3f403426dd7d9c9f8494723ea49a132",
+     "uv_half_zero": 0
+    },
+    "NA_DodgeHall_9x5_LOD2.fbx": {
+     "sha": "ee25de14a2478f8cbd11aed3dbe4e42540505cb509a45dedb6be45a7ce9c36f6",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 40892,
+     "triangles": 440,
+     "z": [
+      -0.050003,
+      25.6
+     ],
+     "images": [
+      "NA_DodgeHall_9x5_LOD2_BaseColor.png",
+      "NA_DodgeHall_9x5_LOD2_Emissive.png",
+      "NA_DodgeHall_9x5_LOD2_Normal.png"
+     ],
+     "uv_sha": "63b65a42c6306167a22b923e03f53179995f7336f18edb0a76f4c66e9e346ef3",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "fb32a67b65dba9b854ed20c2d4f1315716e12aa397272e6cf107d4ec7e854058"
+  },
+  "Columbia/EarlHall": {
+   "asset": "Columbia/EarlHall",
+   "stage": "20261227-earl-hall-entrance-options",
+   "base": "NA_EarlHall_3x5",
+   "ref": {
+    "NA_EarlHall_3x5.fbx": {
+     "sha": "c7784d6efd61a273523ab7a3b76495a258b230be9e37951c5314c12e512e70c9",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 576908,
+     "triangles": 22888,
+     "z": [
+      -0.000001,
+      33.400002
+     ],
+     "images": [
+      "NA_EarlHall_3x5_BaseColor.png",
+      "NA_EarlHall_3x5_Emissive.png",
+      "NA_EarlHall_3x5_Normal.png"
+     ],
+     "uv_sha": "3391c73f736ef5f815e7350fef514e9c7910a41c4c61af2e022c81d12453e5cd",
+     "uv_half_zero": 0
+    },
+    "NA_EarlHall_3x5_LOD1.fbx": {
+     "sha": "061a644aedc14bcac8b61044124b00747bda4b0976d3d8a4245ee3e0413e67e1",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 413660,
+     "triangles": 15124,
+     "z": [
+      -0.000001,
+      33.400002
+     ],
+     "images": [
+      "NA_EarlHall_3x5_BaseColor.png",
+      "NA_EarlHall_3x5_Emissive.png",
+      "NA_EarlHall_3x5_Normal.png"
+     ],
+     "uv_sha": "e2a360c58b27d582da9f0330d2a09a4191902f04a183c420a995aeffd18b630a",
+     "uv_half_zero": 0
+    },
+    "NA_EarlHall_3x5_LOD2.fbx": {
+     "sha": "3d3a87e0243b5a4135609adaecd22e34d0aea856c624478093b1ebf5f123234e",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 47580,
+     "triangles": 500,
+     "z": [
+      -0.000003,
+      33.400002
+     ],
+     "images": [
+      "NA_EarlHall_3x5_LOD2_BaseColor.png",
+      "NA_EarlHall_3x5_LOD2_Emissive.png",
+      "NA_EarlHall_3x5_LOD2_Normal.png"
+     ],
+     "uv_sha": "707d20873548ee932a0c8ee214fc15b97846e86431d6676c17a5668b536d4579",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "75f451883ca17f21525292c9442238b3c1be01e7022b4069ba7371aed5fe31fe"
+  },
+  "Columbia/FayerweatherHall": {
+   "asset": "Columbia/FayerweatherHall",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_FayerweatherHall_6x5",
+   "ref": {
+    "NA_FayerweatherHall_6x5.fbx": {
+     "sha": "c4134354212336f8dad4ecb04aeb61bb312ee764c42c5e5aff1b491c0fcae0e3",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 703388,
+     "triangles": 37874,
+     "z": [
+      -0.050002,
+      26.9
+     ],
+     "images": [
+      "NA_FayerweatherHall_6x5_BaseColor.png",
+      "NA_FayerweatherHall_6x5_Emissive.png",
+      "NA_FayerweatherHall_6x5_Normal.png"
+     ],
+     "uv_sha": "cfddb043b3a86c8d45827c60e1528478a9049c344b522a84cd6cfa23ff8a084c",
+     "uv_half_zero": 0
+    },
+    "NA_FayerweatherHall_6x5_LOD1.fbx": {
+     "sha": "10aa67c419b3c9314ac7bda03b38dfc06fa8e4b09d1e034b446136260ab9a249",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 370316,
+     "triangles": 19322,
+     "z": [
+      -0.050002,
+      26.9
+     ],
+     "images": [
+      "NA_FayerweatherHall_6x5_BaseColor.png",
+      "NA_FayerweatherHall_6x5_Emissive.png",
+      "NA_FayerweatherHall_6x5_Normal.png"
+     ],
+     "uv_sha": "9806299baa5668291985a57f48493f60abdd67bb02bcb073fbf9e04a362f90b3",
+     "uv_half_zero": 0
+    },
+    "NA_FayerweatherHall_6x5_LOD2.fbx": {
+     "sha": "afb46baa82bf16d2d0ac04f14845cfa4c10cc6c8ef890010d0c5e37451c352ee",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 54156,
+     "triangles": 500,
+     "z": [
+      -0.050011,
+      26.9
+     ],
+     "images": [
+      "NA_FayerweatherHall_6x5_LOD2_BaseColor.png",
+      "NA_FayerweatherHall_6x5_LOD2_Emissive.png",
+      "NA_FayerweatherHall_6x5_LOD2_Normal.png"
+     ],
+     "uv_sha": "1724db35d9b99b4937021654b47dc1c7d9bb410606814d98ef6164615d16d0fc",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "8eec7a13e6d04c99b3742547e2b6781c5977908701732db942ba4c4a6229daf0"
+  },
+  "Columbia/FurnaldHall": {
+   "asset": "Columbia/FurnaldHall",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_FurnaldHall_8x5",
+   "ref": {
+    "NA_FurnaldHall_8x5.fbx": {
+     "sha": "6b52c78ff4131e10b020146b7485506b354961e389e3b3701ae783cc46cfb49e",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 749676,
+     "triangles": 45646,
+     "z": [
+      -0.050002,
+      32.599998
+     ],
+     "images": [
+      "NA_FurnaldHall_8x5_BaseColor.png",
+      "NA_FurnaldHall_8x5_Emissive.png",
+      "NA_FurnaldHall_8x5_Normal.png"
+     ],
+     "uv_sha": "3110ee66e9b448b8684c05094d2363a8555d366806ce84053574ea43fba25660",
+     "uv_half_zero": 0
+    },
+    "NA_FurnaldHall_8x5_LOD1.fbx": {
+     "sha": "11d94a7045c5b70c23b8a3f1ffc8df3fae85eb300e84a6f3157e7bf87198a8c8",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 475996,
+     "triangles": 26002,
+     "z": [
+      -0.050002,
+      32.599998
+     ],
+     "images": [
+      "NA_FurnaldHall_8x5_BaseColor.png",
+      "NA_FurnaldHall_8x5_Emissive.png",
+      "NA_FurnaldHall_8x5_Normal.png"
+     ],
+     "uv_sha": "e760089226ce77ca2dac4015c06f95c69af91e1575c75306bc242cb21b6bfc64",
+     "uv_half_zero": 0
+    },
+    "NA_FurnaldHall_8x5_LOD2.fbx": {
+     "sha": "6065ecf032bc2ae44b6331b1abd605c09bd2108c1a7915b53d4c455f64796080",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 42060,
+     "triangles": 444,
+     "z": [
+      -0.050008,
+      32.599998
+     ],
+     "images": [
+      "NA_FurnaldHall_8x5_LOD2_BaseColor.png",
+      "NA_FurnaldHall_8x5_LOD2_Emissive.png",
+      "NA_FurnaldHall_8x5_LOD2_Normal.png"
+     ],
+     "uv_sha": "0662495ec1ef0885720949e366312f977f3a69fe6419c8f59381d96aed2e5b28",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "999f24b484816528b4cfae398872b8bbe7770414c79d01408781759c5b9dd9b9"
+  },
+  "Columbia/HamiltonHall": {
+   "asset": "Columbia/HamiltonHall",
+   "stage": "20261227-hamilton-terrace-and-west-wing",
+   "base": "NA_HamiltonHall_8x4",
+   "ref": {
+    "NA_HamiltonHall_8x4.fbx": {
+     "sha": "1d4485259853d6d75171750192a84f9b3b8f9e561c173bacfa5eaa809da1f71a",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 1545532,
+     "triangles": 60586,
+     "z": [
+      -0.000001,
+      30.1
+     ],
+     "images": [
+      "NA_HamiltonHall_8x4_BaseColor.png",
+      "NA_HamiltonHall_8x4_Emissive.png",
+      "NA_HamiltonHall_8x4_Normal.png"
+     ],
+     "uv_sha": "d76d0cb5ab9e385122641d3835279599748f6375ebcf5590157b254b109d0730",
+     "uv_half_zero": 0
+    },
+    "NA_HamiltonHall_8x4_LOD1.fbx": {
+     "sha": "144a575510cf1d3d655c9c25f1442b75b028650e2737bb12abe09a9d81bb8e79",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 1035548,
+     "triangles": 34006,
+     "z": [
+      -0.000001,
+      30.1
+     ],
+     "images": [
+      "NA_HamiltonHall_8x4_BaseColor.png",
+      "NA_HamiltonHall_8x4_Emissive.png",
+      "NA_HamiltonHall_8x4_Normal.png"
+     ],
+     "uv_sha": "da504f1978fbb2cd094e7a5e50a2cde5fde5ddf81c5beeabc51e0781e2456060",
+     "uv_half_zero": 0
+    },
+    "NA_HamiltonHall_8x4_LOD2.fbx": {
+     "sha": "4461b41064eb32cf0f17402b84c61d5bfe84945372ca7eac602ffed552076b03",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 37772,
+     "triangles": 498,
+     "z": [
+      -0.000002,
+      30.100002
+     ],
+     "images": [
+      "NA_HamiltonHall_8x4_LOD2_BaseColor.png",
+      "NA_HamiltonHall_8x4_LOD2_Emissive.png",
+      "NA_HamiltonHall_8x4_LOD2_Normal.png"
+     ],
+     "uv_sha": "1c56c0d2996fea7e2df7de3994c8f6041e83c35558b06c27d7b1927a011a68ec",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "816bf0ac25a905e5d1f94970f10b12eb4c84f53d557fe91f29b236e5089a3e54"
+  },
+  "Columbia/HavemeyerHall": {
+   "asset": "Columbia/HavemeyerHall",
+   "stage": "20261227-morningside-apse-and-sills",
+   "base": "NA_HavemeyerHall_8x8",
+   "ref": {
+    "NA_HavemeyerHall_8x8.fbx": {
+     "sha": "0bfc67fba0c84f352c52b9a601592b0f99325ea9e0de643035662cbe5ed70324",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1193740,
+     "triangles": 72504,
+     "z": [
+      -0.050002,
+      38.900002
+     ],
+     "images": [
+      "NA_HavemeyerHall_8x8_BaseColor.png",
+      "NA_HavemeyerHall_8x8_Emissive.png",
+      "NA_HavemeyerHall_8x8_Normal.png"
+     ],
+     "uv_sha": "1958256069a503610f57c87e9e81ab90443ac6ab6e5f08a504c7e0c51846f4c6",
+     "uv_half_zero": 0
+    },
+    "NA_HavemeyerHall_8x8_LOD1.fbx": {
+     "sha": "546854590780f891addcde07c6fb67e9669034a0813f0f6bf0a1f9268c501843",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 709036,
+     "triangles": 40260,
+     "z": [
+      -0.050002,
+      38.900002
+     ],
+     "images": [
+      "NA_HavemeyerHall_8x8_BaseColor.png",
+      "NA_HavemeyerHall_8x8_Emissive.png",
+      "NA_HavemeyerHall_8x8_Normal.png"
+     ],
+     "uv_sha": "ad2a34027b0f52904d1ab85f7dd141ee62dfc66427cda7ba5b4d635a8612f8a1",
+     "uv_half_zero": 0
+    },
+    "NA_HavemeyerHall_8x8_LOD2.fbx": {
+     "sha": "6dc00e93547d83645e6843007e3600bf80b1d082d74265e5f6ffe249a150e89c",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 61628,
+     "triangles": 500,
+     "z": [
+      -0.050013,
+      38.900002
+     ],
+     "images": [
+      "NA_HavemeyerHall_8x8_LOD2_BaseColor.png",
+      "NA_HavemeyerHall_8x8_LOD2_Emissive.png",
+      "NA_HavemeyerHall_8x8_LOD2_Normal.png"
+     ],
+     "uv_sha": "7e730491f52d98e0a5eb1ca394a3ff6a31305ea1eabd33a3b0e607a7b0a20c43",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "8210284fb9c90d148855bf68a6d1cef05baa172060c22c1c6a1f71a497724eb4"
+  },
+  "Columbia/JohnJayHall": {
+   "asset": "Columbia/JohnJayHall",
+   "stage": "20261227-morningside-apse-and-sills",
+   "base": "NA_JohnJayHall_8x4",
+   "ref": {
+    "NA_JohnJayHall_8x4.fbx": {
+     "sha": "7332c8e128dcfd2f61ded0cd978a7fa88af697280bbf58eb830d963bc744cd50",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1376972,
+     "triangles": 90944,
+     "z": [
+      -0.050004,
+      47.200001
+     ],
+     "images": [
+      "NA_JohnJayHall_8x4_BaseColor.png",
+      "NA_JohnJayHall_8x4_Emissive.png",
+      "NA_JohnJayHall_8x4_Normal.png"
+     ],
+     "uv_sha": "d00c043da66975d4b71f41601270fbdfa6e72336a58108b9c104c0bb03282df4",
+     "uv_half_zero": 0
+    },
+    "NA_JohnJayHall_8x4_LOD1.fbx": {
+     "sha": "5bd71beeff1f6cd97f00d1799f350f4d833526af0533371508633ad716f7df73",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1038012,
+     "triangles": 59260,
+     "z": [
+      -0.050004,
+      47.200001
+     ],
+     "images": [
+      "NA_JohnJayHall_8x4_BaseColor.png",
+      "NA_JohnJayHall_8x4_Emissive.png",
+      "NA_JohnJayHall_8x4_Normal.png"
+     ],
+     "uv_sha": "fbe2c20ab6898f63a71dcaa69b3492cb9783f788cc4d9f9acbb730e69c537b0a",
+     "uv_half_zero": 0
+    },
+    "NA_JohnJayHall_8x4_LOD2.fbx": {
+     "sha": "1f2f7d9d551e08a6fde7b5cc54fe478bc5873f262e3cba4e17ce6eb067aa3956",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 34940,
+     "triangles": 500,
+     "z": [
+      -0.050006,
+      47.200001
+     ],
+     "images": [
+      "NA_JohnJayHall_8x4_LOD2_BaseColor.png",
+      "NA_JohnJayHall_8x4_LOD2_Emissive.png",
+      "NA_JohnJayHall_8x4_LOD2_Normal.png"
+     ],
+     "uv_sha": "a5953acdec311691f25154589bae59867ad56e42860cab08bbbc73380e810c14",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "b9139f31a11b6cbcacea80b0bd2bac769e4737bde36d32f4f23128b9ee8eec46"
+  },
+  "Columbia/KentHall": {
+   "asset": "Columbia/KentHall",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_KentHall_8x4",
+   "ref": {
+    "NA_KentHall_8x4.fbx": {
+     "sha": "186c7f31896f4428b23ff0e35296411fb915ee4ac9827399bb40a4a95a86889a",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 1731372,
+     "triangles": 53828,
+     "z": [
+      -0.050005,
+      25.6
+     ],
+     "images": [
+      "NA_KentHall_8x4_BaseColor.png",
+      "NA_KentHall_8x4_Emissive.png",
+      "NA_KentHall_8x4_Normal.png"
+     ],
+     "uv_sha": "c304e564b9e00c77c65ef3a004edee4afb0299d0b9f0d3d87bf607ff94336f76",
+     "uv_half_zero": 0
+    },
+    "NA_KentHall_8x4_LOD1.fbx": {
+     "sha": "ca87d8c246e8704b1320b2ca7f1442bbf49b0047a4a079603f813a9486315c87",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 1138780,
+     "triangles": 30908,
+     "z": [
+      -0.050005,
+      25.6
+     ],
+     "images": [
+      "NA_KentHall_8x4_BaseColor.png",
+      "NA_KentHall_8x4_Emissive.png",
+      "NA_KentHall_8x4_Normal.png"
+     ],
+     "uv_sha": "0297cb806e921524c0f7babee40f577063d6a8f3971b483bf2a0610134d4d01b",
+     "uv_half_zero": 0
+    },
+    "NA_KentHall_8x4_LOD2.fbx": {
+     "sha": "eadf212218ac62f063cac9712751762df2e2d36b80a66036650724b4f68987ca",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 42588,
+     "triangles": 500,
+     "z": [
+      -0.050008,
+      25.6
+     ],
+     "images": [
+      "NA_KentHall_8x4_LOD2_BaseColor.png",
+      "NA_KentHall_8x4_LOD2_Emissive.png",
+      "NA_KentHall_8x4_LOD2_Normal.png"
+     ],
+     "uv_sha": "0d640c2830f0d11b2fd6da7e7075a3f15b16ca89dc92e2cb7fb19a115fb809f7",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "d610e3bad75814b991b42c9d18fc1e3c4d5ccb6f0f807ac7ade355adb3070921"
+  },
+  "Columbia/LernerHall": {
+   "asset": "Columbia/LernerHall",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_LernerHallTrial_9x9",
+   "ref": {
+    "NA_LernerHallTrial_9x9.fbx": {
+     "sha": "34212d481932fa99fe2c7bb2e38e87655907d2d9b8dc2b70af33994771a40045",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1258620,
+     "triangles": 31320,
+     "z": [
+      -0.000029,
+      37.400002
+     ],
+     "images": [
+      "NA_LernerHallTrial_9x9_BaseColor.png",
+      "NA_LernerHallTrial_9x9_Emissive.png",
+      "NA_LernerHallTrial_9x9_Normal.png"
+     ],
+     "uv_sha": "b59a06f4a534b66aa6d99031e1a189e0f36739165ea60fa344ef9cc851274002",
+     "uv_half_zero": 0
+    },
+    "NA_LernerHallTrial_9x9_LOD1.fbx": {
+     "sha": "1d0bffe422130f348dfb71e8ae63e7a8c1754aee2ae124376da28417fe29ef48",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 634716,
+     "triangles": 14824,
+     "z": [
+      -0.000034,
+      37.400002
+     ],
+     "images": [
+      "NA_LernerHallTrial_9x9_BaseColor.png",
+      "NA_LernerHallTrial_9x9_Emissive.png",
+      "NA_LernerHallTrial_9x9_Normal.png"
+     ],
+     "uv_sha": "88839c5eaafa0910481f939bff332faa0d721e0c9a82ded68c71b4e4ef5df0ef",
+     "uv_half_zero": 0
+    },
+    "NA_LernerHallTrial_9x9_LOD2.fbx": {
+     "sha": "085c36b9ed11ce155ca022579ec8b492f34be2db2d1c51c3005339e047caa1f4",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 42588,
+     "triangles": 374,
+     "z": [
+      -0.000018,
+      37.400002
+     ],
+     "images": [
+      "NA_LernerHallTrial_9x9_LOD2_BaseColor.png",
+      "NA_LernerHallTrial_9x9_LOD2_Emissive.png",
+      "NA_LernerHallTrial_9x9_LOD2_Normal.png"
+     ],
+     "uv_sha": "0de132a02173fea6257e31f3da159e23e38c6eb12323a07c1aad07571f187907",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "c15ce1ab4cafa079f030a15ca1048c777490f5ad78b19b775fbb26948e0913b1"
+  },
+  "Columbia/LewisohnHall": {
+   "asset": "Columbia/LewisohnHall",
+   "stage": "20261227-morningside-apse-and-sills",
+   "base": "NA_LewisohnHall_6x4",
+   "ref": {
+    "NA_LewisohnHall_6x4.fbx": {
+     "sha": "b03dbdb54f2a4b2c2b54efa8dc3849e420ade51d20d782dc1b992bc7a4b79eba",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 678412,
+     "triangles": 37682,
+     "z": [
+      -0.050001,
+      25.799999
+     ],
+     "images": [
+      "NA_LewisohnHall_6x4_BaseColor.png",
+      "NA_LewisohnHall_6x4_Emissive.png",
+      "NA_LewisohnHall_6x4_Normal.png"
+     ],
+     "uv_sha": "a5839c5f2268dd296ee3e07656d1e607c91782f4d492500900f3a200b5bd40cb",
+     "uv_half_zero": 0
+    },
+    "NA_LewisohnHall_6x4_LOD1.fbx": {
+     "sha": "3b17edac1e5f23218fb89cb6a1c43a05392e03459764eac73e8d1646602df76f",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 405292,
+     "triangles": 16932,
+     "z": [
+      -0.050005,
+      25.799997
+     ],
+     "images": [
+      "NA_LewisohnHall_6x4_BaseColor.png",
+      "NA_LewisohnHall_6x4_Emissive.png",
+      "NA_LewisohnHall_6x4_Normal.png"
+     ],
+     "uv_sha": "c6d5f7758933be4097b02b667821c158a441b2a1a77ad46ddd9dfb62401dc05b",
+     "uv_half_zero": 0
+    },
+    "NA_LewisohnHall_6x4_LOD2.fbx": {
+     "sha": "073a8ee31d3cb945d1af21de2f91353dfc8faff7cead0cadcf92ef18976ff6d8",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 36428,
+     "triangles": 500,
+     "z": [
+      -0.050002,
+      25.799999
+     ],
+     "images": [
+      "NA_LewisohnHall_6x4_LOD2_BaseColor.png",
+      "NA_LewisohnHall_6x4_LOD2_Emissive.png",
+      "NA_LewisohnHall_6x4_LOD2_Normal.png"
+     ],
+     "uv_sha": "4209db3fd7235e00436ac37184cb22830aa70578a6d8282bb52b9736cb96c111",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "ea271026cd40adc63f42aef918bf670db707b080f22bd06e1249f26e3608134e"
+  },
+  "Columbia/LowMemorialLibrary": {
+   "asset": "Columbia/LowMemorialLibrary",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_ColumbiaLowLibrary_13x10",
+   "ref": {
+    "NA_ColumbiaLowLibrary_13x10.fbx": {
+     "sha": "1e66b418aec9c1813ffa7118af998142285d602d5c439222964f9da00e846e22",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 4689228,
+     "triangles": 54633,
+     "z": [
+      -0.00001,
+      43.57
+     ],
+     "images": [
+      "NA_ColumbiaLowLibrary_13x10_BaseColor.png",
+      "NA_ColumbiaLowLibrary_13x10_Emissive.png",
+      "NA_ColumbiaLowLibrary_13x10_Normal.png"
+     ],
+     "uv_sha": "529e48e3aeaca0556c8006f0f96ac2d4b9e616c80946923a25430587625a0587",
+     "uv_half_zero": 0
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD1.fbx": {
+     "sha": "d4972ae91ddbeb5ef3e4f744cd4f506dcd8026e9eb7c941841b0d0f18d59fe6c",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 3149820,
+     "triangles": 32638,
+     "z": [
+      -0.00001,
+      43.57
+     ],
+     "images": [
+      "NA_ColumbiaLowLibrary_13x10_BaseColor.png",
+      "NA_ColumbiaLowLibrary_13x10_Emissive.png",
+      "NA_ColumbiaLowLibrary_13x10_Normal.png"
+     ],
+     "uv_sha": "fcd53c6c726779ac53611910e3e605bb7253f1a5bb6d59ce1b53f4000ac9c2c7",
+     "uv_half_zero": 0
+    },
+    "NA_ColumbiaLowLibrary_13x10_LOD2.fbx": {
+     "sha": "bac0c9cad6dbd968559f91f605134c1ab29d22969583d7f3a9812bd4943fd276",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 67596,
+     "triangles": 499,
+     "z": [
+      -0.000007,
+      43.57
+     ],
+     "images": [
+      "NA_ColumbiaLowLibrary_13x10_LOD2_BaseColor.png",
+      "NA_ColumbiaLowLibrary_13x10_LOD2_Emissive.png",
+      "NA_ColumbiaLowLibrary_13x10_LOD2_Normal.png"
+     ],
+     "uv_sha": "dbad7eb1aac0dbf2ec6dbcb9bccfff7ea2d228f1c9b171efbd09b1b158e6ce55",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "a8c9185cbe14ae311392864e5e47198375b72ab4c22c7dc002b0f991a3c8cf5a"
+  },
+  "Columbia/MathematicsHall": {
+   "asset": "Columbia/MathematicsHall",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_MathematicsHall_7x5",
+   "ref": {
+    "NA_MathematicsHall_7x5.fbx": {
+     "sha": "6e78fee0073878625371cddd3a20595dfc78b403f53987ed365b01532c99473d",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 1068988,
+     "triangles": 33676,
+     "z": [
+      -0.050002,
+      26.200001
+     ],
+     "images": [
+      "NA_MathematicsHall_7x5_BaseColor.png",
+      "NA_MathematicsHall_7x5_Emissive.png",
+      "NA_MathematicsHall_7x5_Normal.png"
+     ],
+     "uv_sha": "e36624ef19d9bd02d87c077ea0ac887dc88d9b4776648e61265aa195cc18e02e",
+     "uv_half_zero": 0
+    },
+    "NA_MathematicsHall_7x5_LOD1.fbx": {
+     "sha": "30d9a5234edd30bd25ee71e9be4f331e2eaf65dbc0f6ff3462367e286e568b31",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 769340,
+     "triangles": 19498,
+     "z": [
+      -0.050002,
+      26.200001
+     ],
+     "images": [
+      "NA_MathematicsHall_7x5_BaseColor.png",
+      "NA_MathematicsHall_7x5_Emissive.png",
+      "NA_MathematicsHall_7x5_Normal.png"
+     ],
+     "uv_sha": "5a3f890964ade441aacdfd26f5ff875380c9ab5f177c81254ca46baa288135c3",
+     "uv_half_zero": 0
+    },
+    "NA_MathematicsHall_7x5_LOD2.fbx": {
+     "sha": "4e822c2c579f95216bfb1b6d7626a0d27ed468c4c4f7e0487afa316710e59de1",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 25420,
+     "triangles": 80,
+     "z": [
+      -0.050002,
+      26.200001
+     ],
+     "images": [
+      "NA_MathematicsHall_7x5_LOD2_BaseColor.png",
+      "NA_MathematicsHall_7x5_LOD2_Emissive.png",
+      "NA_MathematicsHall_7x5_LOD2_Normal.png"
+     ],
+     "uv_sha": "41a15ed801835fbfeae26e7a2b473a71c4d9194dd27c40f9ef79277fd44bb06b",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "7c20b2d0b8212d84c5b01facdf6c00b4325cdfe0fbc5b3b57be1f457e918eeb8"
+  },
+  "Columbia/PhilosophyHall": {
+   "asset": "Columbia/PhilosophyHall",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_PhilosophyHall_6x4",
+   "ref": {
+    "NA_PhilosophyHall_6x4.fbx": {
+     "sha": "5e9e3b992131a616e6550cb71367cef7f0275f5e34baef1762ad63baeea0fcf3",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 721228,
+     "triangles": 43254,
+     "z": [
+      -0.050003,
+      29
+     ],
+     "images": [
+      "NA_PhilosophyHall_6x4_BaseColor.png",
+      "NA_PhilosophyHall_6x4_Emissive.png",
+      "NA_PhilosophyHall_6x4_Normal.png"
+     ],
+     "uv_sha": "b423966a8b963b0eafbf26832d8245d6d9481b21e961d2e05131401432463275",
+     "uv_half_zero": 0
+    },
+    "NA_PhilosophyHall_6x4_LOD1.fbx": {
+     "sha": "ffaac696975d53d7a22012cf86dec2180418a6d643af505aa9063b41803f9f17",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 436732,
+     "triangles": 24282,
+     "z": [
+      -0.050003,
+      29
+     ],
+     "images": [
+      "NA_PhilosophyHall_6x4_BaseColor.png",
+      "NA_PhilosophyHall_6x4_Emissive.png",
+      "NA_PhilosophyHall_6x4_Normal.png"
+     ],
+     "uv_sha": "730df02e69b3ba3438fbead318faf5603b83339124135fc5e6047cc91b9a7c38",
+     "uv_half_zero": 0
+    },
+    "NA_PhilosophyHall_6x4_LOD2.fbx": {
+     "sha": "9052e177f076fd0bcfa1f427ee5553fd675c74ee5f3f6796a618914ad9705796",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 40796,
+     "triangles": 500,
+     "z": [
+      -0.050005,
+      29
+     ],
+     "images": [
+      "NA_PhilosophyHall_6x4_LOD2_BaseColor.png",
+      "NA_PhilosophyHall_6x4_LOD2_Emissive.png",
+      "NA_PhilosophyHall_6x4_LOD2_Normal.png"
+     ],
+     "uv_sha": "62fddc28b6358310eb324bb1359eb1b8e7552a492f3403fdde52e33c585cf7f8",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "b6b57589346313f36dbfea4373a6fee5c7fab5cfe6fef394b2a25820aa451b80"
+  },
+  "Columbia/PupinHall": {
+   "asset": "Columbia/PupinHall",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_PupinHall_8x3",
+   "ref": {
+    "NA_PupinHall_8x3.fbx": {
+     "sha": "57a05ab3775b019b0a1a6feca66515906d31d0f814ab3b95504df7637a2de98c",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 2043980,
+     "triangles": 82336,
+     "z": [
+      -0.050001,
+      56.650002
+     ],
+     "images": [
+      "NA_PupinHall_8x3_BaseColor.png",
+      "NA_PupinHall_8x3_Emissive.png",
+      "NA_PupinHall_8x3_Normal.png"
+     ],
+     "uv_sha": "f2d0802316ec659da7697374ba15ad371f76c7ea4534fa07571453986bb513da",
+     "uv_half_zero": 0
+    },
+    "NA_PupinHall_8x3_LOD1.fbx": {
+     "sha": "dd2458439007ed47356047033f8d08acb0a7140cc54a1b8ce2ba42b478308a6a",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 1664700,
+     "triangles": 54880,
+     "z": [
+      -0.050001,
+      56.650002
+     ],
+     "images": [
+      "NA_PupinHall_8x3_BaseColor.png",
+      "NA_PupinHall_8x3_Emissive.png",
+      "NA_PupinHall_8x3_Normal.png"
+     ],
+     "uv_sha": "bb4bfe6b36c0f9f4aa6170b9a7b71df7bce4080b6f54164b2051b541c699bc64",
+     "uv_half_zero": 0
+    },
+    "NA_PupinHall_8x3_LOD2.fbx": {
+     "sha": "68a9ebb6888697c59f4a4a5439aa5f1573a0d709bf79e26e01f1755b850bd9ee",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 66268,
+     "triangles": 500,
+     "z": [
+      -0.050002,
+      56.650002
+     ],
+     "images": [
+      "NA_PupinHall_8x3_LOD2_BaseColor.png",
+      "NA_PupinHall_8x3_LOD2_Emissive.png",
+      "NA_PupinHall_8x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "9421967dca7388abf5e3e31d211252798cda40c0f4f464a291b05133e6f12012",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "8e701623da5b2ce5b43e2b0f5bc61dd2592a70757fc82ffccf1e5f05d4082eda"
+  },
+  "Columbia/SchermerhornHall": {
+   "asset": "Columbia/SchermerhornHall",
+   "stage": "20261227-morningside-apse-and-sills",
+   "base": "NA_SchermerhornHall_8x6",
+   "ref": {
+    "NA_SchermerhornHall_8x6.fbx": {
+     "sha": "32a9fd80846aa993c1001c1faa8a44c36f15c6744d267fddbfed9ada736cbfed",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 885148,
+     "triangles": 48424,
+     "z": [
+      -0.050002,
+      31.24
+     ],
+     "images": [
+      "NA_SchermerhornHall_8x6_BaseColor.png",
+      "NA_SchermerhornHall_8x6_Emissive.png",
+      "NA_SchermerhornHall_8x6_Normal.png"
+     ],
+     "uv_sha": "c611598f17c83b88fb828a5703e504a42d6bb01a6c5662acf454dbb80085fe55",
+     "uv_half_zero": 0
+    },
+    "NA_SchermerhornHall_8x6_LOD1.fbx": {
+     "sha": "420ba9d53079f1e544eb17fddb1a72f80d98b27a775c8245ab0d22e879690e3e",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 542812,
+     "triangles": 26714,
+     "z": [
+      -0.050002,
+      31.24
+     ],
+     "images": [
+      "NA_SchermerhornHall_8x6_BaseColor.png",
+      "NA_SchermerhornHall_8x6_Emissive.png",
+      "NA_SchermerhornHall_8x6_Normal.png"
+     ],
+     "uv_sha": "9b6515b61dacc33ea7ea97e6362af6f3cdf1a9af34e45edeb3f2759a71bcc247",
+     "uv_half_zero": 0
+    },
+    "NA_SchermerhornHall_8x6_LOD2.fbx": {
+     "sha": "dfe024f24f91b159c812d7bd491cce026813945d28ebce8adfe41ddbe3f00ab8",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 59260,
+     "triangles": 500,
+     "z": [
+      -0.05001,
+      31.240004
+     ],
+     "images": [
+      "NA_SchermerhornHall_8x6_LOD2_BaseColor.png",
+      "NA_SchermerhornHall_8x6_LOD2_Emissive.png",
+      "NA_SchermerhornHall_8x6_LOD2_Normal.png"
+     ],
+     "uv_sha": "2a542ff788a12105ad5c495383c9a05e3aaa066a0c6361a2af0e4cc9b9165fbc",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "9849d367619ca7dbf6f6d78a6a0b949ec0d37a0d8e0d66ed18d758366bc5a6f9"
+  },
+  "Columbia/StPaulsChapel": {
+   "asset": "Columbia/StPaulsChapel",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_StPaulsChapelTrial_4x6",
+   "ref": {
+    "NA_StPaulsChapelTrial_4x6.fbx": {
+     "sha": "ce909fb32943afc3f60105052c4305bf6dfeec084e1d01e46f900709a9073645",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 684092,
+     "triangles": 22201,
+     "z": [
+      -0.000003,
+      35.300003
+     ],
+     "images": [
+      "NA_StPaulsChapelTrial_4x6_BaseColor.png",
+      "NA_StPaulsChapelTrial_4x6_Emissive.png",
+      "NA_StPaulsChapelTrial_4x6_Normal.png"
+     ],
+     "uv_sha": "193c33c5d75af3766f26dd556d116ac9a85a2f7d36ab3c042ffc992dcf4369d4",
+     "uv_half_zero": 0
+    },
+    "NA_StPaulsChapelTrial_4x6_LOD1.fbx": {
+     "sha": "1ddc98f347e3fee294f9347fae571a4818bc9ccacbcb752a1410525a32aeaba1",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 522284,
+     "triangles": 15337,
+     "z": [
+      -0.000003,
+      35.300003
+     ],
+     "images": [
+      "NA_StPaulsChapelTrial_4x6_BaseColor.png",
+      "NA_StPaulsChapelTrial_4x6_Emissive.png",
+      "NA_StPaulsChapelTrial_4x6_Normal.png"
+     ],
+     "uv_sha": "a8a9a6978e9f64d9418aaa48d198abc565b9294e0c2050aa979a96b52b547ad6",
+     "uv_half_zero": 0
+    },
+    "NA_StPaulsChapelTrial_4x6_LOD2.fbx": {
+     "sha": "4ebb289babff8fce75dadd81e12702d91e4aafc8be909ce7847ceed7643b7eac",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 33868,
+     "triangles": 500,
+     "z": [
+      -0.000003,
+      35.299999
+     ],
+     "images": [
+      "NA_StPaulsChapelTrial_4x6_LOD2_BaseColor.png",
+      "NA_StPaulsChapelTrial_4x6_LOD2_Emissive.png",
+      "NA_StPaulsChapelTrial_4x6_LOD2_Normal.png"
+     ],
+     "uv_sha": "aec2ab73e84e5cf9409e7e57a0109287de4ff0ca1a0fdb1d1f09a8a3bcb3b7e3",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "2961f79a4426a43aa16d0ae01c671be5cd1b741f8c1b2c5fb18f00a771b1ae28"
+  },
+  "Columbia/UrisHall": {
+   "asset": "Columbia/UrisHall",
+   "stage": "20261227-morningside-uv-precision",
+   "base": "NA_UrisHallPlacementTrial_10x12",
+   "ref": {
+    "NA_UrisHallPlacementTrial_10x12.fbx": {
+     "sha": "5c162125634087f044e5a4b021efe11a51a55381d5c19a1325758de20b7710c9",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 114316,
+     "triangles": 5740,
+     "z": [
+      -0.100013,
+      41.720005
+     ],
+     "images": [
+      "NA_UrisHallPlacementTrial_10x12_BaseColor.png",
+      "NA_UrisHallPlacementTrial_10x12_Emissive.png",
+      "NA_UrisHallPlacementTrial_10x12_Normal.png"
+     ],
+     "uv_sha": "b431c445cdcc4dae14d06ed9d2f3374bf2dcb599adc3c4a57496a54bd7cd8094",
+     "uv_half_zero": 0
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD1.fbx": {
+     "sha": "32625516db3a334b4f8173a2638e4566c7b6559acbb8d76586e800e0c13000a3",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 103500,
+     "triangles": 4756,
+     "z": [
+      -0.100013,
+      41.720005
+     ],
+     "images": [
+      "NA_UrisHallPlacementTrial_10x12_BaseColor.png",
+      "NA_UrisHallPlacementTrial_10x12_Emissive.png",
+      "NA_UrisHallPlacementTrial_10x12_Normal.png"
+     ],
+     "uv_sha": "3b1d12759c7f4a646e037d72cd5b8e18850de2d6538918a8834f0d7a338cd97f",
+     "uv_half_zero": 0
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2.fbx": {
+     "sha": "258dc86784e1a49b365cf075f3fb9f5c5ffedac574d0fba0f7e6273a8bad1f8c",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27756,
+     "triangles": 344,
+     "z": [
+      -0.10001,
+      41.720005
+     ],
+     "images": [
+      "NA_UrisHallPlacementTrial_10x12_LOD2_BaseColor.png",
+      "NA_UrisHallPlacementTrial_10x12_LOD2_Emissive.png",
+      "NA_UrisHallPlacementTrial_10x12_LOD2_Normal.png"
+     ],
+     "uv_sha": "9180e301d5aea198d0ea9f9b874a3cdb24af7378e4da33a8aa823ab3e897fb50",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "567d22c83f4824caf880f31a7ded695c1643b9222531af134be1938664f85dcb"
+  }
+ },
+ "pending": {
+  "Columbia/ButlerLibrary": {
+   "asset": "Columbia/ButlerLibrary",
+   "stage": "20261227-butler-colonnade-and-approaches",
+   "base": "NA_ButlerLibrary_11x7",
+   "ref": {
+    "NA_ButlerLibrary_11x7.fbx": {
+     "sha": "a9b85b3c44e3c74f1735ded865b8981e674ed36cfffada8138027b2e84a2fe0d",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 2191068,
+     "triangles": 91933,
+     "z": [
+      -0.000004,
+      31.400002
+     ],
+     "images": [
+      "NA_ButlerLibrary_11x7_BaseColor.png",
+      "NA_ButlerLibrary_11x7_Emissive.png",
+      "NA_ButlerLibrary_11x7_Normal.png"
+     ],
+     "uv_sha": "46310fb5bc5ba9cfd779ef7b03a9718e20c5e73c0d0f1db71dee4f6e8b47ba13",
+     "uv_half_zero": 0
+    },
+    "NA_ButlerLibrary_11x7_LOD1.fbx": {
+     "sha": "befb869d095f2b906025894de952671ac8e112bc6de608f0b6e75740d6fe0093",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1273804,
+     "triangles": 52494,
+     "z": [
+      -0.000004,
+      31.400002
+     ],
+     "images": [
+      "NA_ButlerLibrary_11x7_BaseColor.png",
+      "NA_ButlerLibrary_11x7_Emissive.png",
+      "NA_ButlerLibrary_11x7_Normal.png"
+     ],
+     "uv_sha": "75315477c3b77c098518c0052c38fbcc22001b73204e3f232b52ea1c59482385",
+     "uv_half_zero": 0
+    },
+    "NA_ButlerLibrary_11x7_LOD2.fbx": {
+     "sha": "0949d0f1c94b54fbabb27ca7d3f3465df2ff9df25d8cdebad87ccbc169ac48e1",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 36476,
+     "triangles": 500,
+     "z": [
+      -0.000004,
+      31.400002
+     ],
+     "images": [
+      "NA_ButlerLibrary_11x7_LOD2_BaseColor.png",
+      "NA_ButlerLibrary_11x7_LOD2_Emissive.png",
+      "NA_ButlerLibrary_11x7_LOD2_Normal.png"
+     ],
+     "uv_sha": "4222f307be3b920096516d8cfc4b85c06a253400f91e1c52e2a28f4c4a2f0bad",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "3a94172b6cf2b1bc8913158db16227d11242d3bc7da3cbe0777f8005ae7ffc8b"
+  }
+ },
+ "sha256": "e45bbe393edb7405625e84b4febdeb45a6678abff685c1957b84b93937d0e08f",
+ "trials": {
+  "Columbia/EarlHall": {
+   "asset": "Columbia/EarlHall",
+   "stage": "20261227-earl-hall-entrance-options/long-stair",
+   "base": "NA_EarlHall_3x6",
+   "ref": {
+    "NA_EarlHall_3x6.fbx": {
+     "sha": "09ca0f178369d7987d8d6779c405ee154e8701feed13755de1818aebe8c17664",
+     "bytes": 680188,
+     "version": 7400,
+     "units_cm": 1,
+     "images": [
+      "NA_EarlHall_3x6_BaseColor.png",
+      "NA_EarlHall_3x6_Emissive.png",
+      "NA_EarlHall_3x6_Normal.png"
+     ],
+     "objects": [
+      [
+       "NA_EarlHall_3x6_Base",
+       23100,
+       [
+        1,
+        1,
+        1
+       ],
+       1
+      ]
+     ],
+     "triangles": 23100,
+     "zero": 0,
+     "bad_uv": 0,
+     "uv_1e12": 0,
+     "uv_half_zero": 0,
+     "point": 0,
+     "bounds": [
+      [
+       -11.5,
+       -23.052,
+       -0.000001
+      ],
+      [
+       11.5,
+       20.600004,
+       34.816002
+      ]
+     ],
+     "pos_sha": "f9ccc2eae655141a2cd18dae08cc6cd0799b86437b6fd995ff7271f562c1ee1d",
+     "normal_sha": "2bbce6af60ceb857861a541c5c148fcef1cf353c4bb3aea2e19c477b967f61b2",
+     "uv_sha": "88553cb8529cba8e4a5cd21069c323f04354a6263d6f7b8f61ec412e53dd8576",
+     "z": [
+      -0.000001,
+      34.816002
+     ]
+    },
+    "NA_EarlHall_3x6_LOD1.fbx": {
+     "sha": "2ed3f2ab0cc711a5c89d3401a86b096b378e500a08c31f5119d6bd48001ebe84",
+     "bytes": 492300,
+     "version": 7400,
+     "units_cm": 1,
+     "images": [
+      "NA_EarlHall_3x6_BaseColor.png",
+      "NA_EarlHall_3x6_Emissive.png",
+      "NA_EarlHall_3x6_Normal.png"
+     ],
+     "objects": [
+      [
+       "NA_EarlHall_3x6_LOD1_Base",
+       15336,
+       [
+        1,
+        1,
+        1
+       ],
+       1
+      ]
+     ],
+     "triangles": 15336,
+     "zero": 0,
+     "bad_uv": 0,
+     "uv_1e12": 0,
+     "uv_half_zero": 0,
+     "point": 0,
+     "bounds": [
+      [
+       -11.5,
+       -23.052,
+       -0.000001
+      ],
+      [
+       11.5,
+       20.600004,
+       34.816002
+      ]
+     ],
+     "pos_sha": "26d6804bc0849388743763fcd24a3a14a12c16570ae64488ccaf6357f3fe0a19",
+     "normal_sha": "4807e634104924ba2d6bc7a77a379bff7dfb3e3d5fa4de69e639a589239ca1fd",
+     "uv_sha": "4d3a3911fd4a47deeb109fb4b7932a5c5547241c5dd8fb3caa07cd53755577f9",
+     "z": [
+      -0.000001,
+      34.816002
+     ]
+    },
+    "NA_EarlHall_3x6_LOD2.fbx": {
+     "sha": "bb408987c68145ed1c6de4160b803e74260117c1ca0c415432686e9d8e522531",
+     "bytes": 42908,
+     "version": 7400,
+     "units_cm": 1,
+     "images": [
+      "NA_EarlHall_3x6_LOD2_BaseColor.png",
+      "NA_EarlHall_3x6_LOD2_Emissive.png",
+      "NA_EarlHall_3x6_LOD2_Normal.png"
+     ],
+     "objects": [
+      [
+       "NA_EarlHall_3x6_LOD2",
+       500,
+       [
+        1,
+        1,
+        1
+       ],
+       1
+      ]
+     ],
+     "triangles": 500,
+     "zero": 0,
+     "bad_uv": 0,
+     "uv_1e12": 0,
+     "uv_half_zero": 0,
+     "point": 0,
+     "bounds": [
+      [
+       -11.5,
+       -23,
+       -0.000003
+      ],
+      [
+       11.5,
+       20.586004,
+       34.816002
+      ]
+     ],
+     "pos_sha": "59c40763ea074989d9beacbb5eaf5e09770614a9d477d3b3442d3b60fc3369b4",
+     "normal_sha": "fd7355b097632372dfca28a609b86500735bf9393f2be4a97864a67bf50db8ca",
+     "uv_sha": "43b5d95ede81184d2873be3adca2d20ccc88b5ac9f23375aae2a6996c38b830f",
+     "z": [
+      -0.000003,
+      34.816002
+     ]
+    }
+   },
+   "alpha": "91758a295303aee98232e9b6e376680fdb77bb6938b56308fb389c4a2b47cc38"
+  },
+  "Columbia/LernerHall": {
+   "asset": "Columbia/LernerHall",
+   "stage": "20261227-lerner-base-and-portal",
+   "base": "NA_LernerHallTrial_9x9",
+   "ref": {
+    "NA_LernerHallTrial_9x9.fbx": {
+     "sha": "34212d481932fa99fe2c7bb2e38e87655907d2d9b8dc2b70af33994771a40045",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1258620,
+     "triangles": 31320,
+     "z": [
+      -0.000029,
+      37.400002
+     ],
+     "images": [
+      "NA_LernerHallTrial_9x9_BaseColor.png",
+      "NA_LernerHallTrial_9x9_Emissive.png",
+      "NA_LernerHallTrial_9x9_Normal.png"
+     ],
+     "uv_sha": "b59a06f4a534b66aa6d99031e1a189e0f36739165ea60fa344ef9cc851274002",
+     "uv_half_zero": 0
+    },
+    "NA_LernerHallTrial_9x9_LOD1.fbx": {
+     "sha": "1d0bffe422130f348dfb71e8ae63e7a8c1754aee2ae124376da28417fe29ef48",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 634716,
+     "triangles": 14824,
+     "z": [
+      -0.000034,
+      37.400002
+     ],
+     "images": [
+      "NA_LernerHallTrial_9x9_BaseColor.png",
+      "NA_LernerHallTrial_9x9_Emissive.png",
+      "NA_LernerHallTrial_9x9_Normal.png"
+     ],
+     "uv_sha": "88839c5eaafa0910481f939bff332faa0d721e0c9a82ded68c71b4e4ef5df0ef",
+     "uv_half_zero": 0
+    },
+    "NA_LernerHallTrial_9x9_LOD2.fbx": {
+     "sha": "e6e4b80bd263f23d606d2ce58e9f4909b37ea6c77b1c418e00d07b354350a3a5",
+     "bytes": 42044,
+     "version": 7400,
+     "units_cm": 1,
+     "triangles": 498,
+     "uv_sha": "bdbb74ff25155b81621e292b8cf43d495dfb35c1202ba9d1bf1af9a944ce3bea",
+     "z": [
+      -0.000013,
+      37.400002
+     ],
+     "images": [
+      "NA_LernerHallTrial_9x9_LOD2_BaseColor.png",
+      "NA_LernerHallTrial_9x9_LOD2_Emissive.png",
+      "NA_LernerHallTrial_9x9_LOD2_Normal.png"
+     ],
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "2e9dbd90b2f2fa86f2e20953b52666cb2afcc24ec0628d2ff1e552e7e13f0d87"
+  }
+ }
+}
