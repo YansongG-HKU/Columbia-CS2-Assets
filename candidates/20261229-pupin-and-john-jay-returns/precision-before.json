@@ -1,0 +1,258 @@
+{
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4.fbx": {
+  "sha256": "dbdd11da5f63b3ba0da50b23659e22074afb81dae932a82cf5f5aa878fe5d46e",
+  "faces": 90944,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.680899058304931e-09,
+  "half_min_area": 3.725290298461914e-09
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4_Gls.fbx": {
+  "sha256": "a722eb36a359d74333518bf4becf6017646d34e6c6a51fdcd7c406d95b023da5",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.6647185569217413e-09,
+  "half_min_area": 2.0489096641540527e-08,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4_LOD1.fbx": {
+  "sha256": "c6bcd1eb09b9ae74aa7810d7a7b3c4af237fa728d505909739b14dfe2ceafe30",
+  "faces": 59260,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.680899058304931e-09,
+  "half_min_area": 3.725290298461914e-09
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4_LOD1_Gls.fbx": {
+  "sha256": "26c57ba85c03f09e74dae24afa3d6453450881135b7f9caabfe545af7e189844",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.6647185569217413e-09,
+  "half_min_area": 2.0489096641540527e-08,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4_LOD1_Win.fbx": {
+  "sha256": "56148afbc52a33440b5fc34c907f5524175fba6c8ac9913ecdcd02bb262389d5",
+  "faces": 1528,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.0001839652643340628,
+  "half_min_area": 0.0001818537712097168,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4_LOD2.fbx": {
+  "sha256": "1f2f7d9d551e08a6fde7b5cc54fe478bc5873f262e3cba4e17ce6eb067aa3956",
+  "faces": 500,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.3933897052307316e-06,
+  "half_min_area": 3.129243850708008e-06
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4_LOD2_Win.fbx": {
+  "sha256": "43bebdc5169d8a948f19ff9bf89d6d93773fcb72d66518cf9cc84090e3b3c656",
+  "faces": 1528,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.0001839652643340628,
+  "half_min_area": 0.0001818537712097168,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4_Win.fbx": {
+  "sha256": "5683520f36490d1048080dca07f3849aecc51f467824bce6a3f28b06ab89c938",
+  "faces": 1528,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.0001839652643340628,
+  "half_min_area": 0.0001818537712097168,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3.fbx": {
+  "sha256": "2dc439463e949553781c873ec6b54e924bc3430552515198d381881a87d649cd",
+  "faces": 82336,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 4.90640028605327e-09,
+  "half_min_area": 3.725290298461914e-09
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_Gls.fbx": {
+  "sha256": "2d9ee423f5c908155a582f5444990403b8cc82aa2e6736fc261451c37f3c8d52",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD1.fbx": {
+  "sha256": "a435b556488295aa30aceb76df6ab09151c1cd35a1e359706a9fbd7c9fe31448",
+  "faces": 54880,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 4.90640028605327e-09,
+  "half_min_area": 3.725290298461914e-09
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD1_Gls.fbx": {
+  "sha256": "5af71d5eed49fa2c70a101e0ee1844fa0985abc4b82ab99e62fa57a7ab3b601b",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD1_Win.fbx": {
+  "sha256": "7e32e3b78a8920846786cb095a61fa9873ed3422bbdf2eafc005ef1bcb9b3a20",
+  "faces": 1458,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.0577462507276323e-06,
+  "half_min_area": 7.152557373046875e-07,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD2.fbx": {
+  "sha256": "68a9ebb6888697c59f4a4a5439aa5f1573a0d709bf79e26e01f1755b850bd9ee",
+  "faces": 500,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.354610692061442e-06,
+  "half_min_area": 5.960464477539062e-07
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD2_Win.fbx": {
+  "sha256": "fb52d1700102909ff1f947a5a51db776b5835543ac3a7b061e384d3214098710",
+  "faces": 1458,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.0577462507276323e-06,
+  "half_min_area": 7.152557373046875e-07,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_Win.fbx": {
+  "sha256": "dff2bb256f8e2c87023c249baacfa56e5400a98c33e2a6d53d12fb4e206220e5",
+  "faces": 1458,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.0577462507276323e-06,
+  "half_min_area": 7.152557373046875e-07,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ }
+}

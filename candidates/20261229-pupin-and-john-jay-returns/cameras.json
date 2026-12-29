@@ -1,0 +1,244 @@
+{
+ "Columbia/JohnJayHall": {
+  "south": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.45,
+    -1.0,
+    0.38
+   ]
+  },
+  "north": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.41,
+    1.0,
+    0.42
+   ]
+  },
+  "sky": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.2,
+    -0.56,
+    1.6
+   ]
+  },
+  "entry": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.19,
+    -1.0,
+    0.15
+   ],
+   "scale": 8.7,
+   "center": [
+    9.6,
+    -13.5,
+    4.43
+   ]
+  },
+  "corner": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.76,
+    -1.0,
+    0.36
+   ],
+   "scale": 6.7,
+   "center": [
+    -22.4,
+    -13.3,
+    5.5
+   ]
+  },
+  "end": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    1.0,
+    -0.28,
+    0.08
+   ],
+   "scale": 9.0,
+   "center": [
+    31.4,
+    -10.85,
+    4.4
+   ]
+  }
+ },
+ "Columbia/PupinHall": {
+  "south": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.45,
+    -1.0,
+    0.38
+   ]
+  },
+  "north": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.41,
+    1.0,
+    0.42
+   ]
+  },
+  "sky": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.2,
+    -0.56,
+    1.6
+   ]
+  },
+  "steps": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.54,
+    -1.0,
+    0.22
+   ],
+   "scale": 10,
+   "center": [
+    0.0,
+    -10.0,
+    3.55
+   ]
+  },
+  "jamb": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.92,
+    -1.0,
+    0.25
+   ],
+   "scale": 6.0,
+   "center": [
+    3.15,
+    -9.9,
+    26.55
+   ]
+  },
+  "upper": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.41,
+    1.0,
+    0.07
+   ],
+   "scale": 5.3,
+   "center": [
+    25.45,
+    10.0,
+    36.75
+   ]
+  },
+  "entry": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.38,
+    -1.0,
+    0.11
+   ],
+   "scale": 8.8,
+   "center": [
+    25.2,
+    -9.95,
+    4.4
+   ]
+  }
+ }
+}
