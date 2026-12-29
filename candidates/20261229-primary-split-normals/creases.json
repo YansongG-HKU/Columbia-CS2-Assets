@@ -1,0 +1,3750 @@
+{
+ "Columbia/DodgeHall/NA_DodgeHall_9x5.fbx": {
+  "sha256": "8567aaf27239ba1ace63e7e29aff2ed1af49b400e83610e1316f56f4ecc0d6a9",
+  "delta_bytes": 44800,
+  "points_before": 23868,
+  "points_after": 33208,
+  "affected_points": 3532,
+  "faces": 37936,
+  "new_point_ids": 9340,
+  "remapped_corners": 13094,
+  "cutoff_m2": 0.44,
+  "active_faces": 2228,
+  "normal_alerts": 486,
+  "native_loop_drift_degrees": {
+   "peak": 0.0024568,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "e678e3634266360f93ea2a24de797fa070fd5e37e10aca7bae9dc8b3988c8ff0",
+  "native_loop_position_sha256": "828be6e807e629d6af5bef8f159d664ea35e61e0df6525e69866d972730bb893",
+  "before": {
+   "risk": 486,
+   "sha256": "439d193806b9dbabe306cb8e20197289f382368469b8db831f0996b313f28074",
+   "parts": [
+    [
+     "NA_DodgeHall_9x5_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 37936,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 14,
+    "area_m2": 1295.280025,
+    "largest": [
+     59,
+     18996,
+     18192,
+     18414,
+     86,
+     19021,
+     24355,
+     5420,
+     37349,
+     37127,
+     31933,
+     12998
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 1218.840023,
+    "largest": [
+     59,
+     18996,
+     19021,
+     86,
+     24355,
+     5420,
+     31933,
+     12998,
+     15386,
+     34321
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 1169.940145,
+    "largest": [
+     59,
+     18996
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 472,
+    "area_m2": 54.936241,
+    "largest": [
+     36891,
+     17956,
+     18814,
+     37813,
+     3766,
+     19401,
+     22425,
+     22149,
+     1846,
+     20781,
+     3214,
+     3490
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "8567aaf27239ba1ace63e7e29aff2ed1af49b400e83610e1316f56f4ecc0d6a9",
+   "parts": [
+    [
+     "NA_DodgeHall_9x5_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 37936,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/DodgeHall/NA_DodgeHall_9x5_LOD1.fbx": {
+  "sha256": "96328dc7620b88cbd4b7442c126e379efe185c459676009e4a7503e08ff57167",
+  "delta_bytes": 43824,
+  "points_before": 13708,
+  "points_after": 22936,
+  "affected_points": 3476,
+  "faces": 22408,
+  "new_point_ids": 9228,
+  "remapped_corners": 12954,
+  "cutoff_m2": 0.44,
+  "active_faces": 2144,
+  "normal_alerts": 486,
+  "native_loop_drift_degrees": {
+   "peak": 0.0024568,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "70019ae4151be211c1ad95caad46527827140ea404de9e4b414079c5fccb83e3",
+  "native_loop_position_sha256": "33ae8f5d5535faf1f1debcf45d751207a577d00a1ec8159be2446a4efcad9cdf",
+  "before": {
+   "risk": 486,
+   "sha256": "756865acf16e4ffbef5a6ab53038f52905f414162ffa206188689df3e36776d9",
+   "parts": [
+    [
+     "NA_DodgeHall_9x5_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 22408,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 14,
+    "area_m2": 1295.280025,
+    "largest": [
+     17,
+     11190,
+     10512,
+     10734,
+     44,
+     11215,
+     14185,
+     3014,
+     21905,
+     21683,
+     18685,
+     7514
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 1218.840023,
+    "largest": [
+     17,
+     11190,
+     11215,
+     44,
+     14185,
+     3014,
+     18685,
+     7514,
+     8822,
+     19993
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 1169.940145,
+    "largest": [
+     17,
+     11190
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 472,
+    "area_m2": 54.936241,
+    "largest": [
+     21447,
+     10276,
+     11050,
+     22285,
+     2158,
+     11247,
+     13155,
+     12981,
+     946,
+     12117,
+     1810,
+     1984
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "96328dc7620b88cbd4b7442c126e379efe185c459676009e4a7503e08ff57167",
+   "parts": [
+    [
+     "NA_DodgeHall_9x5_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 22408,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/FayerweatherHall/NA_FayerweatherHall_6x5.fbx": {
+  "sha256": "2c0f2907ccf91dcca83431d0c720e67a92f6ea76374294a1f7278c25645dfc87",
+  "delta_bytes": 40880,
+  "points_before": 23613,
+  "points_after": 32108,
+  "affected_points": 3326,
+  "faces": 37874,
+  "new_point_ids": 8495,
+  "remapped_corners": 11951,
+  "cutoff_m2": 0.44,
+  "active_faces": 2358,
+  "normal_alerts": 426,
+  "native_loop_drift_degrees": {
+   "peak": 0.0020694,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "83f7de3c17c6d22de8ac2f09e689016d7109d881e19756df05ef9a755a4837e1",
+  "native_loop_position_sha256": "0c4e6e23a771f4dd16a1012001bd3ae523f79b6b4dc8bd8360cd006026403487",
+  "before": {
+   "risk": 426,
+   "sha256": "c4134354212336f8dad4ecb04aeb61bb312ee764c42c5e5aff1b491c0fcae0e3",
+   "parts": [
+    [
+     "NA_FayerweatherHall_6x5_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 37874,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 34,
+    "area_m2": 915.379868,
+    "largest": [
+     65,
+     18787,
+     243,
+     154,
+     18961,
+     18874,
+     18513,
+     18279,
+     36995,
+     37229,
+     2226,
+     20942
+    ]
+   },
+   "center": {
+    "count": 30,
+    "area_m2": 830.919865,
+    "largest": [
+     65,
+     18787,
+     243,
+     154,
+     18961,
+     18874,
+     2226,
+     20942,
+     18986,
+     270,
+     24170,
+     5454
+    ]
+   },
+   "full": {
+    "count": 6,
+    "area_m2": 773.32001,
+    "largest": [
+     65,
+     18787,
+     243,
+     154,
+     18961,
+     18874
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 392,
+    "area_m2": 43.839481,
+    "largest": [
+     12284,
+     6494,
+     20380,
+     25210,
+     1664,
+     20104,
+     19432,
+     26002,
+     440,
+     1388,
+     6890,
+     13076
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "2c0f2907ccf91dcca83431d0c720e67a92f6ea76374294a1f7278c25645dfc87",
+   "parts": [
+    [
+     "NA_FayerweatherHall_6x5_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 37874,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/FayerweatherHall/NA_FayerweatherHall_6x5_LOD1.fbx": {
+  "sha256": "3178566891038646bfd34acfd1532fd288ea982ee64b96925bac2882e7322519",
+  "delta_bytes": 38992,
+  "points_before": 11827,
+  "points_after": 19938,
+  "affected_points": 3134,
+  "faces": 19322,
+  "new_point_ids": 8111,
+  "remapped_corners": 11471,
+  "cutoff_m2": 0.44,
+  "active_faces": 2198,
+  "normal_alerts": 426,
+  "native_loop_drift_degrees": {
+   "peak": 0.0020694,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "40933ba1705560880b46f20db4f8eb75ac792aee32487b8c12689e88cb33732e",
+  "native_loop_position_sha256": "ae725842760381e3e157f1adeafa29cfd68e8fb0d615f2ece721e37b43700eaf",
+  "before": {
+   "risk": 426,
+   "sha256": "10aa67c419b3c9314ac7bda03b38dfc06fa8e4b09d1e034b446136260ab9a249",
+   "parts": [
+    [
+     "NA_FayerweatherHall_6x5_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 19322,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 34,
+    "area_m2": 915.379868,
+    "largest": [
+     17,
+     9499,
+     99,
+     58,
+     9577,
+     9538,
+     9273,
+     9039,
+     18515,
+     18749,
+     1092,
+     10568
+    ]
+   },
+   "center": {
+    "count": 30,
+    "area_m2": 830.919865,
+    "largest": [
+     17,
+     9499,
+     99,
+     58,
+     9577,
+     9538,
+     1092,
+     10568,
+     9602,
+     126,
+     12392,
+     2916
+    ]
+   },
+   "full": {
+    "count": 6,
+    "area_m2": 773.32001,
+    "largest": [
+     17,
+     9499,
+     99,
+     58,
+     9577,
+     9538
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 392,
+    "area_m2": 43.839481,
+    "largest": [
+     5978,
+     3068,
+     10408,
+     12544,
+     932,
+     10234,
+     9808,
+     13060,
+     158,
+     758,
+     3326,
+     6494
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "3178566891038646bfd34acfd1532fd288ea982ee64b96925bac2882e7322519",
+   "parts": [
+    [
+     "NA_FayerweatherHall_6x5_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 19322,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5.fbx": {
+  "sha256": "a96ded40804704bb2e1181c761549bf9a9eaee9908a4dc78256ece4b8cffa348",
+  "delta_bytes": 52784,
+  "points_before": 28838,
+  "points_after": 39181,
+  "affected_points": 4080,
+  "faces": 45646,
+  "new_point_ids": 10343,
+  "remapped_corners": 14440,
+  "cutoff_m2": 0.44,
+  "active_faces": 2376,
+  "normal_alerts": 588,
+  "native_loop_drift_degrees": {
+   "peak": 0.0020018,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "a08ffd8fd239e651f0d1a005d6325c52e40b0c5c51f6a3d2f0a61abd099bd7cb",
+  "native_loop_position_sha256": "d6d6530c0c2474e796c58d48836b391eb328f6821928966972a2aa996b143f86",
+  "before": {
+   "risk": 588,
+   "sha256": "6b52c78ff4131e10b020146b7485506b354961e389e3b3701ae783cc46cfb49e",
+   "parts": [
+    [
+     "NA_FurnaldHall_8x5_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 45646,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 10,
+    "area_m2": 1003.639912,
+    "largest": [
+     17,
+     22823,
+     22848,
+     44,
+     30312,
+     7508,
+     15404,
+     38208,
+     18392,
+     41196
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 1003.639912,
+    "largest": [
+     17,
+     22823,
+     22848,
+     44,
+     30312,
+     7508,
+     15404,
+     38208,
+     18392,
+     41196
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 962.240017,
+    "largest": [
+     17,
+     22823
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 578,
+    "area_m2": 66.938512,
+    "largest": [
+     44366,
+     21562,
+     29360,
+     23630,
+     24104,
+     7816,
+     36782,
+     5608,
+     13978,
+     1300,
+     826,
+     12556
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "a96ded40804704bb2e1181c761549bf9a9eaee9908a4dc78256ece4b8cffa348",
+   "parts": [
+    [
+     "NA_FurnaldHall_8x5_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 45646,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5_LOD1.fbx": {
+  "sha256": "fe9fa306fd0db436403d24fe4c93dbdc1ff5bcdf5fbb796fb59241b68e64a5f7",
+  "delta_bytes": 49552,
+  "points_before": 16070,
+  "points_after": 26413,
+  "affected_points": 4080,
+  "faces": 26002,
+  "new_point_ids": 10343,
+  "remapped_corners": 14440,
+  "cutoff_m2": 0.44,
+  "active_faces": 2376,
+  "normal_alerts": 588,
+  "native_loop_drift_degrees": {
+   "peak": 0.0020018,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "a9c406bc0a09078f333426d5ea638a782734c4eaf67e740941f47aba4bd21173",
+  "native_loop_position_sha256": "c5916b5cc8aef98ffff13556a6b2a58fc49fa45d6fa5118774a64476482d383a",
+  "before": {
+   "risk": 588,
+   "sha256": "11d94a7045c5b70c23b8a3f1ffc8df3fae85eb300e84a6f3157e7bf87198a8c8",
+   "parts": [
+    [
+     "NA_FurnaldHall_8x5_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 26002,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 10,
+    "area_m2": 1003.639912,
+    "largest": [
+     17,
+     13001,
+     13026,
+     44,
+     17274,
+     4292,
+     8810,
+     21792,
+     10328,
+     23310
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 1003.639912,
+    "largest": [
+     17,
+     13001,
+     13026,
+     44,
+     17274,
+     4292,
+     8810,
+     21792,
+     10328,
+     23310
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 962.240017,
+    "largest": [
+     17,
+     13001
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 578,
+    "area_m2": 66.938512,
+    "largest": [
+     24974,
+     11992,
+     16988,
+     13358,
+     13658,
+     4324,
+     21206,
+     3406,
+     8224,
+     676,
+     376,
+     7324
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "fe9fa306fd0db436403d24fe4c93dbdc1ff5bcdf5fbb796fb59241b68e64a5f7",
+   "parts": [
+    [
+     "NA_FurnaldHall_8x5_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 26002,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4.fbx": {
+  "sha256": "cf64daf1c364f8a5a37852210436069d4e355bd092bae81fdac49af4e01469fb",
+  "delta_bytes": 47712,
+  "points_before": 45036,
+  "points_after": 54924,
+  "affected_points": 3853,
+  "faces": 60586,
+  "new_point_ids": 9888,
+  "remapped_corners": 13965,
+  "cutoff_m2": 0.44,
+  "active_faces": 2922,
+  "normal_alerts": 778,
+  "native_loop_drift_degrees": {
+   "peak": 0.000952,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "3561b4783e172f5fb3aa6bebbc2be17cced8fe6223e0df349a414bad60c97c3b",
+  "native_loop_position_sha256": "e8862c74df7c49bfb7b017f3ef1f1567fbe4d52eebf30f39c14269d3f2d0f2bf",
+  "before": {
+   "risk": 778,
+   "sha256": "b2a348665b31d82a05bfcb8b59e2158a8c85e96a8b2482f293cbad2edb0712ad",
+   "parts": [
+    [
+     "NA_HamiltonHall_8x4_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 60586,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 20,
+    "area_m2": 1482.384162,
+    "largest": [
+     39160,
+     19624,
+     39156,
+     19620,
+     39487,
+     39491,
+     1830,
+     11479,
+     20090,
+     39626,
+     21709,
+     41245
+    ]
+   },
+   "center": {
+    "count": 9,
+    "area_m2": 1043.637101,
+    "largest": [
+     39160,
+     19624,
+     1830,
+     11479,
+     21709,
+     11487,
+     1838,
+     39618,
+     39530
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 1020.380003,
+    "largest": [
+     39160,
+     19624
+    ]
+   },
+   "antipodal": {
+    "count": 8,
+    "area_m2": 1024.061668,
+    "largest": [
+     39160,
+     19624,
+     21709,
+     41802,
+     39618,
+     20082,
+     19994,
+     39530
+    ]
+   },
+   "near_zero": {
+    "count": 758,
+    "area_m2": 112.174054,
+    "largest": [
+     58324,
+     38788,
+     38860,
+     58396,
+     58468,
+     38932,
+     22388,
+     21945,
+     41481,
+     41924,
+     42718,
+     43404
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "cf64daf1c364f8a5a37852210436069d4e355bd092bae81fdac49af4e01469fb",
+   "parts": [
+    [
+     "NA_HamiltonHall_8x4_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 60586,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD1.fbx": {
+  "sha256": "878dc5d2592abe6e062cc18e25ebe3c4acb57359df6620637a018fc71d5c273f",
+  "delta_bytes": 49184,
+  "points_before": 27504,
+  "points_after": 37468,
+  "affected_points": 3843,
+  "faces": 34006,
+  "new_point_ids": 9964,
+  "remapped_corners": 13958,
+  "cutoff_m2": 0.44,
+  "active_faces": 2930,
+  "normal_alerts": 774,
+  "native_loop_drift_degrees": {
+   "peak": 0.000952,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "271e159a6162a605674da7a7ceb07a8beb776f8ebc66c32691c82645d5bd9f31",
+  "native_loop_position_sha256": "9668b4cec7ca1b4f90af47f684337910d2b14551363f4955a60b02857b6eb744",
+  "before": {
+   "risk": 774,
+   "sha256": "019ddf87e0426c9bb421b13d39594845356f78f38ea34eab133bef22688f1aaa",
+   "parts": [
+    [
+     "NA_HamiltonHall_8x4_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 34006,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 16,
+    "area_m2": 1482.220012,
+    "largest": [
+     20700,
+     8599,
+     20696,
+     8595,
+     20742,
+     20746,
+     7,
+     4161,
+     20780,
+     8679,
+     8708,
+     20809
+    ]
+   },
+   "center": {
+    "count": 7,
+    "area_m2": 1043.555025,
+    "largest": [
+     20700,
+     8599,
+     7,
+     4161,
+     8708,
+     4169,
+     15
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 1020.380003,
+    "largest": [
+     20700,
+     8599
+    ]
+   },
+   "antipodal": {
+    "count": 4,
+    "area_m2": 1023.897518,
+    "largest": [
+     20700,
+     8599,
+     8708,
+     20856
+    ]
+   },
+   "near_zero": {
+    "count": 758,
+    "area_m2": 112.174054,
+    "largest": [
+     32536,
+     20435,
+     20471,
+     32572,
+     32608,
+     20507,
+     8781,
+     8734,
+     20835,
+     20882,
+     21394,
+     21888
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "878dc5d2592abe6e062cc18e25ebe3c4acb57359df6620637a018fc71d5c273f",
+   "parts": [
+    [
+     "NA_HamiltonHall_8x4_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 34006,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/HavemeyerHall/NA_HavemeyerHall_8x8.fbx": {
+  "sha256": "97c577f9bfb858f59966f6dfc8f0ad3a3d29febac94a10e72ccb4aebe8898ccc",
+  "delta_bytes": 79248,
+  "points_before": 45484,
+  "points_after": 61412,
+  "affected_points": 6241,
+  "faces": 72504,
+  "new_point_ids": 15928,
+  "remapped_corners": 22726,
+  "cutoff_m2": 0.44,
+  "active_faces": 4242,
+  "normal_alerts": 886,
+  "native_loop_drift_degrees": {
+   "peak": 0.0027582,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "2caeca46c2ac1fe506b18beec0fac0b7ae005d2d6c8fce883da0b68514dc8a8c",
+  "native_loop_position_sha256": "e5e2e020d551a9230b900120bd9374f02f826e20e07d239387d94ded9792f26b",
+  "before": {
+   "risk": 886,
+   "sha256": "593d28f13e907f4da6fdc6d01afc53993b7991ed299f5ed686ae58fdf41278a5",
+   "parts": [
+    [
+     "NA_HavemeyerHall_8x8_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 72504,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 38,
+    "area_m2": 3532.475732,
+    "largest": [
+     261,
+     35965,
+     35776,
+     68,
+     166,
+     35872,
+     35867,
+     71,
+     35779,
+     35429,
+     35687,
+     70969
+    ]
+   },
+   "center": {
+    "count": 29,
+    "area_m2": 2369.495808,
+    "largest": [
+     261,
+     35965,
+     166,
+     35872,
+     71,
+     35779,
+     24074,
+     68034,
+     32246,
+     59862,
+     49213,
+     13425
+    ]
+   },
+   "full": {
+    "count": 6,
+    "area_m2": 2271.800119,
+    "largest": [
+     261,
+     35965,
+     166,
+     35872,
+     71,
+     35779
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 848,
+    "area_m2": 94.71803,
+    "largest": [
+     41163,
+     43275,
+     7487,
+     41691,
+     5903,
+     5375,
+     42747,
+     6959,
+     6431,
+     42219,
+     39495,
+     2651
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "97c577f9bfb858f59966f6dfc8f0ad3a3d29febac94a10e72ccb4aebe8898ccc",
+   "parts": [
+    [
+     "NA_HavemeyerHall_8x8_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 72504,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/HavemeyerHall/NA_HavemeyerHall_8x8_LOD1.fbx": {
+  "sha256": "eb8c48ad310598a2af5258886dde82013657b5fb8f9b37c2c145d8bc4294e5f9",
+  "delta_bytes": 75680,
+  "points_before": 24674,
+  "points_after": 40170,
+  "affected_points": 6025,
+  "faces": 40260,
+  "new_point_ids": 15496,
+  "remapped_corners": 22186,
+  "cutoff_m2": 0.44,
+  "active_faces": 3918,
+  "normal_alerts": 886,
+  "native_loop_drift_degrees": {
+   "peak": 0.0027582,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "a80ebc4a95c0159ccf010ac18dc1326c6d52079eccf632c20f8ac5d9b3a25202",
+  "native_loop_position_sha256": "dfdf4933d4225d0e2ce66c8b74883cd073c3601a99027c55ff67897b05bb1df4",
+  "before": {
+   "risk": 886,
+   "sha256": "adcffe9f735fd868f6d0da71c267d2e3b867654eb2aa5caa5cfad24feec09542",
+   "parts": [
+    [
+     "NA_HavemeyerHall_8x8_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 40260,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 38,
+    "area_m2": 3532.475732,
+    "largest": [
+     99,
+     19771,
+     19690,
+     14,
+     58,
+     19732,
+     19727,
+     17,
+     19693,
+     19397,
+     19655,
+     38905
+    ]
+   },
+   "center": {
+    "count": 29,
+    "area_m2": 2369.495808,
+    "largest": [
+     99,
+     19771,
+     58,
+     19732,
+     17,
+     19693,
+     12914,
+     37476,
+     17720,
+     32670,
+     27259,
+     7503
+    ]
+   },
+   "full": {
+    "count": 6,
+    "area_m2": 2271.800119,
+    "largest": [
+     99,
+     19771,
+     58,
+     19732,
+     17,
+     19693
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 848,
+    "area_m2": 94.71803,
+    "largest": [
+     22875,
+     24243,
+     4487,
+     23217,
+     3461,
+     3119,
+     23901,
+     4145,
+     3803,
+     23559,
+     22173,
+     1733
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "eb8c48ad310598a2af5258886dde82013657b5fb8f9b37c2c145d8bc4294e5f9",
+   "parts": [
+    [
+     "NA_HavemeyerHall_8x8_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 40260,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4.fbx": {
+  "sha256": "dbdd11da5f63b3ba0da50b23659e22074afb81dae932a82cf5f5aa878fe5d46e",
+  "delta_bytes": 138672,
+  "points_before": 62382,
+  "points_after": 94539,
+  "affected_points": 10858,
+  "faces": 90944,
+  "new_point_ids": 32157,
+  "remapped_corners": 38860,
+  "cutoff_m2": 0.44,
+  "active_faces": 6321,
+  "normal_alerts": 1545,
+  "native_loop_drift_degrees": {
+   "peak": 0.0034643,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "dc949559e856df4cb8d087f3ea694b599a889b491f4e282086c9204cb9388b45",
+  "native_loop_position_sha256": "39ad1b11a8fbbd91e2978f6521c7e170f9a6d653d764067fcc0652059b1ea4d9",
+  "before": {
+   "risk": 1545,
+   "sha256": "2728c728b13a59871ea054dddce3806b076052169f10219fb3d9d05143e1bef5",
+   "parts": [
+    [
+     "NA_JohnJayHall_8x4_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 90944,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 13,
+    "area_m2": 1525.584374,
+    "largest": [
+     74,
+     45555,
+     45670,
+     189,
+     490,
+     45971,
+     46272,
+     791,
+     917,
+     46398,
+     45120,
+     90511
+    ]
+   },
+   "center": {
+    "count": 12,
+    "area_m2": 1525.550624,
+    "largest": [
+     74,
+     45555,
+     45670,
+     189,
+     490,
+     45971,
+     46272,
+     791,
+     917,
+     46398,
+     45120,
+     90511
+    ]
+   },
+   "full": {
+    "count": 6,
+    "area_m2": 1497.510362,
+    "largest": [
+     74,
+     45555,
+     189,
+     490,
+     791,
+     917
+    ]
+   },
+   "antipodal": {
+    "count": 6,
+    "area_m2": 44.370451,
+    "largest": [
+     189,
+     45670,
+     490,
+     45971,
+     46272,
+     791
+    ]
+   },
+   "near_zero": {
+    "count": 1532,
+    "area_m2": 160.293721,
+    "largest": [
+     45110,
+     90503,
+     45048,
+     90441,
+     22132,
+     34057,
+     49532,
+     52712,
+     65078,
+     59867,
+     64283,
+     71438
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "dbdd11da5f63b3ba0da50b23659e22074afb81dae932a82cf5f5aa878fe5d46e",
+   "parts": [
+    [
+     "NA_JohnJayHall_8x4_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 90944,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/JohnJayHall/NA_JohnJayHall_8x4_LOD1.fbx": {
+  "sha256": "c6bcd1eb09b9ae74aa7810d7a7b3c4af237fa728d505909739b14dfe2ceafe30",
+  "delta_bytes": 70096,
+  "points_before": 54198,
+  "points_after": 70603,
+  "affected_points": 7654,
+  "faces": 59260,
+  "new_point_ids": 16405,
+  "remapped_corners": 18898,
+  "cutoff_m2": 0.44,
+  "active_faces": 4639,
+  "normal_alerts": 23,
+  "native_loop_drift_degrees": {
+   "peak": 0.0009935,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "197cc7da0e2c0e3ceb3c25dc39740a6b4ee0ef6b8987ea45ff9190187d6446d0",
+  "native_loop_position_sha256": "11f6117c075aa45152cf1f00dd17dcff8a252b8c556a3810421e426e83d99f36",
+  "before": {
+   "risk": 23,
+   "sha256": "d7c64c09de7167336ccd05bd9e404da96dea125d36cc17bbbeb01b7f538746fc",
+   "parts": [
+    [
+     "NA_JohnJayHall_8x4_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 59260,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 13,
+    "area_m2": 1525.584374,
+    "largest": [
+     14,
+     18999,
+     19064,
+     79,
+     95,
+     19080,
+     19096,
+     111,
+     127,
+     19112,
+     18624,
+     37519
+    ]
+   },
+   "center": {
+    "count": 12,
+    "area_m2": 1525.550624,
+    "largest": [
+     14,
+     18999,
+     19064,
+     79,
+     95,
+     19080,
+     19096,
+     111,
+     127,
+     19112,
+     18624,
+     37519
+    ]
+   },
+   "full": {
+    "count": 6,
+    "area_m2": 1497.510362,
+    "largest": [
+     14,
+     18999,
+     79,
+     95,
+     111,
+     127
+    ]
+   },
+   "antipodal": {
+    "count": 6,
+    "area_m2": 44.370451,
+    "largest": [
+     79,
+     19064,
+     95,
+     19080,
+     19096,
+     111
+    ]
+   },
+   "near_zero": {
+    "count": 10,
+    "area_m2": 2.648794,
+    "largest": [
+     18614,
+     37511,
+     37485,
+     18588,
+     21297,
+     2400,
+     742,
+     793,
+     19744,
+     19695
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "c6bcd1eb09b9ae74aa7810d7a7b3c4af237fa728d505909739b14dfe2ceafe30",
+   "parts": [
+    [
+     "NA_JohnJayHall_8x4_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 59260,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/KentHall/NA_KentHall_8x4.fbx": {
+  "sha256": "22279893cb7a5f56043fe9480ccf0b7523daae4931327f05a58e0ea2ff3524ed",
+  "delta_bytes": 60720,
+  "points_before": 33170,
+  "points_after": 44973,
+  "affected_points": 4506,
+  "faces": 53828,
+  "new_point_ids": 11803,
+  "remapped_corners": 15859,
+  "cutoff_m2": 0.44,
+  "active_faces": 2780,
+  "normal_alerts": 513,
+  "native_loop_drift_degrees": {
+   "peak": 0.0040262,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "f3bc9d5e8fd86af4fb8018bebbffad0ab03eba62d6d72e5f82e4fba75692cd10",
+  "native_loop_position_sha256": "64489d576ced9dcf82d75aad0592f921a3d549d0dc03a05f3bac69e6c7149c6f",
+  "before": {
+   "risk": 513,
+   "sha256": "c731c09dffdb152e7a42669994f391a0b81c937c6eab6255c9466a69b128567f",
+   "parts": [
+    [
+     "NA_KentHall_8x4",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 53828,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 15,
+    "area_m2": 1137.809782,
+    "largest": [
+     95,
+     94,
+     53807,
+     53819,
+     138,
+     139,
+     2526,
+     2527,
+     53806,
+     4914,
+     5598,
+     4915
+    ]
+   },
+   "center": {
+    "count": 11,
+    "area_m2": 1093.609787,
+    "largest": [
+     95,
+     94,
+     138,
+     139,
+     2526,
+     2527,
+     4914,
+     5598,
+     4915,
+     5599,
+     33207
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 1043.749914,
+    "largest": [
+     95,
+     94
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 498,
+    "area_m2": 58.755052,
+    "largest": [
+     45732,
+     45733,
+     34298,
+     34299,
+     18787,
+     9211,
+     11262,
+     11947,
+     19471,
+     16734,
+     17419,
+     16735
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "22279893cb7a5f56043fe9480ccf0b7523daae4931327f05a58e0ea2ff3524ed",
+   "parts": [
+    [
+     "NA_KentHall_8x4",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 53828,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/KentHall/NA_KentHall_8x4_LOD1.fbx": {
+  "sha256": "4dde2a1e6b409bd8f7cd50d1aea56b2a940c36c5fb461fc852dae403bada2abc",
+  "delta_bytes": 59136,
+  "points_before": 18346,
+  "points_after": 30069,
+  "affected_points": 4466,
+  "faces": 30908,
+  "new_point_ids": 11723,
+  "remapped_corners": 15759,
+  "cutoff_m2": 0.44,
+  "active_faces": 2740,
+  "normal_alerts": 513,
+  "native_loop_drift_degrees": {
+   "peak": 0.0040262,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "a5d4a442b7664bc13829f25c9bdbeeccf1c3915a201d437da556cf0c2e28a409",
+  "native_loop_position_sha256": "23ddcc5ba8c9b95bc4d59792a5cda5fd4aa4e87484b335982dadd7caa0065cac",
+  "before": {
+   "risk": 513,
+   "sha256": "ca87d8c246e8704b1320b2ca7f1442bbf49b0047a4a079603f813a9486315c87",
+   "parts": [
+    [
+     "NA_KentHall_8x4_LOD1",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 30908,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 15,
+    "area_m2": 1137.809782,
+    "largest": [
+     35,
+     34,
+     30887,
+     30899,
+     78,
+     79,
+     114,
+     115,
+     30886,
+     150,
+     186,
+     151
+    ]
+   },
+   "center": {
+    "count": 11,
+    "area_m2": 1093.609787,
+    "largest": [
+     35,
+     34,
+     78,
+     79,
+     114,
+     115,
+     150,
+     186,
+     151,
+     187,
+     16047
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 1043.749914,
+    "largest": [
+     35,
+     34
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 498,
+    "area_m2": 58.755052,
+    "largest": [
+     25188,
+     25189,
+     16202,
+     16203,
+     6583,
+     367,
+     1698,
+     2143,
+     7027,
+     5250,
+     5695,
+     5251
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "4dde2a1e6b409bd8f7cd50d1aea56b2a940c36c5fb461fc852dae403bada2abc",
+   "parts": [
+    [
+     "NA_KentHall_8x4_LOD1",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 30908,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/LewisohnHall/NA_LewisohnHall_6x4.fbx": {
+  "sha256": "275b5d748322aa34f2b4c35746e2f5988a25fd3806222f5c18efc542e1ece806",
+  "delta_bytes": 42192,
+  "points_before": 23780,
+  "points_after": 32578,
+  "affected_points": 3400,
+  "faces": 37682,
+  "new_point_ids": 8798,
+  "remapped_corners": 12426,
+  "cutoff_m2": 0.44,
+  "active_faces": 2292,
+  "normal_alerts": 438,
+  "native_loop_drift_degrees": {
+   "peak": 0.0023958,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "8c2f891c42ffc9c1dc3ae2092ac167fe4f6c6613df7c3c93d99a339adfef5084",
+  "native_loop_position_sha256": "1bda26b386c647e283db93ea84abb8e3510a6f0a4c9815ca1269c4d9863c571b",
+  "before": {
+   "risk": 438,
+   "sha256": "b03dbdb54f2a4b2c2b54efa8dc3849e420ade51d20d782dc1b992bc7a4b79eba",
+   "parts": [
+    [
+     "NA_LewisohnHall_6x4_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 37682,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 14,
+    "area_m2": 904.067974,
+    "largest": [
+     65,
+     18863,
+     18787,
+     18793,
+     87,
+     18885,
+     19743,
+     945,
+     37677,
+     37671,
+     20601,
+     1803
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 816.819969,
+    "largest": [
+     65,
+     18863,
+     18885,
+     87,
+     19743,
+     945,
+     20601,
+     1803,
+     2163,
+     20961
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 779.680063,
+    "largest": [
+     65,
+     18863
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 424,
+    "area_m2": 48.113854,
+    "largest": [
+     32978,
+     14182,
+     13911,
+     32707,
+     3796,
+     22592,
+     26288,
+     25280,
+     6820,
+     5476,
+     24272,
+     25616
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "275b5d748322aa34f2b4c35746e2f5988a25fd3806222f5c18efc542e1ece806",
+   "parts": [
+    [
+     "NA_LewisohnHall_6x4_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 37682,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/LewisohnHall/NA_LewisohnHall_6x4_LOD1.fbx": {
+  "sha256": "cbbe25e52cd7719e36aacb84898f9964989c0c0aeb75cc85b1abcddb3a5cd5c0",
+  "delta_bytes": 39760,
+  "points_before": 10819,
+  "points_after": 19731,
+  "affected_points": 3473,
+  "faces": 16932,
+  "new_point_ids": 8912,
+  "remapped_corners": 12034,
+  "cutoff_m2": 0.44,
+  "active_faces": 2261,
+  "normal_alerts": 503,
+  "native_loop_drift_degrees": {
+   "peak": 0.0177875,
+   "over_0p01": 38
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "d1003399dc74f1ea2fdcfa5517406275fa803a3bac23ba52156bde52d32d7ec7",
+  "native_loop_position_sha256": "1d01b0f08683a26fe22ad571ba88f06597666b78db323ff02bab4ec420458f8b",
+  "before": {
+   "risk": 503,
+   "sha256": "3b17edac1e5f23218fb89cb6a1c43a05392e03459764eac73e8d1646602df76f",
+   "parts": [
+    [
+     "NA_LewisohnHall_6x4_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 16932,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 391,
+    "area_m2": 927.988293,
+    "largest": [
+     16471,
+     16631,
+     8528,
+     8522,
+     16653,
+     16493,
+     16671,
+     16511,
+     16443,
+     16449,
+     16689,
+     16529
+    ]
+   },
+   "center": {
+    "count": 185,
+    "area_m2": 836.097905,
+    "largest": [
+     16471,
+     16631,
+     16493,
+     16653,
+     16511,
+     16671,
+     16689,
+     16529,
+     16535,
+     16695,
+     10504,
+     9991
+    ]
+   },
+   "full": {
+    "count": 17,
+    "area_m2": 781.290056,
+    "largest": [
+     16471,
+     16631,
+     11958,
+     14966,
+     6963,
+     7570,
+     15523,
+     12833,
+     4680,
+     13347,
+     13409,
+     5242
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 112,
+    "area_m2": 14.312369,
+    "largest": [
+     5888,
+     13957,
+     13772,
+     5699,
+     1031,
+     9476,
+     9135,
+     841,
+     9819,
+     9306,
+     1966,
+     9647
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "cbbe25e52cd7719e36aacb84898f9964989c0c0aeb75cc85b1abcddb3a5cd5c0",
+   "parts": [
+    [
+     "NA_LewisohnHall_6x4_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 16932,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5.fbx": {
+  "sha256": "3752a2db1050de06e68a17503d3636173ff710c1a6bbf527dbcd003948d23113",
+  "delta_bytes": 32624,
+  "points_before": 20818,
+  "points_after": 27592,
+  "affected_points": 2644,
+  "faces": 33676,
+  "new_point_ids": 6774,
+  "remapped_corners": 9358,
+  "cutoff_m2": 0.44,
+  "active_faces": 1496,
+  "normal_alerts": 360,
+  "native_loop_drift_degrees": {
+   "peak": 0.002118,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "ca3b3aab9d09fa640ce020e07768258cf27b716f373f0438366b128d7d4e1db8",
+  "native_loop_position_sha256": "395a6f3450a31db627dac3e06d0d8a538c18c31d7933ccb264d103cca1a1c055",
+  "before": {
+   "risk": 360,
+   "sha256": "6e78fee0073878625371cddd3a20595dfc78b403f53987ed365b01532c99473d",
+   "parts": [
+    [
+     "NA_MathematicsHall_7x5_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 33676,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 10,
+    "area_m2": 813.840026,
+    "largest": [
+     16649,
+     17,
+     4712,
+     16674,
+     44,
+     21342,
+     26442,
+     12020,
+     28650,
+     9812
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 813.840026,
+    "largest": [
+     16649,
+     17,
+     4712,
+     16674,
+     44,
+     21342,
+     26442,
+     12020,
+     28650,
+     9812
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 776.34006,
+    "largest": [
+     16649,
+     17
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 350,
+    "area_m2": 41.492292,
+    "largest": [
+     14410,
+     31040,
+     20288,
+     20630,
+     2974,
+     3316,
+     17984,
+     328,
+     670,
+     1696,
+     3658,
+     17300
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "3752a2db1050de06e68a17503d3636173ff710c1a6bbf527dbcd003948d23113",
+   "parts": [
+    [
+     "NA_MathematicsHall_7x5_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 33676,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD1.fbx": {
+  "sha256": "a30829ef1955cf6a6bd918dc3573eab9a17cc35d8f0c818365d18703d1609177",
+  "delta_bytes": 32128,
+  "points_before": 11674,
+  "points_after": 18448,
+  "affected_points": 2644,
+  "faces": 19498,
+  "new_point_ids": 6774,
+  "remapped_corners": 9358,
+  "cutoff_m2": 0.44,
+  "active_faces": 1496,
+  "normal_alerts": 360,
+  "native_loop_drift_degrees": {
+   "peak": 0.002118,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "dfc89de46ed4b18fd2243029f5aa3f04c36c9797571d0fcebcf935c273956b2d",
+  "native_loop_position_sha256": "c90eadcb9a274c89a7b72856a0a8fb445330e36175a60fc95e6e9993b60ead1c",
+  "before": {
+   "risk": 360,
+   "sha256": "30d9a5234edd30bd25ee71e9be4f331e2eaf65dbc0f6ff3462367e286e568b31",
+   "parts": [
+    [
+     "NA_MathematicsHall_7x5_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 19498,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 10,
+    "area_m2": 813.840026,
+    "largest": [
+     9551,
+     17,
+     2600,
+     9576,
+     44,
+     12132,
+     14958,
+     6524,
+     16056,
+     5426
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 813.840026,
+    "largest": [
+     9551,
+     17,
+     2600,
+     9576,
+     44,
+     12132,
+     14958,
+     6524,
+     16056,
+     5426
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 776.34006,
+    "largest": [
+     9551,
+     17
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 350,
+    "area_m2": 41.492292,
+    "largest": [
+     7768,
+     17300,
+     11714,
+     11930,
+     1750,
+     1966,
+     10256,
+     76,
+     292,
+     940,
+     2182,
+     9824
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "a30829ef1955cf6a6bd918dc3573eab9a17cc35d8f0c818365d18703d1609177",
+   "parts": [
+    [
+     "NA_MathematicsHall_7x5_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 19498,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4.fbx": {
+  "sha256": "6532852b998099d264b104835d05d919ea58fd5f71ba71f07d66b5ec9800e0b2",
+  "delta_bytes": 51280,
+  "points_before": 27192,
+  "points_after": 37015,
+  "affected_points": 3796,
+  "faces": 43254,
+  "new_point_ids": 9823,
+  "remapped_corners": 13852,
+  "cutoff_m2": 0.44,
+  "active_faces": 2552,
+  "normal_alerts": 493,
+  "native_loop_drift_degrees": {
+   "peak": 0.0020476,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "ae45a5fce9689561684fcd6625605d618e18b4b3ccb20455ad68ebf930d532b0",
+  "native_loop_position_sha256": "1ac85af0c04bcf6fcaf4cdcb734c4ce8b40fb8443ef727fda04faa4ef58cfff5",
+  "before": {
+   "risk": 493,
+   "sha256": "5e9e3b992131a616e6550cb71367cef7f0275f5e34baef1762ad63baeea0fcf3",
+   "parts": [
+    [
+     "NA_PhilosophyHall_6x4_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 43254,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 13,
+    "area_m2": 951.149959,
+    "largest": [
+     130,
+     131,
+     43245,
+     43233,
+     1902,
+     174,
+     175,
+     1903,
+     43232,
+     3630,
+     3631,
+     4375
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 868.689954,
+    "largest": [
+     130,
+     131,
+     1902,
+     174,
+     175,
+     1903,
+     3630,
+     3631,
+     4375,
+     4374
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 830.65005,
+    "largest": [
+     130,
+     131
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 480,
+    "area_m2": 55.455443,
+    "largest": [
+     32710,
+     32711,
+     31541,
+     31540,
+     32397,
+     32082,
+     32396,
+     32083,
+     10303,
+     8958,
+     10302,
+     14383
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "6532852b998099d264b104835d05d919ea58fd5f71ba71f07d66b5ec9800e0b2",
+   "parts": [
+    [
+     "NA_PhilosophyHall_6x4_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 43254,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_LOD1.fbx": {
+  "sha256": "400662c62287906cb0e399c48066384112a9150273d101911741224fc55ecb22",
+  "delta_bytes": 49584,
+  "points_before": 14784,
+  "points_after": 24479,
+  "affected_points": 3732,
+  "faces": 24282,
+  "new_point_ids": 9695,
+  "remapped_corners": 13692,
+  "cutoff_m2": 0.44,
+  "active_faces": 2456,
+  "normal_alerts": 493,
+  "native_loop_drift_degrees": {
+   "peak": 0.0020476,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "ae1020e9b6302a409ce3b0ca38e0ff083ad907612f959cdd78276acbc445d4c7",
+  "native_loop_position_sha256": "66ad28cf6677aaa0d652cfc0bcb4e124c21418874d51ecafb97a0b27d1f5ff78",
+  "before": {
+   "risk": 493,
+   "sha256": "ffaac696975d53d7a22012cf86dec2180418a6d643af505aa9063b41803f9f17",
+   "parts": [
+    [
+     "NA_PhilosophyHall_6x4_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 24282,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 13,
+    "area_m2": 951.149959,
+    "largest": [
+     34,
+     35,
+     24273,
+     24261,
+     114,
+     78,
+     79,
+     115,
+     24260,
+     150,
+     151,
+     187
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 868.689954,
+    "largest": [
+     34,
+     35,
+     114,
+     78,
+     79,
+     115,
+     150,
+     151,
+     187,
+     186
+    ]
+   },
+   "full": {
+    "count": 2,
+    "area_m2": 830.65005,
+    "largest": [
+     34,
+     35
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 480,
+    "area_m2": 55.455443,
+    "largest": [
+     16546,
+     16547,
+     15653,
+     15652,
+     16305,
+     16062,
+     16304,
+     16063,
+     1771,
+     894,
+     1770,
+     4411
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "400662c62287906cb0e399c48066384112a9150273d101911741224fc55ecb22",
+   "parts": [
+    [
+     "NA_PhilosophyHall_6x4_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 24282,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3.fbx": {
+  "sha256": "2dc439463e949553781c873ec6b54e924bc3430552515198d381881a87d649cd",
+  "delta_bytes": 99856,
+  "points_before": 51676,
+  "points_after": 71933,
+  "affected_points": 8079,
+  "faces": 82336,
+  "new_point_ids": 20257,
+  "remapped_corners": 28485,
+  "cutoff_m2": 0.44,
+  "active_faces": 4485,
+  "normal_alerts": 1100,
+  "native_loop_drift_degrees": {
+   "peak": 0.0037077,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "1dda8d10c29ecc4a6878d5b67939ad9a6a8d90f8d36714681ed68da2020dd4d0",
+  "native_loop_position_sha256": "54a55da0dc319299c654be8e8c0ae996c1a5a578c367b14d23ccbc5601adf8a9",
+  "before": {
+   "risk": 1100,
+   "sha256": "57a05ab3775b019b0a1a6feca66515906d31d0f814ab3b95504df7637a2de98c",
+   "parts": [
+    [
+     "NA_PupinHall_8x3_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 82336,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 18,
+    "area_m2": 1007.755478,
+    "largest": [
+     77,
+     41166,
+     179,
+     281,
+     41370,
+     41398,
+     309,
+     633,
+     741,
+     41830,
+     1011,
+     1125
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 946.985368,
+    "largest": [
+     77,
+     41166,
+     179,
+     309,
+     41398,
+     633,
+     1011,
+     40724,
+     81883,
+     1221
+    ]
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 1082,
+    "area_m2": 117.563663,
+    "largest": [
+     81875,
+     40714,
+     9040,
+     7170,
+     21356,
+     48067,
+     62649,
+     62583,
+     21422,
+     21488,
+     48001,
+     19618
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "2dc439463e949553781c873ec6b54e924bc3430552515198d381881a87d649cd",
+   "parts": [
+    [
+     "NA_PupinHall_8x3_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 82336,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD1.fbx": {
+  "sha256": "a435b556488295aa30aceb76df6ab09151c1cd35a1e359706a9fbd7c9fe31448",
+  "delta_bytes": 96672,
+  "points_before": 33372,
+  "points_after": 53149,
+  "affected_points": 7839,
+  "faces": 54880,
+  "new_point_ids": 19777,
+  "remapped_corners": 27885,
+  "cutoff_m2": 0.44,
+  "active_faces": 4325,
+  "normal_alerts": 1100,
+  "native_loop_drift_degrees": {
+   "peak": 0.0037077,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "9eb290ed4c49dfd0b84655b94e2daeb24996a495b766437f31be9f60404fbc83",
+  "native_loop_position_sha256": "ba9fe6b10bef2de6500da96d092f88e536fd31e9a225413b192fe6e244406b21",
+  "before": {
+   "risk": 1100,
+   "sha256": "dd2458439007ed47356047033f8d08acb0a7140cc54a1b8ce2ba42b478308a6a",
+   "parts": [
+    [
+     "NA_PupinHall_8x3_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 54880,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 18,
+    "area_m2": 1007.755478,
+    "largest": [
+     17,
+     27378,
+     59,
+     101,
+     27462,
+     27490,
+     129,
+     147,
+     165,
+     27526,
+     201,
+     237
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 946.985368,
+    "largest": [
+     17,
+     27378,
+     59,
+     129,
+     27490,
+     147,
+     201,
+     26996,
+     54427,
+     255
+    ]
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 1082,
+    "area_m2": 117.563663,
+    "largest": [
+     54419,
+     26986,
+     5674,
+     4416,
+     13976,
+     31681,
+     41493,
+     41451,
+     14018,
+     14060,
+     31639,
+     12802
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "a435b556488295aa30aceb76df6ab09151c1cd35a1e359706a9fbd7c9fe31448",
+   "parts": [
+    [
+     "NA_PupinHall_8x3_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 54880,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/SchermerhornHall/NA_SchermerhornHall_8x6.fbx": {
+  "sha256": "b450d67a1e5cfc740e56616addc112545df11fc9b28885cc7bb1922530f2954b",
+  "delta_bytes": 55024,
+  "points_before": 30229,
+  "points_after": 41101,
+  "affected_points": 4345,
+  "faces": 48424,
+  "new_point_ids": 10872,
+  "remapped_corners": 15466,
+  "cutoff_m2": 0.44,
+  "active_faces": 3208,
+  "normal_alerts": 561,
+  "native_loop_drift_degrees": {
+   "peak": 0.0036825,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "05712850bf0ff800682d427faf049a001c703fad36ca7eea8b29cee23e406c9c",
+  "native_loop_position_sha256": "414cefcbdbb1612598ef9bb5675a56fb050a045cfad805c83f637d9c815525b9",
+  "before": {
+   "risk": 561,
+   "sha256": "32a9fd80846aa993c1001c1faa8a44c36f15c6744d267fddbfed9ada736cbfed",
+   "parts": [
+    [
+     "NA_SchermerhornHall_8x6_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 48424,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 37,
+    "area_m2": 2179.614363,
+    "largest": [
+     154,
+     24026,
+     243,
+     24113,
+     23936,
+     62,
+     23939,
+     65,
+     23665,
+     23431,
+     47161,
+     47619
+    ]
+   },
+   "center": {
+    "count": 30,
+    "area_m2": 1600.639869,
+    "largest": [
+     154,
+     24026,
+     243,
+     24113,
+     23939,
+     65,
+     18544,
+     42498,
+     46194,
+     22240,
+     36594,
+     34632
+    ]
+   },
+   "full": {
+    "count": 6,
+    "area_m2": 1518.320076,
+    "largest": [
+     154,
+     24026,
+     243,
+     24113,
+     23939,
+     65
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 524,
+    "area_m2": 57.900945,
+    "largest": [
+     4704,
+     5100,
+     3846,
+     5892,
+     41492,
+     39050,
+     38258,
+     14304,
+     27404,
+     2658,
+     17538,
+     17934
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "b450d67a1e5cfc740e56616addc112545df11fc9b28885cc7bb1922530f2954b",
+   "parts": [
+    [
+     "NA_SchermerhornHall_8x6_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 48424,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/SchermerhornHall/NA_SchermerhornHall_8x6_LOD1.fbx": {
+  "sha256": "4bfc95bfcdab046c8de3c87a8d1635ae77a2baba0a894218d3fe6757d9363a84",
+  "delta_bytes": 51456,
+  "points_before": 16255,
+  "points_after": 26743,
+  "affected_points": 4153,
+  "faces": 26714,
+  "new_point_ids": 10488,
+  "remapped_corners": 14986,
+  "cutoff_m2": 0.44,
+  "active_faces": 2984,
+  "normal_alerts": 561,
+  "native_loop_drift_degrees": {
+   "peak": 0.0036825,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "efa7de0278e7b009680c3c27d0de117f8d0771186a79ecb269957606e84aaaee",
+  "native_loop_position_sha256": "dc1b9af370a280d89d5b1872f56d176f8e88aa0367dd05ac91d520ed1929c5fb",
+  "before": {
+   "risk": 561,
+   "sha256": "420ba9d53079f1e544eb17fddb1a72f80d98b27a775c8245ab0d22e879690e3e",
+   "parts": [
+    [
+     "NA_SchermerhornHall_8x6_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 26714,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 37,
+    "area_m2": 2179.614363,
+    "largest": [
+     58,
+     13106,
+     99,
+     13145,
+     13064,
+     14,
+     13067,
+     17,
+     12841,
+     12607,
+     25513,
+     25971
+    ]
+   },
+   "center": {
+    "count": 30,
+    "area_m2": 1600.639869,
+    "largest": [
+     58,
+     13106,
+     99,
+     13145,
+     13067,
+     17,
+     9982,
+     23112,
+     25194,
+     12064,
+     20184,
+     19038
+    ]
+   },
+   "full": {
+    "count": 6,
+    "area_m2": 1518.320076,
+    "largest": [
+     58,
+     13106,
+     99,
+     13145,
+     13067,
+     17
+    ]
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 524,
+    "area_m2": 57.900945,
+    "largest": [
+     2874,
+     3132,
+     2598,
+     3648,
+     22694,
+     21386,
+     20870,
+     7740,
+     15470,
+     1824,
+     9564,
+     9822
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "4bfc95bfcdab046c8de3c87a8d1635ae77a2baba0a894218d3fe6757d9363a84",
+   "parts": [
+    [
+     "NA_SchermerhornHall_8x6_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 26714,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6.fbx": {
+  "sha256": "903761772351d0c151fb42a11eb3b556f365cfd68e7349ec1d88b8a04b99f34c",
+  "delta_bytes": 144592,
+  "points_before": 12518,
+  "points_after": 54337,
+  "affected_points": 12201,
+  "faces": 22201,
+  "new_point_ids": 41819,
+  "remapped_corners": 44854,
+  "cutoff_m2": 0.0,
+  "active_faces": 22201,
+  "normal_alerts": 6,
+  "native_loop_drift_degrees": {
+   "peak": 0.0259273,
+   "over_0p01": 96
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "f4a38ad670c11fbe843aeb87248abb77d55714769d73450294c0c8618856b42b",
+  "native_loop_position_sha256": "edbfab5750f5ad219b522d97ff563291f7b2f2e06b594c0f5753e9922b3f5c88",
+  "before": {
+   "risk": 6,
+   "sha256": "4f6fcd0fe256371e19b3ae7d1ef684852f0720c3cb732601372a33cc8e138584",
+   "parts": [
+    [
+     "NA_StPaulsChapelTrial_4x6_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 22201,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 6,
+    "area_m2": 101.61002,
+    "largest": [
+     8127,
+     18175,
+     8451,
+     18388,
+     8526,
+     18463
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "903761772351d0c151fb42a11eb3b556f365cfd68e7349ec1d88b8a04b99f34c",
+   "parts": [
+    [
+     "NA_StPaulsChapelTrial_4x6_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 22201,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD1.fbx": {
+  "sha256": "05fbc7b7f8d00b7f752daba19fb377687d1076a141475bbafee24509da008f8f",
+  "delta_bytes": 104448,
+  "points_before": 8454,
+  "points_after": 38773,
+  "affected_points": 8137,
+  "faces": 15337,
+  "new_point_ids": 30319,
+  "remapped_corners": 31789,
+  "cutoff_m2": 0.0,
+  "active_faces": 15337,
+  "normal_alerts": 6,
+  "native_loop_drift_degrees": {
+   "peak": 0.0259273,
+   "over_0p01": 135
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "7ca7e10b699ada77b6651bf4b1b3cd80511952e76b8e98d0d72c2570104cc326",
+  "native_loop_position_sha256": "5b492b35331eafb7f6a0eb01df3bb0f6bae8fd66b160f45cdc1b3b441008be8f",
+  "before": {
+   "risk": 6,
+   "sha256": "a427502a171dc93eaef7310b396af4394a2efd65a82f036a9cf47332cd0a071f",
+   "parts": [
+    [
+     "NA_StPaulsChapelTrial_4x6_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 15337,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 6,
+    "area_m2": 101.61002,
+    "largest": [
+     5415,
+     12683,
+     5722,
+     12879,
+     5767,
+     12936
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "05fbc7b7f8d00b7f752daba19fb377687d1076a141475bbafee24509da008f8f",
+   "parts": [
+    [
+     "NA_StPaulsChapelTrial_4x6_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 15337,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ }
+}
