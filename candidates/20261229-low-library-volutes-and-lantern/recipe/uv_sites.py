@@ -1,0 +1,25 @@
+import numpy as np,json,sys
+from pathlib import Path as P
+from sample_uv import mask,survey
+from uv_study import footprint,ROLES
+from fbx_helpers import *
+from PIL import Image
+def read(p):return json.loads(p.read_text())
+def gather(d,k):
+    e=read(d/'index.json')[k]
+    folder=d/'staged'/k;stem=e['base'];g=[]
+    for suf in ('','_LOD1'):
+        f=folder/(stem+suf+'.fbx');t,v=parse_fbx.parse(str(f));b=node(t,'Objects/Geometry')
+        q=map_uv(b)
+        g.append((f,t,v,b,q))
+    u=np.concatenate([s[4]for s in g])
+    S=Image.open(folder/(stem+'_BaseColor.png')).width
+    shared=read(folder/'settings.json')['sharedAssets'];assert all(shared[stem+'_LOD1_'+r+'.png']==stem+'_'+r+'.png'for r in ROLES)
+    return folder,stem,g,u,S
+def free(alluv,S,pad):
+    return footprint(np.r_[alluv.astype('f4').astype('f8'),alluv.astype('f2').astype('f8')],S,4,pad)
+def available(m,d):
+    h=d//4
+    p=np.pad(m.cumsum(0).cumsum(1),((1,0),(1,0)))
+    y,x=np.where((p[h:,h:]-p[h:,:-h]-p[:-h,h:]+p[:-h,:-h])==0)
+    return np.c_[x,y]

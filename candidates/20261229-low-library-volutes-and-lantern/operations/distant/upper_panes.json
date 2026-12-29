@@ -1,0 +1,23 @@
+{
+ "before": 210,
+ "after": 240,
+ "removed": 210,
+ "added": 240,
+ "before_topology": {
+  "open_edges": 348,
+  "multiple_owners": 0,
+  "wrong_pair": 0,
+  "repeated_triangles": 0,
+  "collapsed_edges": 0
+ },
+ "after_topology": {
+  "open_edges": 408,
+  "multiple_owners": 0,
+  "wrong_pair": 0,
+  "repeated_triangles": 0,
+  "collapsed_edges": 0
+ },
+ "before_sha": "123c000475e7bfccd36c8d5a1d6120266ad514302b91d466a72204aaec14f9f2",
+ "after_sha": "eca0d8adbd06676d459e7a5438aef8c9abdbd51feb11064bfada903eaef8cbe6",
+ "delta_bytes": 2160
+}

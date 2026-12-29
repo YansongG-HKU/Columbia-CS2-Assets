@@ -1,0 +1,2468 @@
+{
+ "before": [
+  {
+   "base_m2": 8320.0,
+   "common": {
+    "n": 888800,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": -9.462237358093262e-06,
+    "high": 9.47713851928711e-06,
+    "p05_p50_p95_m": [
+     -8.5e-06,
+     0.0,
+     8.5e-06
+    ]
+   },
+   "panes": {
+    "points": 91350,
+    "no_wall": 0,
+    "more_than_25mm": 85445,
+    "too_close": 3121,
+    "min_max_mm": [
+     0.0,
+     30.00279
+    ],
+    "back": 6340,
+    "frame_under_7mm": 2147,
+    "cooriented_forward": 10196,
+    "other_face_in_front_20mm": 2155,
+    "other_face_in_front_300mm": 11621,
+    "edges": {
+     "probe_edges": 1274,
+     "return_edges": 519,
+     "both_perimeter": 988,
+     "interior": 286,
+     "interior_over_1mm": 198,
+     "deep": 198,
+     "worst": 1.149999618530298
+    }
+   },
+   "grass": {
+    "points": 4104,
+    "no_wall": 0,
+    "more_than_25mm": 0,
+    "too_close": 0,
+    "min_max_mm": [
+     1.99766,
+     2.00278
+    ],
+    "back": 0,
+    "frame_under_7mm": 0,
+    "cooriented_forward": 0,
+    "other_face_in_front_20mm": 0,
+    "other_face_in_front_300mm": 0,
+    "edges": {
+     "probe_edges": 0,
+     "return_edges": 0,
+     "both_perimeter": 0,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 0.0
+    }
+   },
+   "column_deck": {
+    "n": 13527,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 6.06000391960144,
+    "high": 6.060004515647888,
+    "p05_p50_p95_m": [
+     6.0600039,
+     6.0600042,
+     6.0600045
+    ]
+   },
+   "landing": {
+    "n": 43747,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 2.4000065326690674,
+    "high": 2.400007486343384,
+    "p05_p50_p95_m": [
+     2.4000068,
+     2.400007,
+     2.4000075
+    ]
+   },
+   "crown": {
+    "n": 2703,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 43.478654861450195,
+    "high": 43.56999969482422,
+    "p05_p50_p95_m": [
+     43.4909597,
+     43.5259933,
+     43.5699997
+    ]
+   },
+   "faces": {
+    "binary": {
+     "disconnected": 94,
+     "topology": {
+      "open_edges": 1257,
+      "multiple_owners": 588,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 8260,
+     "same_m2": 91168.02698936236,
+     "opposite": 13527,
+     "opposite_m2": 57793.696353900385
+    },
+    "native": {
+     "disconnected": 94,
+     "topology": {
+      "open_edges": 1257,
+      "multiple_owners": 588,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 8239,
+     "same_m2": 91167.94638596635,
+     "opposite": 13151,
+     "opposite_m2": 57786.76840254786
+    }
+   }
+  },
+  {
+   "base_m2": 8320.0,
+   "common": {
+    "n": 888800,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": -9.462237358093262e-06,
+    "high": 9.47713851928711e-06,
+    "p05_p50_p95_m": [
+     -8.5e-06,
+     0.0,
+     8.5e-06
+    ]
+   },
+   "panes": {
+    "points": 91350,
+    "no_wall": 0,
+    "more_than_25mm": 86623,
+    "too_close": 1943,
+    "min_max_mm": [
+     0.0,
+     30.00279
+    ],
+    "back": 5162,
+    "frame_under_7mm": 1161,
+    "cooriented_forward": 9823,
+    "other_face_in_front_20mm": 1169,
+    "other_face_in_front_300mm": 10262,
+    "edges": {
+     "probe_edges": 1028,
+     "return_edges": 424,
+     "both_perimeter": 835,
+     "interior": 193,
+     "interior_over_1mm": 154,
+     "deep": 154,
+     "worst": 0.5900338619773062
+    }
+   },
+   "grass": {
+    "points": 4104,
+    "no_wall": 0,
+    "more_than_25mm": 0,
+    "too_close": 0,
+    "min_max_mm": [
+     1.99766,
+     2.00278
+    ],
+    "back": 0,
+    "frame_under_7mm": 0,
+    "cooriented_forward": 0,
+    "other_face_in_front_20mm": 0,
+    "other_face_in_front_300mm": 0,
+    "edges": {
+     "probe_edges": 0,
+     "return_edges": 0,
+     "both_perimeter": 0,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 0.0
+    }
+   },
+   "column_deck": {
+    "n": 13527,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 6.06000391960144,
+    "high": 6.060004515647888,
+    "p05_p50_p95_m": [
+     6.0600039,
+     6.0600042,
+     6.0600045
+    ]
+   },
+   "landing": {
+    "n": 43747,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 2.4000065326690674,
+    "high": 2.400007486343384,
+    "p05_p50_p95_m": [
+     2.4000068,
+     2.400007,
+     2.4000075
+    ]
+   },
+   "crown": {
+    "n": 2703,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 43.478654861450195,
+    "high": 43.56999969482422,
+    "p05_p50_p95_m": [
+     43.4909597,
+     43.5259933,
+     43.5699997
+    ]
+   },
+   "faces": {
+    "binary": {
+     "disconnected": 40,
+     "topology": {
+      "open_edges": 1020,
+      "multiple_owners": 588,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 6922,
+     "same_m2": 91145.1881604845,
+     "opposite": 9707,
+     "opposite_m2": 57752.84999642146
+    },
+    "native": {
+     "disconnected": 40,
+     "topology": {
+      "open_edges": 1020,
+      "multiple_owners": 588,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 6901,
+     "same_m2": 91145.10755819095,
+     "opposite": 9498,
+     "opposite_m2": 57746.33997656083
+    }
+   }
+  },
+  {
+   "base_m2": 8320.0,
+   "common": {
+    "n": 888800,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": -6.4820051193237305e-06,
+    "high": 6.496906280517578e-06,
+    "p05_p50_p95_m": [
+     -5.8e-06,
+     0.0,
+     5.8e-06
+    ]
+   },
+   "panes": {
+    "points": 91350,
+    "no_wall": 0,
+    "more_than_25mm": 0,
+    "too_close": 0,
+    "min_max_mm": [
+     17.99031,
+     18.00795
+    ],
+    "back": 0,
+    "frame_under_7mm": 0,
+    "cooriented_forward": 0,
+    "other_face_in_front_20mm": 0,
+    "other_face_in_front_300mm": 0,
+    "edges": {
+     "probe_edges": 0,
+     "return_edges": 0,
+     "both_perimeter": 0,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 0.0
+    }
+   },
+   "grass": {
+    "points": 4104,
+    "no_wall": 0,
+    "more_than_25mm": 0,
+    "too_close": 0,
+    "min_max_mm": [
+     1.99959,
+     2.0
+    ],
+    "back": 0,
+    "frame_under_7mm": 0,
+    "cooriented_forward": 0,
+    "other_face_in_front_20mm": 0,
+    "other_face_in_front_300mm": 0,
+    "edges": {
+     "probe_edges": 0,
+     "return_edges": 0,
+     "both_perimeter": 0,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 0.0
+    }
+   },
+   "column_deck": {
+    "n": 13527,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 6.060008807182312,
+    "high": 6.060011191368103,
+    "p05_p50_p95_m": [
+     6.0600088,
+     6.06001,
+     6.0600112
+    ]
+   },
+   "landing": {
+    "n": 43747,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 2.4000043869018555,
+    "high": 2.4000051021575928,
+    "p05_p50_p95_m": [
+     2.4000046,
+     2.4000049,
+     2.4000049
+    ]
+   },
+   "crown": {
+    "n": 2703,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 43.52545928955078,
+    "high": 43.569997787475586,
+    "p05_p50_p95_m": [
+     43.5332014,
+     43.5457954,
+     43.5623474
+    ]
+   },
+   "faces": {
+    "binary": {
+     "disconnected": 0,
+     "topology": {
+      "open_edges": 157,
+      "multiple_owners": 0,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 0,
+     "same_m2": 0,
+     "opposite": 3,
+     "opposite_m2": 2.3790209273119762
+    },
+    "native": {
+     "disconnected": 0,
+     "topology": {
+      "open_edges": 157,
+      "multiple_owners": 0,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 0,
+     "same_m2": 0,
+     "opposite": 3,
+     "opposite_m2": 2.3790195807106023
+    }
+   }
+  }
+ ],
+ "before_stair": {
+  "lower": {
+   "column_base_samples": 0,
+   "tread_only": {
+    "max_abs_mm": 147.97306,
+    "mean_abs_mm": 58.12921,
+    "rms_mm": 71.91842,
+    "signed_mean_mm": 56.40149
+   },
+   "base_only": null,
+   "xy": [
+    -48.95,
+    48.95,
+    -38.272,
+    -31.89
+   ],
+   "points": 289419,
+   "medium_z_m": [
+    0.03,
+    0.15,
+    0.3,
+    0.45,
+    0.6,
+    0.75,
+    0.9,
+    1.05,
+    1.2,
+    1.35,
+    1.5,
+    1.65,
+    1.8,
+    1.95,
+    2.1,
+    2.25,
+    2.4
+   ],
+   "near_mid": {
+    "max_abs_mm": 0.0,
+    "mean_abs_mm": 0.0,
+    "rms_mm": 0.0,
+    "signed_mean_mm": 0.0
+   },
+   "mid_far": {
+    "max_abs_mm": 147.97306,
+    "mean_abs_mm": 58.12921,
+    "rms_mm": 71.91842,
+    "signed_mean_mm": 56.40149
+   }
+  },
+  "upper": {
+   "column_base_samples": 220,
+   "tread_only": {
+    "max_abs_mm": 166.17346,
+    "mean_abs_mm": 79.89403,
+    "rms_mm": 94.02451,
+    "signed_mean_mm": 79.89215
+   },
+   "base_only": {
+    "max_abs_mm": 199.35334,
+    "mean_abs_mm": 196.79899,
+    "rms_mm": 196.80562,
+    "signed_mean_mm": 196.79899
+   },
+   "xy": [
+    -12.94,
+    12.94,
+    -28.41,
+    -20.28
+   ],
+   "points": 289419,
+   "medium_z_m": [
+    2.4,
+    2.5664,
+    2.7328,
+    2.8992,
+    3.0656,
+    3.232,
+    3.3984,
+    3.5648,
+    3.7312,
+    3.8976,
+    4.064,
+    4.2304,
+    4.3968,
+    4.5632,
+    4.7296,
+    4.896,
+    5.0624,
+    5.2288,
+    5.3952,
+    5.5616,
+    5.728,
+    5.8944,
+    6.0608,
+    6.24
+   ],
+   "near_mid": {
+    "max_abs_mm": 0.0,
+    "mean_abs_mm": 0.0,
+    "rms_mm": 0.0,
+    "signed_mean_mm": 0.0
+   },
+   "mid_far": {
+    "max_abs_mm": 199.35334,
+    "mean_abs_mm": 79.9829,
+    "rms_mm": 94.14527,
+    "signed_mean_mm": 79.98102
+   }
+  }
+ },
+ "after": [
+  {
+   "base_m2": 8320.0,
+   "common": {
+    "n": 888800,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": -6.452202796936035e-06,
+    "high": 6.496906280517578e-06,
+    "p05_p50_p95_m": [
+     -5.8e-06,
+     0.0,
+     5.8e-06
+    ]
+   },
+   "panes": {
+    "points": 104400,
+    "no_wall": 0,
+    "more_than_25mm": 0,
+    "too_close": 0,
+    "min_max_mm": [
+     10.30995,
+     12.00193
+    ],
+    "back": 0,
+    "frame_under_7mm": 0,
+    "cooriented_forward": 0,
+    "other_face_in_front_20mm": 6496,
+    "other_face_in_front_300mm": 6496,
+    "edges": {
+     "probe_edges": 178,
+     "return_edges": 0,
+     "both_perimeter": 178,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 2.873457839465409e-06
+    }
+   },
+   "grass": {
+    "points": 4104,
+    "no_wall": 0,
+    "more_than_25mm": 0,
+    "too_close": 0,
+    "min_max_mm": [
+     1.99974,
+     1.99997
+    ],
+    "back": 0,
+    "frame_under_7mm": 0,
+    "cooriented_forward": 0,
+    "other_face_in_front_20mm": 0,
+    "other_face_in_front_300mm": 0,
+    "edges": {
+     "probe_edges": 0,
+     "return_edges": 0,
+     "both_perimeter": 0,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 0.0
+    }
+   },
+   "column_deck": {
+    "n": 13527,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 6.060002608299255,
+    "high": 6.060003204345703,
+    "p05_p50_p95_m": [
+     6.0600026,
+     6.0600028,
+     6.0600031
+    ]
+   },
+   "landing": {
+    "n": 43747,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 2.4000046253204346,
+    "high": 2.4000051021575928,
+    "p05_p50_p95_m": [
+     2.4000046,
+     2.4000049,
+     2.4000051
+    ]
+   },
+   "crown": {
+    "n": 2703,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 43.478654861450195,
+    "high": 43.56999969482422,
+    "p05_p50_p95_m": [
+     43.4909597,
+     43.5259933,
+     43.5699997
+    ]
+   },
+   "faces": {
+    "binary": {
+     "disconnected": 0,
+     "topology": {
+      "open_edges": 10172,
+      "multiple_owners": 444,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 0,
+     "same_m2": 0,
+     "opposite": 7068,
+     "opposite_m2": 2689.506630841709
+    },
+    "native": {
+     "disconnected": 0,
+     "topology": {
+      "open_edges": 10172,
+      "multiple_owners": 444,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 0,
+     "same_m2": 0,
+     "opposite": 6734,
+     "opposite_m2": 2683.6934588585614
+    }
+   },
+   "exact_visibility": [
+    {
+     "width": 546,
+     "views": 102,
+     "hits": 11594221,
+     "reversed": 0,
+     "exact_back_hits": 0,
+     "observations": []
+    },
+    {
+     "width": 765,
+     "views": 133,
+     "hits": 29187818,
+     "reversed": 8,
+     "exact_back_hits": 0,
+     "observations": [
+      {
+       "x": 591,
+       "y": 367,
+       "azimuth_deg": 94.73684210526315,
+       "elevation_deg": 6.0,
+       "face": 8780,
+       "z": 20.13349151611328,
+       "dot": -0.10452848502386397,
+       "exact": [
+        {
+         "face": 7408,
+         "depth": 25.873562338666968,
+         "side": "front",
+         "min_bary": 3.0737078252261664e-07
+        },
+        {
+         "face": 8780,
+         "depth": 20.13349406279513,
+         "side": "back",
+         "min_bary": 0.10759178017647088
+        },
+        {
+         "face": 15,
+         "depth": 19.920732806465416,
+         "side": "front",
+         "min_bary": 0.21757071754604515
+        }
+       ]
+      },
+      {
+       "x": 216,
+       "y": 400,
+       "azimuth_deg": 189.4736842105263,
+       "elevation_deg": 6.0,
+       "face": 8842,
+       "z": 22.541982650756836,
+       "dot": -0.10452846326765347,
+       "exact": [
+        {
+         "face": 3823,
+         "depth": 22.54199754291122,
+         "side": "front",
+         "min_bary": 4.063637588369584e-06
+        },
+        {
+         "face": 8842,
+         "depth": 22.5419878239374,
+         "side": "back",
+         "min_bary": 1.3619848404090114e-05
+        },
+        {
+         "face": 3756,
+         "depth": 22.440055981355187,
+         "side": "front",
+         "min_bary": 0.01183862310984249
+        }
+       ]
+      },
+      {
+       "x": 173,
+       "y": 367,
+       "azimuth_deg": 265.2631578947368,
+       "elevation_deg": 6.0,
+       "face": 8777,
+       "z": 20.13349151611328,
+       "dot": -0.10452848502386397,
+       "exact": [
+        {
+         "face": 7405,
+         "depth": 25.873562338666908,
+         "side": "front",
+         "min_bary": 3.073707936097057e-07
+        },
+        {
+         "face": 8777,
+         "depth": 20.13349406279514,
+         "side": "back",
+         "min_bary": 0.20984347942424042
+        },
+        {
+         "face": 1871,
+         "depth": 19.92073280646543,
+         "side": "front",
+         "min_bary": 0.22222861076024045
+        }
+       ]
+      },
+      {
+       "x": 742,
+       "y": 457,
+       "azimuth_deg": 94.73684210526315,
+       "elevation_deg": 32.0,
+       "face": 8708,
+       "z": -21.341083526611328,
+       "dot": -0.5299192756427382,
+       "exact": []
+      },
+      {
+       "x": 22,
+       "y": 457,
+       "azimuth_deg": 265.2631578947368,
+       "elevation_deg": 32.0,
+       "face": 8708,
+       "z": -21.341083526611328,
+       "dot": -0.5299192756427382,
+       "exact": []
+      },
+      {
+       "x": 736,
+       "y": 593,
+       "azimuth_deg": 94.73684210526315,
+       "elevation_deg": 54.0,
+       "face": 8708,
+       "z": -19.26976776123047,
+       "dot": -0.809017002282931,
+       "exact": []
+      },
+      {
+       "x": 27,
+       "y": 368,
+       "azimuth_deg": 208.42105263157893,
+       "elevation_deg": 54.0,
+       "face": 8792,
+       "z": 5.623754501342773,
+       "dot": -0.8090170791948366,
+       "exact": [
+        {
+         "face": 1935,
+         "depth": 5.80916345528678,
+         "side": "front",
+         "min_bary": 1.4901025381245355e-06
+        },
+        {
+         "face": 8792,
+         "depth": 5.6237534365005235,
+         "side": "back",
+         "min_bary": 0.08644859283971507
+        },
+        {
+         "face": 27227,
+         "depth": 5.074355969122813,
+         "side": "front",
+         "min_bary": 0.1986734330020345
+        }
+       ]
+      },
+      {
+       "x": 28,
+       "y": 593,
+       "azimuth_deg": 265.2631578947368,
+       "elevation_deg": 54.0,
+       "face": 8708,
+       "z": -19.26976776123047,
+       "dot": -0.809017002282931,
+       "exact": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "base_m2": 8320.0,
+   "common": {
+    "n": 888800,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": -6.452202796936035e-06,
+    "high": 6.496906280517578e-06,
+    "p05_p50_p95_m": [
+     -5.8e-06,
+     0.0,
+     5.8e-06
+    ]
+   },
+   "panes": {
+    "points": 104400,
+    "no_wall": 0,
+    "more_than_25mm": 0,
+    "too_close": 0,
+    "min_max_mm": [
+     10.30995,
+     12.00193
+    ],
+    "back": 0,
+    "frame_under_7mm": 0,
+    "cooriented_forward": 0,
+    "other_face_in_front_20mm": 4551,
+    "other_face_in_front_300mm": 4551,
+    "edges": {
+     "probe_edges": 178,
+     "return_edges": 0,
+     "both_perimeter": 178,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 2.873457839465409e-06
+    }
+   },
+   "grass": {
+    "points": 4104,
+    "no_wall": 0,
+    "more_than_25mm": 0,
+    "too_close": 0,
+    "min_max_mm": [
+     1.99974,
+     1.99997
+    ],
+    "back": 0,
+    "frame_under_7mm": 0,
+    "cooriented_forward": 0,
+    "other_face_in_front_20mm": 0,
+    "other_face_in_front_300mm": 0,
+    "edges": {
+     "probe_edges": 0,
+     "return_edges": 0,
+     "both_perimeter": 0,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 0.0
+    }
+   },
+   "column_deck": {
+    "n": 13527,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 6.060002608299255,
+    "high": 6.060003204345703,
+    "p05_p50_p95_m": [
+     6.0600026,
+     6.0600028,
+     6.0600031
+    ]
+   },
+   "landing": {
+    "n": 43747,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 2.4000046253204346,
+    "high": 2.4000051021575928,
+    "p05_p50_p95_m": [
+     2.4000046,
+     2.4000049,
+     2.4000051
+    ]
+   },
+   "crown": {
+    "n": 2703,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 43.478654861450195,
+    "high": 43.56999969482422,
+    "p05_p50_p95_m": [
+     43.4909597,
+     43.5259933,
+     43.5699997
+    ]
+   },
+   "faces": {
+    "binary": {
+     "disconnected": 0,
+     "topology": {
+      "open_edges": 6066,
+      "multiple_owners": 444,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 0,
+     "same_m2": 0,
+     "opposite": 5072,
+     "opposite_m2": 2685.007462540521
+    },
+    "native": {
+     "disconnected": 0,
+     "topology": {
+      "open_edges": 6066,
+      "multiple_owners": 444,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 0,
+     "same_m2": 0,
+     "opposite": 4899,
+     "opposite_m2": 2679.6010210910636
+    }
+   },
+   "exact_visibility": [
+    {
+     "width": 546,
+     "views": 102,
+     "hits": 11592625,
+     "reversed": 0,
+     "exact_back_hits": 0,
+     "observations": []
+    },
+    {
+     "width": 765,
+     "views": 133,
+     "hits": 29183146,
+     "reversed": 8,
+     "exact_back_hits": 0,
+     "observations": [
+      {
+       "x": 591,
+       "y": 367,
+       "azimuth_deg": 94.73684210526315,
+       "elevation_deg": 6.0,
+       "face": 12350,
+       "z": 20.13349151611328,
+       "dot": -0.10452848502386397,
+       "exact": [
+        {
+         "face": 11660,
+         "depth": 25.873562338666968,
+         "side": "front",
+         "min_bary": 3.0737078252261664e-07
+        },
+        {
+         "face": 12350,
+         "depth": 20.13349406279513,
+         "side": "back",
+         "min_bary": 0.10759178017647088
+        },
+        {
+         "face": 6825,
+         "depth": 19.920732806465416,
+         "side": "front",
+         "min_bary": 0.21757071754604515
+        }
+       ]
+      },
+      {
+       "x": 216,
+       "y": 400,
+       "azimuth_deg": 189.4736842105263,
+       "elevation_deg": 6.0,
+       "face": 12412,
+       "z": 22.541982650756836,
+       "dot": -0.10452846326765347,
+       "exact": [
+        {
+         "face": 9256,
+         "depth": 22.54199754291122,
+         "side": "front",
+         "min_bary": 4.063637588369584e-06
+        },
+        {
+         "face": 12412,
+         "depth": 22.541987823937404,
+         "side": "back",
+         "min_bary": 1.3619848404033963e-05
+        },
+        {
+         "face": 9189,
+         "depth": 22.440055981355187,
+         "side": "front",
+         "min_bary": 0.01183862310984249
+        }
+       ]
+      },
+      {
+       "x": 173,
+       "y": 367,
+       "azimuth_deg": 265.2631578947368,
+       "elevation_deg": 6.0,
+       "face": 12347,
+       "z": 20.13349151611328,
+       "dot": -0.10452848502386397,
+       "exact": [
+        {
+         "face": 11657,
+         "depth": 25.873562338666908,
+         "side": "front",
+         "min_bary": 3.073707936097057e-07
+        },
+        {
+         "face": 12347,
+         "depth": 20.13349406279514,
+         "side": "back",
+         "min_bary": 0.20984347942424042
+        },
+        {
+         "face": 7991,
+         "depth": 19.92073280646543,
+         "side": "front",
+         "min_bary": 0.22222861076024045
+        }
+       ]
+      },
+      {
+       "x": 742,
+       "y": 457,
+       "azimuth_deg": 94.73684210526315,
+       "elevation_deg": 32.0,
+       "face": 12278,
+       "z": -21.341083526611328,
+       "dot": -0.5299192756427382,
+       "exact": []
+      },
+      {
+       "x": 22,
+       "y": 457,
+       "azimuth_deg": 265.2631578947368,
+       "elevation_deg": 32.0,
+       "face": 12278,
+       "z": -21.341083526611328,
+       "dot": -0.5299192756427382,
+       "exact": []
+      },
+      {
+       "x": 736,
+       "y": 593,
+       "azimuth_deg": 94.73684210526315,
+       "elevation_deg": 54.0,
+       "face": 12278,
+       "z": -19.26976776123047,
+       "dot": -0.809017002282931,
+       "exact": []
+      },
+      {
+       "x": 27,
+       "y": 368,
+       "azimuth_deg": 208.42105263157893,
+       "elevation_deg": 54.0,
+       "face": 12362,
+       "z": 5.623754501342773,
+       "dot": -0.8090170791948366,
+       "exact": [
+        {
+         "face": 8055,
+         "depth": 5.80916345528678,
+         "side": "front",
+         "min_bary": 1.4901025381245355e-06
+        },
+        {
+         "face": 12362,
+         "depth": 5.6237534365005235,
+         "side": "back",
+         "min_bary": 0.08644859283971507
+        },
+        {
+         "face": 11676,
+         "depth": 4.696702550570624,
+         "side": "front",
+         "min_bary": 0.09343901163706571
+        }
+       ]
+      },
+      {
+       "x": 28,
+       "y": 593,
+       "azimuth_deg": 265.2631578947368,
+       "elevation_deg": 54.0,
+       "face": 12278,
+       "z": -19.26976776123047,
+       "dot": -0.809017002282931,
+       "exact": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "base_m2": 8320.0,
+   "common": {
+    "n": 888800,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": -6.4820051193237305e-06,
+    "high": 6.496906280517578e-06,
+    "p05_p50_p95_m": [
+     -5.8e-06,
+     0.0,
+     5.8e-06
+    ]
+   },
+   "panes": {
+    "points": 104400,
+    "no_wall": 0,
+    "more_than_25mm": 0,
+    "too_close": 0,
+    "min_max_mm": [
+     17.99221,
+     18.00622
+    ],
+    "back": 0,
+    "frame_under_7mm": 0,
+    "cooriented_forward": 0,
+    "other_face_in_front_20mm": 0,
+    "other_face_in_front_300mm": 0,
+    "edges": {
+     "probe_edges": 0,
+     "return_edges": 0,
+     "both_perimeter": 0,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 0.0
+    }
+   },
+   "grass": {
+    "points": 4104,
+    "no_wall": 0,
+    "more_than_25mm": 0,
+    "too_close": 0,
+    "min_max_mm": [
+     1.99961,
+     2.0
+    ],
+    "back": 0,
+    "frame_under_7mm": 0,
+    "cooriented_forward": 0,
+    "other_face_in_front_20mm": 0,
+    "other_face_in_front_300mm": 0,
+    "edges": {
+     "probe_edges": 0,
+     "return_edges": 0,
+     "both_perimeter": 0,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 0.0
+    }
+   },
+   "column_deck": {
+    "n": 13527,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 6.060002369880676,
+    "high": 6.060003204345703,
+    "p05_p50_p95_m": [
+     6.0600024,
+     6.0600027,
+     6.0600032
+    ]
+   },
+   "landing": {
+    "n": 43747,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 2.4000043869018555,
+    "high": 2.400005340576172,
+    "p05_p50_p95_m": [
+     2.4000049,
+     2.4000051,
+     2.4000051
+    ]
+   },
+   "crown": {
+    "n": 2703,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": 43.52545928955078,
+    "high": 43.569997787475586,
+    "p05_p50_p95_m": [
+     43.5332014,
+     43.5457954,
+     43.5623474
+    ]
+   },
+   "faces": {
+    "binary": {
+     "disconnected": 0,
+     "topology": {
+      "open_edges": 190,
+      "multiple_owners": 0,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 0,
+     "same_m2": 0,
+     "opposite": 0,
+     "opposite_m2": 0
+    },
+    "native": {
+     "disconnected": 0,
+     "topology": {
+      "open_edges": 190,
+      "multiple_owners": 0,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "same": 0,
+     "same_m2": 0,
+     "opposite": 0,
+     "opposite_m2": 0
+    }
+   },
+   "exact_visibility": [
+    {
+     "width": 546,
+     "views": 102,
+     "hits": 11581848,
+     "reversed": 2,
+     "exact_back_hits": 0,
+     "observations": [
+      {
+       "x": 143,
+       "y": 308,
+       "azimuth_deg": 127.05882352941177,
+       "elevation_deg": 52.0,
+       "face": 356,
+       "z": 1.711694598197937,
+       "dot": -0.3392090669622078,
+       "exact": [
+        {
+         "face": 359,
+         "depth": 1.7116949014344414,
+         "side": "front",
+         "min_bary": 1.3593423692417275e-07
+        },
+        {
+         "face": 356,
+         "depth": 1.7116917581510993,
+         "side": "back",
+         "min_bary": 5.553679631731256e-07
+        },
+        {
+         "face": 316,
+         "depth": -3.948126189281691,
+         "side": "front",
+         "min_bary": 0.02753387818898556
+        }
+       ]
+      },
+      {
+       "x": 532,
+       "y": 283,
+       "azimuth_deg": 211.76470588235293,
+       "elevation_deg": 52.0,
+       "face": 340,
+       "z": -2.275566577911377,
+       "dot": -0.788010838886882,
+       "exact": [
+        {
+         "face": 300,
+         "depth": -2.2382899138342762,
+         "side": "front",
+         "min_bary": 0.0004048004347565401
+        },
+        {
+         "face": 340,
+         "depth": -2.275567220140419,
+         "side": "back",
+         "min_bary": 0.00011617042461227506
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 765,
+     "views": 133,
+     "hits": 29163544,
+     "reversed": 5,
+     "exact_back_hits": 0,
+     "observations": [
+      {
+       "x": 707,
+       "y": 214,
+       "azimuth_deg": 94.73684210526315,
+       "elevation_deg": 18.0,
+       "face": 340,
+       "z": 23.18143081665039,
+       "dot": -0.30901700717034686,
+       "exact": []
+      },
+      {
+       "x": 180,
+       "y": 135,
+       "azimuth_deg": 265.2631578947368,
+       "elevation_deg": 18.0,
+       "face": 340,
+       "z": 51.491485595703125,
+       "dot": -0.30901700717034686,
+       "exact": []
+      },
+      {
+       "x": 112,
+       "y": 131,
+       "azimuth_deg": 170.52631578947367,
+       "elevation_deg": 54.0,
+       "face": 340,
+       "z": 27.907350540161133,
+       "dot": -0.8090170888312386,
+       "exact": []
+      },
+      {
+       "x": 678,
+       "y": 439,
+       "azimuth_deg": 113.68421052631578,
+       "elevation_deg": 73.0,
+       "face": 340,
+       "z": -2.8536505699157715,
+       "dot": -0.9563047750971408,
+       "exact": [
+        {
+         "face": 327,
+         "depth": -2.8536232443105103,
+         "side": "front",
+         "min_bary": 1.1144211030468716e-05
+        },
+        {
+         "face": 340,
+         "depth": -2.8536512124951052,
+         "side": "back",
+         "min_bary": 4.105882459026766e-08
+        }
+       ]
+      },
+      {
+       "x": 293,
+       "y": 33,
+       "azimuth_deg": 94.73684210526315,
+       "elevation_deg": 88.0,
+       "face": 341,
+       "z": 1.7833340167999268,
+       "dot": -0.9993908274886162,
+       "exact": []
+      }
+     ]
+    },
+    {
+     "width": 1024,
+     "views": 216,
+     "hits": 82550986,
+     "reversed": 35,
+     "exact_back_hits": 0,
+     "observations": [
+      {
+       "x": 828,
+       "y": 485,
+       "azimuth_deg": 15.0,
+       "elevation_deg": 16.0,
+       "face": 491,
+       "z": -29.020864486694336,
+       "dot": -0.9285074979292518,
+       "exact": [
+        {
+         "face": 499,
+         "depth": -28.51639678120753,
+         "side": "front",
+         "min_bary": 6.632289751486495e-06
+        },
+        {
+         "face": 491,
+         "depth": -29.02086378655907,
+         "side": "back",
+         "min_bary": 0.12470847557193299
+        }
+       ]
+      },
+      {
+       "x": 1000,
+       "y": 621,
+       "azimuth_deg": 120.0,
+       "elevation_deg": 41.0,
+       "face": 340,
+       "z": -16.151350021362305,
+       "dot": -0.6560590904693994,
+       "exact": [
+        {
+         "face": 327,
+         "depth": -16.151350925562696,
+         "side": "front",
+         "min_bary": 7.162762946823081e-07
+        },
+        {
+         "face": 340,
+         "depth": -16.151353545849876,
+         "side": "back",
+         "min_bary": 1.2359724008148554e-08
+        }
+       ]
+      },
+      {
+       "x": 23,
+       "y": 621,
+       "azimuth_deg": 240.0,
+       "elevation_deg": 41.0,
+       "face": 340,
+       "z": -16.151350021362305,
+       "dot": -0.6560590904693994,
+       "exact": [
+        {
+         "face": 327,
+         "depth": -16.151350925562806,
+         "side": "front",
+         "min_bary": 7.162763054999434e-07
+        },
+        {
+         "face": 340,
+         "depth": -16.15135354584988,
+         "side": "back",
+         "min_bary": 1.2359724133048644e-08
+        }
+       ]
+      },
+      {
+       "x": 800,
+       "y": 733,
+       "azimuth_deg": 60.0,
+       "elevation_deg": 54.0,
+       "face": 37,
+       "z": 9.610247611999512,
+       "dot": -0.29389276925565644,
+       "exact": []
+      },
+      {
+       "x": 330,
+       "y": 566,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 54.0,
+       "face": 24,
+       "z": 11.394521713256836,
+       "dot": -0.41562679466801467,
+       "exact": [
+        {
+         "face": 375,
+         "depth": 2.1108412228359805,
+         "side": "front",
+         "min_bary": 0.04296144104483839
+        },
+        {
+         "face": 369,
+         "depth": 1.1690049429878433,
+         "side": "back",
+         "min_bary": 0.06235295884224278
+        },
+        {
+         "face": 316,
+         "depth": -2.41316701029095,
+         "side": "front",
+         "min_bary": 0.14474326373307478
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 567,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 54.0,
+       "face": 24,
+       "z": 11.571475982666016,
+       "dot": -0.41562679466801467,
+       "exact": [
+        {
+         "face": 375,
+         "depth": 2.017433408808216,
+         "side": "front",
+         "min_bary": 0.06558927935240155
+        },
+        {
+         "face": 369,
+         "depth": 1.3459595789609913,
+         "side": "back",
+         "min_bary": 0.0025912540861338074
+        },
+        {
+         "face": 316,
+         "depth": -2.5065748329712374,
+         "side": "front",
+         "min_bary": 0.143186625716885
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 568,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 54.0,
+       "face": 24,
+       "z": 11.748430252075195,
+       "dot": -0.41562679466801467,
+       "exact": [
+        {
+         "face": 375,
+         "depth": 1.924025594780454,
+         "side": "front",
+         "min_bary": 0.03918038972591531
+        },
+        {
+         "face": 374,
+         "depth": 1.522914214934142,
+         "side": "back",
+         "min_bary": 0.05717045066997463
+        },
+        {
+         "face": 316,
+         "depth": -2.5999826556515275,
+         "side": "front",
+         "min_bary": 0.14162998770069524
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 569,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 54.0,
+       "face": 24,
+       "z": 11.925384521484375,
+       "dot": -0.41562679466801467,
+       "exact": [
+        {
+         "face": 375,
+         "depth": 1.8306177807526902,
+         "side": "front",
+         "min_bary": 0.012771500099429178
+        },
+        {
+         "face": 374,
+         "depth": 1.6998688509072886,
+         "side": "back",
+         "min_bary": 0.028901126456580373
+        },
+        {
+         "face": 316,
+         "depth": -2.693390478331816,
+         "side": "front",
+         "min_bary": 0.14007334968450535
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 570,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 54.0,
+       "face": 24,
+       "z": 12.102339744567871,
+       "dot": -0.41562679466801467,
+       "exact": [
+        {
+         "face": 360,
+         "depth": 1.7372099506491459,
+         "side": "front",
+         "min_bary": 0.04885272988211875
+        },
+        {
+         "face": 316,
+         "depth": -2.7867983010121042,
+         "side": "front",
+         "min_bary": 0.1385167116683157
+        },
+        {
+         "face": 341,
+         "depth": -5.753361331485781,
+         "side": "back",
+         "min_bary": 0.20723364519346194
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 571,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 54.0,
+       "face": 24,
+       "z": 12.27929401397705,
+       "dot": -0.41562679466801467,
+       "exact": [
+        {
+         "face": 360,
+         "depth": 1.643802105490421,
+         "side": "front",
+         "min_bary": 0.021500973514856414
+        },
+        {
+         "face": 316,
+         "depth": -2.8802061236923917,
+         "side": "front",
+         "min_bary": 0.13696007365212592
+        },
+        {
+         "face": 341,
+         "depth": -5.846769154015362,
+         "side": "back",
+         "min_bary": 0.20582902260932368
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 572,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 54.0,
+       "face": 24,
+       "z": 12.45624828338623,
+       "dot": -0.41562679466801467,
+       "exact": [
+        {
+         "face": 352,
+         "depth": 1.4696781238095469,
+         "side": "front",
+         "min_bary": 0.007590057935156524
+        },
+        {
+         "face": 316,
+         "depth": -2.973613946372682,
+         "side": "front",
+         "min_bary": 0.13540343563593615
+        },
+        {
+         "face": 341,
+         "depth": -5.940176976544946,
+         "side": "back",
+         "min_bary": 0.20442440002518542
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 573,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 54.0,
+       "face": 24,
+       "z": 12.63320255279541,
+       "dot": -0.41562679466801467,
+       "exact": [
+        {
+         "face": 353,
+         "depth": 1.291145859905838,
+         "side": "front",
+         "min_bary": 0.005586791049472482
+        },
+        {
+         "face": 316,
+         "depth": -3.067021769052971,
+         "side": "front",
+         "min_bary": 0.13384679761974627
+        },
+        {
+         "face": 341,
+         "depth": -6.033584799074524,
+         "side": "back",
+         "min_bary": 0.20301977744104716
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 574,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 54.0,
+       "face": 24,
+       "z": 12.81015682220459,
+       "dot": -0.41562679466801467,
+       "exact": [
+        {
+         "face": 353,
+         "depth": 1.1126135960021306,
+         "side": "front",
+         "min_bary": 0.01876364003410153
+        },
+        {
+         "face": 316,
+         "depth": -3.1604295917332603,
+         "side": "front",
+         "min_bary": 0.1322901596035565
+        },
+        {
+         "face": 341,
+         "depth": -6.126992621604099,
+         "side": "back",
+         "min_bary": 0.2016151548569089
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 575,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 54.0,
+       "face": 24,
+       "z": 12.98711109161377,
+       "dot": -0.41562679466801467,
+       "exact": [
+        {
+         "face": 353,
+         "depth": 0.9340813320984234,
+         "side": "front",
+         "min_bary": 0.03194048901873056
+        },
+        {
+         "face": 316,
+         "depth": -3.253837414413548,
+         "side": "front",
+         "min_bary": 0.13073352158736673
+        },
+        {
+         "face": 341,
+         "depth": -6.220400444133682,
+         "side": "back",
+         "min_bary": 0.20021053227277064
+        }
+       ]
+      },
+      {
+       "x": 681,
+       "y": 664,
+       "azimuth_deg": 30.0,
+       "elevation_deg": 78.0,
+       "face": 108,
+       "z": 20.255815505981445,
+       "dot": -0.0996933112752789,
+       "exact": [
+        {
+         "face": 132,
+         "depth": 20.255815879340336,
+         "side": "front",
+         "min_bary": 9.328256528086255e-08
+        },
+        {
+         "face": 108,
+         "depth": 20.255815049343727,
+         "side": "back",
+         "min_bary": 8.313361042162586e-07
+        },
+        {
+         "face": 117,
+         "depth": 19.13124092360397,
+         "side": "front",
+         "min_bary": 0.008357142579910638
+        }
+       ]
+      },
+      {
+       "x": 903,
+       "y": 651,
+       "azimuth_deg": 105.0,
+       "elevation_deg": 78.0,
+       "face": 340,
+       "z": -3.4968507289886475,
+       "dot": -0.9781476095007998,
+       "exact": []
+      },
+      {
+       "x": 330,
+       "y": 516,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 6.137506484985352,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 6.071750612712915,
+         "side": "front",
+         "min_bary": 0.0034468481515619437
+        },
+        {
+         "face": 316,
+         "depth": 2.329984527456144,
+         "side": "front",
+         "min_bary": 0.11198201769839494
+        },
+        {
+         "face": 341,
+         "depth": -0.12363295619774772,
+         "side": "back",
+         "min_bary": 0.28849394585242194
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 517,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 6.74235725402832,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 6.044423327437591,
+         "side": "front",
+         "min_bary": 0.025289402623661767
+        },
+        {
+         "face": 316,
+         "depth": 2.3026572362618056,
+         "side": "front",
+         "min_bary": 0.11424079949035912
+        },
+        {
+         "face": 341,
+         "depth": -0.15096024728898705,
+         "side": "back",
+         "min_bary": 0.2873321952048868
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 518,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 7.347208499908447,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 6.017096042162268,
+         "side": "front",
+         "min_bary": 0.03320959360479181
+        },
+        {
+         "face": 316,
+         "depth": 2.275329945067468,
+         "side": "front",
+         "min_bary": 0.11649958128232331
+        },
+        {
+         "face": 341,
+         "depth": -0.1782875383802287,
+         "side": "back",
+         "min_bary": 0.2861704445573516
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 519,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 7.952059268951416,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 5.989768756886946,
+         "side": "front",
+         "min_bary": 0.03579126168667468
+        },
+        {
+         "face": 316,
+         "depth": 2.2480026538731295,
+         "side": "front",
+         "min_bary": 0.11875836307428748
+        },
+        {
+         "face": 341,
+         "depth": -0.2056148294714707,
+         "side": "back",
+         "min_bary": 0.28500869390981637
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 520,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 8.556910514831543,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 5.962441471611622,
+         "side": "front",
+         "min_bary": 0.03837292976855755
+        },
+        {
+         "face": 316,
+         "depth": 2.220675362678792,
+         "side": "front",
+         "min_bary": 0.12101714486625166
+        },
+        {
+         "face": 341,
+         "depth": -0.2329421205627119,
+         "side": "back",
+         "min_bary": 0.2838469432622812
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 521,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 9.161761283874512,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 5.935114186336298,
+         "side": "front",
+         "min_bary": 0.04095459785044042
+        },
+        {
+         "face": 316,
+         "depth": 2.1933480714844533,
+         "side": "front",
+         "min_bary": 0.12327592665821584
+        },
+        {
+         "face": 341,
+         "depth": -0.26026941165395356,
+         "side": "back",
+         "min_bary": 0.282685192614746
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 522,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 9.76661205291748,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 5.907786901060976,
+         "side": "front",
+         "min_bary": 0.04353626593232329
+        },
+        {
+         "face": 316,
+         "depth": 2.1660207802901157,
+         "side": "front",
+         "min_bary": 0.12553470845018003
+        },
+        {
+         "face": 341,
+         "depth": -0.28759670274519566,
+         "side": "back",
+         "min_bary": 0.2815234419672108
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 523,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 10.371463775634766,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 5.880459615785653,
+         "side": "front",
+         "min_bary": 0.04611793401420605
+        },
+        {
+         "face": 316,
+         "depth": 2.138693489095777,
+         "side": "front",
+         "min_bary": 0.1277934902421442
+        },
+        {
+         "face": 341,
+         "depth": -0.3149239938364362,
+         "side": "back",
+         "min_bary": 0.28036169131967564
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 524,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 10.976314544677734,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 5.853132330510329,
+         "side": "front",
+         "min_bary": 0.048699602096089034
+        },
+        {
+         "face": 316,
+         "depth": 2.111366197901439,
+         "side": "front",
+         "min_bary": 0.13005227203410838
+        },
+        {
+         "face": 341,
+         "depth": -0.3422512849276783,
+         "side": "back",
+         "min_bary": 0.27919994067214043
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 525,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 11.581165313720703,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 5.825805045235007,
+         "side": "front",
+         "min_bary": 0.051281270177971794
+        },
+        {
+         "face": 316,
+         "depth": 2.0840389067071006,
+         "side": "front",
+         "min_bary": 0.13231105382607256
+        },
+        {
+         "face": 341,
+         "depth": -0.36957857601891997,
+         "side": "back",
+         "min_bary": 0.2780381900246052
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 526,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 12.186016082763672,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 5.798477759959683,
+         "side": "front",
+         "min_bary": 0.053862938259854776
+        },
+        {
+         "face": 316,
+         "depth": 2.056711615512763,
+         "side": "front",
+         "min_bary": 0.13456983561803673
+        },
+        {
+         "face": 341,
+         "depth": -0.3969058671101593,
+         "side": "back",
+         "min_bary": 0.27687643937707007
+        }
+       ]
+      },
+      {
+       "x": 330,
+       "y": 527,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 78.0,
+       "face": 24,
+       "z": 12.790867805480957,
+       "dot": -0.14701559343774587,
+       "exact": [
+        {
+         "face": 370,
+         "depth": 5.77115047468436,
+         "side": "front",
+         "min_bary": 0.056444606341737646
+        },
+        {
+         "face": 316,
+         "depth": 2.029384324318424,
+         "side": "front",
+         "min_bary": 0.13682861741000094
+        },
+        {
+         "face": 341,
+         "depth": -0.4242331582014014,
+         "side": "back",
+         "min_bary": 0.27571468872953486
+        }
+       ]
+      },
+      {
+       "x": 169,
+       "y": 486,
+       "azimuth_deg": 240.0,
+       "elevation_deg": 78.0,
+       "face": 483,
+       "z": 4.258959770202637,
+       "dot": -0.10395584540887982,
+       "exact": [
+        {
+         "face": 329,
+         "depth": 3.1343853349533033,
+         "side": "front",
+         "min_bary": 0.011316476263846272
+        },
+        {
+         "face": 340,
+         "depth": 0.6807677718672229,
+         "side": "back",
+         "min_bary": 0.013399700229713596
+        }
+       ]
+      },
+      {
+       "x": 120,
+       "y": 651,
+       "azimuth_deg": 255.0,
+       "elevation_deg": 78.0,
+       "face": 340,
+       "z": -3.4968512058258057,
+       "dot": -0.9781476095007998,
+       "exact": []
+      },
+      {
+       "x": 938,
+       "y": 498,
+       "azimuth_deg": 135.0,
+       "elevation_deg": 89.0,
+       "face": 340,
+       "z": 0.030284371227025986,
+       "dot": -0.9998476971669357,
+       "exact": []
+      },
+      {
+       "x": 14,
+       "y": 564,
+       "azimuth_deg": 150.0,
+       "elevation_deg": 89.0,
+       "face": 341,
+       "z": -0.11777688562870026,
+       "dot": -0.9998476976187982,
+       "exact": []
+      },
+      {
+       "x": 1009,
+       "y": 564,
+       "azimuth_deg": 210.0,
+       "elevation_deg": 89.0,
+       "face": 340,
+       "z": -0.11777688562870026,
+       "dot": -0.9998476976187982,
+       "exact": []
+      },
+      {
+       "x": 85,
+       "y": 498,
+       "azimuth_deg": 225.0,
+       "elevation_deg": 89.0,
+       "face": 340,
+       "z": 0.030284380540251732,
+       "dot": -0.9998476971669357,
+       "exact": []
+      },
+      {
+       "x": 372,
+       "y": 79,
+       "azimuth_deg": 315.0,
+       "elevation_deg": 89.0,
+       "face": 340,
+       "z": 0.9703801274299622,
+       "dot": -0.9998476931458202,
+       "exact": [
+        {
+         "face": 300,
+         "depth": 0.9704026370717364,
+         "side": "front",
+         "min_bary": 0.0007482759398815509
+        },
+        {
+         "face": 340,
+         "depth": 0.9703801853738991,
+         "side": "back",
+         "min_bary": 2.66413463896815e-09
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "after_stair": {
+  "lower": {
+   "column_base_samples": 0,
+   "tread_only": {
+    "max_abs_mm": 74.99504,
+    "mean_abs_mm": 34.55146,
+    "rms_mm": 41.46951,
+    "signed_mean_mm": 0.69534
+   },
+   "base_only": null,
+   "xy": [
+    -48.95,
+    48.95,
+    -38.272,
+    -31.89
+   ],
+   "points": 289419,
+   "medium_z_m": [
+    0.03,
+    0.15,
+    0.3,
+    0.45,
+    0.6,
+    0.75,
+    0.9,
+    1.05,
+    1.2,
+    1.35,
+    1.5,
+    1.65,
+    1.8,
+    1.95,
+    2.1,
+    2.25,
+    2.4
+   ],
+   "near_mid": {
+    "max_abs_mm": 0.0,
+    "mean_abs_mm": 0.0,
+    "rms_mm": 0.0,
+    "signed_mean_mm": 0.0
+   },
+   "mid_far": {
+    "max_abs_mm": 74.99504,
+    "mean_abs_mm": 34.55146,
+    "rms_mm": 41.46951,
+    "signed_mean_mm": 0.69534
+   }
+  },
+  "upper": {
+   "column_base_samples": 220,
+   "tread_only": {
+    "max_abs_mm": 83.20093,
+    "mean_abs_mm": 40.23205,
+    "rms_mm": 47.23123,
+    "signed_mean_mm": 0.0248
+   },
+   "base_only": {
+    "max_abs_mm": 179.99995,
+    "mean_abs_mm": 179.9999,
+    "rms_mm": 179.9999,
+    "signed_mean_mm": 179.9999
+   },
+   "xy": [
+    -12.94,
+    12.94,
+    -28.41,
+    -20.28
+   ],
+   "points": 289419,
+   "medium_z_m": [
+    2.4,
+    2.5664,
+    2.7328,
+    2.8992,
+    3.0656,
+    3.232,
+    3.3984,
+    3.5648,
+    3.7312,
+    3.8976,
+    4.064,
+    4.2304,
+    4.3968,
+    4.5632,
+    4.7296,
+    4.896,
+    5.0624,
+    5.2288,
+    5.3952,
+    5.5616,
+    5.728,
+    5.8944,
+    6.0608,
+    6.24
+   ],
+   "near_mid": {
+    "max_abs_mm": 0.0,
+    "mean_abs_mm": 0.0,
+    "rms_mm": 0.0,
+    "signed_mean_mm": 0.0
+   },
+   "mid_far": {
+    "max_abs_mm": 179.99995,
+    "mean_abs_mm": 40.33829,
+    "rms_mm": 47.47338,
+    "signed_mean_mm": 0.16161
+   }
+  }
+ },
+ "envelope": [
+  {
+   "resolution": 612,
+   "spacing": 0.17333333333333334,
+   "before": {
+    "high_return_m2": 106.2972,
+    "footprint_change_m2": 19.7692,
+    "common_m2": 7613.6228,
+    "abs_height_integral_m3": 1744.9209
+   },
+   "after": {
+    "high_return_m2": 68.5915,
+    "footprint_change_m2": 2.5838,
+    "common_m2": 7630.8082,
+    "abs_height_integral_m3": 1319.2391
+   }
+  },
+  {
+   "resolution": 768,
+   "spacing": 0.13756613756613756,
+   "before": {
+    "high_return_m2": 80.8641,
+    "footprint_change_m2": 15.6694,
+    "common_m2": 7621.4785,
+    "abs_height_integral_m3": 1596.2782
+   },
+   "after": {
+    "high_return_m2": 52.856,
+    "footprint_change_m2": 1.3626,
+    "common_m2": 7635.7853,
+    "abs_height_integral_m3": 1284.917
+   }
+  },
+  {
+   "resolution": 1024,
+   "spacing": 0.10276679841897234,
+   "before": {
+    "high_return_m2": 88.6914,
+    "footprint_change_m2": 11.7227,
+    "common_m2": 7613.1399,
+    "abs_height_integral_m3": 1710.8483
+   },
+   "after": {
+    "high_return_m2": 50.1437,
+    "footprint_change_m2": 11.6805,
+    "common_m2": 7623.3418,
+    "abs_height_integral_m3": 1309.0908
+   }
+  },
+  {
+   "resolution": 1536,
+   "spacing": 0.06824146981627296,
+   "before": {
+    "high_return_m2": 87.7872,
+    "footprint_change_m2": 7.777,
+    "common_m2": 7619.0673,
+    "abs_height_integral_m3": 1624.1446
+   },
+   "after": {
+    "high_return_m2": 52.3063,
+    "footprint_change_m2": 7.4138,
+    "common_m2": 7626.1738,
+    "abs_height_integral_m3": 1293.686
+   }
+  },
+  {
+   "resolution": 2048,
+   "spacing": 0.05108055009823183,
+   "before": {
+    "high_return_m2": 96.7343,
+    "footprint_change_m2": 11.6476,
+    "common_m2": 7616.446,
+    "abs_height_integral_m3": 1693.4355
+   },
+   "after": {
+    "high_return_m2": 62.3552,
+    "footprint_change_m2": 11.3501,
+    "common_m2": 7626.8359,
+    "abs_height_integral_m3": 1327.0769
+   }
+  },
+  {
+   "resolution": 3120,
+   "spacing": 0.03346203346203346,
+   "before": {
+    "high_return_m2": 97.6419,
+    "footprint_change_m2": 11.4412,
+    "common_m2": 7618.4978,
+    "abs_height_integral_m3": 1672.6565
+   },
+   "after": {
+    "high_return_m2": 59.8708,
+    "footprint_change_m2": 7.9342,
+    "common_m2": 7628.6155,
+    "abs_height_integral_m3": 1317.5853
+   }
+  }
+ ]
+}

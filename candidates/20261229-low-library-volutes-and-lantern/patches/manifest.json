@@ -1,0 +1,135 @@
+{
+  "zlib": "1.3.2",
+  "assets": {
+    "Columbia/LowMemorialLibrary": {
+      "base": "NA_ColumbiaLowLibrary_13x10",
+      "original": {
+        "NA_ColumbiaLowLibrary_13x10.fbx": "1e66b418aec9c1813ffa7118af998142285d602d5c439222964f9da00e846e22",
+        "NA_ColumbiaLowLibrary_13x10_BaseColor.png": "3709989a01a5cbe88a7ba8462f99eee15abbaf08ec597493777a09c846a038dd",
+        "NA_ColumbiaLowLibrary_13x10_ControlMask.png": "336c1c9c07f1f45fb26a452a5852073e287641c444ddc1d702a70dded0cbcf88",
+        "NA_ColumbiaLowLibrary_13x10_Emissive.png": "d02c7d0d63bc91bd99c67d4521e36edb30c0df1744f2a097bb3a8a9f88d61ab2",
+        "NA_ColumbiaLowLibrary_13x10_Gra.fbx": "590114c0cdc87d7673c1b5231149ce90cd4d4465caac32481a27c1fa71d860f9",
+        "NA_ColumbiaLowLibrary_13x10_LOD1.fbx": "d4972ae91ddbeb5ef3e4f744cd4f506dcd8026e9eb7c941841b0d0f18d59fe6c",
+        "NA_ColumbiaLowLibrary_13x10_LOD1_Gra.fbx": "eabd86bdb594177e5902185082aa7105a73306ec2c1b9cc4f9003dbc05f81527",
+        "NA_ColumbiaLowLibrary_13x10_LOD1_Win.fbx": "6a276e0b1e139fb9377a3d6f7d105fcc7571bf5843f7e5bbeed0d4751e827145",
+        "NA_ColumbiaLowLibrary_13x10_LOD2.fbx": "bac0c9cad6dbd968559f91f605134c1ab29d22969583d7f3a9812bd4943fd276",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_BaseColor.png": "a8c9185cbe14ae311392864e5e47198375b72ab4c22c7dc002b0f991a3c8cf5a",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_ControlMask.png": "dfac67b20370cb873a201b8ea87550e369116a78001bd548bb9c1ab8fee9d1fb",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Emissive.png": "4bba35cd024769b87dd4d54df35fa09aa7afa0c32d7c2cd592b55396b03e51c8",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Gra.fbx": "3d9cb3b31898dc6ec34238418c07f18fa6fdea8aeae7c2def03f99b1d5a60d06",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_MaskMap.png": "de291df1a6c96dfd8a17cf14488821f2cb6d09f12701bce4dc142d55b58eda4e",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Normal.png": "a812821d2ede119395b9bfa63f94c22d6250076c3a6bcb1fc3e0edc856361296",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Win.fbx": "123c000475e7bfccd36c8d5a1d6120266ad514302b91d466a72204aaec14f9f2",
+        "NA_ColumbiaLowLibrary_13x10_MaskMap.png": "376d7cb2e503d7339195a7fe88a32b865766cf8750a77a0e3a05d63269645714",
+        "NA_ColumbiaLowLibrary_13x10_Normal.png": "15a30734c33bd0ddea19ea0c3d5b63100c58433b57ae9638a2ac19359c10425c",
+        "NA_ColumbiaLowLibrary_13x10_Win.fbx": "ec766466b37e1ae63fe3a2abd2794fb42e6b68c1f7a048b27db0b0f0e4f0a899",
+        "settings.json": "4c8e37993a02d9e7e8e2cac33ce727c6b1b5b783a77b1a464b25fbd13caa1e0c"
+      },
+      "final": {
+        "NA_ColumbiaLowLibrary_13x10.fbx": "22d895b2d6fe6715e9d7521df8f05fcc9db83b951478c18feb2b9a710f6057da",
+        "NA_ColumbiaLowLibrary_13x10_BaseColor.png": "4ac92ebce61904c2f9ec95cb38467af0831bfe5f39019ff079c22cddd9fd384b",
+        "NA_ColumbiaLowLibrary_13x10_ControlMask.png": "254364267d52b9e87acd2ef5ffe92a67b11e1cc348f4e18898556074a8b87a4f",
+        "NA_ColumbiaLowLibrary_13x10_Emissive.png": "fead1fb8222b595da61a8e3ec03f55ecf0eb5eab67727d23878afd0b16be7d26",
+        "NA_ColumbiaLowLibrary_13x10_Gra.fbx": "590114c0cdc87d7673c1b5231149ce90cd4d4465caac32481a27c1fa71d860f9",
+        "NA_ColumbiaLowLibrary_13x10_LOD1.fbx": "c7d4edf2548516aa289dd887a8e12d264e76cbeb81e3579c1a8f2c2af6326dac",
+        "NA_ColumbiaLowLibrary_13x10_LOD1_Gra.fbx": "eabd86bdb594177e5902185082aa7105a73306ec2c1b9cc4f9003dbc05f81527",
+        "NA_ColumbiaLowLibrary_13x10_LOD1_Win.fbx": "fafad2651cf83323a738bb412466fcd1d4d1028a773ed5b42f826922ebe2c341",
+        "NA_ColumbiaLowLibrary_13x10_LOD2.fbx": "cfe70a137f9cc1da47a8b302dfc7b2aa7e3519207884b84931eeeb89d7802285",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_BaseColor.png": "59f8ef4839b0e022d23d486e2f370e916cd1d483adb2d03d7c6f905b42ab6492",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_ControlMask.png": "997b11ed64bc7ebff48bf53a9145bd00f5f08da6e09699d3aef0184beeaaf9d6",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Emissive.png": "8cbfd36b67b39d6ec3bae5b1f016179910aa173e1ef697c24a113a6efb5a536b",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Gra.fbx": "3d9cb3b31898dc6ec34238418c07f18fa6fdea8aeae7c2def03f99b1d5a60d06",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_MaskMap.png": "ba8d544d6b0cadf9f7a96e3d2dc43c28419f889b0ac0dd0f27b0cad387b1a6c6",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Normal.png": "f5a2e6d92eb9a96f8e1cc79b901f18aacb7133ed1554c53d167119152a716726",
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Win.fbx": "eca0d8adbd06676d459e7a5438aef8c9abdbd51feb11064bfada903eaef8cbe6",
+        "NA_ColumbiaLowLibrary_13x10_MaskMap.png": "f1d2bc94f4c4b5550ea22a14e5d9f93c6f46eed20a4276b39a5c47b48a258454",
+        "NA_ColumbiaLowLibrary_13x10_Normal.png": "8d7fee24bdfb98a16d3b182f01b6bb91e563eecf7c7d29d14b164a7467431733",
+        "NA_ColumbiaLowLibrary_13x10_Win.fbx": "8d71fe2ddd8cd434de720481cac789998326ad6db76828e48924dc87a174e936",
+        "settings.json": "4c8e37993a02d9e7e8e2cac33ce727c6b1b5b783a77b1a464b25fbd13caa1e0c"
+      },
+      "patches": {
+        "NA_ColumbiaLowLibrary_13x10.fbx": {
+          "delta_bytes": 4412682,
+          "delta_sha256": "d52773b24f06d0bc9c8b5e01dbf00a24afe1dd5b9359ed3b71e71018385409c7",
+          "bytes": 6559788
+        },
+        "NA_ColumbiaLowLibrary_13x10_BaseColor.png": {
+          "delta_bytes": 10353155,
+          "delta_sha256": "37c9b54a034964604217a262d58bcd8ebeef2034906b96ae336aa5e69dab8ac9",
+          "bytes": 10356285
+        },
+        "NA_ColumbiaLowLibrary_13x10_ControlMask.png": {
+          "delta_bytes": 3576,
+          "delta_sha256": "8223c005a697ae8e5809f8e7651b374d8c9f3df9de0bfd8449cc2da2f05d39d1",
+          "bytes": 89592
+        },
+        "NA_ColumbiaLowLibrary_13x10_Emissive.png": {
+          "delta_bytes": 2220,
+          "delta_sha256": "59ca2189f9a0ab0abc301a86566735e9145bee3f4f930330304b3e1104bf68ea",
+          "bytes": 76484
+        },
+        "NA_ColumbiaLowLibrary_13x10_LOD1.fbx": {
+          "delta_bytes": 3614169,
+          "delta_sha256": "5bcda7f4c29685ed66bd8674504c12540a2d0d72840a1775f5a57a14e992838b",
+          "bytes": 5016108
+        },
+        "NA_ColumbiaLowLibrary_13x10_LOD1_Win.fbx": {
+          "delta_bytes": 11304,
+          "delta_sha256": "defe1f82a749483dca01a58c7501a8473bfe398b6a6a4ec8d64ddb1ca425d462",
+          "bytes": 20892
+        },
+        "NA_ColumbiaLowLibrary_13x10_LOD2.fbx": {
+          "delta_bytes": 29708,
+          "delta_sha256": "a249988fc835e3893f2109c633a050f376c763d5fb15d9b38bb03ff38a14b0e4",
+          "bytes": 47596
+        },
+        "NA_ColumbiaLowLibrary_13x10_LOD2_BaseColor.png": {
+          "delta_bytes": 496400,
+          "delta_sha256": "47957f3d6f19344ffdc2c646ca95dcd39500177c44a4063c01a44001233fb973",
+          "bytes": 496374
+        },
+        "NA_ColumbiaLowLibrary_13x10_LOD2_ControlMask.png": {
+          "delta_bytes": 33357,
+          "delta_sha256": "e99f2da67b12dbb04490113c1398dca83a32452488caf505b93b1d2a3083681e",
+          "bytes": 34649
+        },
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Emissive.png": {
+          "delta_bytes": 12137,
+          "delta_sha256": "25f9c588e761d835610c83d82dc1cde870e56fddf003b32562b3f4e375870521",
+          "bytes": 15531
+        },
+        "NA_ColumbiaLowLibrary_13x10_LOD2_MaskMap.png": {
+          "delta_bytes": 62653,
+          "delta_sha256": "1124df7a65494e3a4670943aee184997d853d40858aadc7c28fbcf439d61a67b",
+          "bytes": 62638
+        },
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Normal.png": {
+          "delta_bytes": 246712,
+          "delta_sha256": "da9555ef55ac2fcdb2567bbf928c25974bf1c2a4d8f8d8477f1d0b077b684c73",
+          "bytes": 246692
+        },
+        "NA_ColumbiaLowLibrary_13x10_LOD2_Win.fbx": {
+          "delta_bytes": 11163,
+          "delta_sha256": "33482ddce20b727e8cc8655c5d8495f242236c7a2759f79bef76e96c43025544",
+          "bytes": 20908
+        },
+        "NA_ColumbiaLowLibrary_13x10_MaskMap.png": {
+          "delta_bytes": 4978,
+          "delta_sha256": "cc5570d48a8d6717b7a2481c1ee1ac417668a08abf5381fa6889fe0c03c21c4f",
+          "bytes": 241425
+        },
+        "NA_ColumbiaLowLibrary_13x10_Normal.png": {
+          "delta_bytes": 4027210,
+          "delta_sha256": "a7e4babe3358f1951855bedb8bcb534225dc65788c1b4224ec85f2ba42c1153e",
+          "bytes": 4031508
+        },
+        "NA_ColumbiaLowLibrary_13x10_Win.fbx": {
+          "delta_bytes": 11301,
+          "delta_sha256": "f80ade0c2ddd4764d2ddc28bde321333f979a5558f5e0fa9ae35337bf356e0ef",
+          "bytes": 20892
+        }
+      },
+      "removed": []
+    }
+  }
+}

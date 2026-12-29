@@ -1,0 +1,443 @@
+{
+ "0": {
+  "body": {
+   "before": 54633,
+   "after": 52262,
+   "removed": 54633,
+   "added": 52262,
+   "before_topology": {
+    "open_edges": 1257,
+    "multiple_owners": 588,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 10172,
+    "multiple_owners": 444,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "f7631e35f19d6863c50ab02c318910f5f1cae507ed37ac7a8632f5a41383ea6a",
+   "after_sha": "22d895b2d6fe6715e9d7521df8f05fcc9db83b951478c18feb2b9a710f6057da",
+   "delta_bytes": 1871600
+  },
+  "operations": {
+   "whole": 4413,
+   "hidden": 2689,
+   "cut": 377,
+   "chart_splits": 13,
+   "duplicate": 92,
+   "source_triangles": 15142,
+   "result_triangles": 10240,
+   "station_error_m": 3.747863769731907e-05,
+   "max_chart_error": 5.960467786003676e-08,
+   "cap_returns": {
+    "removed": 24,
+    "half_depth_added_m": 0.002,
+    "diagonal_bars": [
+     17148,
+     17351,
+     17554,
+     17757
+    ]
+   },
+   "lantern": {
+    "missing_sectors": [
+     2,
+     14,
+     15
+    ],
+    "post_donor_group": 19514,
+    "post_group": 19501,
+    "matched_post_m": 1.1920928955078125e-07,
+    "post_retained_stations": 15,
+    "post_missing_stations": 1
+   },
+   "inscription": {
+    "old_faces": 1095,
+    "plate_count": 94,
+    "returns": 2474,
+    "rays": 39420,
+    "max_backing_error_m": 1.2946128826740733e-06,
+    "depths_mm": [
+     5,
+     20
+    ]
+   },
+   "stations": [
+    {
+     "face": 305,
+     "source": 17118,
+     "edge": 0,
+     "fractions": [
+      0.1586206896551724,
+      0.16896551724137934,
+      0.3249999999999999,
+      0.3353448275862069,
+      0.49482758620689654,
+      0.5051724137931033,
+      0.664655172413793,
+      0.6749999999999999,
+      0.8310344827586207,
+      0.8413793103448277
+     ],
+     "max_uv_change_px": 0.09607782068951565
+    },
+    {
+     "face": 307,
+     "source": 17524,
+     "edge": 0,
+     "fractions": [
+      0.1586206896551724,
+      0.16896551724137934,
+      0.3249999999999999,
+      0.3353448275862069,
+      0.49482758620689654,
+      0.5051724137931033,
+      0.664655172413793,
+      0.6749999999999999,
+      0.8310344827586207,
+      0.8413793103448277
+     ],
+     "max_uv_change_px": 0.0
+    },
+    {
+     "face": 708,
+     "source": 3867,
+     "edge": 2,
+     "fractions": [
+      0.24999999999999986,
+      0.26521739130434774,
+      0.4999999999999999,
+      0.5152173913043477,
+      0.75,
+      0.7652173913043478
+     ],
+     "max_uv_change_px": 0.6890027937502055
+    },
+    {
+     "face": 710,
+     "source": 4028,
+     "edge": 2,
+     "fractions": [
+      0.24999999999999986,
+      0.26521739130434774,
+      0.4999999999999999,
+      0.5152173913043477,
+      0.75,
+      0.7652173913043478
+     ],
+     "max_uv_change_px": 0.6890027937502055
+    },
+    {
+     "face": 2165,
+     "source": 17118,
+     "edge": 0,
+     "fractions": [
+      0.1586206896551724,
+      0.1689655172413793,
+      0.325,
+      0.3353448275862069,
+      0.49482758620689654,
+      0.5004032729398014,
+      0.5051724137931034,
+      0.664655172413793,
+      0.6749999999999999,
+      0.8310344827586207,
+      0.8413793103448277
+     ],
+     "max_uv_change_px": 1.1266673782060934
+    },
+    {
+     "face": 2167,
+     "source": 17524,
+     "edge": 0,
+     "fractions": [
+      0.1586206896551724,
+      0.1689655172413793,
+      0.325,
+      0.3353448275862069,
+      0.49482758620689654,
+      0.5051724137931034,
+      0.664655172413793,
+      0.6749999999999999,
+      0.8310344827586207,
+      0.8413793103448277
+     ],
+     "max_uv_change_px": 0.2569197691004774
+    },
+    {
+     "face": 2571,
+     "source": 3867,
+     "edge": 1,
+     "fractions": [
+      0.23478260869565218,
+      0.25000000000000006,
+      0.4847826086956522,
+      0.5000000000000001,
+      0.7347826086956523,
+      0.7500000000000002
+     ],
+     "max_uv_change_px": 0.6845180366167369
+    },
+    {
+     "face": 2573,
+     "source": 4028,
+     "edge": 1,
+     "fractions": [
+      0.23478260869565218,
+      0.25000000000000006,
+      0.4847826086956522,
+      0.5000000000000001,
+      0.7347826086956523,
+      0.7500000000000002
+     ],
+     "max_uv_change_px": 0.6845180366167369
+    }
+   ]
+  },
+  "panes": {
+   "before": 210,
+   "after": 240,
+   "removed": 210,
+   "added": 240,
+   "before_topology": {
+    "open_edges": 348,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 408,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "ec766466b37e1ae63fe3a2abd2794fb42e6b68c1f7a048b27db0b0f0e4f0a899",
+   "after_sha": "8d71fe2ddd8cd434de720481cac789998326ad6db76828e48924dc87a174e936",
+   "delta_bytes": 1920
+  }
+ },
+ "1": {
+  "body": {
+   "before": 32638,
+   "after": 38876,
+   "removed": 32638,
+   "added": 38876,
+   "before_topology": {
+    "open_edges": 1020,
+    "multiple_owners": 588,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 6066,
+    "multiple_owners": 444,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "d267fff8043452c5ac5636424cb712708bef7546045b1d6a3036ab213b8dbc3d",
+   "after_sha": "c7d4edf2548516aa289dd887a8e12d264e76cbeb81e3579c1a8f2c2af6326dac",
+   "delta_bytes": 1866208
+  },
+  "operations": {
+   "whole": 2932,
+   "hidden": 1646,
+   "cut": 123,
+   "chart_splits": 1,
+   "duplicate": 86,
+   "source_triangles": 9574,
+   "result_triangles": 6260,
+   "station_error_m": 1.2652587891182066e-05,
+   "max_chart_error": 3.974361040270935e-08,
+   "cap_returns": {
+    "removed": 24,
+    "half_depth_added_m": 0.002,
+    "diagonal_bars": []
+   },
+   "lantern": {
+    "missing_sectors": [
+     2,
+     14,
+     15
+    ],
+    "post_donor_group": 11497,
+    "post_group": 11484,
+    "matched_post_m": 1.1920928955078125e-07,
+    "post_retained_stations": 15,
+    "post_missing_stations": 1
+   },
+   "capital": {
+    "stations": [
+     {
+      "axis_x": -15.75,
+      "complete_groups": 10,
+      "fragment_groups": 10
+     },
+     {
+      "axis_x": -12.25,
+      "complete_groups": 10,
+      "fragment_groups": 10
+     },
+     {
+      "axis_x": -8.75,
+      "complete_groups": 10,
+      "fragment_groups": 10
+     },
+     {
+      "axis_x": -5.25,
+      "complete_groups": 10,
+      "fragment_groups": 10
+     },
+     {
+      "axis_x": -1.75,
+      "complete_groups": 10,
+      "fragment_groups": 10
+     },
+     {
+      "axis_x": 1.75,
+      "complete_groups": 10,
+      "fragment_groups": 10
+     },
+     {
+      "axis_x": 5.25,
+      "complete_groups": 10,
+      "fragment_groups": 10
+     },
+     {
+      "axis_x": 8.75,
+      "complete_groups": 10,
+      "fragment_groups": 10
+     },
+     {
+      "axis_x": 12.25,
+      "complete_groups": 10,
+      "fragment_groups": 10
+     },
+     {
+      "axis_x": 15.75,
+      "complete_groups": 10,
+      "fragment_groups": 10
+     }
+    ],
+    "missing_primitives": 5940,
+    "max_matching_distance_m": 0.0
+   },
+   "inscription": {
+    "old_faces": 1095,
+    "plate_count": 94,
+    "returns": 2474,
+    "rays": 39420,
+    "max_backing_error_m": 1.2946128826740733e-06,
+    "depths_mm": [
+     5,
+     20
+    ]
+   },
+   "stations": [
+    {
+     "face": 7115,
+     "source": 9149,
+     "edge": 0,
+     "fractions": [
+      0.1586206896551724,
+      0.16896551724137934,
+      0.3249999999999999,
+      0.3353448275862069,
+      0.49482758620689654,
+      0.5051724137931033,
+      0.664655172413793,
+      0.6749999999999999,
+      0.8310344827586207,
+      0.8413793103448277
+     ],
+     "max_uv_change_px": 0.09607782068951565
+    },
+    {
+     "face": 7117,
+     "source": 9531,
+     "edge": 0,
+     "fractions": [
+      0.1586206896551724,
+      0.16896551724137934,
+      0.3249999999999999,
+      0.3353448275862069,
+      0.49482758620689654,
+      0.5051724137931033,
+      0.664655172413793,
+      0.6749999999999999,
+      0.8310344827586207,
+      0.8413793103448277
+     ],
+     "max_uv_change_px": 0.0
+    },
+    {
+     "face": 8283,
+     "source": 9149,
+     "edge": 0,
+     "fractions": [
+      0.1586206896551724,
+      0.1689655172413793,
+      0.325,
+      0.3353448275862069,
+      0.49482758620689654,
+      0.5004032729398014,
+      0.5051724137931034,
+      0.664655172413793,
+      0.6749999999999999,
+      0.8310344827586207,
+      0.8413793103448277
+     ],
+     "max_uv_change_px": 1.1266673782060934
+    },
+    {
+     "face": 8285,
+     "source": 9531,
+     "edge": 0,
+     "fractions": [
+      0.1586206896551724,
+      0.1689655172413793,
+      0.325,
+      0.3353448275862069,
+      0.49482758620689654,
+      0.5051724137931034,
+      0.664655172413793,
+      0.6749999999999999,
+      0.8310344827586207,
+      0.8413793103448277
+     ],
+     "max_uv_change_px": 0.2569197691004774
+    }
+   ]
+  },
+  "panes": {
+   "before": 210,
+   "after": 240,
+   "removed": 210,
+   "added": 240,
+   "before_topology": {
+    "open_edges": 348,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 408,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "6a276e0b1e139fb9377a3d6f7d105fcc7571bf5843f7e5bbeed0d4751e827145",
+   "after_sha": "fafad2651cf83323a738bb412466fcd1d4d1028a773ed5b42f826922ebe2c341",
+   "delta_bytes": 1920
+  }
+ }
+}

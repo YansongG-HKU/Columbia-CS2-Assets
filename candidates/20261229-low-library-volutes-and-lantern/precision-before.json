@@ -1,0 +1,125 @@
+{
+ "Columbia/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10.fbx": {
+  "sha256": "f7631e35f19d6863c50ab02c318910f5f1cae507ed37ac7a8632f5a41383ea6a",
+  "faces": 54633,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.0131908645405474e-09,
+  "half_min_area": 1.862645149230957e-09
+ },
+ "Columbia/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_Gra.fbx": {
+  "sha256": "590114c0cdc87d7673c1b5231149ce90cd4d4465caac32481a27c1fa71d860f9",
+  "faces": 24,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.003829912502967492,
+  "half_min_area": 0.0038235485553741455
+ },
+ "Columbia/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD1.fbx": {
+  "sha256": "d267fff8043452c5ac5636424cb712708bef7546045b1d6a3036ab213b8dbc3d",
+  "faces": 32638,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.0131908645405474e-09,
+  "half_min_area": 3.725290298461914e-09
+ },
+ "Columbia/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD1_Gra.fbx": {
+  "sha256": "eabd86bdb594177e5902185082aa7105a73306ec2c1b9cc4f9003dbc05f81527",
+  "faces": 24,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.003829912502967492,
+  "half_min_area": 0.0038235485553741455
+ },
+ "Columbia/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD1_Win.fbx": {
+  "sha256": "6a276e0b1e139fb9377a3d6f7d105fcc7571bf5843f7e5bbeed0d4751e827145",
+  "faces": 210,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.00016948779252601298,
+  "half_min_area": 0.00015735626220703125,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2.fbx": {
+  "sha256": "bac0c9cad6dbd968559f91f605134c1ab29d22969583d7f3a9812bd4943fd276",
+  "faces": 499,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 8.778397273090377e-06,
+  "half_min_area": 8.344650268554688e-06
+ },
+ "Columbia/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2_Gra.fbx": {
+  "sha256": "3d9cb3b31898dc6ec34238418c07f18fa6fdea8aeae7c2def03f99b1d5a60d06",
+  "faces": 24,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.003829912502967492,
+  "half_min_area": 0.0038235485553741455
+ },
+ "Columbia/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2_Win.fbx": {
+  "sha256": "123c000475e7bfccd36c8d5a1d6120266ad514302b91d466a72204aaec14f9f2",
+  "faces": 210,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.00016948779252601298,
+  "half_min_area": 0.00015735626220703125,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_Win.fbx": {
+  "sha256": "ec766466b37e1ae63fe3a2abd2794fb42e6b68c1f7a048b27db0b0f0e4f0a899",
+  "faces": 210,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.00016948779252601298,
+  "half_min_area": 0.00015735626220703125,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ }
+}
