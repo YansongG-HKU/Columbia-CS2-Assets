@@ -1,0 +1,397 @@
+{
+ "Columbia/FayerweatherHall": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 3492,
+   "candidates": [
+    143,
+    144,
+    145,
+    146,
+    149,
+    150,
+    153,
+    154,
+    157,
+    158,
+    161,
+    162,
+    165,
+    166,
+    167,
+    169,
+    171,
+    172,
+    437,
+    439,
+    460,
+    461,
+    466,
+    469,
+    470
+   ],
+   "front": [
+    5084,
+    5866,
+    7514,
+    6234,
+    5592,
+    794,
+    4278,
+    4787,
+    2487,
+    2302,
+    6399,
+    5917,
+    4098,
+    4454,
+    8421,
+    8651,
+    6788,
+    6817,
+    4327,
+    4057,
+    2624,
+    2422,
+    3847,
+    3553,
+    4389
+   ],
+   "back": [
+    4,
+    90,
+    196,
+    234,
+    132,
+    94,
+    438,
+    244,
+    114,
+    140,
+    92,
+    1,
+    317,
+    516,
+    395,
+    502,
+    138,
+    0,
+    132,
+    84,
+    88,
+    39,
+    15,
+    140,
+    84
+   ]
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  }
+ },
+ "Columbia/HavemeyerHall": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 2,
+     "max_area": 0.0006144401252043963
+    },
+    {
+     "pairs_gt_1e_minus_9": 2,
+     "max_area": 0.0006138086318969727
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 4,
+    "return_edges": 8,
+    "both_perimeter": 0,
+    "interior": 4,
+    "interior_over_1mm": 4,
+    "deep": 4,
+    "worst": 0.34058807452992085
+   },
+   "back_pixels": 58,
+   "candidates": [
+    4,
+    10,
+    119,
+    120,
+    125,
+    126,
+    240
+   ],
+   "front": [
+    0,
+    0,
+    4048,
+    4050,
+    3051,
+    3296,
+    2579
+   ],
+   "back": [
+    0,
+    0,
+    464,
+    928,
+    444,
+    848,
+    774
+   ]
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 4,
+    "return_edges": 0,
+    "both_perimeter": 4,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 3.901388003515858e-06
+   },
+   "back_pixels": 57,
+   "candidates": [
+    4,
+    10,
+    115,
+    116,
+    121,
+    122
+   ],
+   "front": [
+    0,
+    0,
+    4048,
+    4050,
+    3051,
+    3296
+   ],
+   "back": [
+    0,
+    0,
+    464,
+    928,
+    444,
+    848
+   ]
+  }
+ },
+ "Columbia/LowMemorialLibrary": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 2,
+   "candidates": [
+    340,
+    341
+   ],
+   "front": [
+    0,
+    0
+   ],
+   "back": [
+    0,
+    0
+   ]
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 2,
+   "candidates": [
+    340,
+    341
+   ],
+   "front": [
+    0,
+    0
+   ],
+   "back": [
+    0,
+    0
+   ]
+  }
+ },
+ "Columbia/SchermerhornHall": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 1682,
+   "candidates": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    215
+   ],
+   "front": [
+    9865,
+    9630,
+    10450,
+    9519,
+    9575,
+    9832,
+    9448,
+    10389,
+    1123
+   ],
+   "back": [
+    1353,
+    771,
+    1222,
+    715,
+    626,
+    1280,
+    569,
+    1328,
+    30
+   ]
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  }
+ }
+}
