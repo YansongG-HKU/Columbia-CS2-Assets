@@ -1,0 +1,130 @@
+{
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5.fbx": {
+  "sha256": "d3b6d1d0c7c8a63583c11672f1032f4ba019872bdd9e1b0ae01d878abf02ef44",
+  "faces": 31864,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.072816502301066e-09,
+  "half_min_area": 1.4901161193847656e-08
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_Gls.fbx": {
+  "sha256": "b05047e5154981f76f40c32b1b1a915bb72dc22fb266dc7bdf57c22fc50b4502",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD1.fbx": {
+  "sha256": "58979b6ac8139d821693097e42762973d52538d404d2c9f8e409ebf76b780aa9",
+  "faces": 17914,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 8.481769953050389e-09,
+  "half_min_area": 1.4901161193847656e-08
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD1_Gls.fbx": {
+  "sha256": "79f84101dca094a5831135827f2e357c7c67e029c6b29a632459fb82c68338ac",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD1_Win.fbx": {
+  "sha256": "52244762ac00ad646a518e4f23cc14e0ed94d973e80b3e3b82cc68156ec1ddf5",
+  "faces": 361,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.387781306152249e-06,
+  "half_min_area": 4.470348358154297e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD2.fbx": {
+  "sha256": "5b88d9ea136977d615fc0db69690f6919cd81e8a60c9411e695b61f6518d0d0c",
+  "faces": 136,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 7.969967555254698e-06,
+  "half_min_area": 7.867813110351562e-06
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD2_Win.fbx": {
+  "sha256": "315287288fc535028de53bd157482174f7901784d2f7ad06e026eff1a10c4c92",
+  "faces": 361,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.387781306152249e-06,
+  "half_min_area": 4.470348358154297e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_Win.fbx": {
+  "sha256": "33448922ba38850ab3fe4c9b3d363c44d32ed3eede5f65d4a14b0314453acccf",
+  "faces": 361,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.387781306152249e-06,
+  "half_min_area": 4.470348358154297e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ }
+}

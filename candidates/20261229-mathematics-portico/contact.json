@@ -1,0 +1,737 @@
+{
+ "Columbia/MathematicsHall": {
+  "0": {
+   "before": {
+    "triangles": 33676,
+    "bounds_m": [
+     [
+      -28.0,
+      -20.0,
+      -0.050002
+     ],
+     [
+      28.0,
+      20.0,
+      26.200001
+     ]
+    ],
+    "off_grade_islands": 86,
+    "off_grade_faces": 12646,
+    "sides": {
+     "resolution": 472,
+     "views": 64,
+     "hits": 5294462,
+     "raw": 59,
+     "edge_ties": 0,
+     "backs": 0,
+     "examples": []
+    },
+    "planes": {
+     "same": [
+      6642,
+      2385.760821
+     ],
+     "opposed": [
+      11830,
+      3708.095691
+     ]
+    },
+    "window": {
+     "edges": {
+      "probe_edges": 10829,
+      "return_edges": 683,
+      "both_perimeter": 7207,
+      "interior": 3622,
+      "interior_over_1mm": 3622,
+      "deep": 3622,
+      "worst": 0.7050224714737116
+     },
+     "samples": 1444,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 13,
+     "front_under_9mm": 13
+    }
+   },
+   "after": {
+    "triangles": 31864,
+    "bounds_m": [
+     [
+      -28.0,
+      -20.0,
+      -0.050002
+     ],
+     [
+      28.0,
+      20.0,
+      26.200001
+     ]
+    ],
+    "off_grade_islands": 11,
+    "off_grade_faces": 114,
+    "sides": {
+     "resolution": 472,
+     "views": 64,
+     "hits": 5294492,
+     "raw": 126,
+     "edge_ties": 0,
+     "backs": 0,
+     "examples": []
+    },
+    "planes": {
+     "same": [
+      420,
+      9.445962
+     ],
+     "opposed": [
+      9634,
+      411.529824
+     ]
+    },
+    "window": {
+     "edges": {
+      "probe_edges": 1215,
+      "return_edges": 6,
+      "both_perimeter": 1215,
+      "interior": 0,
+      "interior_over_1mm": 0,
+      "deep": 0,
+      "worst": 3.926762529227954e-06
+     },
+     "samples": 1444,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 534
+    }
+   },
+   "underside": {
+    "n": 228343,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": -0.05000150203704834,
+    "high": -0.049998581409454346,
+    "p05_p50_p95_m": [
+     -0.0500014,
+     -0.05,
+     -0.0499987
+    ]
+   },
+   "cross_section": {
+    "rows": [
+     [
+      51,
+      18.17,
+      0.0,
+      0.0
+     ],
+     [
+      124,
+      27.563994,
+      0.0,
+      0.0
+     ],
+     [
+      130,
+      18.17,
+      0.0,
+      0.0
+     ],
+     [
+      139,
+      27.564,
+      0.0,
+      0.0
+     ],
+     [
+      159,
+      27.564,
+      0.0,
+      0.0
+     ],
+     [
+      160,
+      18.17,
+      0.0,
+      0.0
+     ]
+    ],
+    "nonplanar": [],
+    "new_length_m": 0.0,
+    "measured": 6
+   }
+  },
+  "1": {
+   "before": {
+    "triangles": 19498,
+    "bounds_m": [
+     [
+      -28.0,
+      -20.0,
+      -0.050002
+     ],
+     [
+      28.0,
+      20.0,
+      26.200001
+     ]
+    ],
+    "off_grade_islands": 74,
+    "off_grade_faces": 9352,
+    "sides": {
+     "resolution": 472,
+     "views": 64,
+     "hits": 5290806,
+     "raw": 59,
+     "edge_ties": 0,
+     "backs": 0,
+     "examples": []
+    },
+    "planes": {
+     "same": [
+      103,
+      2359.966766
+     ],
+     "opposed": [
+      5903,
+      3596.768207
+     ]
+    },
+    "window": {
+     "edges": {
+      "probe_edges": 3017,
+      "return_edges": 517,
+      "both_perimeter": 2311,
+      "interior": 706,
+      "interior_over_1mm": 706,
+      "deep": 706,
+      "worst": 0.7050224714737116
+     },
+     "samples": 1444,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 0
+    }
+   },
+   "after": {
+    "triangles": 17914,
+    "bounds_m": [
+     [
+      -28.0,
+      -20.0,
+      -0.050002
+     ],
+     [
+      28.0,
+      20.0,
+      26.200001
+     ]
+    ],
+    "off_grade_islands": 0,
+    "off_grade_faces": 0,
+    "sides": {
+     "resolution": 472,
+     "views": 64,
+     "hits": 5291398,
+     "raw": 59,
+     "edge_ties": 0,
+     "backs": 0,
+     "examples": []
+    },
+    "planes": {
+     "same": [
+      25,
+      0.095893
+     ],
+     "opposed": [
+      4580,
+      307.110409
+     ]
+    },
+    "window": {
+     "edges": {
+      "probe_edges": 1217,
+      "return_edges": 6,
+      "both_perimeter": 1217,
+      "interior": 0,
+      "interior_over_1mm": 0,
+      "deep": 0,
+      "worst": 3.926762529227954e-06
+     },
+     "samples": 1444,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 0
+    }
+   },
+   "underside": {
+    "n": 228343,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": -0.05000150203704834,
+    "high": -0.049998581409454346,
+    "p05_p50_p95_m": [
+     -0.0500014,
+     -0.05,
+     -0.0499987
+    ]
+   },
+   "cross_section": {
+    "rows": [
+     [
+      51,
+      4.194,
+      0.0,
+      0.0
+     ],
+     [
+      124,
+      6.194,
+      0.0,
+      0.0
+     ],
+     [
+      130,
+      4.194,
+      0.0,
+      0.0
+     ],
+     [
+      139,
+      6.194,
+      0.0,
+      0.0
+     ],
+     [
+      159,
+      6.194,
+      0.0,
+      0.0
+     ],
+     [
+      160,
+      4.194,
+      0.0,
+      0.0
+     ]
+    ],
+    "nonplanar": [],
+    "new_length_m": 0.0,
+    "measured": 6
+   }
+  },
+  "2": {
+   "before": {
+    "triangles": 80,
+    "bounds_m": [
+     [
+      -28.0,
+      -20.0,
+      -0.050002
+     ],
+     [
+      28.0,
+      20.0,
+      26.200001
+     ]
+    ],
+    "off_grade_islands": 0,
+    "off_grade_faces": 0,
+    "sides": {
+     "resolution": 472,
+     "views": 64,
+     "hits": 5296291,
+     "raw": 0,
+     "edge_ties": 0,
+     "backs": 0,
+     "examples": []
+    },
+    "planes": {
+     "same": [
+      0,
+      0.0
+     ],
+     "opposed": [
+      8,
+      1590.359992
+     ]
+    },
+    "window": {
+     "edges": {
+      "probe_edges": 0,
+      "return_edges": 0,
+      "both_perimeter": 0,
+      "interior": 0,
+      "interior_over_1mm": 0,
+      "deep": 0,
+      "worst": 0.0
+     },
+     "samples": 1444,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 0
+    }
+   },
+   "after": {
+    "triangles": 136,
+    "bounds_m": [
+     [
+      -28.0,
+      -20.0,
+      -0.050002
+     ],
+     [
+      28.0,
+      20.0,
+      26.200001
+     ]
+    ],
+    "off_grade_islands": 0,
+    "off_grade_faces": 0,
+    "sides": {
+     "resolution": 472,
+     "views": 64,
+     "hits": 5298369,
+     "raw": 0,
+     "edge_ties": 0,
+     "backs": 0,
+     "examples": []
+    },
+    "planes": {
+     "same": [
+      0,
+      0.0
+     ],
+     "opposed": [
+      0,
+      0.0
+     ]
+    },
+    "window": {
+     "edges": {
+      "probe_edges": 0,
+      "return_edges": 0,
+      "both_perimeter": 0,
+      "interior": 0,
+      "interior_over_1mm": 0,
+      "deep": 0,
+      "worst": 0.0
+     },
+     "samples": 1444,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 0
+    }
+   },
+   "underside": {
+    "n": 228343,
+    "miss": 0,
+    "off_target": 0,
+    "wrong_orientation": 0,
+    "low": -0.05000150203704834,
+    "high": -0.049998581409454346,
+    "p05_p50_p95_m": [
+     -0.0500014,
+     -0.05,
+     -0.0499987
+    ]
+   }
+  },
+  "baseline": {
+   "key": "Columbia/MathematicsHall",
+   "triangles": 54561,
+   "nm_body_iou": 0.9960176,
+   "nm_body_max1": 2.797651,
+   "nm_body_roof": 0.0,
+   "nm_body_lost": 0.0,
+   "nm_body_new": 0.0,
+   "nm_body_integral": 0.0,
+   "nm_full_iou": 0.9960176,
+   "nm_full_max1": 2.797651,
+   "nm_full_roof": 0.0,
+   "nm_full_lost": 0.0,
+   "nm_full_new": 0.0,
+   "nm_full_integral": 0.0,
+   "mf_body_iou": 0.9793939,
+   "mf_body_max1": 25.91508,
+   "mf_body_roof": 5.409001,
+   "mf_body_lost": 0.0,
+   "mf_body_new": 0.0,
+   "mf_body_integral": 84.55618,
+   "mf_full_iou": 0.9791964,
+   "mf_full_max1": 25.955237,
+   "mf_full_roof": 5.409001,
+   "mf_full_lost": 0.0,
+   "mf_full_new": 0.0,
+   "mf_full_integral": 84.55618
+  },
+  "candidate": {
+   "key": "Columbia/MathematicsHall",
+   "triangles": 51221,
+   "nm_body_iou": 0.9960176,
+   "nm_body_max1": 2.797651,
+   "nm_body_roof": 0.0,
+   "nm_body_lost": 0.0,
+   "nm_body_new": 0.0,
+   "nm_body_integral": 0.0,
+   "nm_full_iou": 0.9960176,
+   "nm_full_max1": 2.797651,
+   "nm_full_roof": 0.0,
+   "nm_full_lost": 0.0,
+   "nm_full_new": 0.0,
+   "nm_full_integral": 0.0,
+   "mf_body_iou": 0.9884691,
+   "mf_body_max1": 19.175285,
+   "mf_body_roof": 3.152775,
+   "mf_body_lost": 0.0,
+   "mf_body_new": 0.0,
+   "mf_body_integral": 67.97364,
+   "mf_full_iou": 0.9882699,
+   "mf_full_max1": 19.262293,
+   "mf_full_roof": 3.152775,
+   "mf_full_lost": 0.0,
+   "mf_full_new": 0.0,
+   "mf_full_integral": 67.97364
+  }
+ },
+ "cross_sections": {
+  "original": [
+   [
+    {
+     "axis": -3.0,
+     "frontal": 106419,
+     "missing": 23940,
+     "miss_height_runs_m": [
+      [
+       0.001,
+       1.199572
+      ],
+      [
+       5.420064,
+       5.479043
+      ]
+     ],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 961
+     }
+    },
+    {
+     "axis": 3.0,
+     "frontal": 106419,
+     "missing": 23940,
+     "miss_height_runs_m": [
+      [
+       0.001,
+       1.199572
+      ],
+      [
+       5.420064,
+       5.479043
+      ]
+     ],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 961
+     }
+    }
+   ],
+   [
+    {
+     "axis": -3.0,
+     "frontal": 106419,
+     "missing": 23940,
+     "miss_height_runs_m": [
+      [
+       0.001,
+       1.199572
+      ],
+      [
+       5.420064,
+       5.479043
+      ]
+     ],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 961
+     }
+    },
+    {
+     "axis": 3.0,
+     "frontal": 106419,
+     "missing": 23940,
+     "miss_height_runs_m": [
+      [
+       0.001,
+       1.199572
+      ],
+      [
+       5.420064,
+       5.479043
+      ]
+     ],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 961
+     }
+    }
+   ],
+   [
+    {
+     "axis": -3.0,
+     "frontal": 106419,
+     "missing": 106419,
+     "miss_height_runs_m": [
+      [
+       0.001,
+       5.599
+      ]
+     ],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 0
+     }
+    },
+    {
+     "axis": 3.0,
+     "frontal": 106419,
+     "missing": 106419,
+     "miss_height_runs_m": [
+      [
+       0.001,
+       5.599
+      ]
+     ],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 0
+     }
+    }
+   ]
+  ],
+  "result": [
+   [
+    {
+     "axis": -3.0,
+     "frontal": 106419,
+     "missing": 0,
+     "miss_height_runs_m": [],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 961
+     }
+    },
+    {
+     "axis": 3.0,
+     "frontal": 106419,
+     "missing": 0,
+     "miss_height_runs_m": [],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 961
+     }
+    }
+   ],
+   [
+    {
+     "axis": -3.0,
+     "frontal": 106419,
+     "missing": 0,
+     "miss_height_runs_m": [],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 961
+     }
+    },
+    {
+     "axis": 3.0,
+     "frontal": 106419,
+     "missing": 0,
+     "miss_height_runs_m": [],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 961
+     }
+    }
+   ],
+   [
+    {
+     "axis": -3.0,
+     "frontal": 106419,
+     "missing": 0,
+     "miss_height_runs_m": [],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 0
+     }
+    },
+    {
+     "axis": 3.0,
+     "frontal": 106419,
+     "missing": 0,
+     "miss_height_runs_m": [],
+     "downward_1_198": {
+      "samples": 1521,
+      "hit_floor": 1521
+     },
+     "upward_5_479": {
+      "samples": 961,
+      "hit_abacus": 0
+     }
+    }
+   ]
+  ]
+ },
+ "sign": {
+  "letters": 11,
+  "points": 114,
+  "range_mm": [
+   19.999612,
+   19.999942
+  ]
+ }
+}

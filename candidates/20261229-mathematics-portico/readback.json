@@ -1,0 +1,336 @@
+{
+  "Columbia/MathematicsHall": {
+    "NA_MathematicsHall_7x5.fbx": {
+      "sha": "d3b6d1d0c7c8a63583c11672f1032f4ba019872bdd9e1b0ae01d878abf02ef44",
+      "bytes": 1084044,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_MathematicsHall_7x5_BaseColor.png",
+        "NA_MathematicsHall_7x5_Emissive.png",
+        "NA_MathematicsHall_7x5_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_MathematicsHall_7x5_Base",
+          31864,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 31864,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -28.0,
+          -20.0,
+          -0.050002
+        ],
+        [
+          28.0,
+          20.0,
+          26.200001
+        ]
+      ],
+      "pos_sha": "19cf383ab4af2da14a0c005086c6a0cc5a9a161c50a67bea26f22152c9c76530",
+      "normal_sha": "064af0cee499f888f9b7a5affb9e08dde2143a1e8b6c3029a5ffd201f279ba44",
+      "uv_sha": "3b3487fbb9e826634461dc25dd6b2ad8f57fe1b9af87ee5e46ba9092c10d80e3"
+    },
+    "NA_MathematicsHall_7x5_Gls.fbx": {
+      "sha": "b05047e5154981f76f40c32b1b1a915bb72dc22fb266dc7bdf57c22fc50b4502",
+      "bytes": 22620,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_MathematicsHall_7x5_Gls",
+          112,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 112,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -4.12,
+          -8.459232,
+          2.850001
+        ],
+        [
+          4.12,
+          -8.040768,
+          3.350001
+        ]
+      ],
+      "pos_sha": "079ae46588d7c6186a405636762c908dd5f7b5e907ae0e4ffe1d2263b443def4",
+      "normal_sha": "999f47960e9d4590e7ffd257bfe946794273d11b3cf947fe2293b4c4e17c81d7",
+      "uv_sha": "be037cb357c272fb6d14740c4e42d10b5df10e94703f5308b08b9f2abaa43dd0"
+    },
+    "NA_MathematicsHall_7x5_LOD1.fbx": {
+      "sha": "58979b6ac8139d821693097e42762973d52538d404d2c9f8e409ebf76b780aa9",
+      "bytes": 772284,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_MathematicsHall_7x5_BaseColor.png",
+        "NA_MathematicsHall_7x5_Emissive.png",
+        "NA_MathematicsHall_7x5_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_MathematicsHall_7x5_LOD1_Base",
+          17914,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 17914,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -28.0,
+          -20.0,
+          -0.050002
+        ],
+        [
+          28.0,
+          20.0,
+          26.200001
+        ]
+      ],
+      "pos_sha": "70b14196d3497e806f214029b0340694d78f78d44a52b5d1e9d481ecbb52e8cb",
+      "normal_sha": "3ee767bc9e7daf530b8ab36853371039b61684b0ae9df0cbdd4dfcf6453b5f4c",
+      "uv_sha": "789d2c499c54b3e4fbcec0d031d5fe7457705b8555e5bbfc279b886484291514"
+    },
+    "NA_MathematicsHall_7x5_LOD1_Gls.fbx": {
+      "sha": "79f84101dca094a5831135827f2e357c7c67e029c6b29a632459fb82c68338ac",
+      "bytes": 22620,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_MathematicsHall_7x5_LOD1_Gls",
+          112,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 112,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -4.12,
+          -8.459232,
+          2.850001
+        ],
+        [
+          4.12,
+          -8.040768,
+          3.350001
+        ]
+      ],
+      "pos_sha": "079ae46588d7c6186a405636762c908dd5f7b5e907ae0e4ffe1d2263b443def4",
+      "normal_sha": "999f47960e9d4590e7ffd257bfe946794273d11b3cf947fe2293b4c4e17c81d7",
+      "uv_sha": "be037cb357c272fb6d14740c4e42d10b5df10e94703f5308b08b9f2abaa43dd0"
+    },
+    "NA_MathematicsHall_7x5_LOD1_Win.fbx": {
+      "sha": "52244762ac00ad646a518e4f23cc14e0ed94d973e80b3e3b82cc68156ec1ddf5",
+      "bytes": 22220,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_MathematicsHall_7x5_LOD1_Win",
+          361,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 361,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -22.760002,
+          -7.110002,
+          2.299998
+        ],
+        [
+          22.76,
+          10.110005,
+          19.700003
+        ]
+      ],
+      "pos_sha": "4868dd23f65d07bbef5304041bc82a743b6154be34554419f16be784f5c606cf",
+      "normal_sha": "6c813cc42ead1ead5708b461f7a307f886f408878da55e4cb48cd2c97b62d6f1",
+      "uv_sha": "08eb5675c6ad82f37431952bf8ce3eb092869843feebfcad1077e6e84058a235"
+    },
+    "NA_MathematicsHall_7x5_LOD2.fbx": {
+      "sha": "5b88d9ea136977d615fc0db69690f6919cd81e8a60c9411e695b61f6518d0d0c",
+      "bytes": 25916,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_MathematicsHall_7x5_LOD2_BaseColor.png",
+        "NA_MathematicsHall_7x5_LOD2_Emissive.png",
+        "NA_MathematicsHall_7x5_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_MathematicsHall_7x5_LOD2_Base",
+          136,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 136,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -28.0,
+          -20.0,
+          -0.050002
+        ],
+        [
+          28.0,
+          20.0,
+          26.200001
+        ]
+      ],
+      "pos_sha": "6ac9827b51ae47960a82044e661722d220aac2819a6b6dd4c0c42f3a19ea8c4d",
+      "normal_sha": "e86486234f7c0bcf0a00b592358c55d820839e284032f49848d051199940fce8",
+      "uv_sha": "62b05763e3d21d0ec4d10c80f11d67419f025b28e7dfa4d8e304aaf2b8c35e35"
+    },
+    "NA_MathematicsHall_7x5_LOD2_Win.fbx": {
+      "sha": "315287288fc535028de53bd157482174f7901784d2f7ad06e026eff1a10c4c92",
+      "bytes": 22108,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_MathematicsHall_7x5_LOD2_Win",
+          361,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 361,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -22.868,
+          -7.218,
+          2.299996
+        ],
+        [
+          22.868,
+          10.218005,
+          19.700005
+        ]
+      ],
+      "pos_sha": "493c29b532bb4cf7a2feef9cf6e779f7d00bff7b4f9013e2c0375dc18f862b64",
+      "normal_sha": "f4fc6be7559cb4f56bca561e0fa7fc199c2a8c0f4a908fee517d4e979e0812b5",
+      "uv_sha": "e2f219dabf40c20ea1e1d1a1f0325a66f0e7e61c75064b8aa6a076eaaaa550d7"
+    },
+    "NA_MathematicsHall_7x5_Win.fbx": {
+      "sha": "33448922ba38850ab3fe4c9b3d363c44d32ed3eede5f65d4a14b0314453acccf",
+      "bytes": 22220,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_MathematicsHall_7x5_Win",
+          361,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 361,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -22.760002,
+          -7.110002,
+          2.299998
+        ],
+        [
+          22.76,
+          10.110005,
+          19.700003
+        ]
+      ],
+      "pos_sha": "4868dd23f65d07bbef5304041bc82a743b6154be34554419f16be784f5c606cf",
+      "normal_sha": "6c813cc42ead1ead5708b461f7a307f886f408878da55e4cb48cd2c97b62d6f1",
+      "uv_sha": "08eb5675c6ad82f37431952bf8ce3eb092869843feebfcad1077e6e84058a235"
+    }
+  }
+}

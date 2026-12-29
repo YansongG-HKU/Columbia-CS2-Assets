@@ -1,0 +1,178 @@
+{
+ "Columbia/MathematicsHall": {
+  "south": {
+   "size": 512,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.46,
+    -1.0,
+    0.22
+   ]
+  },
+  "north": {
+   "size": 512,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.42,
+    1.0,
+    0.25
+   ]
+  },
+  "top": {
+   "size": 512,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.28,
+    -0.43,
+    1.28
+   ]
+  },
+  "facade": {
+   "size": 512,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0,
+    -1.0,
+    0.02
+   ]
+  },
+  "steps": {
+   "size": 512,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.32,
+    -1.0,
+    0.25
+   ],
+   "scale": 12.0,
+   "center": [
+    0.0,
+    -7.9,
+    4.15
+   ]
+  },
+  "plinth": {
+   "size": 512,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.76,
+    -1.0,
+    0.12
+   ],
+   "scale": 3.3,
+   "center": [
+    3.0,
+    -7.8,
+    0.99
+   ]
+  },
+  "cap": {
+   "size": 512,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.74,
+    -1.0,
+    0.22
+   ],
+   "scale": 2.4,
+   "center": [
+    -3.0,
+    -7.8,
+    5.36
+   ]
+  },
+  "fascia": {
+   "size": 512,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.26,
+    -1.0,
+    0.07
+   ],
+   "scale": 5.5,
+   "center": [
+    0.0,
+    -8.3,
+    5.96
+   ]
+  },
+  "rail": {
+   "size": 512,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.38,
+    -1.0,
+    0.45
+   ],
+   "scale": 5.6,
+   "center": [
+    1.25,
+    -8.18,
+    7.12
+   ]
+  }
+ }
+}
