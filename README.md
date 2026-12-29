@@ -1,5 +1,7 @@
 # Columbia CS2 Assets
 
+> [模型修订与验收清单](quality/20261226/README.md) · 19 栋建筑及 8 件道具 · 176 个 FBX 已在 Blender 回读。本分支供离线复核，待 Editor 试导入。
+
 Cities: Skylines II building assets of Columbia University's Morningside Heights campus, modelled procedurally in Blender
 to a common standard: real dimensions (1 unit = 1 m), detailed facades, full PBR texture set (`_BaseColor`, `_Normal`,
 `_MaskMap`, `_ControlMask`, `_Emissive`), LOD0/LOD1/LOD2, Base/Win/Gls sub-meshes, CS2 window UV grid, `settings.json`,

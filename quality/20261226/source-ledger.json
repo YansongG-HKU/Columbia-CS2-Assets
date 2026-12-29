@@ -1,0 +1,2260 @@
+{
+  "alternate_versions": {
+    "alternate_mesh_files": 85,
+    "atlas_checks": 5,
+    "other_obj": 5,
+    "patches": 85,
+    "pending": 0,
+    "verified": 85
+  },
+  "archives": 23,
+  "basis": "candidate_members_plus_portable_sculptures",
+  "blender_source_counts": {
+    "diagnostic": 4,
+    "scene": 19
+  },
+  "format": "cs2-input-ledger-1",
+  "members": {
+    "batch01/DodgeHall/NA_DodgeHall_9x5.fbx": {
+      "folder": "reference",
+      "sha256": "2ba16552bffb05d35aad9b93ac90757198d4a322a6f4d0a258f4f5487bd24501",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "ad8b5e14652459149e69484418733c2d6e81296ff939849eb6d402b8a910da21",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "d8514f0b1afde2f057ad88bb350762f28b1e2580e4ecd9890ef7b63e3619b505",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_Emissive.png": {
+      "folder": "reference",
+      "sha256": "461b1b97e82e55f220d9f0d90d189ee887ed64123dda6f0dc29de8ab3792edcf",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "ddca6d74bfdbb71454d0dfb8755ea7b3fe98e9b5ada53ddd713771197b6d354f",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "7e9850c70a48fff844736988351e3805b35d2b2b9be59964c95869af3a611bab",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "c7197845142a5b3bcb4df8354847eed3c80bf27420b38f62385d04fedbe98b5e",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "57a0914bf4ce2e326788e89ea43c20bf5812dbcdca07c9da93f3d69bf640a55d",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "13997367673a60797da8c6f2a8c495a08327ec76c9b79eebd8b0611d8e01a0ec",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "29b66b386e1c873762e20ff560b067aed56c8e066ddca0887b63bcc53f186adc",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "c12ca27b0b6786a1411d2649dcf82c8692ef414d801ed193158f1effa2549a7a",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "68c89b8e371aefcf8903a62b5d560971d53aa71b6e44672be2a74e342928b4a8",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "c4add39a0bd1e86d733152a8f54218737f09598431c9f8c39bf406fa516974f7",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "e0087bb438672b7231292eaa6c738ba604b05e257c137fcae1ca4e8afcb4a45d",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "dbcaee3e11e0d0930e5a1beb8cb1f6ef9ab89f4d944dd15ed8d19551fa9da0ce",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "9ab5ac234de2ca7feb8360c02bf07c2c8c636f40a83c716e6069114ebbaaa9ff",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_Normal.png": {
+      "folder": "reference",
+      "sha256": "7b0702d7388d3b69b3b470efda47f377bf530bd43df80db3b7064ac98c8a2f41",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/NA_DodgeHall_9x5_Win.fbx": {
+      "folder": "reference",
+      "sha256": "6dd68734ef4df8f76efe166e2d068ff391de103e08dc91f1add912557cf88832",
+      "state": "selected"
+    },
+    "batch01/DodgeHall/settings.json": {
+      "folder": "reference",
+      "sha256": "f0a5a0e53c443bfbc0c449f110763ca198f141986247ce18bf2c5ba241fffbc7",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4.fbx": {
+      "folder": "reference",
+      "sha256": "0ade5713f6b15610c2bf7278459ae6ab27ec74db02d638f8ae9109438975ca37",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "a6fb2cf96e3f2db549a8f582f05818c1e7399e29ecfc7345d500e73b51893c56",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "df2708a4238337801b0cd2c899b931748bff56bea1195686361f9b1c5151b97f",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_Emissive.png": {
+      "folder": "reference",
+      "sha256": "ae075761c2eec7bee311f1b21fac33ec1aabd5bda56425f6454e4035bdb6a72a",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "f33987e4a609948327fa178f9eb006db367dd187d752ae4d6a38c487f6e38e6d",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "619bb7efd72975cea242beaa593fd11b54640efb7f6bf6542adf92b25f8c5173",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "cf74b50b7d4573fe13e2824a99c6c240a9c7e19af3f981d64b701ffdd78891ec",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "56148afbc52a33440b5fc34c907f5524175fba6c8ac9913ecdcd02bb262389d5",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "bba8827fc8361f91d2682bd5fb9ddc8f0e832c2b50870490ce669748ffa0673f",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "83981161528f6cc7743a5391d0e86941cdf8cca2c282c7c206d700fe08e3fd0b",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "c84bd9fbcbdc06eecf48f4ca8082f394bcc6d06070f02dbe35b87b9cdf4dc67d",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "3309ef5e88b23dac0fe1a5027e33fdeb8a4e2789faa1ba63959cc7c600c80c4e",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "2fe9a764120edc2e5eacf65379c762286bde0b7d561107ffa1d7a3a2406ae817",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "e7f2df692a7d9e75e681ceb76c20cc87b26af1ae6025487dbb9a8239bb9fb2f0",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "43bebdc5169d8a948f19ff9bf89d6d93773fcb72d66518cf9cc84090e3b3c656",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "7073f8b388909069ae36fa0c9c9b74c73616fc04c497eccf92ad29f41ef3cef1",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_Normal.png": {
+      "folder": "reference",
+      "sha256": "1f2bf6323ec94c952a9569cc44a88bdeb6b8d64bee0a4aa2c91741fbc60ae585",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/NA_JohnJayHall_8x4_Win.fbx": {
+      "folder": "reference",
+      "sha256": "5683520f36490d1048080dca07f3849aecc51f467824bce6a3f28b06ab89c938",
+      "state": "selected"
+    },
+    "batch01/JohnJayHall/settings.json": {
+      "folder": "reference",
+      "sha256": "6363d27e7a9b5c50963d416959bd88b5a6d1f78c5810cc96414b25e9a5fecc3f",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10.fbx": {
+      "folder": "reference",
+      "sha256": "5506d0c80923b5c90213f1b641198b8aac84461758f714d77af18ad94d73df8b",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "9d878614d244a19eff44c544cc34c2e7fc7d5e2495ecfc0aaa6e47f39590e04b",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "008d053e533378a879d7a9cea654367ff38aad8275d418ad7e3c34d0dcc3ff05",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_Emissive.png": {
+      "folder": "reference",
+      "sha256": "92962fa9831464bb4a4b637150954e1910409b23c6c7e6e377a1aa03f3aa3143",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_Gra.fbx": {
+      "folder": "reference",
+      "sha256": "590114c0cdc87d7673c1b5231149ce90cd4d4465caac32481a27c1fa71d860f9",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "f71420b5c56caedde39a14a8725c9d1d1b512b8fb44dcbcd5d6a7fa1ed843c14",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD1_Gra.fbx": {
+      "folder": "reference",
+      "sha256": "eabd86bdb594177e5902185082aa7105a73306ec2c1b9cc4f9003dbc05f81527",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "6a276e0b1e139fb9377a3d6f7d105fcc7571bf5843f7e5bbeed0d4751e827145",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "e861a03898192809bd0be2955ab395f80cdfd493b3f5151cb9dcd6f2a7d1143a",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "eab2c94bbcf552396960de6cdd8aa27dd128a10416349543945bc5acdbe2bd0d",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "6ee4b995db710eff8c4faca8d0fa66d64df1f9d00010e31d0d580301f97012f7",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "231b039692b162bb42e923a0222bb4a81dd00d4e749653adda699d0c14f02f46",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2_Gra.fbx": {
+      "folder": "reference",
+      "sha256": "3d9cb3b31898dc6ec34238418c07f18fa6fdea8aeae7c2def03f99b1d5a60d06",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "ef1dc2a292fd32110ac54cc7153e1b5ea7b4ad76aba4251216fa1726e8c7ddd2",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "4b6ca8a7ab816aa4cf6cb696eae4d5c818c519657a6eb16f50f31513a49fdc7a",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "123c000475e7bfccd36c8d5a1d6120266ad514302b91d466a72204aaec14f9f2",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "d969331d0dfcf3069173d357fb730258dee4c866b59e1fe6c1e3671a34c6dcad",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_Normal.png": {
+      "folder": "reference",
+      "sha256": "dd9a0c94ac5c9ad37bf48db3481866231556521486787c1f565ea726363c3169",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_Win.fbx": {
+      "folder": "reference",
+      "sha256": "ec766466b37e1ae63fe3a2abd2794fb42e6b68c1f7a048b27db0b0f0e4f0a899",
+      "state": "selected"
+    },
+    "batch01/LowMemorialLibrary/settings.json": {
+      "folder": "reference",
+      "sha256": "0e8a9efef3d14a5d5fe6374ddba7b70d9b5384933f337153c9a579c58f41a8ad",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5.fbx": {
+      "folder": "reference",
+      "sha256": "da923c1928e4371c824f1e3568cf0e6ff24a0e33df28347a4918ca1ee046be5a",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "92e6129d13fead2f4ea8550ea9437b69f0fdf92dd4aad9a8f3a9d25579edf50e",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "f40509a3d29ed951f3520c08649a056aaf2bc8b28372a90546ed674734a566ff",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_Emissive.png": {
+      "folder": "reference",
+      "sha256": "d7e6d31223c48fe9b91cd4ceb140633bac0ef5feff52fb5938bd7286b9b3a3d9",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "674ec45521b29df07b0963e0fd56853845db217bb5b8cead53c1eb065a7556e6",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "53f1cb9fe321a0d910c3bac9b29b0069e5f0fd3e576023527f990e1787df5c66",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "80baa9cd08e11b6676331c76b0b4c3df08907b9f83052dd55185f4d5ef90e96a",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "30854ed25ba8680b46f24571f144d0274e97db7816590780a3f2a682a77f06b9",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "a2a30ec2811ff00b97b644bf85b56e9c523c8df409c009db7450ad22928e0aff",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "7c20b2d0b8212d84c5b01facdf6c00b4325cdfe0fbc5b3b57be1f457e918eeb8",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "cb2df4b12443a453c5a120f3689cfebec9029780359c0a11f627f833cf298277",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "c5436d783f9218f8e3b90ac74dad26efa138badc1f31fb814eb07e6c84d96a41",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "bf4a80fd201c9ebfbf9e89fcf9a2639b3433d4c948f11bb763845452ab07946b",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "c175987b4da75c56c941937f1e370fcde0c71a62ce1866f5c8b7fba52dbedde2",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "e877fcc7142f71f3c9e40d5adcd91b73e24ede3290227b1f78956b87111bf60a",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "3aa06f3527f6af7d67a6d0ed08357f602e8919c6f018a161b3bb71fd027eae25",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_Normal.png": {
+      "folder": "reference",
+      "sha256": "5f7b57fd9082698dbeabf173f6e1d3801b94ab89e41e41b85474159fb8fee97c",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/NA_MathematicsHall_7x5_Win.fbx": {
+      "folder": "reference",
+      "sha256": "bfab5e1088e7ed4c17cfa9247062b457f6ce4aa808b3866089db21189878e1e2",
+      "state": "selected"
+    },
+    "batch01/MathematicsHall/settings.json": {
+      "folder": "reference",
+      "sha256": "e83186bb1f620e83013f2784962b6178dd386ee72ea0fed9ddd2068e9c2cf0b2",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12.fbx": {
+      "folder": "reference",
+      "sha256": "ac603c53e8d0cd33f428cd867153bbd11643b12b293e130461a48e86487f702b",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "1318f23f71c978865f214251e0254626f92a4d1d4df88cbcb87e9f31a425bb8d",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "1790e550322b246bf6f09e5e89b61264b33a15f24723479957206f372f659070",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_Emissive.png": {
+      "folder": "reference",
+      "sha256": "1d26af5e8ef51e52524764ef878339756ff6a46e42ce9593d61db85b8caf92c3",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "ea4e912167cefbb795e3ff78d2f1747bca4423f9a00243d0d61a4496c0cee8ff",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "c7e54b236ae95bd2cea74a1ace96f6a91b77b754894e4069681d57e9c113644e",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "fcee9e2ff5ac43975a947ac0ee6fd2b4c2dd34646bee22d968a920d008b37815",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "dc405045c5462a60621cc173cc64a0b9e45c0c86aa1d3f9922b4c80f3f38d8e2",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "a639a7fd25868333ec665b51f3c739cdc3417c6265c9862e6712e831ddb4783f",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "539b0dff552dc3f6b299c622cab3f5c71fdac871d47c0eaaca01aa46a0995b19",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "cbd24041256e6dbcd4e5012204dd109537962aa65bee68ca2ba8264707bbe2d8",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "e9aa2aca26a8bc8822727b6ce0ee0502d1118c1416dd57e7eb63c46155f8e6f4",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "e004ceb4a15f3ecd80abe1107475c49fa8e0ef123538c11064c5dfe8beb74478",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "67789adc184e130b227d85330e31a41081654e87c70f5fac9e62ed7af4f5db67",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "013331a399b45915c58b9abef5027a110bb18e860d29abe94f33e93503b7b854",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "ba01a6afbd7102d3af8c310b9cf3d92e3f992a25808d6ce84c4a5da364c581b9",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_Normal.png": {
+      "folder": "reference",
+      "sha256": "8308fad811e5d8c454c4e55cbf2c292f1b239d1433cacfb1617ac270bc21c01b",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_Win.fbx": {
+      "folder": "reference",
+      "sha256": "9d30cc00b4f666b204263965fcafab722233ea3aa2ea36f4c57d5e6d7a2be2b2",
+      "state": "selected"
+    },
+    "batch01/UrisHallPlacementTrial/settings.json": {
+      "folder": "reference",
+      "sha256": "ddf701912746f8f0160a3a8c3a15177a560dcdf4d4688c681aefb86c369f3c04",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan.fbx": {
+      "folder": "reference",
+      "sha256": "4598e76ee0637615e21c33f502269ea795405a8f2743ef81f67e5ecff4809cda",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "ca3f9e202f1592efc2a1524d8f6e57220fddffeb163ec311da711401e31991e2",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_Emissive.png": {
+      "folder": "reference",
+      "sha256": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "2278db19b9b6a6974517cc4800dc744af29a0fa5d919079261e680a061dd2994",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "b09a1708739b29507130a525ccf552f6b22352a4859a08d20bb669acb7bd3ec5",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "d7e4e661f094437891c95646af2cb4c3090a817c56c0a09caf7aea36cfcf7fd4",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "12e2f4137a38645b4373b82958c226df798522dc8c9deb1203032aa6591debd8",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "3298dffc7593dd11e25c2726459ec91cae78a6b98444eedd123765082eddbc45",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "8c9a6aee374ed1aaa5d77416c7af955a8036b8b863a8fb9d8cbe45a4b45107fa",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/ColumbiaAlmaMaterScan_Normal.png": {
+      "folder": "reference",
+      "sha256": "de1d6e4edaac95e1c13abdfb2fc641584a4347505f8235e0262f6b9ac943bfe5",
+      "state": "selected"
+    },
+    "batch02/ColumbiaAlmaMaterScan/settings.json": {
+      "folder": "reference",
+      "sha256": "aa700ec12bcf2d592007d557dc950f64a90cf9521b528b625285a1fb71aae780",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4.fbx": {
+      "folder": "reference",
+      "sha256": "4d4611c70e4261f8d7f04ee7d36690f4d5c1f452263acb0487f6a92a6f95256c",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "19e40783101c42bf916aa170fef97d30ace69eb174428ba0b5503ff5839e283d",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_Emissive.png": {
+      "folder": "reference",
+      "sha256": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "d237b4b344c6765ec061f67f6eccc2f8f7d33b8ac08a32a6fc4e03a805433477",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_LOD1_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "7b1e74ac07c926509f386e70a775d00f2d87c370095686136c1607250bda9ea6",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "3d98c6b52514ddc64ab52bcc5a21bc6d6ec955dabd6ae6671e9d632d34a87081",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "a7d0241af257f27503798544b6b7f28099858701382fcea68a8268d0f8ff8024",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "6ff1ed526c3a6a2c9e332fac18086d8532465946cf5679e8e516ee99d1108042",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "59141e9a74fea7b8e5ccee9078846a0efaaab2e3628f0fd0f6c472b4c1ca8322",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "09ef8a91fce29a826f850649c9da794f196d213f38b4093575faeb639692731b",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "3d873d67af1870e686e3e1b2aa7589f594d94b0c2775f71f2aaa88fe88fc4bab",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "5a946767ab5ddd07858e3e4d451fc4802a47c4185c9418986c9f71f0f76867c5",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "edabb9d14a4fb06d299c75d5cc3d42420753ee91f5f46ba4bcf39dc86d8d3b79",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_Normal.png": {
+      "folder": "reference",
+      "sha256": "c8ba44f79bf8f5ed9a50839706725cf9ca67aa0ecba2709b2ed11ebd015c255f",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/NA_AveryHallTrial_6x4_Win.fbx": {
+      "folder": "reference",
+      "sha256": "01448215b193b64e9f2c978e08e9b98f2a53f655e0dc5125c311b66869b26a1a",
+      "state": "selected"
+    },
+    "batch02/NA_AveryHallTrial_6x4/settings.json": {
+      "folder": "reference",
+      "sha256": "d4feabafe273e1a20f176b7f55e7c351e3456e5dca0f566c410691c84ebc701d",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp.fbx": {
+      "folder": "reference",
+      "sha256": "b8a083bb5c1117ecb134045c6b66a12ae7ea96d060d03a09505fd0889099166e",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "794cf4ab01b906ff62a1cf49fa4d43960ff6cc29a246369718615561b89440e3",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "3c6c50f94ab35e9f96c772731fe6b7950048179bc81b8ab0396cc1edbde89163",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_Emissive.png": {
+      "folder": "reference",
+      "sha256": "0f4b9922fbee141b7db1c2ebc77be62de3a2b72b469ee089d44bca3dc670b6b5",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "cd370c89850f69c410c7549385ce4a16300732d945a6c03af46d4859551b2305",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "1c5816f49ff6015a2adf242b27c8c1d39901f42577e8689b8bf7f7f98d9054ed",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "dc87782ae5955d8dfcde548125ba8f2492dc8445767d2035c6dc6940e0ec4764",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "e1cabc0d8e1e6da0ae3da0f7505ad25fa945baae636baeb0bd3465bf7c5a60dc",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "381350e9e42c1a697c7c007969f186664f70a83aab762c11be501d27b84e448f",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "26e091eb2f7794a8c5e4b242e69c1f736cc49112e4c6592265f29ca46b4935a4",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "475ef8281cbbcd2725103e11e0c83e3078a3126128609801c9e59ae4314a4d19",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "6ffdecc39ef06a28ccd0fe47997189e458cebf3f5fc0caef8d340aa48c9f6a28",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/NA_FayerweatherGlobeLamp_Normal.png": {
+      "folder": "reference",
+      "sha256": "7617614592a2c8fb502a2bfaa43d4450b63f84171d6c3b6e2c6871742624644c",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherGlobeLamp/settings.json": {
+      "folder": "reference",
+      "sha256": "79922a3c2a0f15e7675af6c717ae59ab0783e3cf0e0a1ed78431fd269393669c",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5.fbx": {
+      "folder": "reference",
+      "sha256": "b7cbd9ddc3ee52c1875b5d3f7b681323f98fe26b004cbe5babdbb2ddc7427a49",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "b69776a3ac528d6f048799ea0f0056581fc002fec6c560e426d8d20114f36837",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "0bde7bf61073b24b001c97d0a26519175b63b6a06482d0fbe39c594468241e31",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_Emissive.png": {
+      "folder": "reference",
+      "sha256": "334cde14a983cfe8460e2b2fedd1bac0d7252884569365b1409e067203da6135",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "18618cf8b5abd56f9f2e8bcdca2abbc6df68a70b397768fa86001599be8a2764",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "ddc1850d822f681ee1a2e237313dd5a1860d10c63d22f4b7cf163615252f14b2",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "27f45d2e9b8f8a426df3a3781dadf8702f279ce7c5b6e1666c67afc929020347",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "f619c88f12fd9fa8db487fc0680192639f55de1027973e84c858c311076a4c03",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "18b8144763ee2475ca791622ee1d7a30a4667332381347085e2d7dd547b9373e",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "2c972cfc8261950b7492c2583a353f62a839650fee76611801ab4af400116d6e",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "c5babee030a8676232ddd807d7c08545956b9246edd6662b6d0ccefcc1c0ce2f",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "38b788d6757bce9c2ba325627650792f21f732c4704de61f61ea6b378fad7214",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "bc6a2c714e66d3678f1ca8bc92273067e90994e1d70e37422bdede97a403de19",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "059405b39e63404bded94754444cf5a6398399f67afd6cd3e80355cd537328d8",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "f033f2bc09af54606887d0a8381d7c5611ed99c8fb78c46d886125d701c09519",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "cc2e336f6fdaa78d4865eca06f941f1ef57dae707588499addcf28f7150eef9a",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_Normal.png": {
+      "folder": "reference",
+      "sha256": "64a0b7cd2e071a9b04151f46c3e458a2c664023a168fd93af339219cf78904a8",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_Win.fbx": {
+      "folder": "reference",
+      "sha256": "4fe4d55de84afa138c24e65864e19424eb81cf64fffd287524f16c0bf94f74ea",
+      "state": "selected"
+    },
+    "batch02/NA_FayerweatherHall_6x5/settings.json": {
+      "folder": "reference",
+      "sha256": "67a1886417cc2e45d8deffcd9cff00a0433ff5cf446698aed0086e65be3b8e7f",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5.fbx": {
+      "folder": "reference",
+      "sha256": "a473c5d48f4f7def4ee08fadcaf86bd3a693eb547de27a194d98f663ffa7e24e",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "d1dfe8f0aa6178f3fbf745e37b914702ae3273cf6f4f2a21e37ecc875f9a5c8c",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "7bbdaa2d13e3ae6ba52666fa5957c5bc884dded6dba453c3959c74cb9a77b069",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_Emissive.png": {
+      "folder": "reference",
+      "sha256": "35075ab60e3a9e305bdcc8c63b1dfd47d3652a909f845f8efe2023080fde1321",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "fe5d7687081c121ee11a90c50c7f0c2ab343aec6eb60d656f3c2c1b509ed569e",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "0d3fbfc2214ec49f99af4b1c12a0169659242810fe3ebe769524f0c580ebce95",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "d7dee7b637140fa579a6d55dc02f53b379badbcd3bf5e793c2ad806f643c7213",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "94f702c4e086021d0f341ed7f5a2cf7a4df09021b6c71838095c6a3cbff34f70",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "8022c22b7c6570d5e8d305e2a5bcbcbe9e327c5446c056c78e5280f171b4be06",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "849b3122b1392b74964be1afb360b9bc08ea9d4c15617f73718dfa6eb3777ba6",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "26dac69a72f86cec8b52808356384898da3311958cdfb9cd19fa1b3b6eabbd16",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "9ffc89a9962b8a1527f0c0760647d481d18ece880eb3fc393fc0a634ce109419",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "527f147196cda4e7a688548b2cfed1a75389f85117efba664166825028daca5d",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "9d60e27e39eea4ac7a4d5ebdfc4d1c727b93477c41cb892d3d9a2327266278a3",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "0f5ebbdd2d68798a159b85a22de36d770f7430bfe46a2d2951a7d48dd715b116",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "61095ab73fd546e2d8c249c05f2c99ff25275481ea2a48bbf33c15efab0c933d",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_Normal.png": {
+      "folder": "reference",
+      "sha256": "d4085d6454d12a164d857e5d175fcd042fd42ac092168e2df9b21a54c77e9308",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/NA_FurnaldHall_8x5_Win.fbx": {
+      "folder": "reference",
+      "sha256": "a6d4b7f87fc2e75100fd5d1f195671056cc5e1aee0056951f630e35ec27ddecd",
+      "state": "selected"
+    },
+    "batch02/NA_FurnaldHall_8x5/settings.json": {
+      "folder": "reference",
+      "sha256": "53c289f4a31398207567a08e9b47dac48697913f81688ea1754134b647058eb6",
+      "state": "selected"
+    },
+    "batch02/NA_HamiltonHall_AlexanderHamilton/NA_HamiltonHall_AlexanderHamilton.fbx": {
+      "folder": "reference",
+      "sha256": "9b4cde5787eed911376636cb3625c4d281e9ba81019e9b23c7c93c3b3816df8f",
+      "state": "selected"
+    },
+    "batch02/NA_HamiltonHall_AlexanderHamilton/NA_HamiltonHall_AlexanderHamilton_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "46d1bcaa7777a9e2cd43a250fda2c846f63fb2125a5e25117fe2fa16f735e510",
+      "state": "selected"
+    },
+    "batch02/NA_HamiltonHall_AlexanderHamilton/NA_HamiltonHall_AlexanderHamilton_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "8bce582804e7e241169d4e88ef1484340ed255082bd7deac2e4ab8cc53d207e7",
+      "state": "selected"
+    },
+    "batch02/NA_HamiltonHall_AlexanderHamilton/NA_HamiltonHall_AlexanderHamilton_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "59e0314abd62d24ea548e97e6bf56e38bca47665b2529e0f82b2ec3eb33b30ab",
+      "state": "selected"
+    },
+    "batch02/NA_HamiltonHall_AlexanderHamilton/NA_HamiltonHall_AlexanderHamilton_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "806d5cdfa101d52859407b3aad7d7467715cf9d77872d4004b2ffffba870908e",
+      "state": "selected"
+    },
+    "batch02/NA_HamiltonHall_AlexanderHamilton/NA_HamiltonHall_AlexanderHamilton_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "f22bb4fac9fe9ca31e092389e51ca3c648c2cb961a377c2b633294c759a25ba9",
+      "state": "selected"
+    },
+    "batch02/NA_HamiltonHall_AlexanderHamilton/NA_HamiltonHall_AlexanderHamilton_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "3d59f8def1a363430e3bd17d7fa0aedd5b25522b8696ebad9cd7c779835cafdb",
+      "state": "selected"
+    },
+    "batch02/NA_HamiltonHall_AlexanderHamilton/settings.json": {
+      "folder": "reference",
+      "sha256": "03cca439e987b3cf48d030c231ab785f9e8b48fd5dac68d6e5e3fff64d5cefe3",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8.fbx": {
+      "folder": "reference",
+      "sha256": "6997dcbefff188ea3293a5c2c86269319a13725dc39aa71022de88d0a9eb2db1",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "9e132d6e0d79e848a4887cf3e6c348ccac00f41968c4526c0e566d060a579f4b",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "508227d1357ca31121cf6929218af6566993addad56f242bd5ae35441220a499",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_Emissive.png": {
+      "folder": "reference",
+      "sha256": "dce140fa6a4208c0ca9e1d1bacf90d86de31b0e91381b3db0775cdc85845fd1f",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "c861a70292ca625fbe64d4c8a12ee3af68f826ac6e7c8db51e5c052926080c18",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "158c16381fa93aa359e6c8f6f9aeeb0c10b361634e753a4973a6fc3492426ab8",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "c1eba320823c2d9477edca902f6f08e55c3cd7a67e5275238da2f4a574ee1cb6",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "5799ffb493c825b9e2b02088411d6ebd31b73488032e5204f2d373296a1e8cec",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "dc72375605fe4651c820490db545f5b02e4c2ca4724e69cd222d5835a0b53923",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "90f76c13c7db630cc4d6f4c5b9acc92c60c83359a56a5fa8f9a23637666ff70a",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "5af9a2f6ec5583d805fbdd4d4cd0d68b2fb94c577360ee0612faa54608a81644",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "5badaa60f394a6037d4e1d2ce1451b2be14653503429beb36b73e35b34c26a27",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "feb428a3e745e31fa1732378859885dd97ab7fd2880ffc8bc905d9ee01fb4fb5",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "68dff407885650014f1da1c49d28fcba16a9da6be957c1ad5dfa4f87e643c8c4",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_Normal.png": {
+      "folder": "reference",
+      "sha256": "26218552bbc093f130bbccaf9552dbd7e37a0f280fcdb4f5c71e2f1bd66ca47d",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/NA_HavemeyerHall_8x8_Win.fbx": {
+      "folder": "reference",
+      "sha256": "1a5a416fa84ea42cdac6b79e046f3f9d63ec66a65735d0b7cf213c4ba0e1e08d",
+      "state": "selected"
+    },
+    "batch02/NA_HavemeyerHall_8x8/settings.json": {
+      "folder": "reference",
+      "sha256": "042ecc8ad9776ae6627465b58a90bdfb7356d3e2cc9ea847509bb03204088d8d",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4.fbx": {
+      "folder": "reference",
+      "sha256": "58a347563fc7afe738254b33012df4ccb60572b12cfe3312f57a5e2441ff535b",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "c7fcf2483ce2f717eb9cc9c7e90402d536913b2880801fe4e7e03762aee2d62a",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "c66f64a2e1bb4b2930450ce6c930fce23cb6ad96e494ce03c2291ca9485d7471",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_Emissive.png": {
+      "folder": "reference",
+      "sha256": "731e4a8149cd2179f19fb0ed1e3008c2da98bacc4e624d2600569b9805660e0b",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "8ff9608165d44a8267c930e6e27b694938f80f8554093506a0b9f6a53330c965",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "56e8ae60c08dbf35632d799c6cbaeb193a219e0c72fcc73f6d13b9480c0a0a8b",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "e49013ad6ffcbb90f39abf3dd24a5687cec31d7bed12e31baf4f59f31cf170e7",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "cbb21a2df58bdea3d3e8570dbee82ac6561483b95565413781a7654f538f86db",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "12d11ee4dd532eaa76d36f618978642de4ef3d82080b005efd8c0725b1bd2c70",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "4a9f6942e039be4867f83295949a247cafccda7cc5c1a99340c4c2c521554256",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "3d65d4765994bd5d811ec798ab400f57ae81ff469c391a6499dd451819ca145c",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "031eef94db1e7f245116f4d9800148e933a883d94f6979fdfe17558970b464b5",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "44f8b107328349e303ce302893f4005af2f396b4b725fb65d1030ac2a787b62b",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "09689e4444613fb2684734ccdd165b33652e397301f64d4bd902b4183639982f",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "1730bb9a1b96cca8fd8454a7a9e9a873d6e7551542326395855526033135ab1c",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_Normal.png": {
+      "folder": "reference",
+      "sha256": "83367b7490b801f6fd416622ba862399948d1bea86e02befcd72f10f89f5a247",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/NA_KentHall_8x4_Win.fbx": {
+      "folder": "reference",
+      "sha256": "65a58063e5c4c16515cf68a888d8313b69fa8f9fc1467db3b37f3a8084f2dd40",
+      "state": "selected"
+    },
+    "batch02/NA_KentHall_8x4/settings.json": {
+      "folder": "reference",
+      "sha256": "aaf55643430aba5ee99868eef49c3db609b539f5c32fb5f9762c6f5035473931",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9.fbx": {
+      "folder": "reference",
+      "sha256": "f129e49989e71450cc95c13eec10fcdd77498693da1e993b4dd7e3972ed8f5f3",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "0ea660edea73b5237a1ce7b8b79098e1ff543882737473cf89dc6390ebd611ee",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "dec299a5c0f59e8ac6d0436bb7d3ba4596f2ea557ab3351457463c702889a868",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "d5772f1e2ee41cb18e00a6eff941644c4be4dc54f543a3753048436696f9b003",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "7346521a573d04bdedc6c8e094f1aa703d7e22efc4ddc321652eb8cad8929dc6",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "30ae1a8814434b3ca99fba61a4217de235389417eac61741560b76f5cadfc020",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "535b6ab3e3fb0014edb0a6c0322fe7379c4b4aa793a31d29481a52377fba5bae",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "a61b5b8cd068a123c08fdf45fe29d63c515c8315895b4520419bdaa83419c60d",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "20dec55f59df1781ccdcf4f2ef1b1554abe633e0518e07f46bb54c189a5ad747",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "fff88ac631a30ab060eb83a76012e3ba485fe32d1e05e4ea6ddc41d0bb916635",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "40b308a422c0f6141a8c899737a73c4aaf740b9bf6f94d88b6f97bccdd2687a4",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "593ca2668fdeed024eb053e53324fb3dde8da43ae92f233979238c6398f3fb82",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "7f0b135c26d6f26500bc289145b3aade79d9cfda267a354d9937c3bd5bda3af2",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "e7dc63acca7aea2b38785948a627bfd58e71f656650117d1b52d74a43ca2355d",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "adfce40e1a5fd14320c7bf3346ab9cdf035bb3e9df51d6732ea96c7443991359",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_Normal.png": {
+      "folder": "reference",
+      "sha256": "c91ecfed103e00a3c9392187c9fb143b3b9f2efec35d8385129b1f42d5e38f9c",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/NA_LernerHallTrial_9x9_Win.fbx": {
+      "folder": "reference",
+      "sha256": "02d9c54af0a87f2e5597696654af56737daf3d709a1eab9588f62f7a1976431d",
+      "state": "selected"
+    },
+    "batch02/NA_LernerHallTrial_9x9/settings.json": {
+      "folder": "reference",
+      "sha256": "c51e86a37fc33ed476d3c6ad93cbda15be1be67f1265c5599b56a5fc7cf7b0d4",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4.fbx": {
+      "folder": "reference",
+      "sha256": "6b002909a2c523aea3221de6f3944c958bb353dea73f0405afdc324da1b6462f",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "22bc2dc2d234102b6bba55711ca9b54c2a67672dab026c8caf6c3565e201421f",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "c3b22d3f5f90dc9941f3e7c0a708556cf3e7e4f9ae11b3e7bb69f8c69d71f51e",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_Emissive.png": {
+      "folder": "reference",
+      "sha256": "0e9ccb79388f2b596ea46d32ff5ddcc01b51f49c7211ae3ec3f1f67faa5552f4",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "ca40f2614fd48b4d2cd68e4d2617adc74dbfda0bcb0bb610a3878b465a3799c5",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "3b620dc06d71246b24876bbfd336d4d6e622e95418da31812db69c163055be71",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "7c6854cdc1b6dc46e6bcccebbff95270bf8caf5d547b2e71b808e07ba5de740c",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "0c7cbf17f2451ca032f0c42523cf47acfc6d0b2a13192fe0535d111728665633",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "e2429738e8a747cae262431f4178153bace2ae4c11357c50d77f07a53c7317c5",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "79c5092fe3a3902488ffba36c221a0651006fdff8b3b6e13355b6658ce32722c",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "5dfdd03955eeeb236c59813ee9cdc7b93269da5f2c6bfbe5df2e8538e1fff505",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "61739782216d193a7417fccc5243fb0296e8f3828baf6360b76e486bb090a1d6",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "bad9b12ab5575e29c5bc4569a548a19df70c1e8786565adecb51aa2434949ca4",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "c3552fd08918221a3de9a56c708c33901f63812b7a3ddecff59be7448bd61531",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "90820c91e757d457d7d04dd26364748294186d7deadffb940f50bf3b38697f2c",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_Normal.png": {
+      "folder": "reference",
+      "sha256": "f8ed62b6bd67480aeea59bda22181b4aa5de3b1fca0b01c0d733eb0a16d788ac",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/NA_PhilosophyHall_6x4_Win.fbx": {
+      "folder": "reference",
+      "sha256": "9dc29f6f2d4db1b3209c6fe28f3dc4b99d79299a0429271e7f8499a3b802d955",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_6x4/settings.json": {
+      "folder": "reference",
+      "sha256": "fdddb8765158ec3c11633d0eefab9d59865f465c7b773fc2b72df9ced28998f3",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker.fbx": {
+      "folder": "reference",
+      "sha256": "e105b376854329eae58e6eeb9787106c5e26c4a4be3dbb2df68538f403a5afe1",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "43237eb628869097c96b1631d71757787f9ebb282513179fb7a15a75c7dc5f95",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_Emissive.png": {
+      "folder": "reference",
+      "sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "c84b1f05e6b914ddc61738977a96d6593d5cccf32630267634c033c05d34a8a1",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "afc8aa4ac3de8afa23a35cce7bd753436d1b54deca71b9da3ce7d2c432249276",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "ae2e62329d0b470e98dc51eb6407466e3e03a7df27a4b362a98027a735c5070f",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "9e40bcc812c70432bd0afc8ddfdec7f9c34adf8d364227bdac9b80c76c07b93a",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "9e40bcc812c70432bd0afc8ddfdec7f9c34adf8d364227bdac9b80c76c07b93a",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "09b8b60f742a25b93d5e4ef655969ce5161e833c189992c06eaf1e68d3d16d1e",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "7617614592a2c8fb502a2bfaa43d4450b63f84171d6c3b6e2c6871742624644c",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "29074551e7adb9600a4857f2bb64d7c4a778153e745c96bd24541a0716293fc4",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/NA_PhilosophyHall_RodinThinker_Normal.png": {
+      "folder": "reference",
+      "sha256": "3d873d67af1870e686e3e1b2aa7589f594d94b0c2775f71f2aaa88fe88fc4bab",
+      "state": "selected"
+    },
+    "batch02/NA_PhilosophyHall_RodinThinker/settings.json": {
+      "folder": "reference",
+      "sha256": "2cf377169f5995ff66631a1fc11091267423d04518f941264561fc3c300e4362",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6.fbx": {
+      "folder": "reference",
+      "sha256": "2379a816cdce4e9cef619dc77c429fffed9af54056f6f4d5c1dc3a6be8e5099b",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "80851ed594aa257f6a8a229acad93bd70478f1476619723e6336096b5a00c0da",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "f7705e1b60a804d8c9731254056135ede4bf0a7b19528d54e0628aca4d43622f",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_Emissive.png": {
+      "folder": "reference",
+      "sha256": "953efe5880abdb384240f3d04917b6fd2b1f86914adfe19b36bd37d052d41664",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "9655e1341ccea77aeb2a88412edaaf34dd29b3f7b3bac89f864ff52a8226c3df",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "be7f7dc72aa70c9f6fe750b52d42849782e0cb1354437d1fe87d852fa1a402db",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "a0a934a80cb26cf9197880ed5b61f6d986dc7e8fbaa3a8ab2d767a39c06ce382",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "290e06261c232bfc53a3af0327f01e145cd1c0e3a4a36831f6c1c8db200a9f1e",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "df80ed9fcd28f55fdf1118f7b88a94a6eeaed60463c4117a2cf1d1e1d28b904a",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "38fb81584bb60c0575aabf3fa93a88377ce0647ec212bea7e0a392e49ea7e056",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "d0fff799b8613a79f3c40aee06618d636cb049ff113883da43020038548e9f40",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "171f48e48679ae1fb72df8ae53c284dc52a4c5c8606457fd7b35041abc9a7795",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "12561c2d3470508465ff8a8314c90ed9cb6511842ac1e808a74e7da3ac30b9a7",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "37f15b624fd63ee9625e14436e18d22f2deb6cab62ebbc2cbdbc040c70efd61e",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "ca7ec9f5717c04aff98f34debc01fb310e20e086c2db74e0b8b224a1831255c5",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "ac6a2d8daa28dfccd3a832b71f4fcb6bc77d49d22d2216b83c36fa2740e7c951",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_Normal.png": {
+      "folder": "reference",
+      "sha256": "5b78b8dbf41a831b1d9585b8f269106c34d3d8681ac6502916239155ad540f5d",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_Win.fbx": {
+      "folder": "reference",
+      "sha256": "b98dc368a79bd2203cbc3f075a92fd6cb888ce6923ba161b9d5514a458b501ac",
+      "state": "selected"
+    },
+    "batch02/NA_SchermerhornHall_8x6/settings.json": {
+      "folder": "reference",
+      "sha256": "2111de780a0b7a02d8ade40cdf4f92a8ed429f4d9e7f880344a865eed7d8ca22",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereLeft/NA_StPaulsBianchiniTorchereLeft.fbx": {
+      "folder": "reference",
+      "sha256": "cbcd6fe911f4bddb4b7f0659b9946405fc32e5bb07e1930436b115febfb75cda",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereLeft/NA_StPaulsBianchiniTorchereLeft_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "564a56a14757557b8f33c423c044b0ad8ae7a194ad1b9017c48e1b1fb5a85a20",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereLeft/NA_StPaulsBianchiniTorchereLeft_Emissive.png": {
+      "folder": "reference",
+      "sha256": "ffe70a2bcd54bd6e916b4d31ba573b36b07369c3cf37bb6a68342c2865bf54d4",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereLeft/NA_StPaulsBianchiniTorchereLeft_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "fad121bc157eda107e0d60faff32f53bb803c782434b5d7a61292bd98b9cc5fa",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereLeft/NA_StPaulsBianchiniTorchereLeft_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "03a25e1f78b800b7e16ab4b0ea5cfbcedd6da8702271836c01b44bb2b346ffba",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereLeft/NA_StPaulsBianchiniTorchereLeft_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "09bf3906678726e059035b94cc354a9f4acf2a24dfaade0e648c57e392e3e2d6",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereLeft/NA_StPaulsBianchiniTorchereLeft_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "47e3631cbf200e77663cb7178642755976b395bfd56f146ae683c616343ba95a",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereLeft/NA_StPaulsBianchiniTorchereLeft_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "c11f29e968942a55b49a1cf5af868e07586eef91223967d20560d2976d962c10",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereLeft/NA_StPaulsBianchiniTorchereLeft_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "7234a54d0a38172181af97e6b15b6509cdb5b993e16534886a4afb27d9d9bfae",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereLeft/settings.json": {
+      "folder": "reference",
+      "sha256": "1283dcaf96c12fe5892a91f03dc6176eebc1e4a593c7878e1fc8490af1d04415",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereRight/NA_StPaulsBianchiniTorchereRight.fbx": {
+      "folder": "reference",
+      "sha256": "fd997d9f8dc1907ab247105b497f994bded219ee55c2a9a9ee1e07372569bbe5",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereRight/NA_StPaulsBianchiniTorchereRight_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "c1af8f2dc8a4d9741c22932eda459c293878b74367d0d1af79398b50a1ed6da7",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereRight/NA_StPaulsBianchiniTorchereRight_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "c6de8c4768a6ce893d9000c0d9246d5a79ff278a1ed85b716d24cb2e8f70f1b9",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsBianchiniTorchereRight/settings.json": {
+      "folder": "reference",
+      "sha256": "9734ecdb1720bb3db7418819c02a979b6647f41a8e75daad95e6cffb441bd57a",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6.fbx": {
+      "folder": "reference",
+      "sha256": "fd6477129e30c51bc96476b0e4dcf7efb404aed4868b10b1e39f751fae799c8b",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "0fcc7544001f81095ef81de8a87e34b049af6fba7230e7137ae17986c583792b",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "3573d60cb37a957bbdfd5300c9c07b512654099419080626c70dc36e74eadd33",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_Emissive.png": {
+      "folder": "reference",
+      "sha256": "85943ce146e0fe3a059601f2aa1b40e3707b11ef85a02f703bb7dbb6e69e191d",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "1e3f2b77c4085bcb05a870e7d445820ea1792465d8673e8b35c026b63477285e",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "4f34ebe2cf97f27cca5f42e2a6637b9595538479acb7a9b421af4916655189e6",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "5d7c7727cc04e66d04296096dfc74e849ee1406eefacbdeed52e0c183501730f",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "04942baff6cb0b507544a9fcda1f7179ad17a7ce0530010a0a26e90019801de3",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "41667c64f5f24d3bf27b07cb50ad3f59179c892026f2d02b2fc90c1384c066a9",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "0e1a667c954593f5a94f552fe5d5d6dc4d47b5336ce55c3c7b243cf4e0c7ec93",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "265c2b506267a5006e5b110f2be7a84d587e0788ea4b3ae82c27141e6fc0c0a0",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "1e97dc5b9b2d6939038691f3108ca571a704f4730b82ecc6693bf1ade021f026",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "87821a8500c93662aa726cdd39035a50ec3632e961a3bb1523b4960af709bb15",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "5adf0a21d14548ea83d6ffabe58846de168de7f23c9f7b362d316205dae48360",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "1e20e16afb604b1cb5a49617cae7f41b8412a4b326416b967e7d11cd5e17f8c0",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "c96372f0205894d7a45644c2373dc627d4b7fb139ddd8361c1951786b5adf81f",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_Normal.png": {
+      "folder": "reference",
+      "sha256": "1bd169914091e312a898acf91185bad5a3898f1aed928358a9e5d3a11d079eab",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/NA_StPaulsChapelTrial_4x6_Win.fbx": {
+      "folder": "reference",
+      "sha256": "accd4341e3b96ce7483d618957e46feca06391d951e1be6ea8a551cfe43f3fe4",
+      "state": "selected"
+    },
+    "batch02/NA_StPaulsChapelTrial_4x6/settings.json": {
+      "folder": "reference",
+      "sha256": "b9a4a5b35b1034a8dcf93fb71ef39fd212668354358be993947730238b6e6a70",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4.fbx": {
+      "folder": "reference",
+      "sha256": "a546ca5e01873a1adaaf4d78a36d489d4ede39289e4110332a757d28be44d821",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "d5d349f247f37a8eb0fc9166c8303faeee6918df09c697adccad0823bfd94a78",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "f3277bb66fafacf57857efaabbd3372245c642bdd945af299cbc92d8ce113596",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_Emissive.png": {
+      "folder": "reference",
+      "sha256": "173fdbdd98d723c63b0eb5aa9db7bab0eb9ca527d84d64e4d1c7bb25ffa802b3",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "c29ae52783b84553c603279d0fc432d4da323af8a778976c03416b0b232ad4d0",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "facc9bc029deda4b3d4965929196888608be9a1eea24fab0427a536c6d49705b",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "d25c0fc10578145b878a5f20924a012a4f9e40fd9e5ac137d943d168551b24e4",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "b65995bd6b3122ff369ad705bdc0460abc0ce60d07f587cf4580a2a62e086f8c",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "e5a7c4fa68596070c539b6224ecc8fd549a41bbc94bbfa391ddd49d02f38cffa",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "443a711eaee0b0ec2f5374e9549aca84bfe6018324bdb782ca447ed02793e61f",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "de58f35fa5ae7d1a399863d881a7fe06342b91381de8e9dbe73bf02cba6f7e37",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "c9f143cd0036a43fa780bef77b445d1938cd0975317e88fb970020798272ba49",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "18326d3673ad9399c1f3af69a0c08ba46a3e4f9f82051c4f464f1e2cc4fae27f",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "c14fe69933fdb2cd27e054776882b7d69af147d0a2bae452c7fe3470a213b6e2",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "650b25e920a6aa56e4ecf21216ae7ce3800ff5e642918574df2d55d988b8dacd",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "685a2a381efd1748fd9791d4a76ce7000fc6825a859883bd2ad7cbc6fd1a2fb3",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_Normal.png": {
+      "folder": "reference",
+      "sha256": "1b729fc36ae11382752ae0ddd4174fb604d8159d42eefc464f164860abe8efe7",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/NA_LewisohnHall_6x4_Win.fbx": {
+      "folder": "reference",
+      "sha256": "a75db6af026471123898de0efdc25069f84b102b0090bcc54c973696f81f03a9",
+      "state": "selected"
+    },
+    "batch03/LewisohnHall/settings.json": {
+      "folder": "reference",
+      "sha256": "76645f5e4c50a2b7b07169dd8a340f6c9b587d1af0e76a1d8aabd7e422f91e06",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3.fbx": {
+      "folder": "reference",
+      "sha256": "7d729cde122b518fb4b242419783e3664bda126685319d73e58ef3fd2aacab44",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "7978b88f8cbc3fc942244582b6bb092a0c634fd4dad42286e4e84327320fd5e1",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "b3f8e1ea42e9a8fa0c7bb08663129c72666adff0ae67d6593748da3866185ee9",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_Emissive.png": {
+      "folder": "reference",
+      "sha256": "982e33adc9b608c9748d288a92a46fd9a60334e94becdf9cca66de3b9527130d",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "fa42f5766d929b28f8defed5a2a94966c68861d8518afef98eb6f930d9c76fda",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "e2916f24e1a282a12f3ea1e953c5cb8f072dc3f1db562f5c0b1d8b5e2ad7bab0",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "f34a1e01b901a16c40fbbf6f5a702470542eb48c27dcf45e58cdba8d198a4c74",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "7e32e3b78a8920846786cb095a61fa9873ed3422bbdf2eafc005ef1bcb9b3a20",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "c2f34592bc9e73fb49b510c3a4ad429ca90b8d24923943e074aa8fc6f3acae74",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "ba7a8133cb128baf3988a6af369751bed06d18e714a6ce8ca497cc5a0491f794",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "a06411ba0aed58420cb8e2c9ad295c3053101dea9122dfbf2e2ba1668bb72940",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "9fe37066f795cd1e1ed98cb20fa1bcb9f168ca493b3621818afba9c25e42a404",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "a591c42196b61d7dbd575e13836abc6b7ff81de30aa2299af63c876336cfaa0f",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "fb52d1700102909ff1f947a5a51db776b5835543ac3a7b061e384d3214098710",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "e89754bdb0115b70f8e6b2197f5f867626e772aad37dd900dc1ee63c070c79fd",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_Normal.png": {
+      "folder": "reference",
+      "sha256": "cf67dc519a34699a63f381b5133d9cbd5d5357aec7847c57d3355f37d1851b34",
+      "state": "selected"
+    },
+    "batch03/PupinHall/NA_PupinHall_8x3_Win.fbx": {
+      "folder": "reference",
+      "sha256": "dff2bb256f8e2c87023c249baacfa56e5400a98c33e2a6d53d12fb4e206220e5",
+      "state": "selected"
+    },
+    "batch03/PupinHall/settings.json": {
+      "folder": "reference",
+      "sha256": "2bf8831a71aa0ac0e6de02f688dccf87452cad3bbd813eb80f4d1731fe9f222c",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7.fbx": {
+      "folder": "reference",
+      "sha256": "9e410fd3b80e9ece0bce84301137d853d1b11c4b0f09c16acd2fc5b60e224703",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "a59cc449f0cae2da09f252f9564d2a9cb604b8eb2c8740d9f263007f92c3f331",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "338bda22c8fba74a89c6a8588cfb954f4c2ab4714ae66bc4736c3d29cbedf855",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_Emissive.png": {
+      "folder": "reference",
+      "sha256": "c711020ae48959362c6c8677a1e438623a7da2d8490bf3f46542b88a6b3cea43",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "5d27a8a1b3d3a8b55f1726fd358e910ec0c8d4ce0fb15c411b943057499e1831",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_Gra.fbx": {
+      "folder": "reference",
+      "sha256": "088c170b5d701152583b77e9f8156fdcc9b67068e4b66e4572d017d8e36c0791",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "ccc5a599f2d2bf574a839a87ae12695c3bcbcfe877e9e014af02d82b09066b4a",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "287876de569bee269aa4be7e2caa1b9dc36243ca81ac5dc74f7afb3680551969",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD1_Gra.fbx": {
+      "folder": "reference",
+      "sha256": "3e7fd4e28dd41a605156cc507d48a588190ece1300c19b0ff988956ce28a917d",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "fb6ac0d3a5bc5021e2d9556ff52729f351eaec1002aeb1f56c19041aadbf30b0",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "0c8bb63b17f317f5b550c16d283f49632790bf16c3a5867dd24f97c4fe14177d",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "e463fccac10d6619d577c842a64201554fbf95c0378a804c35333d85cb3c2756",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "9fa3a4a482b2a0eedd82365cedda7287b612bdd15285e8153d9b373632b2f92f",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "73ecaae5c891c91644f2288d7cb4bdb4143a66a8653d2ed18ee7704869f84888",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD2_Gra.fbx": {
+      "folder": "reference",
+      "sha256": "305dd5e9a075cfdcccc391fab8b626dda7bb05f9e900cd1aea66e9fb62efa5aa",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "ed4fe711bce62e519970011cf2de495cbd9aaf8312f416bc2c155aa284b07fb0",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "ce5557a244593dd743bc9acb2eba2c77bb0346b909f7508b4fd3852fe5b1a90f",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "e429ac90f0dd9279fdc654c8fcbd36c8ba0ca790e5ea1ca5e45d822446725829",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "f4886b3f077bcecfc79e78f47348388e96859e31d160275e65272c90326c7937",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_Normal.png": {
+      "folder": "reference",
+      "sha256": "d659b5db2cbaba347ec972d5867b511d743d8218b8c81a5922e779d7f81309df",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_Win.fbx": {
+      "folder": "reference",
+      "sha256": "4fc7f72f0706b0e7800db444ef68bad6bcdf3ceb6bb36258222dceb19da52105",
+      "state": "selected"
+    },
+    "batch04/NA_ButlerLibrary_11x7/settings.json": {
+      "folder": "reference",
+      "sha256": "a04b80ec15ad7f5755f42eda0b099e91e7ba3e67598833b09aa4423fa960a07b",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe.fbx": {
+      "folder": "reference",
+      "sha256": "64f6037d45879b3f1fbcda5bea9bf2803f40221dae49d8ceea29cd9da995c1e3",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "c98e2af9b3c28082aa0f1507f90a280a0ddc88728e8f8a668bbed029c930bc75",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "e9c4a470ad900801f7de4f9402eb27af8a1cc00eac80d618ef16bac39fb27d33",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_Emissive.png": {
+      "folder": "reference",
+      "sha256": "1eeaab3267a0d97860dbdc2393e2e5c8d4a8d7e8da8868c6b05a56a6158ab930",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "3988c3bfa6797bf1c373bb7f37d406cd0e08ff9f9edbdf24ccf62db8d52235d9",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "9c3e840561f40eb99606f1308d57303508870c83a464826562c05a712100996b",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "5e865684fdbdf451f2f9b7a4ff838c0d5335a583889dd9cdaf148d8dfbe62f74",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "3b93f26267630963185ee67d8020972faee108a7bca80db725817e4680c9955c",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "3476d61adb507f37c31f32a119509918484f2e4e9db4672e001d6b3c27ff9ef7",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "5226dda26d95fbc63c6f3d26de8422bd18ee39a8d77ad80ff4a971d1d4f6fcde",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "68f089de95edf25e2be606071e7c81110ea7d088bcbb0b3ceb21501033badf31",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/NA_ColumbiaMorningsideEagleGlobe_Normal.png": {
+      "folder": "reference",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "state": "selected"
+    },
+    "batch04/NA_ColumbiaMorningsideEagleGlobe/settings.json": {
+      "folder": "reference",
+      "sha256": "00962e43fae191a20663169d8fc0c9fbffb2f53c99134b943f0b7526c2357bbd",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5.fbx": {
+      "folder": "reference",
+      "sha256": "0be9e6327da7ee48c56aa692586a738c1883aaecae3b84c038f02a657eb7fe45",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "7c077d16ad92516c708a2b7c7cf398338e65bcef1f2fa1e6a8e8104805a52580",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "11129f6544a8638e72860979eacac9e6ae5808ecd6c672c949d24e88ff6e2a59",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_Emissive.png": {
+      "folder": "reference",
+      "sha256": "6024b9b3bec0e23cda792583395c6d0aeb2746cd7e7f3907616aab9a4c720b1e",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "64b9fb8018b58dd72f259f23d54737efb5635f905a107225c8a3b1aa5f1753b8",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "a2c0bde1e8cadeeac93927652b7358fcb6eec8c1afb97bbc25a3c09b4a70df98",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "119f2e539fced5acbae8bab0d5700c5d906a0cce954c0786c1b8edcf5de3e6f6",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "6d5b3e5d9b626a927f5dd0f35a5f1ff9b7bac7afcc6f57d2fb7f6b9a34541217",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "88d885c292b106c90ab6111b22c35c4a4bccf2c8c945f7b3ac02b2bf0941ff8a",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "86b2c103988e7dba1f5d92f52fad4c9a544d39126913f408fe5d6883abb0e1df",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "4b88ed95d3a5301d4e87ed589ebab2cda6582546cf126b1bdec3021147f6b961",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "eac743affb409f4c89e6b7e42cd186f5248a2bd440bf209c45724dd323d12711",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "3d4db542b421e3d2a56df648deadbf3c633e5db343feaa09f6223aefa1831b04",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "c8e9c4206642a3992b0bfb91a132a640fb9620c363b6a19e0d39b233b5f530ca",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "54245da85860290416f61fad44a3a144eb00213586bd67bc651411f809144093",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "7e9fe02790fc1c1749f1550da7ea69ecdcff825180d00932ac435f934a8d0f90",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_Normal.png": {
+      "folder": "reference",
+      "sha256": "efd656b0d37de9ad86b3506b900c4cb9bbcc34c7a054101f183d9d147e7c6b18",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_Win.fbx": {
+      "folder": "reference",
+      "sha256": "d142ebdf0ef169abcb7df78dec92a3fd28f5c16ccf85a8f81ab0b6ba1b653952",
+      "state": "selected"
+    },
+    "batch04/NA_EarlHall_3x5/settings.json": {
+      "folder": "reference",
+      "sha256": "865e20749099869859c2d95079853cd433df15f751af10398f26a72d8d6d67f6",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4.fbx": {
+      "folder": "reference",
+      "sha256": "39a93447c925d04aa65ee8da611fcd42031b20adc379f7168af73dc411e8b48d",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "7f6ff2c0afb891b9d772fca78560d87f2566bccae669b62f58af2501d7484db7",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "1acdd627e8131f873a5e71a5f0415dd01057f85de2a6263e417d13d0721fec76",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_Emissive.png": {
+      "folder": "reference",
+      "sha256": "135d0f26d4da94a02d50dfadfec9a21f35935f37ad1987a42b973220cc074511",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "d663ff977b58a2e132ee2088fcd473ddff749bf398889a3359d89a061fb8ed93",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "aae09310b2e8551440d5d45a2b7f72e80e2257046fca2846d3b9a5a09f11f318",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD1_Gls.fbx": {
+      "folder": "reference",
+      "sha256": "e4df2f4a6a6ef243890f3b25379ea1958d060f75d910c7743902ec17092c745b",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD1_Win.fbx": {
+      "folder": "reference",
+      "sha256": "98f30afd647e381a5bf81a1764cb5eca2535191350ce919d4be8ff2624f308de",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "01826ebecfca01a8a46968f9a72128bfc5b01ff1279f06a5bb1aa73b247b6514",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "0cd15a2337a83427ba3aa298d4d87464798eddd90675dc3e9458f753cac2e30a",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD2_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "60030df7f389dc5f6f6014af37af510fbc2507c8c4eeaa31fd07bf1ecf6157d6",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "fb5abc82a2aac3003619852794e5390e5134585eebfce5968618b14cce6b789e",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "37d6c218200fcf1afa1f206a8fd7b42768532dfbf31e48c0f21bcc53486705d4",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD2_Normal.png": {
+      "folder": "reference",
+      "sha256": "b4f5cff12716a5abea096a376001edda3c5d39f81cd88a4dd10593983c78f3b3",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD2_Win.fbx": {
+      "folder": "reference",
+      "sha256": "b75c96a55cca4b45df45cc97dd5afeaa0a83c93d98ddda8d81ff817c48a7b3fe",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "a8455e3ecbc5b1392415c794a0f3a0c094f70ece6796aea2bd7896f088ef4932",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_Normal.png": {
+      "folder": "reference",
+      "sha256": "39771605598791306cb9eb5f0a6256f215dd0462b604017ea17427533ddd6555",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_Win.fbx": {
+      "folder": "reference",
+      "sha256": "c640ae1145277608f07bdea6a327aead87618e1dc3bdd21994376fa581576209",
+      "state": "selected"
+    },
+    "batch04/NA_HamiltonHall_8x4/settings.json": {
+      "folder": "reference",
+      "sha256": "7da5a02aac676a827701e8dceecc0986b5005f51e4b3e53d3f631a9c9772096b",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/NA_Lewisohn_GreatGodPan.fbx": {
+      "folder": "reference",
+      "sha256": "d06bfb8f17df81a2156ccf07988ee0f273d21b16b69ba75f9d8ab7bf876f1441",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/NA_Lewisohn_GreatGodPan_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "f190769ca453429eb89736c098926764d455d18b163b6334ca79af60e2895ed1",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/NA_Lewisohn_GreatGodPan_ControlMask.png": {
+      "folder": "reference",
+      "sha256": "79238174f0b3e2441720c46339b8cce2c8be2c19a1507831e726b51b8bbe3b82",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/NA_Lewisohn_GreatGodPan_Emissive.png": {
+      "folder": "reference",
+      "sha256": "79238174f0b3e2441720c46339b8cce2c8be2c19a1507831e726b51b8bbe3b82",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/NA_Lewisohn_GreatGodPan_LOD1.fbx": {
+      "folder": "reference",
+      "sha256": "280254763dbfd07da83346617e3a8711cf06b1d76c9977930620912933e60083",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/NA_Lewisohn_GreatGodPan_LOD2.fbx": {
+      "folder": "reference",
+      "sha256": "45170399f2f148215df0499cc79949ff71e5a8771070448285dc1ac1fa5c953d",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/NA_Lewisohn_GreatGodPan_LOD2_BaseColor.png": {
+      "folder": "reference",
+      "sha256": "b7d65273f8f0a31f6f1550da6e23f07b8e592a4f8ac33e09ec3fa184aee565e7",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/NA_Lewisohn_GreatGodPan_LOD2_Emissive.png": {
+      "folder": "reference",
+      "sha256": "3b93f26267630963185ee67d8020972faee108a7bca80db725817e4680c9955c",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/NA_Lewisohn_GreatGodPan_LOD2_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "979cd6ee8bfb9513d11db062575ed96c28ecd678c063bd9bc5d3dffc746a5e80",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/NA_Lewisohn_GreatGodPan_MaskMap.png": {
+      "folder": "reference",
+      "sha256": "374a1c70f870aa9b5e0d11a0f10245feda6e24c8dfe39294f2999556e96150b4",
+      "state": "selected"
+    },
+    "batch04/NA_Lewisohn_GreatGodPan/settings.json": {
+      "folder": "reference",
+      "sha256": "c5499e16a2e69331805db2a94f241ecbba757b355bf7d245ecfd9531fa7e50bd",
+      "state": "selected"
+    }
+  },
+  "other_exports": {
+    "distinct_exports": 21,
+    "other_export_paths": 21
+  },
+  "project": "Columbia",
+  "revision": "1590175edd5d3a1910372100e853c3d76fa48332",
+  "selection": {
+    "selected": 446
+  },
+  "source_complete": true,
+  "withheld": {}
+}
