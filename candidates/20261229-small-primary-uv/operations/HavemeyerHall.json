@@ -1,0 +1,191 @@
+{
+ "size": 4096,
+ "donors": 1,
+ "triangles": 8,
+ "outer_padding": 10,
+ "slots": [
+  [
+   544,
+   640,
+   32
+  ]
+ ],
+ "layers": {
+  "NA_HavemeyerHall_8x8.fbx": {
+   "before": "0bfc67fba0c84f352c52b9a601592b0f99325ea9e0de643035662cbe5ed70324",
+   "after": "593d28f13e907f4da6fdc6d01afc53993b7991ed299f5ed686ae58fdf41278a5",
+   "size_delta": 64,
+   "faces": [
+    25079,
+    25081,
+    60867,
+    60869
+   ],
+   "tangent_error": 1.1102230246251565e-16
+  },
+  "NA_HavemeyerHall_8x8_LOD1.fbx": {
+   "before": "546854590780f891addcde07c6fb67e9669034a0813f0f6bf0a1f9268c501843",
+   "after": "adcffe9f735fd868f6d0da71c267d2e3b867654eb2aa5caa5cfad24feec09542",
+   "size_delta": -48,
+   "faces": [
+    13397,
+    13399,
+    33153,
+    33155
+   ],
+   "tangent_error": 1.1102230246251565e-16
+  }
+ },
+ "maps": {
+  "NA_HavemeyerHall_8x8_BaseColor.png": {
+   "prior": "d28eb1bac9d77f1d4015a5e3218c3c7e7e9214b06cb9cadf556e12079440f00e",
+   "result": "9c2a709115b52c1115cb75d08a0a0c5961b561425086e66b39644040adb9f143",
+   "pixels": 1024,
+   "bytes_delta": 18,
+   "native": {
+    "max_level": 0.46495986935977385,
+    "mean": 0.30303531408562956,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 8.776535781606384,
+    "mean": 3.7531751112872476,
+    "n": 55,
+    "over1": 44,
+    "over3": 31,
+    "over8": 2
+   },
+   "half_after": {
+    "max_level": 0.46495986935977385,
+    "mean": 0.30303531408562956,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_HavemeyerHall_8x8_ControlMask.png": {
+   "prior": "f419643d4266de697f7242f66e8d93565e61593b4ee25fb900b91cd6d2f8348f",
+   "result": "f419643d4266de697f7242f66e8d93565e61593b4ee25fb900b91cd6d2f8348f",
+   "pixels": 0,
+   "bytes_delta": 0,
+   "native": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 5.684341886080802e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 6.201100239360874e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 5.684341886080802e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_HavemeyerHall_8x8_MaskMap.png": {
+   "prior": "6ce88b3b5c6b301bfb5b2244293c0b82761f5f118351ebb6cf59b5d4f33359f5",
+   "result": "6ce88b3b5c6b301bfb5b2244293c0b82761f5f118351ebb6cf59b5d4f33359f5",
+   "pixels": 0,
+   "bytes_delta": 0,
+   "native": {
+    "max_level": 7.105427357601002e-15,
+    "mean": 1.808654236480255e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 7.105427357601002e-15,
+    "mean": 1.5502750598402185e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 7.105427357601002e-15,
+    "mean": 1.808654236480255e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_HavemeyerHall_8x8_Normal.png": {
+   "prior": "a279c43db0b3aae8befc56fd61951d14c1576fde21a8917285358a227e94fef6",
+   "result": "a279c43db0b3aae8befc56fd61951d14c1576fde21a8917285358a227e94fef6",
+   "pixels": 0,
+   "bytes_delta": 0,
+   "native": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 5.684341886080802e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 6.201100239360874e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 5.684341886080802e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_HavemeyerHall_8x8_Emissive.png": {
+   "prior": "5ae2ab096a3dab746abbc21eea39a96c58c1f96f70edf0672b58d92863a9f848",
+   "result": "5ae2ab096a3dab746abbc21eea39a96c58c1f96f70edf0672b58d92863a9f848",
+   "pixels": 0,
+   "bytes_delta": 0,
+   "native": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 5.684341886080802e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 6.201100239360874e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 5.684341886080802e-15,
+    "n": 55,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  }
+ }
+}

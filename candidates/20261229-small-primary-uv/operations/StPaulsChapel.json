@@ -1,0 +1,332 @@
+{
+ "size": 4096,
+ "donors": 22,
+ "triangles": 44,
+ "outer_padding": 10,
+ "slots": [
+  [
+   620,
+   844,
+   176
+  ],
+  [
+   796,
+   844,
+   112
+  ],
+  [
+   908,
+   900,
+   32
+  ],
+  [
+   448,
+   916,
+   32
+  ],
+  [
+   580,
+   880,
+   32
+  ],
+  [
+   940,
+   868,
+   32
+  ],
+  [
+   480,
+   916,
+   32
+  ],
+  [
+   940,
+   900,
+   32
+  ],
+  [
+   416,
+   916,
+   32
+  ],
+  [
+   512,
+   912,
+   32
+  ],
+  [
+   548,
+   880,
+   32
+  ],
+  [
+   448,
+   884,
+   32
+  ],
+  [
+   516,
+   880,
+   32
+  ],
+  [
+   416,
+   884,
+   32
+  ],
+  [
+   480,
+   884,
+   32
+  ],
+  [
+   544,
+   912,
+   32
+  ],
+  [
+   908,
+   932,
+   32
+  ],
+  [
+   940,
+   932,
+   32
+  ],
+  [
+   544,
+   944,
+   32
+  ],
+  [
+   512,
+   944,
+   32
+  ],
+  [
+   576,
+   912,
+   32
+  ],
+  [
+   908,
+   868,
+   32
+  ]
+ ],
+ "layers": {
+  "NA_StPaulsChapelTrial_4x6.fbx": {
+   "before": "ce909fb32943afc3f60105052c4305bf6dfeec084e1d01e46f900709a9073645",
+   "after": "4f6fcd0fe256371e19b3ae7d1ef684852f0720c3cb732601372a33cc8e138584",
+   "size_delta": 0,
+   "faces": [
+    11797,
+    11798,
+    11799,
+    11800,
+    11801,
+    11802,
+    11803,
+    11805,
+    11808,
+    11810,
+    11812,
+    11814,
+    11815,
+    11816,
+    11819,
+    11822,
+    11823,
+    11825,
+    11828,
+    11831,
+    18773,
+    19112
+   ],
+   "tangent_error": 2.1258742552737023e-11
+  },
+  "NA_StPaulsChapelTrial_4x6_LOD1.fbx": {
+   "before": "1ddc98f347e3fee294f9347fae571a4818bc9ccacbcb752a1410525a32aeaba1",
+   "after": "a427502a171dc93eaef7310b396af4394a2efd65a82f036a9cf47332cd0a071f",
+   "size_delta": 144,
+   "faces": [
+    8969,
+    8970,
+    8971,
+    8972,
+    8973,
+    8974,
+    8975,
+    8977,
+    8980,
+    8982,
+    8984,
+    8986,
+    8987,
+    8988,
+    8991,
+    8994,
+    8995,
+    8997,
+    9000,
+    9003,
+    13229,
+    13568
+   ],
+   "tangent_error": 2.125813850919014e-11
+  }
+ },
+ "maps": {
+  "NA_StPaulsChapelTrial_4x6_BaseColor.png": {
+   "prior": "f40772892dce6e80fd083b696cc422b4b98b3d3a25a83ca4ce6cc5368705eabf",
+   "result": "f9e2258b0c853056d2040c6b2c3723be712a532c7f18f385bed7d068e10c4f88",
+   "pixels": 64000,
+   "bytes_delta": -50176,
+   "native": {
+    "max_level": 0.5564938652466367,
+    "mean": 0.10829192178967371,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 1.9943694033318593,
+    "mean": 0.1534445465086878,
+    "n": 1210,
+    "over1": 29,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 0.5564938652466367,
+    "mean": 0.10848041048159947,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_ControlMask.png": {
+   "prior": "5deb9e99b6503aacbe7adebcc7c1770610a461c08f97b8cb6947492d416c04cf",
+   "result": "263f9d6751a3f3e7a3a425f0d19928dba3c938dccefad5195662b34d83afeba6",
+   "pixels": 64000,
+   "bytes_delta": 119,
+   "native": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 4.768270259811582e-15,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 4.345467970764249e-15,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 3.875687649600546e-15,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_MaskMap.png": {
+   "prior": "6b04039302a456133b2f59ee95f47ff79788cc46ff6b6099dc074a3aeedf14a0",
+   "result": "6c9d2d59945927929b14309bbec0ba3158c80ce9c28118d165b25541911cc093",
+   "pixels": 64000,
+   "bytes_delta": 95,
+   "native": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 1.597253091956589e-15,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 4.263256414560601e-14,
+    "mean": 1.7381871883056996e-15,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 2.078777921149384e-15,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_Normal.png": {
+   "prior": "389aa3391bf5436a1206defee68acf9e08812e3ba407a58a0839bd189f9579b3",
+   "result": "b5cb1b5d9c19b6046bc883c6a0030e3af830bb2331dd4943e6c857a3f3af4d33",
+   "pixels": 37362,
+   "bytes_delta": -29403,
+   "native": {
+    "max_level": 0.5014646928987645,
+    "mean": 0.18760250550050095,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 4.2266082763671875,
+    "mean": 0.48696999897119153,
+    "n": 1210,
+    "over1": 161,
+    "over3": 5,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 0.5014646928987645,
+    "mean": 0.1876929557137521,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_StPaulsChapelTrial_4x6_Emissive.png": {
+   "prior": "1b9f5247fc110e30ded8bc03a890e94da6a4188aa5900869804cbf86e073bfec",
+   "result": "1b9f5247fc110e30ded8bc03a890e94da6a4188aa5900869804cbf86e073bfec",
+   "pixels": 0,
+   "bytes_delta": 0,
+   "native": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 4.768270259811582e-15,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 4.345467970764249e-15,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 3.875687649600546e-15,
+    "n": 1210,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  }
+ }
+}

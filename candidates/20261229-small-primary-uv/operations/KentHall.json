@@ -1,0 +1,263 @@
+{
+ "size": 4096,
+ "donors": 15,
+ "triangles": 18,
+ "outer_padding": 10,
+ "slots": [
+  [
+   1852,
+   188,
+   32
+  ],
+  [
+   1976,
+   116,
+   32
+  ],
+  [
+   1976,
+   1748,
+   32
+  ],
+  [
+   2168,
+   2168,
+   32
+  ],
+  [
+   788,
+   1340,
+   32
+  ],
+  [
+   788,
+   1308,
+   32
+  ],
+  [
+   1820,
+   192,
+   32
+  ],
+  [
+   1396,
+   1548,
+   32
+  ],
+  [
+   1828,
+   156,
+   32
+  ],
+  [
+   1828,
+   224,
+   32
+  ],
+  [
+   788,
+   1372,
+   32
+  ],
+  [
+   788,
+   1404,
+   32
+  ],
+  [
+   1396,
+   1516,
+   32
+  ],
+  [
+   1396,
+   1484,
+   32
+  ],
+  [
+   2184,
+   2092,
+   32
+  ]
+ ],
+ "layers": {
+  "NA_KentHall_8x4.fbx": {
+   "before": "186c7f31896f4428b23ff0e35296411fb915ee4ac9827399bb40a4a95a86889a",
+   "after": "c731c09dffdb152e7a42669994f391a0b81c937c6eab6255c9466a69b128567f",
+   "size_delta": 96,
+   "faces": [
+    2354,
+    2355,
+    2358,
+    2359,
+    38389,
+    38405,
+    38410,
+    40401,
+    40409,
+    40417,
+    40422,
+    42413,
+    42429,
+    42434,
+    44425,
+    44433,
+    44441,
+    44446
+   ],
+   "tangent_error": 3.325117958752344e-14
+  }
+ },
+ "maps": {
+  "NA_KentHall_8x4_BaseColor.png": {
+   "prior": "3f1654f354f199ecd2fbd98169ffd4ec2bba443e00e32b67bd4016b3206fc638",
+   "result": "ab9c9a665d66c1a88a661385ec6eb5f2a43e1bddb8236f0c860e5e40476ee218",
+   "pixels": 15183,
+   "bytes_delta": -1838,
+   "native": {
+    "max_level": 0.4953499220103197,
+    "mean": 0.25289904825995335,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 5.141010473052006,
+    "mean": 0.6676179428727127,
+    "n": 825,
+    "over1": 131,
+    "over3": 31,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 0.4967004411546867,
+    "mean": 0.252484013545169,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_KentHall_8x4_ControlMask.png": {
+   "prior": "2e8c73e1a39d871e46a450badb631905bdbeb8ac44236a0acb30f105c8e07fc0",
+   "result": "9455a995fe62eda78b2b87db96e5e6e96b4f52e3f7c369fbfe04d25f1c36f6e6",
+   "pixels": 5280,
+   "bytes_delta": 22,
+   "native": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 5.925495784278169e-15,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 4.75417685017667e-15,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 5.339836317227419e-15,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_KentHall_8x4_MaskMap.png": {
+   "prior": "558d3f37afc36ea9e7b03dc73e8bee1ed4c5e1d14f84abdfdcfe341c61d59b02",
+   "result": "3f54abacaae0129e6a3109fb8f8501cb9fe8badaca37d6b904705b178fa2249a",
+   "pixels": 10768,
+   "bytes_delta": -1229,
+   "native": {
+    "max_level": 7.105427357601002e-15,
+    "mean": 5.942721062720838e-16,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 7.105427357601002e-15,
+    "mean": 5.081457140587383e-16,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 1.4210854715202004e-14,
+    "mean": 7.148490553707674e-16,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_KentHall_8x4_Normal.png": {
+   "prior": "fd9dcbb3dde99df6c3bd091db0751d21d989e5bea0da6e9ea179194fe474ce56",
+   "result": "56eb0a7ea1d0fedf5c372b21a9f2e8121020f7016f57bc66c717a33032d96b73",
+   "pixels": 12051,
+   "bytes_delta": 1338,
+   "native": {
+    "max_level": 0.488877021603912,
+    "mean": 0.24210698171007766,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 8.041271269321442,
+    "mean": 1.0458325971751194,
+    "n": 825,
+    "over1": 277,
+    "over3": 82,
+    "over8": 1
+   },
+   "half_after": {
+    "max_level": 0.5166950109931179,
+    "mean": 0.24132492675469056,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_KentHall_8x4_Emissive.png": {
+   "prior": "55e0ac4be8fc7ceb4bb709c4bb18a8498245a5054d8c929a05de010700d267ca",
+   "result": "55e0ac4be8fc7ceb4bb709c4bb18a8498245a5054d8c929a05de010700d267ca",
+   "pixels": 0,
+   "bytes_delta": 0,
+   "native": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 5.925495784278169e-15,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 4.75417685017667e-15,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 5.339836317227419e-15,
+    "n": 825,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  }
+ }
+}

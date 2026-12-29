@@ -1,0 +1,227 @@
+{
+ "size": 4096,
+ "donors": 7,
+ "triangles": 14,
+ "outer_padding": 10,
+ "slots": [
+  [
+   1356,
+   552,
+   40
+  ],
+  [
+   1124,
+   460,
+   32
+  ],
+  [
+   1124,
+   428,
+   32
+  ],
+  [
+   1124,
+   396,
+   32
+  ],
+  [
+   2060,
+   2056,
+   64
+  ],
+  [
+   3428,
+   3704,
+   64
+  ],
+  [
+   1356,
+   512,
+   40
+  ]
+ ],
+ "layers": {
+  "NA_HamiltonHall_8x4.fbx": {
+   "before": "1d4485259853d6d75171750192a84f9b3b8f9e561c173bacfa5eaa809da1f71a",
+   "after": "b2a348665b31d82a05bfcb8b59e2158a8c85e96a8b2482f293cbad2edb0712ad",
+   "size_delta": 176,
+   "faces": [
+    19489,
+    59944,
+    59946,
+    59977,
+    60011,
+    60012,
+    60025
+   ],
+   "tangent_error": 2.5915158142560762e-11
+  },
+  "NA_HamiltonHall_8x4_LOD1.fbx": {
+   "before": "144a575510cf1d3d655c9c25f1442b75b028650e2737bb12abe09a9d81bb8e79",
+   "after": "019ddf87e0426c9bb421b13d39594845356f78f38ea34eab133bef22688f1aaa",
+   "size_delta": 144,
+   "faces": [
+    8499,
+    33508,
+    33510,
+    33541,
+    33575,
+    33576,
+    33589
+   ],
+   "tangent_error": 2.5915158142585577e-11
+  }
+ },
+ "maps": {
+  "NA_HamiltonHall_8x4_BaseColor.png": {
+   "prior": "232a859e981da552ba16cf625e52e86c643c4b9d7fc0a4b447593902b445583d",
+   "result": "f48e680925a153f39f479df47b5915cc98ad2963724577ab16fb5179267a89a1",
+   "pixels": 14464,
+   "bytes_delta": -229589,
+   "native": {
+    "max_level": 0.8298476855207895,
+    "mean": 0.2785322859875103,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 7.7135323883938725,
+    "mean": 0.7502168746594422,
+    "n": 385,
+    "over1": 78,
+    "over3": 23,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 0.8298476855207895,
+    "mean": 0.29068261887252145,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_HamiltonHall_8x4_ControlMask.png": {
+   "prior": "9e5eac8ad26dbba1fd569802be9603f11ca7415f1954cca8eafa8ac5d4d667d1",
+   "result": "8a3bafed153331a622000289920d1ad9e013f08f8265b57463b59bc0a9925be7",
+   "pixels": 14464,
+   "bytes_delta": 99,
+   "native": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 8.268133652481165e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 7.382262189715326e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 7.382262189715326e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_HamiltonHall_8x4_MaskMap.png": {
+   "prior": "78b6c9fd7994c6cc08603370a00d7aac39d54c18f1b8e0fc0caa9c8e08fac042",
+   "result": "9393216b8faf95dd5ed784a1644031748519ed10930bed3180f33fafee56699f",
+   "pixels": 14464,
+   "bytes_delta": 35,
+   "native": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 3.0267274977832837e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 3.2481953634747436e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 2.842170943040401e-14,
+    "mean": 3.0267274977832837e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_HamiltonHall_8x4_Normal.png": {
+   "prior": "54ef9deef71d005c6e644e4ddb4413928910d1e86eb1c04136d3d2c9fc0436cd",
+   "result": "79ac630f0bf68c54665d035febebb562364a75eef05edb8ec59d63e12245d67c",
+   "pixels": 2942,
+   "bytes_delta": -115397,
+   "native": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 8.415778896275472e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 7.419173500663903e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 7.566818744458209e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  },
+  "NA_HamiltonHall_8x4_Emissive.png": {
+   "prior": "d2eaa088c29dbae8682e9a01f3e18be6db88fddc4ea1f757bffed0711250c7e1",
+   "result": "d2eaa088c29dbae8682e9a01f3e18be6db88fddc4ea1f757bffed0711250c7e1",
+   "pixels": 0,
+   "bytes_delta": 0,
+   "native": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 8.268133652481165e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_before": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 7.382262189715326e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   },
+   "half_after": {
+    "max_level": 5.684341886080802e-14,
+    "mean": 7.382262189715326e-15,
+    "n": 385,
+    "over1": 0,
+    "over3": 0,
+    "over8": 0
+   }
+  }
+ }
+}
