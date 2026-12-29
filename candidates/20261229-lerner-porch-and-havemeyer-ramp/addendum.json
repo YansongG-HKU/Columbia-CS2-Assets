@@ -1,0 +1,219 @@
+{
+ "Columbia/HavemeyerHall": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 4,
+    "return_edges": 0,
+    "both_perimeter": 4,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 3.901388003515858e-06
+   },
+   "back_pixels": 57,
+   "candidates": [
+    4,
+    10,
+    115,
+    116,
+    121,
+    122
+   ],
+   "front": [
+    0,
+    0,
+    4048,
+    4050,
+    3051,
+    3296
+   ],
+   "back": [
+    0,
+    0,
+    464,
+    928,
+    444,
+    848
+   ]
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 4,
+    "return_edges": 0,
+    "both_perimeter": 4,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 3.901388003515858e-06
+   },
+   "back_pixels": 3,
+   "candidates": [
+    4,
+    10
+   ],
+   "front": [
+    0,
+    0
+   ],
+   "back": [
+    0,
+    0
+   ]
+  }
+ },
+ "Columbia/LernerHall": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": false,
+   "edges": {
+    "probe_edges": 24,
+    "return_edges": 48,
+    "both_perimeter": 12,
+    "interior": 12,
+    "interior_over_1mm": 12,
+    "deep": 12,
+    "worst": 0.5200828120218142
+   },
+   "back_pixels": 70252,
+   "candidates": [
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209
+   ],
+   "front": [
+    574,
+    925,
+    556,
+    907,
+    549,
+    923,
+    714,
+    911,
+    696,
+    901,
+    692,
+    922,
+    710,
+    927,
+    548,
+    925,
+    555,
+    1099,
+    960,
+    1164,
+    706,
+    995,
+    647,
+    1044
+   ],
+   "back": [
+    6050,
+    8350,
+    6662,
+    8921,
+    7393,
+    9681,
+    9720,
+    9781,
+    10004,
+    9779,
+    9991,
+    8880,
+    9002,
+    8376,
+    6943,
+    7609,
+    6188,
+    6403,
+    5133,
+    5833,
+    4509,
+    7734,
+    4677,
+    6144
+   ]
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": false,
+   "edges": {
+    "probe_edges": 12,
+    "return_edges": 38,
+    "both_perimeter": 12,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 1.5439796214877788e-06
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  }
+ }
+}

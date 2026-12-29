@@ -1,0 +1,232 @@
+{
+  "zlib": "1.3.2",
+  "assets": {
+    "Columbia/HavemeyerHall": {
+      "base": "NA_HavemeyerHall_8x8",
+      "original": {
+        "NA_HavemeyerHall_8x8.fbx": "0bfc67fba0c84f352c52b9a601592b0f99325ea9e0de643035662cbe5ed70324",
+        "NA_HavemeyerHall_8x8_BaseColor.png": "d28eb1bac9d77f1d4015a5e3218c3c7e7e9214b06cb9cadf556e12079440f00e",
+        "NA_HavemeyerHall_8x8_ControlMask.png": "f419643d4266de697f7242f66e8d93565e61593b4ee25fb900b91cd6d2f8348f",
+        "NA_HavemeyerHall_8x8_Emissive.png": "5ae2ab096a3dab746abbc21eea39a96c58c1f96f70edf0672b58d92863a9f848",
+        "NA_HavemeyerHall_8x8_LOD1.fbx": "546854590780f891addcde07c6fb67e9669034a0813f0f6bf0a1f9268c501843",
+        "NA_HavemeyerHall_8x8_LOD1_Win.fbx": "0a362bdb31ab4f22a5b0828eca6a8c90977fee4c2101e1ab63b9b2bef50ad5b6",
+        "NA_HavemeyerHall_8x8_LOD2.fbx": "6dc00e93547d83645e6843007e3600bf80b1d082d74265e5f6ffe249a150e89c",
+        "NA_HavemeyerHall_8x8_LOD2_BaseColor.png": "8210284fb9c90d148855bf68a6d1cef05baa172060c22c1c6a1f71a497724eb4",
+        "NA_HavemeyerHall_8x8_LOD2_ControlMask.png": "a5ed26b0149d5fa15a452d668aa6b94409c0d06695cf6bb9b297337bfbe8c371",
+        "NA_HavemeyerHall_8x8_LOD2_Emissive.png": "b10e1f1a99939827c1fc9e135503c9d3e246b704657cbc4b49ab72e31316da35",
+        "NA_HavemeyerHall_8x8_LOD2_MaskMap.png": "f05d9a551c0fb47ff257ca162d2ca6452152b86583d0fb25ef15348d77453666",
+        "NA_HavemeyerHall_8x8_LOD2_Normal.png": "109e36c61d88c6e139727d103613b113dae6f7773a0a8d822577e0fd1ff3ae8b",
+        "NA_HavemeyerHall_8x8_LOD2_Win.fbx": "65bf2cd7285204247f511203d87107399189a346fce54f0a9b83afa63799c191",
+        "NA_HavemeyerHall_8x8_MaskMap.png": "6ce88b3b5c6b301bfb5b2244293c0b82761f5f118351ebb6cf59b5d4f33359f5",
+        "NA_HavemeyerHall_8x8_Normal.png": "a279c43db0b3aae8befc56fd61951d14c1576fde21a8917285358a227e94fef6",
+        "NA_HavemeyerHall_8x8_Win.fbx": "a1206ee20cd8b3bfac78816812f5e989635273e6c5d7b4e2104962ed93f96da1",
+        "settings.json": "92a35f324da06d3822bb84173ebec71cd1e527fb6b1ba1cf72477f84128d7f20"
+      },
+      "final": {
+        "NA_HavemeyerHall_8x8.fbx": "e3c3225fc568cdeb0e02786cc99f6dcc99feb45186258482df5a3df4d7f8775c",
+        "NA_HavemeyerHall_8x8_BaseColor.png": "9c2a709115b52c1115cb75d08a0a0c5961b561425086e66b39644040adb9f143",
+        "NA_HavemeyerHall_8x8_ControlMask.png": "f419643d4266de697f7242f66e8d93565e61593b4ee25fb900b91cd6d2f8348f",
+        "NA_HavemeyerHall_8x8_Emissive.png": "5ae2ab096a3dab746abbc21eea39a96c58c1f96f70edf0672b58d92863a9f848",
+        "NA_HavemeyerHall_8x8_LOD1.fbx": "5d5e62f1b2c6e75c4d194260ed70a270164e790ee8487eebf89e61d2255cced6",
+        "NA_HavemeyerHall_8x8_LOD1_Win.fbx": "916393ec4cc5ceeece28f15e343627b16996df429700a126d85b4b68e2ef4f0f",
+        "NA_HavemeyerHall_8x8_LOD2.fbx": "d219ac74b253b2a2347fe7470a3fcd17f01ec66c2e7a72d03e5480e218fc6c57",
+        "NA_HavemeyerHall_8x8_LOD2_BaseColor.png": "c47857b55316040685aee5404c2cb8b855f40aca4ba326ac015d42b971ed6c88",
+        "NA_HavemeyerHall_8x8_LOD2_ControlMask.png": "c10476abbfbda5b42af01cf1b26ecda59c01ce16bf357c070a99170e19871e81",
+        "NA_HavemeyerHall_8x8_LOD2_Emissive.png": "4cafd999dd158699b61648fdf4e9fbb4cd8e47e322c1a6b3de3f5e6f91a1c59b",
+        "NA_HavemeyerHall_8x8_LOD2_MaskMap.png": "85dda60af0514294b1e31d3de48efa6c0417047eceed979ccf28230a33973d5b",
+        "NA_HavemeyerHall_8x8_LOD2_Normal.png": "25df5c8ea710b37b1187d75b791a1050e3f4b5b03cef030823c03579aef11c30",
+        "NA_HavemeyerHall_8x8_LOD2_Win.fbx": "c23093b42237bd1d8d2d9b1b2de029bbe3fcbbdc37fff07d3676250b44ba6a52",
+        "NA_HavemeyerHall_8x8_MaskMap.png": "6ce88b3b5c6b301bfb5b2244293c0b82761f5f118351ebb6cf59b5d4f33359f5",
+        "NA_HavemeyerHall_8x8_Normal.png": "a279c43db0b3aae8befc56fd61951d14c1576fde21a8917285358a227e94fef6",
+        "NA_HavemeyerHall_8x8_Win.fbx": "d180566f32ffd52c50b340dbf8d423c8257cd207eb847235928e2c4221647595",
+        "settings.json": "92a35f324da06d3822bb84173ebec71cd1e527fb6b1ba1cf72477f84128d7f20"
+      },
+      "patches": {
+        "NA_HavemeyerHall_8x8.fbx": {
+          "delta_bytes": 789127,
+          "delta_sha256": "c8572301cfa99133d7acf2e3969e9d448d97ea4dd80757feaf53f934e3babbb5",
+          "bytes": 1208300
+        },
+        "NA_HavemeyerHall_8x8_BaseColor.png": {
+          "delta_bytes": 2960822,
+          "delta_sha256": "e76397a868322afc3034fe5fe2ab7c079241c152d036083d137f0b9fbacd9e8c",
+          "bytes": 2978827
+        },
+        "NA_HavemeyerHall_8x8_LOD1.fbx": {
+          "delta_bytes": 461949,
+          "delta_sha256": "fc0f9e66d6b54dfc9ae69f4cc539d8fe00acf2f60bb7ecd3bdfc7d183ecf3459",
+          "bytes": 714588
+        },
+        "NA_HavemeyerHall_8x8_LOD1_Win.fbx": {
+          "delta_bytes": 15587,
+          "delta_sha256": "13e4845578c6aa932e94804434729c029e51c1b850488c706bb1a552b83bc115",
+          "bytes": 40796
+        },
+        "NA_HavemeyerHall_8x8_LOD2.fbx": {
+          "delta_bytes": 13012,
+          "delta_sha256": "d282bffc5d81dc27809292043fdc2152507be1f91112b063434c23a10a1f9782",
+          "bytes": 60588
+        },
+        "NA_HavemeyerHall_8x8_LOD2_BaseColor.png": {
+          "delta_bytes": 661916,
+          "delta_sha256": "a03f99bfd48b0c7a7ec8c09d932b5173a35e1c64fe3cfd1a26c16ea1eb5bcaf5",
+          "bytes": 661884
+        },
+        "NA_HavemeyerHall_8x8_LOD2_ControlMask.png": {
+          "delta_bytes": 265316,
+          "delta_sha256": "447856debde3913445b19683434dda5c6b94b87e6ab130cad6508cd261cfac7e",
+          "bytes": 265293
+        },
+        "NA_HavemeyerHall_8x8_LOD2_Emissive.png": {
+          "delta_bytes": 15674,
+          "delta_sha256": "445fe2cbf547cae1e6f2eecf484dbadfb91666b27a4f53b9902963f88243c8ca",
+          "bytes": 17570
+        },
+        "NA_HavemeyerHall_8x8_LOD2_MaskMap.png": {
+          "delta_bytes": 219460,
+          "delta_sha256": "a93390932934f28570d87095a604f838fce9c53a2e154ac2ddf6f75c566ac948",
+          "bytes": 219440
+        },
+        "NA_HavemeyerHall_8x8_LOD2_Normal.png": {
+          "delta_bytes": 309776,
+          "delta_sha256": "a5b84a3de6b463a7bce145b6083dee861ee22bac7acbc902370aa99493544e22",
+          "bytes": 309753
+        },
+        "NA_HavemeyerHall_8x8_LOD2_Win.fbx": {
+          "delta_bytes": 12050,
+          "delta_sha256": "f688e1fc9807506f137d4e0c6cd33d48e00314e71767ce55c9313fff28a1a2fb",
+          "bytes": 42636
+        },
+        "NA_HavemeyerHall_8x8_Win.fbx": {
+          "delta_bytes": 15583,
+          "delta_sha256": "ea07c6aebc89da45a80ebe1057fa55ecb3412d30483dfc61d1b206a3ee24607f",
+          "bytes": 40780
+        }
+      },
+      "removed": []
+    },
+    "Columbia/LernerHall": {
+      "base": "NA_LernerHallTrial_9x9",
+      "original": {
+        "NA_LernerHallTrial_9x9.fbx": "34212d481932fa99fe2c7bb2e38e87655907d2d9b8dc2b70af33994771a40045",
+        "NA_LernerHallTrial_9x9_BaseColor.png": "fe0a49142e324d84bd4892e2e692e44fda6b5b57f98bc75cff990a6cfdf44973",
+        "NA_LernerHallTrial_9x9_ControlMask.png": "f1cfaf07e549f11d102e9e18e7bb9b5d3213bcdef531bff47ab3836709661e51",
+        "NA_LernerHallTrial_9x9_Emissive.png": "696b3819fd90e01953a03d47f00e6fc68d09c85eb7eb1e75d783c99fd6e98768",
+        "NA_LernerHallTrial_9x9_Gls.fbx": "0f52190e2a7946d923ca0aaf4e10d9652e618730d77d3e625873ce7c5eb43b10",
+        "NA_LernerHallTrial_9x9_LOD1.fbx": "1d0bffe422130f348dfb71e8ae63e7a8c1754aee2ae124376da28417fe29ef48",
+        "NA_LernerHallTrial_9x9_LOD1_Gls.fbx": "060f287e0bf4b27370d1aca1c5f1cbcf201557e1050b039ad328b38491936cf6",
+        "NA_LernerHallTrial_9x9_LOD1_Win.fbx": "a0a4ea2451d6e7aa90bb10f049630efb1d6f6a19de0de9d48d06f9e608470113",
+        "NA_LernerHallTrial_9x9_LOD2.fbx": "085c36b9ed11ce155ca022579ec8b492f34be2db2d1c51c3005339e047caa1f4",
+        "NA_LernerHallTrial_9x9_LOD2_BaseColor.png": "c15ce1ab4cafa079f030a15ca1048c777490f5ad78b19b775fbb26948e0913b1",
+        "NA_LernerHallTrial_9x9_LOD2_ControlMask.png": "e34d8613e552966f214d7c14f729774ab1f952463837fd729b66f876455a4785",
+        "NA_LernerHallTrial_9x9_LOD2_Emissive.png": "bec7971db99f3feb9134ea639aea969a18870ca3c854f580659bb8eca1e78347",
+        "NA_LernerHallTrial_9x9_LOD2_MaskMap.png": "f6b1dba2f758495a065ac6694fe15efad63b0400db18d66333d81e954d922f5e",
+        "NA_LernerHallTrial_9x9_LOD2_Normal.png": "08e82104ac521b228df60aafd88588a2e9ff5ae9ed4b28ca7682a6d98f6d751a",
+        "NA_LernerHallTrial_9x9_LOD2_Win.fbx": "9a0e3d0319e4e2b679169036a3e8b0630286bd41970fe14f1197e1f57fcc489e",
+        "NA_LernerHallTrial_9x9_MaskMap.png": "348f53e7db41a948f374aab7c0d078d6fa1373c112f79dfde9d6ea60a8bbc1e1",
+        "NA_LernerHallTrial_9x9_Normal.png": "b254bef46f8b106a4f73f1672f5edc377f6f967ad15e345fd7415ec1325fec4e",
+        "NA_LernerHallTrial_9x9_Win.fbx": "b6ff8bd3024cc826c5f13ec54f4467b2e4781e6cbba0d2d68b796f9384f50b67",
+        "settings.json": "18c627ac788004c7a6040fea9f6067aab50fd20569f05ab0bb37a4b4b50d2aec"
+      },
+      "final": {
+        "NA_LernerHallTrial_9x9.fbx": "aee78a0a58c82ccfa60cb4deba23118af843f876f17a161bd2a10b5708cc7f43",
+        "NA_LernerHallTrial_9x9_BaseColor.png": "804b4df3007f37e8781e408556d1d7e7bc1cbd95e660b82d5e72dbef52ff995e",
+        "NA_LernerHallTrial_9x9_ControlMask.png": "c0207bf5e9d080dfe1f701ac704d6607dccc7febfabb7bb10d73c90e94dca2b5",
+        "NA_LernerHallTrial_9x9_Emissive.png": "696b3819fd90e01953a03d47f00e6fc68d09c85eb7eb1e75d783c99fd6e98768",
+        "NA_LernerHallTrial_9x9_Gls.fbx": "0f52190e2a7946d923ca0aaf4e10d9652e618730d77d3e625873ce7c5eb43b10",
+        "NA_LernerHallTrial_9x9_LOD1.fbx": "3df7445aef253ea0868acddec8e731f41ab01fbf1333d24627c662048163f985",
+        "NA_LernerHallTrial_9x9_LOD1_Gls.fbx": "060f287e0bf4b27370d1aca1c5f1cbcf201557e1050b039ad328b38491936cf6",
+        "NA_LernerHallTrial_9x9_LOD1_Win.fbx": "ba51c871068c97e086456d04c15e2972d4bf2461861935dccc7e001d4716131b",
+        "NA_LernerHallTrial_9x9_LOD2.fbx": "817b9952dcc7a0de24b163e302063e65114a102986044ab76d5363fd84c2f6a3",
+        "NA_LernerHallTrial_9x9_LOD2_BaseColor.png": "d06efd86c3ca0649978f87a0d204ee8fb6ebf6f2d306082958c23c32ffc0f930",
+        "NA_LernerHallTrial_9x9_LOD2_ControlMask.png": "ab79901c66c31c629339ec1978d571b0bbc31a1e0ce4fe614e6d2f93972b644a",
+        "NA_LernerHallTrial_9x9_LOD2_Emissive.png": "986f89f5688e60e34b4cdc4f330aff270231c744350e908ed9c21372a29324e0",
+        "NA_LernerHallTrial_9x9_LOD2_MaskMap.png": "69e98894c2e274d60ea340118c9bc095f28658652868ab62bd22a7d8b72563ed",
+        "NA_LernerHallTrial_9x9_LOD2_Normal.png": "48eca0a7df7470948ea9fc2992350b1d0dc0e5a967e80c211b008f3ef504f179",
+        "NA_LernerHallTrial_9x9_LOD2_Win.fbx": "abe15d32341ed0418fb777e8ec0c46b85f6df4dd448ba216288bf1c058983201",
+        "NA_LernerHallTrial_9x9_MaskMap.png": "ef6ed851ef89a12ffea0ec0113247dd23afeb4cca2be796a8d07bed9709bce05",
+        "NA_LernerHallTrial_9x9_Normal.png": "f94871e60073b7858cad7f0d9726ca03d2ce723a87bd2484e764572c8d09af9f",
+        "NA_LernerHallTrial_9x9_Win.fbx": "3b47152a3926e185eb72e52a565c3801e3e8855cb8dbb6b490326d0b7bac71bb",
+        "settings.json": "18c627ac788004c7a6040fea9f6067aab50fd20569f05ab0bb37a4b4b50d2aec"
+      },
+      "patches": {
+        "NA_LernerHallTrial_9x9.fbx": {
+          "delta_bytes": 451624,
+          "delta_sha256": "bcfed715ce567fd162bc6e0455eb885eb0e3b4e459647849727f840a346d48da",
+          "bytes": 1336748
+        },
+        "NA_LernerHallTrial_9x9_BaseColor.png": {
+          "delta_bytes": 3329728,
+          "delta_sha256": "dc0f47b0200b72ffb54b69ab1b9538ac5b747e2d819a80f921a55136bdc9c815",
+          "bytes": 3329636
+        },
+        "NA_LernerHallTrial_9x9_ControlMask.png": {
+          "delta_bytes": 34640,
+          "delta_sha256": "7dac650a9c86c80b404de53f19f54074532de10f8c9d0e4c72d478f1c98ae87b",
+          "bytes": 47858
+        },
+        "NA_LernerHallTrial_9x9_LOD1.fbx": {
+          "delta_bytes": 188529,
+          "delta_sha256": "aafa83141e042e894a918e987d71c50001aff9d188243d931bfeb07c6f08efb2",
+          "bytes": 646028
+        },
+        "NA_LernerHallTrial_9x9_LOD1_Win.fbx": {
+          "delta_bytes": 12816,
+          "delta_sha256": "a6900e44d84cd65468a93a89294a48d25e73664747f888e51c1991b8765fcf17",
+          "bytes": 41532
+        },
+        "NA_LernerHallTrial_9x9_LOD2.fbx": {
+          "delta_bytes": 20735,
+          "delta_sha256": "5f9b2ff731d8d675336c792f3e28532230189679e403ee532ecbd0487826c86f",
+          "bytes": 42012
+        },
+        "NA_LernerHallTrial_9x9_LOD2_BaseColor.png": {
+          "delta_bytes": 167044,
+          "delta_sha256": "14bde75fc18a50dc2fc240cf77c194541de4bd5f1fbedb910b0bce4c614a00c1",
+          "bytes": 168855
+        },
+        "NA_LernerHallTrial_9x9_LOD2_ControlMask.png": {
+          "delta_bytes": 23176,
+          "delta_sha256": "7d1c33a9c6bb5eb01529b79910ac24ff0dea73fa6a014ef4168847552d97216e",
+          "bytes": 26869
+        },
+        "NA_LernerHallTrial_9x9_LOD2_Emissive.png": {
+          "delta_bytes": 7818,
+          "delta_sha256": "025e8029a771c3478bbd54618eec1ea78486fd3f9a50b844bd69944d171b873c",
+          "bytes": 11806
+        },
+        "NA_LernerHallTrial_9x9_LOD2_MaskMap.png": {
+          "delta_bytes": 16593,
+          "delta_sha256": "e24a019a4b94029425154ed667cb2891e4f9d928b9c9547648d398511c6acab8",
+          "bytes": 22147
+        },
+        "NA_LernerHallTrial_9x9_LOD2_Normal.png": {
+          "delta_bytes": 96237,
+          "delta_sha256": "aff560ff52fb6de5f4e8e72f27cddfb9f97ecd22324c67e9f4a839223d3a5b66",
+          "bytes": 100247
+        },
+        "NA_LernerHallTrial_9x9_LOD2_Win.fbx": {
+          "delta_bytes": 10646,
+          "delta_sha256": "8c5c04f151e7c0c14cfe6febc425073fd7b322235bfec9a1582aebf756a43613",
+          "bytes": 45132
+        },
+        "NA_LernerHallTrial_9x9_MaskMap.png": {
+          "delta_bytes": 31912,
+          "delta_sha256": "d62f53e33ee6041bf9bf584ba0be5dc7a3c6eb1c73453b85d0aa23e97ddd4706",
+          "bytes": 46270
+        },
+        "NA_LernerHallTrial_9x9_Normal.png": {
+          "delta_bytes": 2347109,
+          "delta_sha256": "e59626da002dae2a184a9216cdf094ab84082c145a0f10b280e707178f49080a",
+          "bytes": 2347041
+        },
+        "NA_LernerHallTrial_9x9_Win.fbx": {
+          "delta_bytes": 14016,
+          "delta_sha256": "b46b594ff1b4ba23b6754c11881c8bdd303fbab4464831cdf2edc8d63f8ac06b",
+          "bytes": 42684
+        }
+      },
+      "removed": []
+    }
+  }
+}

@@ -1,0 +1,326 @@
+{
+ "Columbia/LernerHall": {
+  "south": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.41,
+    -1.0,
+    0.31
+   ]
+  },
+  "north": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.63,
+    1.0,
+    0.35
+   ]
+  },
+  "roof": {
+   "size": 448,
+   "frames": [
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.33,
+    0.18,
+    1.0
+   ]
+  },
+  "porch": {
+   "size": 728,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.12,
+    -1.0,
+    0.06
+   ],
+   "scale": 10.3,
+   "center": [
+    25.65,
+    -35.0,
+    4.05
+   ]
+  },
+  "text": {
+   "size": 736,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.42,
+    -1.0,
+    0.1
+   ],
+   "scale": 6.6,
+   "center": [
+    24.55,
+    -35.4,
+    4.05
+   ]
+  },
+  "arch": {
+   "size": 576,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.85,
+    -1.0,
+    0.61
+   ],
+   "scale": 23.7,
+   "center": [
+    26.0,
+    -33.7,
+    11.0
+   ]
+  },
+  "intrados": {
+   "size": 588,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.36,
+    -1.0,
+    -0.62
+   ],
+   "scale": 8.0,
+   "center": [
+    26.0,
+    -34.0,
+    4.15
+   ]
+  },
+  "plinth": {
+   "size": 480,
+   "frames": [
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    1.0,
+    -0.81,
+    0.21
+   ],
+   "scale": 4.2,
+   "center": [
+    30.4,
+    -34.1,
+    1.35
+   ]
+  },
+  "ribs": {
+   "size": 584,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.71,
+    1.0,
+    0.36
+   ],
+   "scale": 23.0,
+   "center": [
+    -13.5,
+    13.5,
+    4.5
+   ]
+  }
+ },
+ "Columbia/HavemeyerHall": {
+  "south": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.41,
+    -1.0,
+    0.31
+   ]
+  },
+  "north": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.63,
+    1.0,
+    0.35
+   ]
+  },
+  "roof": {
+   "size": 448,
+   "frames": [
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.33,
+    0.18,
+    1.0
+   ]
+  },
+  "ramp": {
+   "size": 624,
+   "frames": [
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.8,
+    -1.0,
+    0.11
+   ],
+   "scale": 7.5,
+   "center": [
+    -6.0,
+    -19.0,
+    7.78
+   ]
+  },
+  "posts": {
+   "size": 592,
+   "frames": [
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    1.0,
+    -0.73,
+    0.09
+   ],
+   "scale": 1.76,
+   "center": [
+    -8.15,
+    -19.17,
+    7.96
+   ]
+  },
+  "capital": {
+   "size": 448,
+   "frames": [
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    1.0,
+    -0.85,
+    -0.53
+   ],
+   "scale": 2.3,
+   "center": [
+    2.4,
+    -18.83,
+    9.85
+   ]
+  },
+  "stoop": {
+   "size": 448,
+   "frames": [
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -1.0,
+    -0.71,
+    0.27
+   ],
+   "scale": 4.0,
+   "center": [
+    -1.18,
+    -18.77,
+    7.56
+   ]
+  },
+  "entry": {
+   "size": 592,
+   "frames": [
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.16,
+    -1.0,
+    0.08
+   ],
+   "scale": 5.74,
+   "center": [
+    -8.55,
+    -18.0,
+    9.86
+   ]
+  }
+ }
+}
