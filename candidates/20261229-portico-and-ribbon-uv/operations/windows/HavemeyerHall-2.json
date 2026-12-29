@@ -1,0 +1,80 @@
+{
+ "export": {
+  "before": 935,
+  "after": 930,
+  "removed": 935,
+  "added": 930,
+  "before_topology": {
+   "open_edges": 1797,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 1792,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "65bf2cd7285204247f511203d87107399189a346fce54f0a9b83afa63799c191",
+  "after_sha": "d1b9fecf55261d7015bac9c22e35a5d95ee13e953b7c037fe50ec0bfa1bee4c2",
+  "delta_bytes": 960
+ },
+ "projected": [
+  {
+   "previous": [
+    822,
+    823,
+    824,
+    825
+   ],
+   "new_count": 2,
+   "projected_difference_m2": 3.295899659860879e-06,
+   "depth_difference_m": 0.0
+  },
+  {
+   "previous": [
+    826,
+    827,
+    828,
+    829,
+    830,
+    831,
+    832
+   ],
+   "new_count": 4,
+   "projected_difference_m2": 1.387023803545162e-05,
+   "depth_difference_m": 0.0
+  }
+ ],
+ "occlusion": {},
+ "old_edges": {
+  "probe_edges": 4,
+  "return_edges": 14,
+  "both_perimeter": 0,
+  "interior": 4,
+  "interior_over_1mm": 4,
+  "deep": 4,
+  "worst": 0.3405880745299924
+ },
+ "new_edges": {
+  "probe_edges": 4,
+  "return_edges": 8,
+  "both_perimeter": 0,
+  "interior": 4,
+  "interior_over_1mm": 4,
+  "deep": 4,
+  "worst": 0.3405902586003478
+ },
+ "backing": {
+  "samples": 3720,
+  "total_m2": 1328.4832,
+  "no_match_m2": 0.0,
+  "deeper_than_20cm_m2": 0.0,
+  "coplanar_within_1mm_m2": 0.0,
+  "behind_by_1cm_m2": 0.0,
+  "near_backing_within_5cm_m2": 1328.4832
+ }
+}

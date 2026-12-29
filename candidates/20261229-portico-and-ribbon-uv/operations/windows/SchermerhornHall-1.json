@@ -1,0 +1,80 @@
+{
+ "export": {
+  "before": 628,
+  "after": 615,
+  "removed": 13,
+  "added": 0,
+  "before_topology": {
+   "open_edges": 1168,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 1153,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "e57827c21c3a4f626b7ebde2235b0b7ba70ce64278087f80f8b067192f907776",
+  "after_sha": "049e3370919e7078fecce8bfc85764c6f49c746c439671b980d44d255335faf6",
+  "delta_bytes": -560
+ },
+ "main_groups": [
+  269
+ ],
+ "far_overlap": 0.0,
+ "removed": [
+  269,
+  616,
+  617,
+  618,
+  619,
+  620,
+  621,
+  622,
+  623,
+  624,
+  625,
+  626,
+  627
+ ],
+ "area_m2": 4.0074596683483845,
+ "occlusion": {
+  "grid": 28,
+  "az": 72,
+  "el": 17,
+  "indices": [
+   269,
+   616,
+   617,
+   618,
+   619,
+   620,
+   621,
+   622,
+   623,
+   624,
+   625,
+   626,
+   627
+  ],
+  "exposures": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ }
+}
