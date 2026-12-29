@@ -1,0 +1,770 @@
+{
+ "Columbia/DodgeHall/NA_DodgeHall_9x5.fbx": {
+  "sha256": "439d193806b9dbabe306cb8e20197289f382368469b8db831f0996b313f28074",
+  "faces": 37936,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.0831913083441123e-08,
+  "half_min_area": 5.960464477539063e-08
+ },
+ "Columbia/DodgeHall/NA_DodgeHall_9x5_Gls.fbx": {
+  "sha256": "87e898aec6972219d8c3db9e6f692ab505e1a092b78e957e9e953af5e31b22b3",
+  "faces": 276,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/DodgeHall/NA_DodgeHall_9x5_LOD1.fbx": {
+  "sha256": "756865acf16e4ffbef5a6ab53038f52905f414162ffa206188689df3e36776d9",
+  "faces": 22408,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.0831913083441123e-08,
+  "half_min_area": 5.960464477539063e-08
+ },
+ "Columbia/DodgeHall/NA_DodgeHall_9x5_LOD1_Gls.fbx": {
+  "sha256": "f1e1d75e0c8570e481302cf51e65cd4815dfef9afd57c37292fc4f0e0eabe26c",
+  "faces": 276,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/DodgeHall/NA_DodgeHall_9x5_LOD1_Win.fbx": {
+  "sha256": "15d9b83b8399f142c03dd4c05121eb34ccba113adfa984c5b1f366474900de42",
+  "faces": 492,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.3850077940655865e-06,
+  "half_min_area": 4.5299530029296875e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/DodgeHall/NA_DodgeHall_9x5_LOD2.fbx": {
+  "sha256": "ee25de14a2478f8cbd11aed3dbe4e42540505cb509a45dedb6be45a7ce9c36f6",
+  "faces": 440,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 6.291979323891361e-06,
+  "half_min_area": 5.9604644775390625e-06
+ },
+ "Columbia/DodgeHall/NA_DodgeHall_9x5_LOD2_Win.fbx": {
+  "sha256": "75db57b36dab36c636afea9186245792ed454d91d778ec772eb03daa8131a0d3",
+  "faces": 492,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.3850077940655865e-06,
+  "half_min_area": 4.5299530029296875e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/DodgeHall/NA_DodgeHall_9x5_Win.fbx": {
+  "sha256": "520f8067d4592d48b4f9f80b75cb13d6e5895db7072b5924245b54c1ddeaa95d",
+  "faces": 492,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.3850077940655865e-06,
+  "half_min_area": 4.5299530029296875e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4.fbx": {
+  "sha256": "1d4485259853d6d75171750192a84f9b3b8f9e561c173bacfa5eaa809da1f71a",
+  "faces": 60586,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 7,
+  "half_tiny": 0,
+  "min_area": 4.952473743602415e-10,
+  "half_min_area": 1.1641532182693481e-09
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_Gls.fbx": {
+  "sha256": "b8a14d98c1f0c12f35bf75138147326d0a8bb6ba1211c9e55d29944143088e3e",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD1.fbx": {
+  "sha256": "144a575510cf1d3d655c9c25f1442b75b028650e2737bb12abe09a9d81bb8e79",
+  "faces": 34006,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 7,
+  "half_tiny": 0,
+  "min_area": 4.952473743602415e-10,
+  "half_min_area": 1.1641532182693481e-09
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD1_Gls.fbx": {
+  "sha256": "1b294ebe62b006d87f5c2f50d7c16c5a909536d03a9cf7fe5adc866d703f2065",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD1_Win.fbx": {
+  "sha256": "c557cf14e59e311b0ce9e01a50ad842f47524fafe4807a01053a032feb1108ee",
+  "faces": 744,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.0003467038186215632,
+  "half_min_area": 0.00034427642822265625,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD2.fbx": {
+  "sha256": "4461b41064eb32cf0f17402b84c61d5bfe84945372ca7eac602ffed552076b03",
+  "faces": 498,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 7.088456186465919e-06,
+  "half_min_area": 7.152557373046875e-06
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD2_Win.fbx": {
+  "sha256": "b26036a66f36a81a62aac42422838089f2ff0fc6fb5340269425a0d3179b62d3",
+  "faces": 744,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.0003467038186215632,
+  "half_min_area": 0.00034427642822265625,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_Win.fbx": {
+  "sha256": "99692647a269041f23fe8e4aa6fa1bea875ab435b2c91787e9d60f56141dd055",
+  "faces": 744,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.0003467038186215632,
+  "half_min_area": 0.00034427642822265625,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/KentHall/NA_KentHall_8x4.fbx": {
+  "sha256": "186c7f31896f4428b23ff0e35296411fb915ee4ac9827399bb40a4a95a86889a",
+  "faces": 53828,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 18,
+  "half_tiny": 0,
+  "min_area": 5.733227226301096e-10,
+  "half_min_area": 1.4901161193847656e-08
+ },
+ "Columbia/KentHall/NA_KentHall_8x4_Gls.fbx": {
+  "sha256": "d37bbde935d8b04ad8cb8181b71afbc42315bf0b1771b137dfe53e86e58c3b15",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/KentHall/NA_KentHall_8x4_LOD1.fbx": {
+  "sha256": "ca87d8c246e8704b1320b2ca7f1442bbf49b0047a4a079603f813a9486315c87",
+  "faces": 30908,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 7.373807120458764e-09,
+  "half_min_area": 1.4901161193847656e-08
+ },
+ "Columbia/KentHall/NA_KentHall_8x4_LOD1_Gls.fbx": {
+  "sha256": "1d2799a3a72ca4f792ea8d7753597d0945b4e240fd95bfc649cf0d960c004fb0",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/KentHall/NA_KentHall_8x4_LOD1_Win.fbx": {
+  "sha256": "cbb21a2df58bdea3d3e8570dbee82ac6561483b95565413781a7654f538f86db",
+  "faces": 505,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.6206392212291263e-05,
+  "half_min_area": 2.504885196685791e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/KentHall/NA_KentHall_8x4_LOD2.fbx": {
+  "sha256": "eadf212218ac62f063cac9712751762df2e2d36b80a66036650724b4f68987ca",
+  "faces": 500,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.439401989600242e-06,
+  "half_min_area": 1.1920928955078125e-06
+ },
+ "Columbia/KentHall/NA_KentHall_8x4_LOD2_Win.fbx": {
+  "sha256": "e4d90ed98b8303bc954e588bfa51368c3d1a32caa6ca7046f36d9507408a48de",
+  "faces": 505,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.6206392212291263e-05,
+  "half_min_area": 2.504885196685791e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/KentHall/NA_KentHall_8x4_Win.fbx": {
+  "sha256": "65a58063e5c4c16515cf68a888d8313b69fa8f9fc1467db3b37f3a8084f2dd40",
+  "faces": 505,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.6206392212291263e-05,
+  "half_min_area": 2.504885196685791e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5.fbx": {
+  "sha256": "6e78fee0073878625371cddd3a20595dfc78b403f53987ed365b01532c99473d",
+  "faces": 33676,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.072816502301066e-09,
+  "half_min_area": 1.4901161193847656e-08
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_Gls.fbx": {
+  "sha256": "b05047e5154981f76f40c32b1b1a915bb72dc22fb266dc7bdf57c22fc50b4502",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD1.fbx": {
+  "sha256": "30d9a5234edd30bd25ee71e9be4f331e2eaf65dbc0f6ff3462367e286e568b31",
+  "faces": 19498,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 8.481769953050389e-09,
+  "half_min_area": 1.4901161193847656e-08
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD1_Gls.fbx": {
+  "sha256": "79f84101dca094a5831135827f2e357c7c67e029c6b29a632459fb82c68338ac",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD1_Win.fbx": {
+  "sha256": "52244762ac00ad646a518e4f23cc14e0ed94d973e80b3e3b82cc68156ec1ddf5",
+  "faces": 361,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.387781306152249e-06,
+  "half_min_area": 4.470348358154297e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD2.fbx": {
+  "sha256": "4e822c2c579f95216bfb1b6d7626a0d27ed468c4c4f7e0487afa316710e59de1",
+  "faces": 80,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 7.385826398369905e-05,
+  "half_min_area": 5.8750156313180923e-05
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_LOD2_Win.fbx": {
+  "sha256": "315287288fc535028de53bd157482174f7901784d2f7ad06e026eff1a10c4c92",
+  "faces": 361,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.387781306152249e-06,
+  "half_min_area": 4.470348358154297e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/MathematicsHall/NA_MathematicsHall_7x5_Win.fbx": {
+  "sha256": "33448922ba38850ab3fe4c9b3d363c44d32ed3eede5f65d4a14b0314453acccf",
+  "faces": 361,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.387781306152249e-06,
+  "half_min_area": 4.470348358154297e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4.fbx": {
+  "sha256": "5e9e3b992131a616e6550cb71367cef7f0275f5e34baef1762ad63baeea0fcf3",
+  "faces": 43254,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 9.810648293751001e-09,
+  "half_min_area": 1.4901161193847656e-08
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_Gls.fbx": {
+  "sha256": "8e32a3ca5a0975752eb38408005286eefa5275819a48a47d090217b5ea29f7d4",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_LOD1.fbx": {
+  "sha256": "ffaac696975d53d7a22012cf86dec2180418a6d643af505aa9063b41803f9f17",
+  "faces": 24282,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 9.810648293751001e-09,
+  "half_min_area": 1.4901161193847656e-08
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_LOD1_Gls.fbx": {
+  "sha256": "28e6f8e753dbdf168c9cf13572c00355af0269406032a5790c547214e67941b8",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_LOD1_Win.fbx": {
+  "sha256": "0c7cbf17f2451ca032f0c42523cf47acfc6d0b2a13192fe0535d111728665633",
+  "faces": 527,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 4.469227713244095e-06,
+  "half_min_area": 3.0994415283203125e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_LOD2.fbx": {
+  "sha256": "9052e177f076fd0bcfa1f427ee5553fd675c74ee5f3f6796a618914ad9705796",
+  "faces": 500,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.2505870035095512e-06,
+  "half_min_area": 1.430511474609375e-06
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_LOD2_Win.fbx": {
+  "sha256": "b39d7149c0bb6a9658931a5400f3b51f23966c423670b0bb0b8bd040667e8713",
+  "faces": 527,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 4.469227713244095e-06,
+  "half_min_area": 3.0994415283203125e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PhilosophyHall/NA_PhilosophyHall_6x4_Win.fbx": {
+  "sha256": "9dc29f6f2d4db1b3209c6fe28f3dc4b99d79299a0429271e7f8499a3b802d955",
+  "faces": 527,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 4.469227713244095e-06,
+  "half_min_area": 3.0994415283203125e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3.fbx": {
+  "sha256": "57a05ab3775b019b0a1a6feca66515906d31d0f814ab3b95504df7637a2de98c",
+  "faces": 82336,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 4.90640028605327e-09,
+  "half_min_area": 3.725290298461914e-09
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_Gls.fbx": {
+  "sha256": "2d9ee423f5c908155a582f5444990403b8cc82aa2e6736fc261451c37f3c8d52",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD1.fbx": {
+  "sha256": "dd2458439007ed47356047033f8d08acb0a7140cc54a1b8ce2ba42b478308a6a",
+  "faces": 54880,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 4.90640028605327e-09,
+  "half_min_area": 3.725290298461914e-09
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD1_Gls.fbx": {
+  "sha256": "5af71d5eed49fa2c70a101e0ee1844fa0985abc4b82ab99e62fa57a7ab3b601b",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD1_Win.fbx": {
+  "sha256": "7e32e3b78a8920846786cb095a61fa9873ed3422bbdf2eafc005ef1bcb9b3a20",
+  "faces": 1458,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.0577462507276323e-06,
+  "half_min_area": 7.152557373046875e-07,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD2.fbx": {
+  "sha256": "68a9ebb6888697c59f4a4a5439aa5f1573a0d709bf79e26e01f1755b850bd9ee",
+  "faces": 500,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.354610692061442e-06,
+  "half_min_area": 5.960464477539062e-07
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_LOD2_Win.fbx": {
+  "sha256": "fb52d1700102909ff1f947a5a51db776b5835543ac3a7b061e384d3214098710",
+  "faces": 1458,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.0577462507276323e-06,
+  "half_min_area": 7.152557373046875e-07,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/PupinHall/NA_PupinHall_8x3_Win.fbx": {
+  "sha256": "dff2bb256f8e2c87023c249baacfa56e5400a98c33e2a6d53d12fb4e206220e5",
+  "faces": 1458,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.0577462507276323e-06,
+  "half_min_area": 7.152557373046875e-07,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ }
+}

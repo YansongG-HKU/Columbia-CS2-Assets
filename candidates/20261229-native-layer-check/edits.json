@@ -1,0 +1,47 @@
+{
+ "Columbia/UrisHall/NA_UrisHallPlacementTrial_10x12_LOD1_Win.fbx": {
+  "rule": "constant flat",
+  "retained": 0,
+  "before": 66,
+  "after": 834,
+  "on": 0,
+  "previous": "38e0882db2f1427c16deef66ac9d516e5cafb2940e9e8e06105c41a3a766a759",
+  "final": "8e93c03b8e08db8cafe8452adc2db6e7df76d20f69adde00a055874ed2f9c2d3",
+  "original_bytes": 40236,
+  "bytes": 40252,
+  "technical": "dc405045c5462a60621cc173cc64a0b9e45c0c86aa1d3f9922b4c80f3f38d8e2",
+  "retained_faces": 834,
+  "max_normal_distance": 0.0,
+  "corners_over_0_0001": 0
+ },
+ "Columbia/UrisHall/NA_UrisHallPlacementTrial_10x12_LOD2_Win.fbx": {
+  "rule": "constant flat",
+  "retained": 0,
+  "before": 66,
+  "after": 834,
+  "on": 0,
+  "previous": "353ec6ac6097dcd3d3bfd862787ff3cd725d93562825c7ac3364cb771acfd440",
+  "final": "82cb274545bffafc4f8c167d4b718e7dee6fc63c9279ad903df6204c7b45705e",
+  "original_bytes": 40252,
+  "bytes": 40268,
+  "technical": "013331a399b45915c58b9abef5027a110bb18e860d29abe94f33e93503b7b854",
+  "retained_faces": 834,
+  "max_normal_distance": 0.0,
+  "corners_over_0_0001": 0
+ },
+ "Columbia/UrisHall/NA_UrisHallPlacementTrial_10x12_Win.fbx": {
+  "rule": "constant flat",
+  "retained": 0,
+  "before": 66,
+  "after": 1144,
+  "on": 0,
+  "previous": "a61c902d8f5a63b1353e695a6ca187e01f9e15543ad546eb8e7bf9783786345b",
+  "final": "ef34ac0b17de846e3f9c15ac723d08c435666c639e868af86934ec995230bc93",
+  "original_bytes": 48332,
+  "bytes": 48332,
+  "technical": "9d30cc00b4f666b204263965fcafab722233ea3aa2ea36f4c57d5e6d7a2be2b2",
+  "retained_faces": 1144,
+  "max_normal_distance": 0.0,
+  "corners_over_0_0001": 0
+ }
+}

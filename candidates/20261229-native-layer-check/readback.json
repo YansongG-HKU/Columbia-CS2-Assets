@@ -1,0 +1,336 @@
+{
+  "Columbia/UrisHall": {
+    "NA_UrisHallPlacementTrial_10x12.fbx": {
+      "sha": "c4a0b7803fd025dad58d91219d71e7d44bbb99c40cc065994361f4e4507a731f",
+      "bytes": 110428,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_UrisHallPlacementTrial_10x12_BaseColor.png",
+        "NA_UrisHallPlacementTrial_10x12_Emissive.png",
+        "NA_UrisHallPlacementTrial_10x12_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_UrisHallPlacementTrial_10x12_Base",
+          4255,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 4255,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -34.299999,
+          -41.426926,
+          -0.100013
+        ],
+        [
+          34.299999,
+          40.496056,
+          41.720005
+        ]
+      ],
+      "pos_sha": "51745192a54085d2f8e96e1e1912135403eabf465222ade48d26d102a0b318bb",
+      "normal_sha": "ec73a65f57c6185c2e7ee7b69acd36a1570add614a77bafc8f92caae15f7b579",
+      "uv_sha": "d26d4804e9149419b57d3346ae9ddc19104e0339858d3a18e2160b0effe155b3"
+    },
+    "NA_UrisHallPlacementTrial_10x12_Gls.fbx": {
+      "sha": "bd21a22c5b52303f72296b67b9871ae7daae11b34e0999aad2b59e63429cb6bd",
+      "bytes": 13676,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_UrisHallPlacementTrial_10x12_Gls",
+          72,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 72,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -6.810779,
+          -41.384945,
+          2.607012
+        ],
+        [
+          6.812601,
+          -41.155052,
+          3.002012
+        ]
+      ],
+      "pos_sha": "36d16cc520368d4f87ac9f938ae7c6e3f52a29c8fb4f70ebe141f783540a16f2",
+      "normal_sha": "22e0bc156ea297be9a695cee7ec5698fb001910e5c3bc51732abb50d943af372",
+      "uv_sha": "d191db9939de4cc19219ecdfec4f6489f659c61728b73f591facd1ec797d038c"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD1.fbx": {
+      "sha": "da66760e7ff835ed194473ff9411d51c5206aa6acbd7fd1e267b8a975e29e0c0",
+      "bytes": 99004,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_UrisHallPlacementTrial_10x12_BaseColor.png",
+        "NA_UrisHallPlacementTrial_10x12_Emissive.png",
+        "NA_UrisHallPlacementTrial_10x12_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_UrisHallPlacementTrial_10x12_LOD1_Base",
+          3605,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 3605,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -34.299999,
+          -41.426926,
+          -0.100013
+        ],
+        [
+          34.299999,
+          40.496056,
+          41.720005
+        ]
+      ],
+      "pos_sha": "5efec7b608862c6f9ef7868d5a755589764731121888520c31ce9d3dd1581202",
+      "normal_sha": "f61796bd6f889b96c5fb836d0469cc193f9816be81f3381f8a5ed056b8a4873d",
+      "uv_sha": "f725c285f6c6a36ce9f21f7349ea8845dad8c96f72002e7bea14c152d26f5731"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD1_Gls.fbx": {
+      "sha": "ebff200b27d4f528cf1d7c12e2a4b3d9ac1d6918120c9c4f170a8f798fad199f",
+      "bytes": 13692,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_UrisHallPlacementTrial_10x12_LOD1_Gls",
+          72,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 72,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -6.810779,
+          -41.384945,
+          2.607012
+        ],
+        [
+          6.812601,
+          -41.155052,
+          3.002012
+        ]
+      ],
+      "pos_sha": "36d16cc520368d4f87ac9f938ae7c6e3f52a29c8fb4f70ebe141f783540a16f2",
+      "normal_sha": "22e0bc156ea297be9a695cee7ec5698fb001910e5c3bc51732abb50d943af372",
+      "uv_sha": "d191db9939de4cc19219ecdfec4f6489f659c61728b73f591facd1ec797d038c"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD1_Win.fbx": {
+      "sha": "8e93c03b8e08db8cafe8452adc2db6e7df76d20f69adde00a055874ed2f9c2d3",
+      "bytes": 40252,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_UrisHallPlacementTrial_10x12_LOD1_Win",
+          834,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 834,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -21.15,
+          -40.598999,
+          1.027007
+        ],
+        [
+          21.15,
+          -7.580038,
+          36.351505
+        ]
+      ],
+      "pos_sha": "5a4c93767c17bc043d47784a981ea45f0b54cfb2dab6a667d0b8cdf97c6fd028",
+      "normal_sha": "7d264cf81cf9b6b7c04bc4aa1d969449af4b4ee3aad926933d086b59ac88dc05",
+      "uv_sha": "8b91e9e174108996048d722d72691d5f07f32b684c10d8ff5c057dba92b36f79"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2.fbx": {
+      "sha": "343c2ae526300f99b8caee5d8124f844ca610b2d591608491b3e04e9eeeb4b7c",
+      "bytes": 34236,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_UrisHallPlacementTrial_10x12_LOD2_BaseColor.png",
+        "NA_UrisHallPlacementTrial_10x12_LOD2_Emissive.png",
+        "NA_UrisHallPlacementTrial_10x12_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_UrisHallPlacementTrial_10x12_LOD2_Base",
+          500,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 500,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -34.299999,
+          -41.426926,
+          -0.10001
+        ],
+        [
+          34.299999,
+          40.496056,
+          41.720005
+        ]
+      ],
+      "pos_sha": "5d91cef525976ea40081fe754934ae119fb87a62e8682a7d9c07739055c1a6d7",
+      "normal_sha": "a95ff4cd6a9e7ead4d67b751532e68e48d7eeb24784abff6bfd6665687a93a02",
+      "uv_sha": "0b0c67814108ab6989449c2bdbb0d158d910025592af2e10978fbc08569b4451"
+    },
+    "NA_UrisHallPlacementTrial_10x12_LOD2_Win.fbx": {
+      "sha": "82cb274545bffafc4f8c167d4b718e7dee6fc63c9279ad903df6204c7b45705e",
+      "bytes": 40268,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_UrisHallPlacementTrial_10x12_LOD2_Win",
+          834,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 834,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -21.15,
+          -40.518002,
+          1.027007
+        ],
+        [
+          21.15,
+          -7.581984,
+          36.351505
+        ]
+      ],
+      "pos_sha": "512b1715f25da9c5767b7ce2c5b7d45eb75aa9dc7c212a2cb5c41636e02f207b",
+      "normal_sha": "63b6e4af80dd4cd3820d3c7fa1b57a58fab8fc5d55d3bf53b2701c962179a249",
+      "uv_sha": "8b91e9e174108996048d722d72691d5f07f32b684c10d8ff5c057dba92b36f79"
+    },
+    "NA_UrisHallPlacementTrial_10x12_Win.fbx": {
+      "sha": "ef34ac0b17de846e3f9c15ac723d08c435666c639e868af86934ec995230bc93",
+      "bytes": 48332,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_UrisHallPlacementTrial_10x12_Win",
+          1144,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 1144,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -21.15,
+          -40.598999,
+          1.027007
+        ],
+        [
+          21.15,
+          -7.580038,
+          36.351505
+        ]
+      ],
+      "pos_sha": "d24d2c5ebebb750e2734c5f68b6a2a351729464a95ea6e9bbdd49a657c9b5caa",
+      "normal_sha": "113e2808dcf14ec185bee493348bf7978acde0372adc174bb92f88c87abc5d36",
+      "uv_sha": "3efe90b77ae3f5c47acf0a68bdc71e7560f82c7e5ffbe8ee6cd453ebb33308eb"
+    }
+  }
+}
