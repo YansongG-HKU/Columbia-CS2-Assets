@@ -1,6 +1,6 @@
 # 作品来源与改动
 
-下列两段保留来源记录中的署名、许可与处理说明。段内测量值属于输入版本。当前三角面与改动见 models.csv，文件摘要见 payload/index.json（下载包内 QA/index.json）。本轮另做 FBX 结构、几何属性和材质数据检查与修订。两件作品分别继续按原列许可提供。
+下列两段保留来源记录中的署名、许可与处理说明。段内测量值属于输入版本。当前三角面与改动见 models.csv，文件摘要见 payload/index.json（下载包内 QA/index.json）。本轮另做 FBX 结构、几何属性和材质数据检查与修订，并校正角点法线及已有切线。两件作品分别继续按原列许可提供。
 
 ## Alma Mater, Columbia University
 Main/LOD1/LOD2 triangles: 26,640 / 7,078 / 500. Actual FBX binary and Blender re-read agree. Far LOD closed, source-traced visible silhouette preserved: min 24-view IoU 96.7371%, base contact 49/49; no far UV or geometry defects. Main and middle source scan have inherited open boundaries and two overconnected edges each; this is photogrammetry-derived approximation, not a survey. Model figure is calibrated to the archived 2.538m figure height; final game placement not tested.

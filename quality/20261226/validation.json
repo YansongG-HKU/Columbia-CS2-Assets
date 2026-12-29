@@ -1,9 +1,122 @@
 {
   "bodies": 81,
   "body_edits": 41,
+  "chapel_oculus": {
+    "NA_StPaulsChapelTrial_4x6": {
+      "after": "24395e6859cc6d31609a9c08ce59f738516cd08c158a3b6fde27e62dd3a52b5b",
+      "aperture": {
+        "body_crossings": 0,
+        "faces": [
+          16,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182
+        ],
+        "front_clear_lower_m2": 2.9678006,
+        "max_support_m": 0.0499982,
+        "min_support_m": 0.0499957,
+        "open_faces": 18,
+        "pane_m2": 3.09017,
+        "probes": 774
+      },
+      "before": "7bc092bd49c59ac92e146eaf870f11dd4f41cda3fc993eb11a4a36a162e2313c",
+      "change": 0,
+      "output": "27d0e863390fd42590098f6991aa97b8cfe49ff5fe37f3c7b355ad36d0c93692"
+    },
+    "NA_StPaulsChapelTrial_4x6_LOD1": {
+      "after": "1405f900c5a3946a5fcf8731c25583741b6247042203739611ccf58f7568b73e",
+      "aperture": {
+        "body_crossings": 0,
+        "faces": [
+          16,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182
+        ],
+        "front_clear_lower_m2": 2.9678006,
+        "max_support_m": 0.0499981,
+        "min_support_m": 0.0198346,
+        "open_faces": 18,
+        "pane_m2": 3.09017,
+        "probes": 774
+      },
+      "before": "6341fe0cc2a50c88ec6dfd99566b287174ea7c89cfa430d33a9b16d91b450141",
+      "change": 120,
+      "output": "c8ebfe41fccdaf21d64831620591684b028192a81214e06986c497a7d3f1e48f"
+    },
+    "NA_StPaulsChapelTrial_4x6_LOD2": {
+      "after": "b8fce64d1b8fafacabdf8ab1b5c5a975e9599e3caa0768145997c0d3c23293ba",
+      "aperture": {
+        "body_crossings": 0,
+        "faces": [
+          682,
+          683,
+          684,
+          685,
+          686,
+          687,
+          688,
+          689,
+          690,
+          691,
+          692,
+          693,
+          694,
+          695,
+          696,
+          697,
+          698,
+          699
+        ],
+        "front_clear_lower_m2": 3.09017,
+        "max_support_m": 0.1399939,
+        "min_support_m": 0.1399916,
+        "open_faces": 18,
+        "pane_m2": 3.09017,
+        "probes": 774
+      },
+      "before": "035592efba7e5eb89b8d1407141cc0a3f87e3c5de9d9a25a883e348fee1f2f83",
+      "change": 0,
+      "output": "b8fce64d1b8fafacabdf8ab1b5c5a975e9599e3caa0768145997c0d3c23293ba"
+    },
+    "NA_StPaulsChapelTrial_4x6_LOD2_Win": {
+      "after": "0be6b56ee7ad816fe66cc2cc004c2e3a8c88cbda14e402cb2c890eed6907fc35",
+      "before": "93683208e3b51775cb1b664198d7435fe651e56fa510577d20341ab36a300421",
+      "change": 18,
+      "output": "0be6b56ee7ad816fe66cc2cc004c2e3a8c88cbda14e402cb2c890eed6907fc35"
+    }
+  },
   "checked_fbx": 176,
   "conflict_pixels_after": 0,
-  "conflict_pixels_before": 731314,
+  "conflict_pixels_before": 731362,
   "counts": {
     "building": 19,
     "prop": 8
@@ -378,8 +491,8 @@
     ".json": 27,
     ".png": 242
   },
-  "front_support_3m": 1538626,
-  "index_sha256": "50add69b7bb3db1edd1414c2cda2a763f2b0759ebbd43a1fdbd7041b3a5e8dfd",
+  "front_support_3m": 1539400,
+  "index_sha256": "ba2871cc7788226479c551be0d72a2463bb39eeca2e294442a582a87d919b5d8",
   "inspection": {
     "checked": 9,
     "inspect": 18
@@ -388,6 +501,20 @@
     "affected": 4,
     "spans": 18,
     "table_sha256": "4284bb915566a293b6d83a231766409c5a288c66d4fafc5e545ae62ef459da4b"
+  },
+  "normals": {
+    "blender_minimum_dot": 0.008523895520372221,
+    "changed_faces": 1387,
+    "changed_normals": 2537,
+    "corners": 4691010,
+    "edits": 17,
+    "grazing_reserve": 1571,
+    "meshes": 176,
+    "minimum_dot": 0.019999999999999907,
+    "minimum_dot32": 0.019999704790377076,
+    "negative_input": 538,
+    "rebuilt_frames": 737,
+    "table_sha256": "d0d28ae0e1c3e2bdf555fdfdd91dafa703e5d7c9cd6627d2bc24b4b918f0b222"
   },
   "perspectives": {
     "bodies_by_view_count": {
@@ -400,11 +527,11 @@
     "standalone_after": 0,
     "standalone_before": 477,
     "supplementary_views": 168,
-    "table_sha256": "65b01e93d82f58636d3eea96ad750c42c5a897da4df12c623bf1e7249565ab41",
+    "table_sha256": "947847e29351bcc758d6fa1bd57c2619227b1491cc9b62b6e377fb184f6b5605",
     "within_member_after": 0,
     "within_member_before": 0
   },
-  "plan": "d18982c05afbd0f6b2042597b60d87200be789a4f0d7f52176f5017b322203ea",
+  "plan": "ad43ecb3b6b624577448c7dea4dc0f9afe1f05b8e69eb1713a946d6629dae1f7",
   "precision": {
     "collapsed_uv16": 498916,
     "inverted_uv16": 1326,
@@ -412,14 +539,14 @@
     "micro_triangles": 0,
     "placements": 0,
     "restored_corners": 0,
-    "table_sha256": "7bb51b409bc1de5d598e9042628fe7049aa47013965eb6acf5e90ef5f5d6e12b",
+    "table_sha256": "82602b934cd56ac0698bd8df9d7cabfbdab2ff6bd366becc43c9665591faed08",
     "tangent_edits": 0
   },
   "project": "Columbia",
   "release": "not approved",
   "revision": "1590175edd5d3a1910372100e853c3d76fa48332",
   "sheet_tiers": 38,
-  "window_probes": 1538626,
+  "window_probes": 1539400,
   "window_tiers": 57,
   "withheld": []
 }
