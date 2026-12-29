@@ -1,0 +1,42 @@
+{
+ "Columbia/ButlerLibrary": {
+  "rear": {
+   "size": 468,
+   "frames": [
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.51,
+    1.0,
+    0.36
+   ]
+  },
+  "roof": {
+   "size": 468,
+   "frames": [
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.28,
+    0.39,
+    1.52
+   ]
+  },
+  "rear-diffuse": {
+   "size": 468,
+   "frames": [
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.51,
+    1.0,
+    0.36
+   ],
+   "normal": false
+  }
+ }
+}

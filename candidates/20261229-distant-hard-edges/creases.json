@@ -1,0 +1,106 @@
+{
+ "Columbia/ButlerLibrary/NA_ButlerLibrary_11x7_LOD2.fbx": {
+  "sha256": "727211bcfd347d9a6d94433cb6a0470cb736b47cac6cdd758dbf179540879ac6",
+  "delta_bytes": 1504,
+  "points_before": 406,
+  "points_after": 818,
+  "affected_points": 248,
+  "faces": 500,
+  "new_point_ids": 412,
+  "remapped_corners": 524,
+  "native_loop_drift_degrees": {
+   "peak": 8e-07,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "a560b0101bb7f92e3808e28f3975d36f2ae744abc08c2276b2d0e1a6b6395383",
+  "native_loop_position_sha256": "42221c74ab092908e094bf16ada6c345d82e0a78b47e7830b301ff6031a26d4d",
+  "before": {
+   "risk": 2,
+   "sha256": "0949d0f1c94b54fbabb27ca7d3f3465df2ff9df25d8cdebad87ccbc169ac48e1",
+   "parts": [
+    [
+     "NA_ButlerLibrary_11x7_LOD2",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 500,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 2,
+    "area_m2": 24.540095,
+    "largest": [
+     290,
+     291
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "727211bcfd347d9a6d94433cb6a0470cb736b47cac6cdd758dbf179540879ac6",
+   "parts": [
+    [
+     "NA_ButlerLibrary_11x7_LOD2",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 500,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ }
+}

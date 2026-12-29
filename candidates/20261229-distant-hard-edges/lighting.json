@@ -1,0 +1,73 @@
+{
+ "Columbia/ButlerLibrary": {
+  "rear-2": {
+   "count": 28474,
+   "large": 9990,
+   "peak": 124,
+   "mae": 2.792257,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 7312,
+   "darker_region": 1,
+   "changed_region": 9486,
+   "96": {
+    "before": {
+     "mae": 3.80215,
+     "q95": 21.321,
+     "ssim_luma": 0.946321
+    },
+    "after": {
+     "mae": 2.2162,
+     "q95": 13.223,
+     "ssim_luma": 0.980797
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 4.18546,
+     "q95": 25.009,
+     "ssim_luma": 0.943149
+    },
+    "after": {
+     "mae": 2.53365,
+     "q95": 15.815,
+     "ssim_luma": 0.974905
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 4.49535,
+     "q95": 26.983,
+     "ssim_luma": 0.937068
+    },
+    "after": {
+     "mae": 2.86365,
+     "q95": 18.928,
+     "ssim_luma": 0.96578
+    }
+   }
+  },
+  "roof-2": {
+   "count": 5220,
+   "large": 1326,
+   "peak": 84,
+   "mae": 0.370683,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 410,
+   "darker_region": 0,
+   "changed_region": 294
+  },
+  "rear-diffuse-2": {
+   "count": 28477,
+   "large": 9997,
+   "peak": 124,
+   "mae": 2.797199,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 7364,
+   "darker_region": 1,
+   "changed_region": 9478
+  }
+ }
+}
