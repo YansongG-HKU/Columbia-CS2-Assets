@@ -1,0 +1,320 @@
+{
+ "Columbia/AveryHall": {
+  "south": {
+   "size": 368,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.41,
+    -1.0,
+    0.31
+   ]
+  },
+  "north": {
+   "size": 352,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.68,
+    1.0,
+    0.55
+   ]
+  },
+  "shell0": {
+   "size": 352,
+   "frames": [
+    "old0",
+    "trial0"
+   ],
+   "eye": [
+    -0.6302311,
+    -0.7372606,
+    0.2434247
+   ],
+   "scale": 1.65,
+   "center": [
+    2.170788,
+    -9.992221,
+    14.83254
+   ]
+  },
+  "shell1": {
+   "size": 352,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.5107547,
+    -0.8390575,
+    0.1873825
+   ],
+   "scale": 1.65,
+   "center": [
+    3.117326,
+    -10.057472,
+    14.829735
+   ]
+  }
+ },
+ "Columbia/ButlerLibrary": {
+  "south": {
+   "size": 368,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.41,
+    -1.0,
+    0.31
+   ]
+  },
+  "north": {
+   "size": 352,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.68,
+    1.0,
+    0.55
+   ]
+  },
+  "shell0": {
+   "size": 352,
+   "frames": [
+    "old0",
+    "trial0"
+   ],
+   "eye": [
+    0.1818813,
+    -0.0952711,
+    0.9786943
+   ],
+   "scale": 3.128000259399414,
+   "center": [
+    17.243333,
+    -24.611334,
+    2.050006
+   ]
+  },
+  "shell1": {
+   "size": 352,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.1818813,
+    -0.0952711,
+    0.9786943
+   ],
+   "scale": 3.128000259399414,
+   "center": [
+    -6.156667,
+    -24.611333,
+    2.050006
+   ]
+  }
+ },
+ "Columbia/EarlHall": {
+  "south": {
+   "size": 368,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.41,
+    -1.0,
+    0.31
+   ]
+  },
+  "north": {
+   "size": 352,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.68,
+    1.0,
+    0.55
+   ]
+  },
+  "shell0": {
+   "size": 352,
+   "frames": [
+    "old0",
+    "trial0"
+   ],
+   "eye": [
+    0.1818813,
+    -0.0952711,
+    0.9786943
+   ],
+   "scale": 2.1080004215240478,
+   "center": [
+    7.693334,
+    -3.910333,
+    6.1
+   ]
+  },
+  "shell1": {
+   "size": 352,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.1818813,
+    -0.0952711,
+    0.9786943
+   ],
+   "scale": 2.1080004215240478,
+   "center": [
+    8.106667,
+    -3.850666,
+    6.1
+   ]
+  }
+ },
+ "Columbia/LernerHall": {
+  "south": {
+   "size": 368,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.41,
+    -1.0,
+    0.31
+   ]
+  },
+  "north": {
+   "size": 352,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.68,
+    1.0,
+    0.55
+   ]
+  },
+  "shell0": {
+   "size": 352,
+   "frames": [
+    "old0",
+    "trial0"
+   ],
+   "eye": [
+    0.9902421,
+    -0.090009,
+    0.1063903
+   ],
+   "scale": 3.842000389099121,
+   "center": [
+    -16.185714,
+    -32.579998,
+    8.773365
+   ]
+  }
+ },
+ "Columbia/StPaulsChapel": {
+  "south": {
+   "size": 368,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.41,
+    -1.0,
+    0.31
+   ]
+  },
+  "north": {
+   "size": 352,
+   "frames": [
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.68,
+    1.0,
+    0.55
+   ]
+  }
+ },
+ "Columbia/UrisHall": {
+  "south": {
+   "size": 368,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.41,
+    -1.0,
+    0.31
+   ]
+  },
+  "north": {
+   "size": 352,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.68,
+    1.0,
+    0.55
+   ]
+  }
+ }
+}

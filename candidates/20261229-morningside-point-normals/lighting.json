@@ -1,0 +1,1069 @@
+{
+ "Columbia/AveryHall": {
+  "south-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "south-1": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 1.52356,
+     "q95": 10.534,
+     "ssim_luma": 0.965175
+    },
+    "after": {
+     "mae": 1.52356,
+     "q95": 10.534,
+     "ssim_luma": 0.965175
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 1.86141,
+     "q95": 13.61,
+     "ssim_luma": 0.950639
+    },
+    "after": {
+     "mae": 1.86141,
+     "q95": 13.61,
+     "ssim_luma": 0.950639
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 2.02926,
+     "q95": 14.74,
+     "ssim_luma": 0.941647
+    },
+    "after": {
+     "mae": 2.02926,
+     "q95": 14.74,
+     "ssim_luma": 0.941647
+    }
+   }
+  },
+  "south-2": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 1.98914,
+     "q95": 11.045,
+     "ssim_luma": 0.971565
+    },
+    "after": {
+     "mae": 1.98914,
+     "q95": 11.045,
+     "ssim_luma": 0.971565
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 2.44203,
+     "q95": 14.237,
+     "ssim_luma": 0.950069
+    },
+    "after": {
+     "mae": 2.44203,
+     "q95": 14.237,
+     "ssim_luma": 0.950069
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 2.77411,
+     "q95": 16.777,
+     "ssim_luma": 0.933459
+    },
+    "after": {
+     "mae": 2.77411,
+     "q95": 16.777,
+     "ssim_luma": 0.933459
+    }
+   }
+  },
+  "north-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "north-1": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 1.45155,
+     "q95": 10.185,
+     "ssim_luma": 0.979779
+    },
+    "after": {
+     "mae": 1.45155,
+     "q95": 10.185,
+     "ssim_luma": 0.979779
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 1.7716,
+     "q95": 12.465,
+     "ssim_luma": 0.966402
+    },
+    "after": {
+     "mae": 1.7716,
+     "q95": 12.465,
+     "ssim_luma": 0.966402
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 1.93148,
+     "q95": 14.025,
+     "ssim_luma": 0.9538
+    },
+    "after": {
+     "mae": 1.93148,
+     "q95": 14.025,
+     "ssim_luma": 0.9538
+    }
+   }
+  },
+  "north-2": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 2.64608,
+     "q95": 14.79,
+     "ssim_luma": 0.939847
+    },
+    "after": {
+     "mae": 2.64608,
+     "q95": 14.79,
+     "ssim_luma": 0.939847
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 3.1402,
+     "q95": 18.625,
+     "ssim_luma": 0.919884
+    },
+    "after": {
+     "mae": 3.1402,
+     "q95": 18.625,
+     "ssim_luma": 0.919884
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 3.42066,
+     "q95": 20.788,
+     "ssim_luma": 0.90426
+    },
+    "after": {
+     "mae": 3.42066,
+     "q95": 20.788,
+     "ssim_luma": 0.90426
+    }
+   }
+  },
+  "shell0-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "shell1-1": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  }
+ },
+ "Columbia/ButlerLibrary": {
+  "south-0": {
+   "count": 2801,
+   "large": 323,
+   "peak": 105,
+   "mae": 0.213198,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 1,
+   "darker_region": 28,
+   "changed_region": 32
+  },
+  "south-1": {
+   "count": 2570,
+   "large": 346,
+   "peak": 103,
+   "mae": 0.231773,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 1,
+   "darker_region": 25,
+   "changed_region": 28,
+   "96": {
+    "before": {
+     "mae": 1.29674,
+     "q95": 8.955,
+     "ssim_luma": 0.98554
+    },
+    "after": {
+     "mae": 1.11653,
+     "q95": 7.535,
+     "ssim_luma": 0.988825
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 1.44184,
+     "q95": 9.49,
+     "ssim_luma": 0.983936
+    },
+    "after": {
+     "mae": 1.2719,
+     "q95": 8.285,
+     "ssim_luma": 0.985748
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 1.53078,
+     "q95": 9.936,
+     "ssim_luma": 0.982011
+    },
+    "after": {
+     "mae": 1.34564,
+     "q95": 8.346,
+     "ssim_luma": 0.983265
+    }
+   }
+  },
+  "south-2": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 2.29163,
+     "q95": 13.141,
+     "ssim_luma": 0.97438
+    },
+    "after": {
+     "mae": 2.29163,
+     "q95": 13.141,
+     "ssim_luma": 0.97438
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 2.65811,
+     "q95": 15.395,
+     "ssim_luma": 0.966894
+    },
+    "after": {
+     "mae": 2.65811,
+     "q95": 15.395,
+     "ssim_luma": 0.966894
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 2.93292,
+     "q95": 17.443,
+     "ssim_luma": 0.959108
+    },
+    "after": {
+     "mae": 2.93292,
+     "q95": 17.443,
+     "ssim_luma": 0.959108
+    }
+   }
+  },
+  "north-0": {
+   "count": 4877,
+   "large": 170,
+   "peak": 49,
+   "mae": 0.307341,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 2,
+   "darker_region": 5,
+   "changed_region": 0
+  },
+  "north-1": {
+   "count": 4456,
+   "large": 174,
+   "peak": 49,
+   "mae": 0.321653,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 2,
+   "darker_region": 5,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 1.2619,
+     "q95": 9.274,
+     "ssim_luma": 0.987765
+    },
+    "after": {
+     "mae": 1.0745,
+     "q95": 8.129,
+     "ssim_luma": 0.989956
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 1.4293,
+     "q95": 10.942,
+     "ssim_luma": 0.984208
+    },
+    "after": {
+     "mae": 1.20228,
+     "q95": 9.091,
+     "ssim_luma": 0.98662
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 1.51665,
+     "q95": 11.777,
+     "ssim_luma": 0.983101
+    },
+    "after": {
+     "mae": 1.26368,
+     "q95": 9.749,
+     "ssim_luma": 0.985457
+    }
+   }
+  },
+  "shell0-0": {
+   "count": 22,
+   "large": 0,
+   "peak": 13,
+   "mae": 0.000853,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "shell1-1": {
+   "count": 20,
+   "large": 0,
+   "peak": 13,
+   "mae": 0.000873,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  }
+ },
+ "Columbia/EarlHall": {
+  "south-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "south-1": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 1.31086,
+     "q95": 1.383,
+     "ssim_luma": 0.974379
+    },
+    "after": {
+     "mae": 1.31086,
+     "q95": 1.383,
+     "ssim_luma": 0.974379
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 1.31457,
+     "q95": 0.861,
+     "ssim_luma": 0.975139
+    },
+    "after": {
+     "mae": 1.31457,
+     "q95": 0.861,
+     "ssim_luma": 0.975139
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 1.33073,
+     "q95": 0.694,
+     "ssim_luma": 0.974869
+    },
+    "after": {
+     "mae": 1.33073,
+     "q95": 0.694,
+     "ssim_luma": 0.974869
+    }
+   }
+  },
+  "south-2": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 1.76239,
+     "q95": 10.824,
+     "ssim_luma": 0.972244
+    },
+    "after": {
+     "mae": 1.76239,
+     "q95": 10.824,
+     "ssim_luma": 0.972244
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 1.91456,
+     "q95": 10.829,
+     "ssim_luma": 0.964849
+    },
+    "after": {
+     "mae": 1.91456,
+     "q95": 10.829,
+     "ssim_luma": 0.964849
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 2.05844,
+     "q95": 12.048,
+     "ssim_luma": 0.959223
+    },
+    "after": {
+     "mae": 2.05844,
+     "q95": 12.048,
+     "ssim_luma": 0.959223
+    }
+   }
+  },
+  "north-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "north-1": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 1.51458,
+     "q95": 2.313,
+     "ssim_luma": 0.97082
+    },
+    "after": {
+     "mae": 1.51458,
+     "q95": 2.313,
+     "ssim_luma": 0.97082
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 1.53284,
+     "q95": 0.524,
+     "ssim_luma": 0.969379
+    },
+    "after": {
+     "mae": 1.53284,
+     "q95": 0.524,
+     "ssim_luma": 0.969379
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 1.54513,
+     "q95": 0.248,
+     "ssim_luma": 0.96851
+    },
+    "after": {
+     "mae": 1.54513,
+     "q95": 0.248,
+     "ssim_luma": 0.96851
+    }
+   }
+  },
+  "shell0-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "shell1-1": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  }
+ },
+ "Columbia/LernerHall": {
+  "south-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "south-1": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 0.66724,
+     "q95": 4.413,
+     "ssim_luma": 0.99145
+    },
+    "after": {
+     "mae": 0.66724,
+     "q95": 4.413,
+     "ssim_luma": 0.99145
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 0.67226,
+     "q95": 4.511,
+     "ssim_luma": 0.984494
+    },
+    "after": {
+     "mae": 0.67226,
+     "q95": 4.511,
+     "ssim_luma": 0.984494
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 0.6836,
+     "q95": 4.365,
+     "ssim_luma": 0.979228
+    },
+    "after": {
+     "mae": 0.6836,
+     "q95": 4.365,
+     "ssim_luma": 0.979228
+    }
+   }
+  },
+  "south-2": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 11.82372,
+     "q95": 42.601,
+     "ssim_luma": 0.908774
+    },
+    "after": {
+     "mae": 11.82372,
+     "q95": 42.601,
+     "ssim_luma": 0.908774
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 11.91207,
+     "q95": 43.506,
+     "ssim_luma": 0.898586
+    },
+    "after": {
+     "mae": 11.91207,
+     "q95": 43.506,
+     "ssim_luma": 0.898586
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 11.98114,
+     "q95": 44.227,
+     "ssim_luma": 0.892271
+    },
+    "after": {
+     "mae": 11.98114,
+     "q95": 44.227,
+     "ssim_luma": 0.892271
+    }
+   }
+  },
+  "north-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "north-1": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 0.24682,
+     "q95": 1.758,
+     "ssim_luma": 0.999437
+    },
+    "after": {
+     "mae": 0.24682,
+     "q95": 1.758,
+     "ssim_luma": 0.999437
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 0.23953,
+     "q95": 1.528,
+     "ssim_luma": 0.998846
+    },
+    "after": {
+     "mae": 0.23953,
+     "q95": 1.528,
+     "ssim_luma": 0.998846
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 0.24222,
+     "q95": 1.309,
+     "ssim_luma": 0.997447
+    },
+    "after": {
+     "mae": 0.24222,
+     "q95": 1.309,
+     "ssim_luma": 0.997447
+    }
+   }
+  },
+  "shell0-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  }
+ },
+ "Columbia/StPaulsChapel": {
+  "south-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "south-1": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 0.73256,
+     "q95": 0.0,
+     "ssim_luma": 0.984185
+    },
+    "after": {
+     "mae": 0.73256,
+     "q95": 0.0,
+     "ssim_luma": 0.984185
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 0.73657,
+     "q95": 0.0,
+     "ssim_luma": 0.984538
+    },
+    "after": {
+     "mae": 0.73657,
+     "q95": 0.0,
+     "ssim_luma": 0.984538
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 0.73638,
+     "q95": 0.0,
+     "ssim_luma": 0.984588
+    },
+    "after": {
+     "mae": 0.73638,
+     "q95": 0.0,
+     "ssim_luma": 0.984588
+    }
+   }
+  },
+  "south-2": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 2.11538,
+     "q95": 12.792,
+     "ssim_luma": 0.97212
+    },
+    "after": {
+     "mae": 2.11538,
+     "q95": 12.792,
+     "ssim_luma": 0.97212
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 2.3912,
+     "q95": 15.2,
+     "ssim_luma": 0.958533
+    },
+    "after": {
+     "mae": 2.3912,
+     "q95": 15.2,
+     "ssim_luma": 0.958533
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 2.56719,
+     "q95": 16.481,
+     "ssim_luma": 0.949634
+    },
+    "after": {
+     "mae": 2.56719,
+     "q95": 16.481,
+     "ssim_luma": 0.949634
+    }
+   }
+  },
+  "north-2": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  }
+ },
+ "Columbia/UrisHall": {
+  "south-0": {
+   "count": 12,
+   "large": 0,
+   "peak": 1,
+   "mae": 6.8e-05,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "south-1": {
+   "count": 8,
+   "large": 0,
+   "peak": 1,
+   "mae": 4.6e-05,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 0.26413,
+     "q95": 0.0,
+     "ssim_luma": 0.996463
+    },
+    "after": {
+     "mae": 0.26413,
+     "q95": 0.0,
+     "ssim_luma": 0.996463
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 0.27695,
+     "q95": 0.0,
+     "ssim_luma": 0.997058
+    },
+    "after": {
+     "mae": 0.27695,
+     "q95": 0.0,
+     "ssim_luma": 0.997058
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 0.28078,
+     "q95": 0.0,
+     "ssim_luma": 0.997073
+    },
+    "after": {
+     "mae": 0.28079,
+     "q95": 0.0,
+     "ssim_luma": 0.997073
+    }
+   }
+  },
+  "south-2": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 0.91237,
+     "q95": 5.404,
+     "ssim_luma": 0.99338
+    },
+    "after": {
+     "mae": 0.91237,
+     "q95": 5.404,
+     "ssim_luma": 0.99338
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 0.98016,
+     "q95": 6.019,
+     "ssim_luma": 0.992277
+    },
+    "after": {
+     "mae": 0.98016,
+     "q95": 6.019,
+     "ssim_luma": 0.992277
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 1.04777,
+     "q95": 6.385,
+     "ssim_luma": 0.989551
+    },
+    "after": {
+     "mae": 1.04777,
+     "q95": 6.385,
+     "ssim_luma": 0.989551
+    }
+   }
+  },
+  "north-0": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "north-1": {
+   "count": 0,
+   "large": 0,
+   "peak": 0,
+   "mae": 0.0,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 0,
+   "darker_region": 0,
+   "changed_region": 0,
+   "96": {
+    "before": {
+     "mae": 0.00014,
+     "q95": 0.0,
+     "ssim_luma": 1.0
+    },
+    "after": {
+     "mae": 0.00014,
+     "q95": 0.0,
+     "ssim_luma": 1.0
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 0.00013,
+     "q95": 0.0,
+     "ssim_luma": 1.0
+    },
+    "after": {
+     "mae": 0.00013,
+     "q95": 0.0,
+     "ssim_luma": 1.0
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 0.00013,
+     "q95": 0.0,
+     "ssim_luma": 1.0
+    },
+    "after": {
+     "mae": 0.00013,
+     "q95": 0.0,
+     "ssim_luma": 1.0
+    }
+   }
+  }
+ }
+}
