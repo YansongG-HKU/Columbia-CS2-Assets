@@ -2703,9 +2703,9 @@
     "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD2_Win.fbx": {
       "base": "reference/batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_LOD2_Win.fbx",
       "base_sha256": "54245da85860290416f61fad44a3a144eb00213586bd67bc651411f809144093",
-      "patch": "96eb5caf645978b45c77018fda52e7e602bf8a3b1643615c159eceb63ce6e13d",
-      "sha256": "40243b2b63f78e48db0bee7e05671052ad6c5ccf903e09e33fd0a86ead0333bc",
-      "size": 23516
+      "patch": "60f4f59baf51e8aa2b91e606efd1d0d52603e192c4842858d85498282f801779",
+      "sha256": "2da42dc0a013b1516a32a8e7aa54a724ef45e43b9441b815fde8b5f4c129077a",
+      "size": 22908
     },
     "batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_MaskMap.png": {
       "base": "reference/batch04/NA_EarlHall_3x5/NA_EarlHall_3x5_MaskMap.png",
@@ -2832,9 +2832,9 @@
     "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD2_Win.fbx": {
       "base": "reference/batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_LOD2_Win.fbx",
       "base_sha256": "b75c96a55cca4b45df45cc97dd5afeaa0a83c93d98ddda8d81ff817c48a7b3fe",
-      "patch": "95a3bba3a56f1b4cb778702a3c51d68bc876ea34c046f353ddf125c2fbf18b80",
-      "sha256": "e959b2416e94c10aaad7025c3d2e4330ab1879bd76a92f0912f7ffc79dde4bce",
-      "size": 41372
+      "patch": "931da37f77069a4e790ddb4f6919f87eddc49c5e76d4fe2a3d08ffb9ba61ec07",
+      "sha256": "f75cf5238fd36ee42d43998b4f44af2cd2abb220a0b11e8603d48ca9ec97fc17",
+      "size": 40044
     },
     "batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_MaskMap.png": {
       "base": "reference/batch04/NA_HamiltonHall_8x4/NA_HamiltonHall_8x4_MaskMap.png",
@@ -2941,8 +2941,8 @@
     "changes.zip.part002": "e72cc1f8ed8b6639f383ce90c5df25897c09ff7c13deb1e45ceb1e03b0d4626d",
     "changes.zip.part003": "d57d7d795d5fa34a79f6e6eb86bb43271c4b133e0c9c33365ffa4c05ecdd0d19",
     "changes.zip.part004": "e996f599e7bccdc1625d311467c8beb971d582e08c11a21f7fa8f7c72279d721",
-    "changes.zip.part005": "37f274d5991cd08fd7cd60b73ff7b77f4d6aa11ae1dbca15541b4ef31822c908",
-    "changes.zip.part006": "3be4efcd29930771e81bb670704b4d7756fb1ef64c5974a238dd2a18377fd211"
+    "changes.zip.part005": "337876d63b696be637cbd0508244daba204ae4c41daa5172d875efc4a41edda4",
+    "changes.zip.part006": "ae7e2577cb767befdd8f4ded31a040dcd7331dc10e2705a641ef92ffd064232b"
   },
   "project": "Columbia",
   "release": "not approved",
