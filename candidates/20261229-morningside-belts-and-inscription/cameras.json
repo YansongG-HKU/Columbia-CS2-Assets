@@ -1,0 +1,564 @@
+{
+ "Columbia/EarlHall": {
+  "south": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.23,
+    -1.0,
+    0.2
+   ]
+  },
+  "north": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.4,
+    1.0,
+    0.34
+   ]
+  },
+  "roof": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.36,
+    -0.64,
+    1.24
+   ]
+  },
+  "flight": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.52,
+    -1.0,
+    0.34
+   ],
+   "scale": 15.0,
+   "center": [
+    0.0,
+    -16.5,
+    2.4
+   ]
+  },
+  "belt": {
+   "size": 520,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.07,
+    -1.0,
+    0.04
+   ],
+   "scale": 5.0,
+   "center": [
+    2.8,
+    -14.86,
+    4.8
+   ]
+  },
+  "lamps": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.75,
+    -1.0,
+    0.41
+   ],
+   "scale": 8.0,
+   "center": [
+    5.2,
+    -17.84,
+    2.65
+   ]
+  },
+  "arch": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    1.0,
+    0.34,
+    0.2
+   ],
+   "scale": 12.0,
+   "center": [
+    8.8,
+    2.0,
+    8.0
+   ]
+  }
+ },
+ "Columbia/FurnaldHall": {
+  "south": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.23,
+    -1.0,
+    0.2
+   ]
+  },
+  "north": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.4,
+    1.0,
+    0.34
+   ]
+  },
+  "roof": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.36,
+    -0.64,
+    1.24
+   ]
+  },
+  "entry": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.38,
+    -1.0,
+    0.19
+   ],
+   "scale": 11.0,
+   "center": [
+    0.0,
+    -9.0,
+    3.8
+   ]
+  },
+  "sill": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.17,
+    -1.0,
+    0.18
+   ],
+   "scale": 9.0,
+   "center": [
+    -13.2,
+    -7.6,
+    15.2
+   ]
+  },
+  "dormers": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.3,
+    -1.0,
+    0.31
+   ],
+   "scale": 12.0,
+   "center": [
+    14.0,
+    -7.0,
+    29.4
+   ]
+  },
+  "west": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -1.0,
+    0.16,
+    0.17
+   ]
+  }
+ },
+ "Columbia/HamiltonHall": {
+  "south": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.23,
+    -1.0,
+    0.2
+   ]
+  },
+  "north": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.4,
+    1.0,
+    0.34
+   ]
+  },
+  "roof": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.36,
+    -0.64,
+    1.24
+   ]
+  },
+  "stair": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.38,
+    -1.0,
+    0.4
+   ],
+   "scale": 19.0,
+   "center": [
+    3.0,
+    -6.0,
+    2.2
+   ]
+  },
+  "ramp": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.63,
+    -1.0,
+    0.15
+   ],
+   "scale": 10.0,
+   "center": [
+    9.24,
+    -5.49,
+    0.47
+   ]
+  },
+  "return_wall": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.84,
+    -0.39,
+    0.22
+   ],
+   "scale": 13.0,
+   "center": [
+    -31.3,
+    -4.35,
+    10.4
+   ]
+  },
+  "west": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -1.0,
+    0.2,
+    0.15
+   ]
+  },
+  "shaft": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.33,
+    -1.0,
+    0.04
+   ],
+   "scale": 14.0,
+   "center": [
+    0.0,
+    -5.0,
+    10.0
+   ]
+  }
+ },
+ "Columbia/StPaulsChapel": {
+  "south": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.23,
+    -1.0,
+    0.2
+   ]
+  },
+  "north": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.4,
+    1.0,
+    0.34
+   ]
+  },
+  "roof": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.36,
+    -0.64,
+    1.24
+   ]
+  },
+  "portico": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.25,
+    -1.0,
+    0.14
+   ],
+   "scale": 20.0,
+   "center": [
+    0.0,
+    -20.95,
+    7.1
+   ]
+  },
+  "letters": {
+   "size": 632,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.26,
+    -1.0,
+    0.08
+   ],
+   "scale": 6.5,
+   "center": [
+    0.0,
+    -21.78,
+    9.28
+   ]
+  },
+  "relief": {
+   "size": 510,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.9,
+    -0.35,
+    0.15
+   ],
+   "scale": 1.65,
+   "center": [
+    1.67,
+    -21.78,
+    9.2
+   ]
+  },
+  "lamp": {
+   "size": 420,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.31,
+    -1.0,
+    0.14
+   ],
+   "scale": 16.0,
+   "center": [
+    0.28,
+    -1.0,
+    26.4
+   ]
+  }
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "Columbia/EarlHall": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 4,
+    "return_edges": 20,
+    "both_perimeter": 0,
+    "interior": 4,
+    "interior_over_1mm": 4,
+    "deep": 4,
+    "worst": 0.5499955266713827
+   },
+   "back_pixels": 3,
+   "candidates": [
+    59
+   ],
+   "front": [
+    1263
+   ],
+   "back": [
+    0
+   ]
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": false,
+   "edges": {
+    "probe_edges": 4,
+    "return_edges": 4,
+    "both_perimeter": 4,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 5.647893323115287e-06
+   },
+   "back_pixels": 3,
+   "candidates": [
+    59
+   ],
+   "front": [
+    1263
+   ],
+   "back": [
+    0
+   ]
+  }
+ },
+ "Columbia/FurnaldHall": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 56,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": false,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  }
+ },
+ "Columbia/HamiltonHall": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 3,
+   "candidates": [
+    0,
+    2
+   ],
+   "front": [
+    0,
+    0
+   ],
+   "back": [
+    0,
+    0
+   ]
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": false,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 3,
+   "candidates": [
+    0,
+    2
+   ],
+   "front": [
+    0,
+    0
+   ],
+   "back": [
+    0,
+    0
+   ]
+  }
+ },
+ "Columbia/StPaulsChapel": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": false,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": false,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  }
+ }
+}

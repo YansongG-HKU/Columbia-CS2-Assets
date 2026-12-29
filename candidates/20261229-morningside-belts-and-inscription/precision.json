@@ -1,0 +1,514 @@
+{
+ "Columbia/EarlHall/NA_EarlHall_3x5.fbx": {
+  "sha256": "bea9879e1f7ea6be1d2d0d3cc26284d94d8d9e75c37840ebd38507b1bce943b1",
+  "faces": 22872,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.630864497949915e-09,
+  "half_min_area": 2.60770320892334e-08
+ },
+ "Columbia/EarlHall/NA_EarlHall_3x5_Gls.fbx": {
+  "sha256": "0ed4897721bdf33aab683c69a0dd417299d2bed8c6cae23d5c4f273263dd42fb",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.688928917888745e-08,
+  "half_min_area": 4.470348358154297e-08,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/EarlHall/NA_EarlHall_3x5_LOD1.fbx": {
+  "sha256": "14e65c629d89930085b694e5d71e5723cc54eb280ffda259877fe9669097b967",
+  "faces": 15108,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.630864497949915e-09,
+  "half_min_area": 2.60770320892334e-08
+ },
+ "Columbia/EarlHall/NA_EarlHall_3x5_LOD1_Gls.fbx": {
+  "sha256": "7a6aa46c0bdd3e9a5a0986ba8bf073da71c8e2aad8ae7675dca84bf4d8f6c3c4",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.688928917888745e-08,
+  "half_min_area": 4.470348358154297e-08,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/EarlHall/NA_EarlHall_3x5_LOD1_Win.fbx": {
+  "sha256": "106293e7be1ab5132fa22d6b7234a5ec1555dd64657a06b7d3c64ef4f054175e",
+  "faces": 146,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.7466331881307862e-06,
+  "half_min_area": 1.6615958884358406e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/EarlHall/NA_EarlHall_3x5_LOD2.fbx": {
+  "sha256": "4cf7fa278360cb3bd921be9d4f5effb8030391708e1e23a1dadb8b9db3abb3d1",
+  "faces": 500,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 7.62939453125e-06,
+  "half_min_area": 7.62939453125e-06
+ },
+ "Columbia/EarlHall/NA_EarlHall_3x5_LOD2_Win.fbx": {
+  "sha256": "a28d18c645a709880a1214df63c764aa8ad22ae696bd6c88b050740cf32e92f8",
+  "faces": 146,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.7466331881307862e-06,
+  "half_min_area": 1.6615958884358406e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/EarlHall/NA_EarlHall_3x5_Win.fbx": {
+  "sha256": "0b2761b15f6beeecf2ce12ad466544a90f1b47b851bc4d8720cfb4edbda11d8d",
+  "faces": 146,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.7466331881307862e-06,
+  "half_min_area": 1.6615958884358406e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5.fbx": {
+  "sha256": "61ad5198f33f87bdd3a5dd0c53137d1bf3e454cd48e27c815d9f87e4ee9a7697",
+  "faces": 45351,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.3619483258130458e-08,
+  "half_min_area": 2.9802322387695312e-08
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5_Gls.fbx": {
+  "sha256": "d5dad2ef9080959161b86eb11b16682bf2dd96aca45d90ab04d699075195ce2b",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.0672620120999454e-08,
+  "half_min_area": 1.1920928955078125e-07,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5_LOD1.fbx": {
+  "sha256": "b4a1a562fef2142f828bf26ce1b57616140f85f54ae4fcafa7a71cd249088287",
+  "faces": 25963,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.3619483258130458e-08,
+  "half_min_area": 2.9802322387695312e-08
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5_LOD1_Gls.fbx": {
+  "sha256": "0d4f40b08938117771811ae18892009ebc36f5da3e03fd59884be545d74604e7",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.0672620120999454e-08,
+  "half_min_area": 1.1920928955078125e-07,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5_LOD1_Win.fbx": {
+  "sha256": "7d4652d7f83ff2d5ec0b45c5a4c32b0178b23c7a81ce73233bb9c7cc5ef4780d",
+  "faces": 589,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.166959560678805e-06,
+  "half_min_area": 2.2649765014648438e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5_LOD2.fbx": {
+  "sha256": "6065ecf032bc2ae44b6331b1abd605c09bd2108c1a7915b53d4c455f64796080",
+  "faces": 444,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 4.354631641945161e-06,
+  "half_min_area": 2.3506581783294678e-06
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5_LOD2_Win.fbx": {
+  "sha256": "4dc791777f4293f730c3b7f7ef733248d3e6e7716dc8cfe69cb88ad44f213640",
+  "faces": 589,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.166959560678805e-06,
+  "half_min_area": 2.2649765014648438e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/FurnaldHall/NA_FurnaldHall_8x5_Win.fbx": {
+  "sha256": "3386e45a2563c49046a24a6d4e76dc33a30bcbeb1cbd6388f2500d9cce58befb",
+  "faces": 621,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.166959560678805e-06,
+  "half_min_area": 2.2649765014648438e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4.fbx": {
+  "sha256": "5ca86724a78644f82cdc759e7e1bfd37ca8166c36192c2f22a17ba0a95d7a495",
+  "faces": 60626,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.079673239701151e-09,
+  "half_min_area": 3.725290298461914e-09
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_Gls.fbx": {
+  "sha256": "b8a14d98c1f0c12f35bf75138147326d0a8bb6ba1211c9e55d29944143088e3e",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD1.fbx": {
+  "sha256": "b78ee0cac4cc1eba2761c090db67476862b85833dd48b7178cb562354de10deb",
+  "faces": 34040,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.079673239701151e-09,
+  "half_min_area": 3.725290298461914e-09
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD1_Gls.fbx": {
+  "sha256": "1b294ebe62b006d87f5c2f50d7c16c5a909536d03a9cf7fe5adc866d703f2065",
+  "faces": 112,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.0517578125e-05,
+  "half_min_area": 3.0517578125e-05,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD1_Win.fbx": {
+  "sha256": "fedd1d352146294da6ca2cda027d84dca278b6ae971f71794963229f032593c9",
+  "faces": 744,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.0003467038186215632,
+  "half_min_area": 0.00034427642822265625,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD2.fbx": {
+  "sha256": "dee2db6894ffcd975eac883eee723a71f8ced1e4fb63a39c98b220c38d57a512",
+  "faces": 499,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 5.179193500737256e-06,
+  "half_min_area": 4.76837158203125e-06
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_LOD2_Win.fbx": {
+  "sha256": "b26036a66f36a81a62aac42422838089f2ff0fc6fb5340269425a0d3179b62d3",
+  "faces": 744,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.0003467038186215632,
+  "half_min_area": 0.00034427642822265625,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/HamiltonHall/NA_HamiltonHall_8x4_Win.fbx": {
+  "sha256": "11fb1f12997bdd86b64f5d803d4f0364f1a8b831f27737186e5b004f2e9bc302",
+  "faces": 744,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 0.0003467038186215632,
+  "half_min_area": 0.00034427642822265625,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6.fbx": {
+  "sha256": "c3a0f3e3aac6f3ebe6e3494bd6cd7e2de464ec7ce29625e4ab253f95574114e3",
+  "faces": 22422,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.9559713848593674e-09,
+  "half_min_area": 7.450580596923828e-09
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_Gls.fbx": {
+  "sha256": "1e3f2b77c4085bcb05a870e7d445820ea1792465d8673e8b35c026b63477285e",
+  "faces": 12,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 5.1867957822082644e-06,
+  "half_min_area": 4.9173831939697266e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD1.fbx": {
+  "sha256": "c04f75b999d4a879f29177bf593d73dc61e903a89161788c801165a4ea067e3c",
+  "faces": 15562,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.9559713848593674e-09,
+  "half_min_area": 7.450580596923828e-09
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD1_Gls.fbx": {
+  "sha256": "5d7c7727cc04e66d04296096dfc74e849ee1406eefacbdeed52e0c183501730f",
+  "faces": 12,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 5.1867957822082644e-06,
+  "half_min_area": 4.9173831939697266e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD1_Win.fbx": {
+  "sha256": "618b0e84ab8b93c81131f834c5b98ffaa65be6967c0d31108b3076b0e2c111a2",
+  "faces": 587,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.031200843826241e-06,
+  "half_min_area": 1.1920928955078125e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD2.fbx": {
+  "sha256": "efbbc0db9fc02842d5d1f18b9b74d538ebeafb39b32d5ba75b583c8ceacfeab4",
+  "faces": 497,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 4.515589186127045e-06,
+  "half_min_area": 3.814697265625e-06
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD2_Win.fbx": {
+  "sha256": "932212657bee554f65699d8a5dc4345d33b4c80e2741fb0ddd34a76e62ff95e6",
+  "faces": 423,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.312078574817633e-06,
+  "half_min_area": 1.0728836059570312e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_Win.fbx": {
+  "sha256": "889838751075f94ac8eb8c9dab466d4986ebf68e05a4906c72e98188a64b375d",
+  "faces": 787,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.031200843826241e-06,
+  "half_min_area": 1.1920928955078125e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ }
+}
