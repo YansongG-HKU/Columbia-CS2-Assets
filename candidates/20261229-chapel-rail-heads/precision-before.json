@@ -1,0 +1,130 @@
+{
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6.fbx": {
+  "sha256": "c3a0f3e3aac6f3ebe6e3494bd6cd7e2de464ec7ce29625e4ab253f95574114e3",
+  "faces": 22422,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.9559713848593674e-09,
+  "half_min_area": 7.450580596923828e-09
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_Gls.fbx": {
+  "sha256": "1e3f2b77c4085bcb05a870e7d445820ea1792465d8673e8b35c026b63477285e",
+  "faces": 12,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 5.1867957822082644e-06,
+  "half_min_area": 4.9173831939697266e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD1.fbx": {
+  "sha256": "c04f75b999d4a879f29177bf593d73dc61e903a89161788c801165a4ea067e3c",
+  "faces": 15562,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.9559713848593674e-09,
+  "half_min_area": 7.450580596923828e-09
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD1_Gls.fbx": {
+  "sha256": "5d7c7727cc04e66d04296096dfc74e849ee1406eefacbdeed52e0c183501730f",
+  "faces": 12,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 5.1867957822082644e-06,
+  "half_min_area": 4.9173831939697266e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD1_Win.fbx": {
+  "sha256": "618b0e84ab8b93c81131f834c5b98ffaa65be6967c0d31108b3076b0e2c111a2",
+  "faces": 587,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.031200843826241e-06,
+  "half_min_area": 1.1920928955078125e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD2.fbx": {
+  "sha256": "efbbc0db9fc02842d5d1f18b9b74d538ebeafb39b32d5ba75b583c8ceacfeab4",
+  "faces": 497,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 4.515589186127045e-06,
+  "half_min_area": 3.814697265625e-06
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_LOD2_Win.fbx": {
+  "sha256": "932212657bee554f65699d8a5dc4345d33b4c80e2741fb0ddd34a76e62ff95e6",
+  "faces": 423,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 2.312078574817633e-06,
+  "half_min_area": 1.0728836059570312e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/StPaulsChapel/NA_StPaulsChapelTrial_4x6_Win.fbx": {
+  "sha256": "889838751075f94ac8eb8c9dab466d4986ebf68e05a4906c72e98188a64b375d",
+  "faces": 787,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.031200843826241e-06,
+  "half_min_area": 1.1920928955078125e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ }
+}

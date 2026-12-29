@@ -1,0 +1,336 @@
+{
+  "Columbia/StPaulsChapel": {
+    "NA_StPaulsChapelTrial_4x6.fbx": {
+      "sha": "c3a0f3e3aac6f3ebe6e3494bd6cd7e2de464ec7ce29625e4ab253f95574114e3",
+      "bytes": 836172,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_StPaulsChapelTrial_4x6_BaseColor.png",
+        "NA_StPaulsChapelTrial_4x6_Emissive.png",
+        "NA_StPaulsChapelTrial_4x6_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_StPaulsChapelTrial_4x6_Base",
+          22422,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 22422,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -15.6,
+          -23.450001,
+          -3e-06
+        ],
+        [
+          15.6,
+          21.650002,
+          35.300003
+        ]
+      ],
+      "pos_sha": "312594e2e73dc1b32113618f84f65af5f0e81a1514d39b9aa6bca730720efc16",
+      "normal_sha": "87abeb23f84efd139649647074ecbd9c642e5caf53133c0de2a418d69bc659f4",
+      "uv_sha": "532cacb4e18e8e6b6c00982d0fc964f3c8ae54675cd101ea9ae933c96c2617de"
+    },
+    "NA_StPaulsChapelTrial_4x6_Gls.fbx": {
+      "sha": "1e3f2b77c4085bcb05a870e7d445820ea1792465d8673e8b35c026b63477285e",
+      "bytes": 12364,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_StPaulsChapelTrial_4x6_Gls",
+          12,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 12,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          0.0,
+          -2.046009,
+          28.874033
+        ],
+        [
+          1.55,
+          0.600007,
+          31.474031
+        ]
+      ],
+      "pos_sha": "dd4d183dfd8ebd0d96a836187bfec43753531f147c35456e9c908af964dd2414",
+      "normal_sha": "7276ce551a8204119843c82e8f33666f1a432c47e30e2dec99f581c71d91553a",
+      "uv_sha": "d28ac9b1735c610274cbe02d3148949c5d433c2850d3d4fb304f4555c55dec18"
+    },
+    "NA_StPaulsChapelTrial_4x6_LOD1.fbx": {
+      "sha": "c04f75b999d4a879f29177bf593d73dc61e903a89161788c801165a4ea067e3c",
+      "bytes": 634572,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_StPaulsChapelTrial_4x6_BaseColor.png",
+        "NA_StPaulsChapelTrial_4x6_Emissive.png",
+        "NA_StPaulsChapelTrial_4x6_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_StPaulsChapelTrial_4x6_LOD1_Base",
+          15562,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 15562,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -15.6,
+          -23.450001,
+          -3e-06
+        ],
+        [
+          15.6,
+          21.650002,
+          35.300003
+        ]
+      ],
+      "pos_sha": "93603e812c9325d4ff1ec97e9a3cd55fa0c71a478eceb0e4c723381e48a0ccec",
+      "normal_sha": "1d39df60b663fed026200c6ca98214f13089c6e573d688b93eaeb4ddcb22fa9c",
+      "uv_sha": "0ab9ac25747d4a0002fc1cb031b9d1bda368b772015c63f1170bdb3890dcf14a"
+    },
+    "NA_StPaulsChapelTrial_4x6_LOD1_Gls.fbx": {
+      "sha": "5d7c7727cc04e66d04296096dfc74e849ee1406eefacbdeed52e0c183501730f",
+      "bytes": 12380,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_StPaulsChapelTrial_4x6_LOD1_Gls",
+          12,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 12,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          0.0,
+          -2.046009,
+          28.874033
+        ],
+        [
+          1.55,
+          0.600007,
+          31.474031
+        ]
+      ],
+      "pos_sha": "dd4d183dfd8ebd0d96a836187bfec43753531f147c35456e9c908af964dd2414",
+      "normal_sha": "7276ce551a8204119843c82e8f33666f1a432c47e30e2dec99f581c71d91553a",
+      "uv_sha": "d28ac9b1735c610274cbe02d3148949c5d433c2850d3d4fb304f4555c55dec18"
+    },
+    "NA_StPaulsChapelTrial_4x6_LOD1_Win.fbx": {
+      "sha": "618b0e84ab8b93c81131f834c5b98ffaa65be6967c0d31108b3076b0e2c111a2",
+      "bytes": 39868,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_StPaulsChapelTrial_4x6_LOD1_Win",
+          587,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 587,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -12.48,
+          -20.050001,
+          1.600006
+        ],
+        [
+          12.48,
+          21.321505,
+          23.200005
+        ]
+      ],
+      "pos_sha": "111f9ae961daf2342dac353b34159ecaf2f7f795ea9a287efd03732cee0524d1",
+      "normal_sha": "a9ef7dd2ce11d726c2cd6adc2f3ed770f049bf93359a544ccff02f235e945dee",
+      "uv_sha": "77e1cb9374619df805a7d3ab3df2c5d85a3fe17c1a7304680bcf382b5f7789d7"
+    },
+    "NA_StPaulsChapelTrial_4x6_LOD2.fbx": {
+      "sha": "9bae239e711a088959401607e8f39928248ca80a728f36286e9eb834e829c6cd",
+      "bytes": 34236,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_StPaulsChapelTrial_4x6_LOD2_BaseColor.png",
+        "NA_StPaulsChapelTrial_4x6_LOD2_Emissive.png",
+        "NA_StPaulsChapelTrial_4x6_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_StPaulsChapelTrial_4x6_LOD2_Base",
+          497,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 497,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -15.6,
+          -23.450001,
+          -3e-06
+        ],
+        [
+          15.6,
+          21.293001,
+          35.299999
+        ]
+      ],
+      "pos_sha": "7cc1e8ea6968c1c01c8628d23e705019f75e503d587e6911916a019fd6164496",
+      "normal_sha": "8bfbb106f5748114a6fcc1f9d78270c72f581b569ec15de725180f9a791f8025",
+      "uv_sha": "33ab64ce46359ddc0a2804610d58bfd021555d58c64274a2d3b02164b04a6b67"
+    },
+    "NA_StPaulsChapelTrial_4x6_LOD2_Win.fbx": {
+      "sha": "932212657bee554f65699d8a5dc4345d33b4c80e2741fb0ddd34a76e62ff95e6",
+      "bytes": 25916,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_StPaulsChapelTrial_4x6_LOD2_Win",
+          423,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 423,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -12.48,
+          -20.050001,
+          1.600009
+        ],
+        [
+          12.48,
+          21.321507,
+          23.200006
+        ]
+      ],
+      "pos_sha": "144571b5c7fd31b9677759caa75c406d549dbd31e773000d0a5016d236f4dde5",
+      "normal_sha": "c9d9b9db91dc7292237c2f6585357c4052c7f87d34d0317e68dcb7edd783bfa3",
+      "uv_sha": "450cd64153b14228a868aab3c4e8f7cc6f4cdd808998c3908ab235149f60d2f5"
+    },
+    "NA_StPaulsChapelTrial_4x6_Win.fbx": {
+      "sha": "889838751075f94ac8eb8c9dab466d4986ebf68e05a4906c72e98188a64b375d",
+      "bytes": 51724,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_StPaulsChapelTrial_4x6_Win",
+          787,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 787,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -12.48,
+          -20.050001,
+          1.600006
+        ],
+        [
+          12.48,
+          21.321505,
+          23.200005
+        ]
+      ],
+      "pos_sha": "6c12ee4baef32bb9898def99f44d7f94bb1a62756bdf157011a0789ed28d3343",
+      "normal_sha": "83c7c079eba22410cc47ae26e585dd464654d0ac7eee26910977fd9cc77b4165",
+      "uv_sha": "cdc6bc1c7cd5147787bc926385038faef08a86779ef9bae9951bb2944cea643e"
+    }
+  }
+}

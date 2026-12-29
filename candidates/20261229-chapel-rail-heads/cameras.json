@@ -1,0 +1,124 @@
+{
+ "Columbia/StPaulsChapel": {
+  "front": {
+   "size": 486,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.23,
+    -1.0,
+    0.31
+   ]
+  },
+  "apse": {
+   "size": 486,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.51,
+    1.0,
+    0.34
+   ]
+  },
+  "railing": {
+   "size": 486,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.25,
+    -1.0,
+    0.18
+   ],
+   "scale": 11.0,
+   "center": [
+    5.0,
+    -21.65,
+    10.7
+   ]
+  },
+  "inside": {
+   "size": 486,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.25,
+    0.53,
+    0.91
+   ],
+   "scale": 12.0,
+   "center": [
+    1.0,
+    -20.45,
+    10.1
+   ]
+  },
+  "edge": {
+   "size": 610,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.38,
+    -0.85,
+    1.3
+   ],
+   "scale": 4.1,
+   "center": [
+    -9.0,
+    -19.3,
+    10.7
+   ]
+  },
+  "east": {
+   "size": 524,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    1.0,
+    0.24,
+    0.21
+   ],
+   "scale": 5.8,
+   "center": [
+    9.0,
+    -19.3,
+    10.7
+   ]
+  }
+ }
+}
