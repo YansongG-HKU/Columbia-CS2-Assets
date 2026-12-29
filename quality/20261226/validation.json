@@ -1,0 +1,33 @@
+{
+  "bodies": 81,
+  "body_edits": 40,
+  "checked_fbx": 176,
+  "conflict_pixels_after": 0,
+  "conflict_pixels_before": 731314,
+  "counts": {
+    "building": 19,
+    "prop": 8
+  },
+  "editor": "untested",
+  "extra_camera_conflict_pixels": 0,
+  "families": 27,
+  "files": {
+    ".fbx": 176,
+    ".json": 27,
+    ".png": 242
+  },
+  "front_support_3m": 1540002,
+  "index_sha256": "5cf0633ac2674ae0444633a19f48b13a365dd6fb1c19f1c5f36f5645a15fbd8c",
+  "inspection": {
+    "checked": 9,
+    "inspect": 18
+  },
+  "plan": "b50f5774019f86f18476a8a542382eec0956f22ee5755a4f5f5a03fd199c2a29",
+  "project": "Columbia",
+  "release": "not approved",
+  "revision": "1590175edd5d3a1910372100e853c3d76fa48332",
+  "sheet_tiers": 38,
+  "window_probes": 1540002,
+  "window_tiers": 57,
+  "withheld": []
+}
