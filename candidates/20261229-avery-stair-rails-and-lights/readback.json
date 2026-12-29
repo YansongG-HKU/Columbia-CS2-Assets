@@ -1,0 +1,256 @@
+{
+  "Columbia/AveryHall": {
+    "NA_AveryHallTrial_6x4.fbx": {
+      "sha": "ad5c17687d7d688470db9e59982c8b84bc881b409c6bae5e35155efcd32f69ab",
+      "bytes": 1255548,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_AveryHallTrial_6x4_BaseColor.png",
+        "NA_AveryHallTrial_6x4_Emissive.png",
+        "NA_AveryHallTrial_6x4_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_AveryHallTrial_6x4_Base",
+          26237,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 26237,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -23.431,
+          -15.5767,
+          -0.238003
+        ],
+        [
+          23.4312,
+          15.57436,
+          26.222561
+        ]
+      ],
+      "pos_sha": "6370d2a0e591c2c1caeb3bac18a08ea3a0a8764dcd0308d0bccbb1fa0d44f5ed",
+      "normal_sha": "953279aa6c09117003a0242c01ae1d5ae21e4a67ccbc94f78eeae7c970a7cd39",
+      "uv_sha": "c499e3a8b70e468d39e3f0fe6deb535f7e0a2f44a546d5244dbb4cb76cff1896"
+    },
+    "NA_AveryHallTrial_6x4_LOD1.fbx": {
+      "sha": "8ea28c8a1dcbefe31c5223c3e6e38688e014794bd40dfef8afbd3d76e234ddc2",
+      "bytes": 685292,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_AveryHallTrial_6x4_Emissive.png",
+        "NA_AveryHallTrial_6x4_LOD1_BaseColor.png",
+        "NA_AveryHallTrial_6x4_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_AveryHallTrial_6x4_LOD1_Base",
+          14781,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 14781,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -23.431,
+          -15.5767,
+          -0.238003
+        ],
+        [
+          23.4312,
+          15.57436,
+          26.222561
+        ]
+      ],
+      "pos_sha": "0cc7dad8c4adbe50319b577aaa93fa4f3ae85bcb670b6ae101213d98553262b7",
+      "normal_sha": "3710fb5c91fb99f0fd446a5bc17bc8b4b6be664f20ef6c27859214bf201d708c",
+      "uv_sha": "345c58fbe7523576ec05776ff2c7d2db00b99863f44eee4288ef7fdc344cb4e4"
+    },
+    "NA_AveryHallTrial_6x4_LOD1_Win.fbx": {
+      "sha": "f2cfedccd5368ae4d9d98ca78ecfb5e010ddc8610366e87d60d4bfee53d281ea",
+      "bytes": 31820,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_AveryHallTrial_6x4_LOD1_Win",
+          569,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 569,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -23.052202,
+          -7.891294,
+          2.760793
+        ],
+        [
+          20.7656,
+          10.371315,
+          20.277605
+        ]
+      ],
+      "pos_sha": "d067d87d6c27ea8a72f1e563a77dcf35e3d345b378f0fcae39044efc13ea0cd2",
+      "normal_sha": "05440bc75f260c24c64266ed1144b687cf900a4cb91d96f839c31de8a6503b8a",
+      "uv_sha": "772121fcffc4c0d75067bba1554e752d2eae7c0ac5c9c2489bb94892139c8816"
+    },
+    "NA_AveryHallTrial_6x4_LOD2.fbx": {
+      "sha": "8b9898edc193eef6d69cf05f31bc341cb6ba790c3ef1ae0eede4f99f306f1a91",
+      "bytes": 34604,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_AveryHallTrial_6x4_LOD2_BaseColor.png",
+        "NA_AveryHallTrial_6x4_LOD2_Emissive.png",
+        "NA_AveryHallTrial_6x4_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_AveryHallTrial_6x4_LOD2_Base",
+          498,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 498,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -23.216801,
+          -15.5767,
+          -0.238002
+        ],
+        [
+          23.4312,
+          14.808,
+          26.222561
+        ]
+      ],
+      "pos_sha": "3d9b517479887c9d66371e69aff8d9a1ce54aa848898dcb73a5caff097394d26",
+      "normal_sha": "5315eccffbb877110b2642dfd2e71811901933e59a0e9c4cc08d103b5296a8da",
+      "uv_sha": "254cf9d0b05400be5503f474b73ff8e27002a3221bb9412dd3a46d08f93ce0ef"
+    },
+    "NA_AveryHallTrial_6x4_LOD2_Win.fbx": {
+      "sha": "d05ad8412fd99e7551bb023bdcb19e7506b8d41447d8f4dd4ac19af8172d501f",
+      "bytes": 27212,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_AveryHallTrial_6x4_LOD2_Win",
+          451,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 451,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -23.052202,
+          -7.891292,
+          2.760791
+        ],
+        [
+          20.7656,
+          10.371318,
+          20.277607
+        ]
+      ],
+      "pos_sha": "7cdd8727cdf20aabd0d1ebf1925182e5eec60fe18f48b0cae7d76ba9f648517c",
+      "normal_sha": "b9ca1056b83d67cdd924151aac97bdab8ba8150d550440b6fa98c3655537083f",
+      "uv_sha": "5392947bc26b5a9a480cbab4483affcaed13d1c8d7fc7fc8a1521c1c3816ba76"
+    },
+    "NA_AveryHallTrial_6x4_Win.fbx": {
+      "sha": "1471feedee7f211efec4a2409559e4e18cc21abfb704f0d055e23bb1bf7cc76e",
+      "bytes": 34988,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_AveryHallTrial_6x4_Win",
+          713,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 713,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -23.052202,
+          -7.891294,
+          2.760793
+        ],
+        [
+          20.7656,
+          10.371315,
+          20.277605
+        ]
+      ],
+      "pos_sha": "90ef0657ffd66609f471ddf64f99d98d043a101556bfdda58176fc37267fc79c",
+      "normal_sha": "0c94fcaecd73563e766c57280be63ccc906ef607106baa8c2299d0b2010ac6ba",
+      "uv_sha": "a6695b22a68257094a73c73a12dc22700c3c08924bc03a42ae1d0762ec4a93bb"
+    }
+  }
+}

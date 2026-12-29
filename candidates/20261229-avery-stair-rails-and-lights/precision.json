@@ -1,0 +1,92 @@
+{
+ "Columbia/AveryHall/NA_AveryHallTrial_6x4.fbx": {
+  "sha256": "ad5c17687d7d688470db9e59982c8b84bc881b409c6bae5e35155efcd32f69ab",
+  "faces": 26237,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 5.960464477539063e-08,
+  "half_min_area": 5.960464477539063e-08
+ },
+ "Columbia/AveryHall/NA_AveryHallTrial_6x4_LOD1.fbx": {
+  "sha256": "8ea28c8a1dcbefe31c5223c3e6e38688e014794bd40dfef8afbd3d76e234ddc2",
+  "faces": 14781,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 5.960464477539063e-08,
+  "half_min_area": 5.960464477539063e-08
+ },
+ "Columbia/AveryHall/NA_AveryHallTrial_6x4_LOD1_Win.fbx": {
+  "sha256": "f2cfedccd5368ae4d9d98ca78ecfb5e010ddc8610366e87d60d4bfee53d281ea",
+  "faces": 569,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.8754306552182243e-07,
+  "half_min_area": 1.341104507446289e-07,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/AveryHall/NA_AveryHallTrial_6x4_LOD2.fbx": {
+  "sha256": "8b9898edc193eef6d69cf05f31bc341cb6ba790c3ef1ae0eede4f99f306f1a91",
+  "faces": 498,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.0952317831325331e-05,
+  "half_min_area": 1.0848045349121094e-05
+ },
+ "Columbia/AveryHall/NA_AveryHallTrial_6x4_LOD2_Win.fbx": {
+  "sha256": "d05ad8412fd99e7551bb023bdcb19e7506b8d41447d8f4dd4ac19af8172d501f",
+  "faces": 451,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 3.879026726494317e-06,
+  "half_min_area": 2.384185791015625e-06,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ },
+ "Columbia/AveryHall/NA_AveryHallTrial_6x4_Win.fbx": {
+  "sha256": "1471feedee7f211efec4a2409559e4e18cc21abfb704f0d055e23bb1bf7cc76e",
+  "faces": 713,
+  "flips": 0,
+  "zero": 0,
+  "half_zero": 0,
+  "tiny": 0,
+  "half_tiny": 0,
+  "min_area": 1.8754306552182243e-07,
+  "half_min_area": 1.341104507446289e-07,
+  "uv": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  },
+  "half": {
+   "pairs_gt_1e_minus_9": 0,
+   "max_area": 0.0
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "Columbia/AveryHall": {
+  "front": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.39,
+    -1.0,
+    0.27
+   ]
+  },
+  "rear": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.51,
+    1.0,
+    0.42
+   ]
+  },
+  "east": {
+   "size": 448,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    1.0,
+    0.22,
+    0.18
+   ]
+  },
+  "side": {
+   "size": 576,
+   "frames": [
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    1.0,
+    -0.28,
+    0.18
+   ],
+   "scale": 7.0,
+   "center": [
+    2.249,
+    -14.0,
+    2.2
+   ]
+  },
+  "stair": {
+   "size": 528,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.76,
+    -1.0,
+    0.27
+   ],
+   "scale": 9.0,
+   "center": [
+    0.25,
+    -13.8,
+    2.1
+   ]
+  },
+  "crown": {
+   "size": 552,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.32,
+    -1.0,
+    0.12
+   ],
+   "scale": 17.0,
+   "center": [
+    0.25,
+    -9.0,
+    16.3
+   ]
+  },
+  "skylight": {
+   "size": 488,
+   "frames": [
+    "old0",
+    "trial0",
+    "old1",
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    -0.27,
+    1.0,
+    0.24
+   ],
+   "scale": 12.0,
+   "center": [
+    0.25,
+    10.1,
+    6.1
+   ]
+  },
+  "roof": {
+   "size": 448,
+   "frames": [
+    "trial1",
+    "old2",
+    "trial2"
+   ],
+   "eye": [
+    0.42,
+    0.67,
+    0.75
+   ],
+   "scale": 26.0,
+   "center": [
+    -6.0,
+    1.6,
+    25.0
+   ]
+  }
+ }
+}

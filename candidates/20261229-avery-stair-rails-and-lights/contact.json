@@ -1,0 +1,1185 @@
+{
+ "before": {
+  "levels": [
+   {
+    "body": 26237,
+    "windows": 435,
+    "local_m": [
+     [
+      -23.431,
+      -15.5767,
+      -0.238003
+     ],
+     [
+      23.4312,
+      15.57436,
+      26.222561
+     ]
+    ],
+    "sections": 36,
+    "curved": 0,
+    "length_m": 401.6250852,
+    "uv": [
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 3.879026726494316e-06
+     },
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 2.3841857910156275e-06
+     }
+    ],
+    "planes": {
+     "edges": {
+      "probe_edges": 810,
+      "return_edges": 163,
+      "both_perimeter": 168,
+      "interior": 642,
+      "interior_over_1mm": 642,
+      "deep": 642,
+      "worst": 1.23299505201562
+     },
+     "samples": 1740,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 0
+    }
+   },
+   {
+    "body": 14781,
+    "windows": 435,
+    "local_m": [
+     [
+      -23.431,
+      -15.5767,
+      -0.238003
+     ],
+     [
+      23.4312,
+      15.57436,
+      26.222561
+     ]
+    ],
+    "sections": 36,
+    "curved": 0,
+    "length_m": 291.501971,
+    "uv": [
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 3.879026726494316e-06
+     },
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 2.3841857910156275e-06
+     }
+    ],
+    "planes": {
+     "edges": {
+      "probe_edges": 570,
+      "return_edges": 154,
+      "both_perimeter": 168,
+      "interior": 402,
+      "interior_over_1mm": 402,
+      "deep": 402,
+      "worst": 1.2495002746582609
+     },
+     "samples": 1740,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 0
+    }
+   },
+   {
+    "body": 500,
+    "windows": 435,
+    "local_m": [
+     [
+      -23.216801,
+      -15.5767,
+      -0.238002
+     ],
+     [
+      23.4312,
+      14.808,
+      26.222561
+     ]
+    ],
+    "sections": 6,
+    "curved": 0,
+    "length_m": 37.0937661,
+    "uv": [
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 3.879026726494316e-06
+     },
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 2.3841857910156275e-06
+     }
+    ],
+    "planes": {
+     "edges": {
+      "probe_edges": 20,
+      "return_edges": 18,
+      "both_perimeter": 2,
+      "interior": 18,
+      "interior_over_1mm": 18,
+      "deep": 18,
+      "worst": 0.3807992935181003
+     },
+     "samples": 1740,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 0
+    }
+   }
+  ],
+  "grade": {
+   "files": {
+    "NA_AveryHallTrial_6x4.fbx": "ad5c17687d7d688470db9e59982c8b84bc881b409c6bae5e35155efcd32f69ab",
+    "NA_AveryHallTrial_6x4_BaseColor.png": "6c2f0e190a36e2d6dfbbbe3f7415c306995cfebb39ab1211fe8f87ca036838ad",
+    "NA_AveryHallTrial_6x4_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+    "NA_AveryHallTrial_6x4_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+    "NA_AveryHallTrial_6x4_LOD1.fbx": "8ea28c8a1dcbefe31c5223c3e6e38688e014794bd40dfef8afbd3d76e234ddc2",
+    "NA_AveryHallTrial_6x4_LOD1_BaseColor.png": "bd9fb21d16515635e2d6b47bb7f2af546baab54850ae36a11bdb84f1ff283fc7",
+    "NA_AveryHallTrial_6x4_LOD1_Win.fbx": "4cc794bfcc87deb4c591304018827d180305a2334b03006304dd59ee74d5f1f7",
+    "NA_AveryHallTrial_6x4_LOD2.fbx": "0e3249d56af455c4ad06b96401051d6567c8a9e90dc6e514231b3f6d6b1401cd",
+    "NA_AveryHallTrial_6x4_LOD2_BaseColor.png": "9f48887b6a5b9782d19911f47a452a59c8b3432eb85d6d9dc95381bbdaaa1f59",
+    "NA_AveryHallTrial_6x4_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+    "NA_AveryHallTrial_6x4_LOD2_Emissive.png": "d95e8c32a0386fbdf0c4de54dfeed13f1ec4e32296e4c793e95f67c95177b8f2",
+    "NA_AveryHallTrial_6x4_LOD2_MaskMap.png": "b18e2a280735cfb83e71e290a09f963d77a5e58ed0eaa42cae0dace4e4250994",
+    "NA_AveryHallTrial_6x4_LOD2_Normal.png": "f0e6125685af988f8419b4af9151329b5385ac413cd71490d056a92fbfa04604",
+    "NA_AveryHallTrial_6x4_LOD2_Win.fbx": "7a49bc067e886e1d911156ba543623fd68220c19b0cffaf8a883b4ff9ee366aa",
+    "NA_AveryHallTrial_6x4_MaskMap.png": "edabb9d14a4fb06d299c75d5cc3d42420753ee91f5f46ba4bcf39dc86d8d3b79",
+    "NA_AveryHallTrial_6x4_Normal.png": "c8ba44f79bf8f5ed9a50839706725cf9ca67aa0ecba2709b2ed11ebd015c255f",
+    "NA_AveryHallTrial_6x4_Win.fbx": "f9411bb9e1466c0cbc2a648ffb15b9eeb902a11ed670547c2947918cb4eb124f",
+    "settings.json": "810b356f4ac67d51a542b8b94bf0910b367fe891816be61b6c75cb5d43c64384"
+   },
+   "grid": [
+    913,
+    681
+   ],
+   "pitch_xy_m": [
+    0.05132771,
+    0.04574311
+   ],
+   "origin_m": [
+    -23.4309998,
+    -15.5767002,
+    -0.2380025
+   ],
+   "local_ceiling_m": [
+    23.4312,
+    15.5743599,
+    26.2225609
+   ],
+   "layers": [
+    {
+     "tier": 0,
+     "n": 26237,
+     "min_z": -0.238003,
+     "max_z": 26.222561,
+     "downward_shelves": [
+      {
+       "z_local_m": -0.238,
+       "underside_m2": 934.25773,
+       "n_faces": 81,
+       "bounds_xy_m": [
+        -22.7884,
+        -15.5767,
+        22.86,
+        15.57436
+       ],
+       "parts": 11
+      },
+      {
+       "z_local_m": -0.037,
+       "underside_m2": 0.01846,
+       "n_faces": 12,
+       "bounds_xy_m": [
+        11.37888,
+        -12.33752,
+        11.49312,
+        -10.31928
+       ],
+       "parts": 2
+      }
+     ],
+     "below_60mm_facets": 296,
+     "below_extent": [
+      [
+       -22.788401,
+       -15.5767,
+       -0.238003
+      ],
+      [
+       22.860001,
+       15.57436,
+       2.856007
+      ]
+     ],
+     "contact_at_min_m2": 933.0512,
+     "contact_up_to_zero_m2": 933.0512,
+     "below_61mm_m2": 933.0512,
+     "raised_60mm_m2": 61.26347,
+     "unsupported_bottom_m2": 0.0,
+     "xy_hit_m2": 994.31467
+    },
+    {
+     "tier": 1,
+     "n": 14781,
+     "min_z": -0.238003,
+     "max_z": 26.222561,
+     "downward_shelves": [
+      {
+       "z_local_m": -0.238,
+       "underside_m2": 934.25773,
+       "n_faces": 81,
+       "bounds_xy_m": [
+        -22.7884,
+        -15.5767,
+        22.86,
+        15.57436
+       ],
+       "parts": 11
+      },
+      {
+       "z_local_m": -0.037,
+       "underside_m2": 0.01846,
+       "n_faces": 12,
+       "bounds_xy_m": [
+        11.37888,
+        -12.33752,
+        11.49312,
+        -10.31928
+       ],
+       "parts": 2
+      }
+     ],
+     "below_60mm_facets": 296,
+     "below_extent": [
+      [
+       -22.788401,
+       -15.5767,
+       -0.238003
+      ],
+      [
+       22.860001,
+       15.57436,
+       2.856007
+      ]
+     ],
+     "contact_at_min_m2": 933.0512,
+     "contact_up_to_zero_m2": 933.0512,
+     "below_61mm_m2": 933.0512,
+     "raised_60mm_m2": 61.26347,
+     "unsupported_bottom_m2": 0.0,
+     "xy_hit_m2": 994.31467
+    },
+    {
+     "tier": 2,
+     "n": 500,
+     "min_z": -0.238002,
+     "max_z": 26.222561,
+     "downward_shelves": [
+      {
+       "z_local_m": -0.238,
+       "underside_m2": 833.48834,
+       "n_faces": 4,
+       "bounds_xy_m": [
+        -22.7884,
+        -15.184,
+        22.86,
+        10.2384
+       ],
+       "parts": 2
+      },
+      {
+       "z_local_m": -0.233,
+       "underside_m2": 113.17471,
+       "n_faces": 10,
+       "bounds_xy_m": [
+        -8.437,
+        -12.328,
+        11.674,
+        14.808
+       ],
+       "parts": 2
+      }
+     ],
+     "below_60mm_facets": 76,
+     "below_extent": [
+      [
+       -22.788401,
+       -15.5767,
+       -0.238002
+      ],
+      [
+       22.860001,
+       14.808,
+       2.856003
+      ]
+     ],
+     "contact_at_min_m2": 832.08961,
+     "contact_up_to_zero_m2": 932.80232,
+     "below_61mm_m2": 932.79058,
+     "raised_60mm_m2": 51.25442,
+     "unsupported_bottom_m2": 0.0,
+     "xy_hit_m2": 984.05675
+    }
+   ],
+   "changes": {
+    "01": {
+     "lost_support_m2": 0.0,
+     "new_support_m2": 0.0,
+     "above60_m2": 0.13618,
+     "lower60_m2": 0.0,
+     "above1m_abs_m2": 0.0,
+     "max_jump_m": 0.493232,
+     "new_xy_m2": 0.0,
+     "lost_xy_m2": 0.0
+    },
+    "12": {
+     "lost_support_m2": 0.31931,
+     "new_support_m2": 0.07044,
+     "above60_m2": 30.04594,
+     "lower60_m2": 4.6723,
+     "above1m_abs_m2": 29.41201,
+     "max_jump_m": 21.943601,
+     "new_xy_m2": 0.88985,
+     "lost_xy_m2": 11.14778
+    },
+    "02": {
+     "lost_support_m2": 0.31931,
+     "new_support_m2": 0.07044,
+     "above60_m2": 30.04594,
+     "lower60_m2": 4.6723,
+     "above1m_abs_m2": 29.41201,
+     "max_jump_m": 21.943601,
+     "new_xy_m2": 0.88985,
+     "lost_xy_m2": 11.14778
+    }
+   }
+  },
+  "views133": {
+   "rays": 25229449,
+   "raw": 3223,
+   "body_ties": 0,
+   "visible": 3223,
+   "over_100mm": 3201,
+   "over_1m": 3035,
+   "through": 600
+  },
+  "views60": {
+   "rays": 6114593,
+   "raw": 583,
+   "body_ties": 0,
+   "visible": 583,
+   "over_100mm": 578,
+   "over_1m": 530,
+   "through": 46
+  },
+  "far_uv": [
+   {
+    "pairs_gt_1e_minus_9": 0,
+    "max_area": 0.0
+   },
+   {
+    "pairs_gt_1e_minus_9": 0,
+    "max_area": 0.0
+   }
+  ],
+  "opaque_front_back": [
+   1415783,
+   0
+  ],
+  "topology": {
+   "open_edges": 0,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "pairs": {
+   "same": [
+    0,
+    0.0
+   ],
+   "opposed": [
+    24,
+    24.4755803
+   ]
+  },
+  "unsupported": 0,
+  "local": {
+   "tiers": [
+    {
+     "footing": [
+      4851,
+      4851,
+      4851,
+      4851,
+      4851
+     ],
+     "stairs_mm": [
+      [
+       1287,
+       0.006182
+      ],
+      [
+       1287,
+       0.005683
+      ],
+      [
+       1287,
+       0.005064
+      ],
+      [
+       1287,
+       0.005504
+      ]
+     ],
+     "ramp": [
+      10431,
+      0.005569
+     ]
+    },
+    {
+     "footing": [
+      4851,
+      4851,
+      4851,
+      4851,
+      4851
+     ],
+     "stairs_mm": [
+      [
+       1287,
+       0.006182
+      ],
+      [
+       1287,
+       0.005683
+      ],
+      [
+       1287,
+       0.005064
+      ],
+      [
+       1287,
+       0.005504
+      ]
+     ],
+     "ramp": [
+      10431,
+      0.005569
+     ]
+    },
+    {
+     "footing": [
+      4851,
+      4851,
+      4851,
+      4851,
+      4851
+     ],
+     "stairs_mm": [
+      [
+       1287,
+       0.002367
+      ],
+      [
+       1287,
+       0.002404
+      ],
+      [
+       1287,
+       0.002233
+      ],
+      [
+       1287,
+       0.002178
+      ]
+     ],
+     "ramp": [
+      10431,
+      0.002277
+     ]
+    }
+   ],
+   "rail_both_directions": [
+    [
+     301,
+     0,
+     201,
+     201
+    ],
+    [
+     301,
+     0,
+     201,
+     201
+    ],
+    [
+     301,
+     0,
+     201,
+     201
+    ],
+    [
+     301,
+     0,
+     201,
+     201
+    ]
+   ]
+  },
+  "full": {
+   "key": "Columbia/AveryHall",
+   "triangles": 42823,
+   "nm_body_iou": 0.9993244,
+   "nm_body_max1": 0.52663,
+   "nm_body_roof": 0.0,
+   "nm_body_lost": 0.0,
+   "nm_body_new": 0.0,
+   "nm_body_integral": 0.17151,
+   "nm_full_iou": 0.9993244,
+   "nm_full_max1": 0.52663,
+   "nm_full_roof": 0.0,
+   "nm_full_lost": 0.0,
+   "nm_full_new": 0.0,
+   "nm_full_integral": 0.17151,
+   "mf_body_iou": 0.976781,
+   "mf_body_max1": 10.564997,
+   "mf_body_roof": 1.645223,
+   "mf_body_lost": 10.320462,
+   "mf_body_new": 0.814102,
+   "mf_body_integral": 7.95387,
+   "mf_full_iou": 0.976781,
+   "mf_full_max1": 10.564997,
+   "mf_full_roof": 1.645223,
+   "mf_full_lost": 10.320462,
+   "mf_full_new": 0.814102,
+   "mf_full_integral": 7.95387
+  }
+ },
+ "after": {
+  "levels": [
+   {
+    "body": 26237,
+    "windows": 713,
+    "local_m": [
+     [
+      -23.431,
+      -15.5767,
+      -0.238003
+     ],
+     [
+      23.4312,
+      15.57436,
+      26.222561
+     ]
+    ],
+    "sections": 0,
+    "curved": 0,
+    "length_m": 0,
+    "uv": [
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 1.8754306552182243e-07
+     },
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 1.3411045074462917e-07
+     }
+    ],
+    "planes": {
+     "edges": {
+      "probe_edges": 432,
+      "return_edges": 3,
+      "both_perimeter": 432,
+      "interior": 0,
+      "interior_over_1mm": 0,
+      "deep": 0,
+      "worst": 3.859489420978072e-06
+     },
+     "samples": 2852,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 0
+    },
+    "retention": {
+     "samples": 55614,
+     "unpaired": 0,
+     "max_uv": 1.582e-07,
+     "max_plane_um": 3.40481
+    }
+   },
+   {
+    "body": 14781,
+    "windows": 569,
+    "local_m": [
+     [
+      -23.431,
+      -15.5767,
+      -0.238003
+     ],
+     [
+      23.4312,
+      15.57436,
+      26.222561
+     ]
+    ],
+    "sections": 0,
+    "curved": 0,
+    "length_m": 0,
+    "uv": [
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 1.8754306552182243e-07
+     },
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 1.3411045074462917e-07
+     }
+    ],
+    "planes": {
+     "edges": {
+      "probe_edges": 364,
+      "return_edges": 3,
+      "both_perimeter": 364,
+      "interior": 0,
+      "interior_over_1mm": 0,
+      "deep": 0,
+      "worst": 3.859489420978072e-06
+     },
+     "samples": 2276,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 0
+    },
+    "retention": {
+     "samples": 44382,
+     "unpaired": 0,
+     "max_uv": 8.94e-08,
+     "max_plane_um": 3.40481
+    }
+   },
+   {
+    "body": 498,
+    "windows": 451,
+    "local_m": [
+     [
+      -23.216801,
+      -15.5767,
+      -0.238002
+     ],
+     [
+      23.4312,
+      14.808,
+      26.222561
+     ]
+    ],
+    "sections": 0,
+    "curved": 0,
+    "length_m": 0,
+    "uv": [
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 3.879026726494316e-06
+     },
+     {
+      "zero": 0,
+      "small": 0,
+      "intersections": 0,
+      "max_overlap": 0.0,
+      "min_area": 2.3841857910156275e-06
+     }
+    ],
+    "planes": {
+     "edges": {
+      "probe_edges": 20,
+      "return_edges": 1,
+      "both_perimeter": 20,
+      "interior": 0,
+      "interior_over_1mm": 0,
+      "deep": 0,
+      "worst": 2.4324145686544317e-06
+     },
+     "samples": 1804,
+     "miss_or_over_1m": 0,
+     "rear_within_0_3mm": 0,
+     "front_under_9mm": 0
+    },
+    "retention": {
+     "samples": 35178,
+     "unpaired": 0,
+     "max_uv": 8.37e-08,
+     "max_plane_um": 4.49416
+    }
+   }
+  ],
+  "grade": {
+   "files": {
+    "NA_AveryHallTrial_6x4.fbx": "ad5c17687d7d688470db9e59982c8b84bc881b409c6bae5e35155efcd32f69ab",
+    "NA_AveryHallTrial_6x4_BaseColor.png": "6c2f0e190a36e2d6dfbbbe3f7415c306995cfebb39ab1211fe8f87ca036838ad",
+    "NA_AveryHallTrial_6x4_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+    "NA_AveryHallTrial_6x4_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+    "NA_AveryHallTrial_6x4_LOD1.fbx": "8ea28c8a1dcbefe31c5223c3e6e38688e014794bd40dfef8afbd3d76e234ddc2",
+    "NA_AveryHallTrial_6x4_LOD1_BaseColor.png": "bd9fb21d16515635e2d6b47bb7f2af546baab54850ae36a11bdb84f1ff283fc7",
+    "NA_AveryHallTrial_6x4_LOD1_Win.fbx": "f2cfedccd5368ae4d9d98ca78ecfb5e010ddc8610366e87d60d4bfee53d281ea",
+    "NA_AveryHallTrial_6x4_LOD2.fbx": "8b9898edc193eef6d69cf05f31bc341cb6ba790c3ef1ae0eede4f99f306f1a91",
+    "NA_AveryHallTrial_6x4_LOD2_BaseColor.png": "f7911f4f7b3adc4ab702201a0e1b723c3cb902d487d411880be5af4c795611f3",
+    "NA_AveryHallTrial_6x4_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+    "NA_AveryHallTrial_6x4_LOD2_Emissive.png": "e5ae9fe2abf8dcf7e966c10cdd493f12081fe39b60d7329b792720ef8630e160",
+    "NA_AveryHallTrial_6x4_LOD2_MaskMap.png": "3401e26e41a3ba47cbfd6a09f60080db831e3b608899c1ffc2a0cfa9348fdd62",
+    "NA_AveryHallTrial_6x4_LOD2_Normal.png": "f0e6125685af988f8419b4af9151329b5385ac413cd71490d056a92fbfa04604",
+    "NA_AveryHallTrial_6x4_LOD2_Win.fbx": "d05ad8412fd99e7551bb023bdcb19e7506b8d41447d8f4dd4ac19af8172d501f",
+    "NA_AveryHallTrial_6x4_MaskMap.png": "edabb9d14a4fb06d299c75d5cc3d42420753ee91f5f46ba4bcf39dc86d8d3b79",
+    "NA_AveryHallTrial_6x4_Normal.png": "c8ba44f79bf8f5ed9a50839706725cf9ca67aa0ecba2709b2ed11ebd015c255f",
+    "NA_AveryHallTrial_6x4_Win.fbx": "1471feedee7f211efec4a2409559e4e18cc21abfb704f0d055e23bb1bf7cc76e",
+    "settings.json": "810b356f4ac67d51a542b8b94bf0910b367fe891816be61b6c75cb5d43c64384"
+   },
+   "grid": [
+    913,
+    681
+   ],
+   "pitch_xy_m": [
+    0.05132771,
+    0.04574311
+   ],
+   "origin_m": [
+    -23.4309998,
+    -15.5767002,
+    -0.2380025
+   ],
+   "local_ceiling_m": [
+    23.4312,
+    15.5743599,
+    26.2225609
+   ],
+   "layers": [
+    {
+     "tier": 0,
+     "n": 26237,
+     "min_z": -0.238003,
+     "max_z": 26.222561,
+     "downward_shelves": [
+      {
+       "z_local_m": -0.238,
+       "underside_m2": 934.25773,
+       "n_faces": 81,
+       "bounds_xy_m": [
+        -22.7884,
+        -15.5767,
+        22.86,
+        15.57436
+       ],
+       "parts": 11
+      },
+      {
+       "z_local_m": -0.037,
+       "underside_m2": 0.01846,
+       "n_faces": 12,
+       "bounds_xy_m": [
+        11.37888,
+        -12.33752,
+        11.49312,
+        -10.31928
+       ],
+       "parts": 2
+      }
+     ],
+     "below_60mm_facets": 296,
+     "below_extent": [
+      [
+       -22.788401,
+       -15.5767,
+       -0.238003
+      ],
+      [
+       22.860001,
+       15.57436,
+       2.856007
+      ]
+     ],
+     "contact_at_min_m2": 933.0512,
+     "contact_up_to_zero_m2": 933.0512,
+     "below_61mm_m2": 933.0512,
+     "raised_60mm_m2": 61.26347,
+     "unsupported_bottom_m2": 0.0,
+     "xy_hit_m2": 994.31467
+    },
+    {
+     "tier": 1,
+     "n": 14781,
+     "min_z": -0.238003,
+     "max_z": 26.222561,
+     "downward_shelves": [
+      {
+       "z_local_m": -0.238,
+       "underside_m2": 934.25773,
+       "n_faces": 81,
+       "bounds_xy_m": [
+        -22.7884,
+        -15.5767,
+        22.86,
+        15.57436
+       ],
+       "parts": 11
+      },
+      {
+       "z_local_m": -0.037,
+       "underside_m2": 0.01846,
+       "n_faces": 12,
+       "bounds_xy_m": [
+        11.37888,
+        -12.33752,
+        11.49312,
+        -10.31928
+       ],
+       "parts": 2
+      }
+     ],
+     "below_60mm_facets": 296,
+     "below_extent": [
+      [
+       -22.788401,
+       -15.5767,
+       -0.238003
+      ],
+      [
+       22.860001,
+       15.57436,
+       2.856007
+      ]
+     ],
+     "contact_at_min_m2": 933.0512,
+     "contact_up_to_zero_m2": 933.0512,
+     "below_61mm_m2": 933.0512,
+     "raised_60mm_m2": 61.26347,
+     "unsupported_bottom_m2": 0.0,
+     "xy_hit_m2": 994.31467
+    },
+    {
+     "tier": 2,
+     "n": 498,
+     "min_z": -0.238002,
+     "max_z": 26.222561,
+     "downward_shelves": [
+      {
+       "z_local_m": -0.238,
+       "underside_m2": 833.51666,
+       "n_faces": 8,
+       "bounds_xy_m": [
+        -22.7884,
+        -15.5767,
+        22.86,
+        10.2384
+       ],
+       "parts": 4
+      },
+      {
+       "z_local_m": -0.233,
+       "underside_m2": 113.17471,
+       "n_faces": 10,
+       "bounds_xy_m": [
+        -8.437,
+        -12.328,
+        11.674,
+        14.808
+       ],
+       "parts": 2
+      }
+     ],
+     "below_60mm_facets": 84,
+     "below_extent": [
+      [
+       -22.788401,
+       -15.5767,
+       -0.238002
+      ],
+      [
+       22.860001,
+       14.808,
+       2.856007
+      ]
+     ],
+     "contact_at_min_m2": 832.12483,
+     "contact_up_to_zero_m2": 932.73189,
+     "below_61mm_m2": 932.73189,
+     "raised_60mm_m2": 51.34364,
+     "unsupported_bottom_m2": 0.0,
+     "xy_hit_m2": 984.07553
+    }
+   ],
+   "changes": {
+    "01": {
+     "lost_support_m2": 0.0,
+     "new_support_m2": 0.0,
+     "above60_m2": 0.13618,
+     "lower60_m2": 0.0,
+     "above1m_abs_m2": 0.0,
+     "max_jump_m": 0.493232,
+     "new_xy_m2": 0.0,
+     "lost_xy_m2": 0.0
+    },
+    "12": {
+     "lost_support_m2": 0.31931,
+     "new_support_m2": 0.0,
+     "above60_m2": 30.04594,
+     "lower60_m2": 4.60186,
+     "above1m_abs_m2": 29.34157,
+     "max_jump_m": 21.943601,
+     "new_xy_m2": 0.88985,
+     "lost_xy_m2": 11.129
+    },
+    "02": {
+     "lost_support_m2": 0.31931,
+     "new_support_m2": 0.0,
+     "above60_m2": 30.04594,
+     "lower60_m2": 4.60186,
+     "above1m_abs_m2": 29.34157,
+     "max_jump_m": 21.943601,
+     "new_xy_m2": 0.88985,
+     "lost_xy_m2": 11.129
+    }
+   }
+  },
+  "views133": {
+   "rays": 25230969,
+   "raw": 0,
+   "body_ties": 0,
+   "visible": 0,
+   "over_100mm": 0,
+   "over_1m": 0,
+   "through": 0
+  },
+  "views60": {
+   "rays": 6114959,
+   "raw": 0,
+   "body_ties": 0,
+   "visible": 0,
+   "over_100mm": 0,
+   "over_1m": 0,
+   "through": 0
+  },
+  "far_uv": [
+   {
+    "pairs_gt_1e_minus_9": 0,
+    "max_area": 0.0
+   },
+   {
+    "pairs_gt_1e_minus_9": 0,
+    "max_area": 0.0
+   }
+  ],
+  "opaque_front_back": [
+   1592681,
+   0
+  ],
+  "topology": {
+   "open_edges": 92,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "pairs": {
+   "same": [
+    0,
+    0.0
+   ],
+   "opposed": [
+    24,
+    24.4755803
+   ]
+  },
+  "unsupported": 0,
+  "local": {
+   "tiers": [
+    {
+     "footing": [
+      4851,
+      4851,
+      4851,
+      4851,
+      4851
+     ],
+     "stairs_mm": [
+      [
+       1287,
+       0.006182
+      ],
+      [
+       1287,
+       0.005683
+      ],
+      [
+       1287,
+       0.005064
+      ],
+      [
+       1287,
+       0.005504
+      ]
+     ],
+     "ramp": [
+      10431,
+      0.005569
+     ]
+    },
+    {
+     "footing": [
+      4851,
+      4851,
+      4851,
+      4851,
+      4851
+     ],
+     "stairs_mm": [
+      [
+       1287,
+       0.006182
+      ],
+      [
+       1287,
+       0.005683
+      ],
+      [
+       1287,
+       0.005064
+      ],
+      [
+       1287,
+       0.005504
+      ]
+     ],
+     "ramp": [
+      10431,
+      0.005569
+     ]
+    },
+    {
+     "footing": [
+      4851,
+      4851,
+      4851,
+      4851,
+      4851
+     ],
+     "stairs_mm": [
+      [
+       1287,
+       0.002367
+      ],
+      [
+       1287,
+       0.002404
+      ],
+      [
+       1287,
+       0.002233
+      ],
+      [
+       1287,
+       0.002178
+      ]
+     ],
+     "ramp": [
+      10431,
+      0.002277
+     ],
+     "maximum_rail_um": 0.0
+    }
+   ],
+   "rail_both_directions": [
+    [
+     301,
+     0,
+     201,
+     201
+    ],
+    [
+     301,
+     0,
+     201,
+     201
+    ],
+    [
+     301,
+     0,
+     201,
+     201
+    ],
+    [
+     301,
+     0,
+     201,
+     201
+    ]
+   ]
+  },
+  "full": {
+   "key": "Columbia/AveryHall",
+   "triangles": 43249,
+   "nm_body_iou": 0.9993244,
+   "nm_body_max1": 0.52663,
+   "nm_body_roof": 0.0,
+   "nm_body_lost": 0.0,
+   "nm_body_new": 0.0,
+   "nm_body_integral": 0.17151,
+   "nm_full_iou": 0.9993244,
+   "nm_full_max1": 0.52663,
+   "nm_full_roof": 0.0,
+   "nm_full_lost": 0.0,
+   "nm_full_new": 0.0,
+   "nm_full_integral": 0.17151,
+   "mf_body_iou": 0.9771584,
+   "mf_body_max1": 10.55897,
+   "mf_body_roof": 1.64144,
+   "mf_body_lost": 10.320462,
+   "mf_body_new": 0.814102,
+   "mf_body_integral": 7.90109,
+   "mf_full_iou": 0.9771584,
+   "mf_full_max1": 10.55897,
+   "mf_full_roof": 1.64144,
+   "mf_full_lost": 10.320462,
+   "mf_full_new": 0.814102,
+   "mf_full_integral": 7.90109
+  }
+ }
+}

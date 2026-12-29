@@ -1,0 +1,64 @@
+{
+ "Columbia/AveryHall": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 20,
+    "return_edges": 18,
+    "both_perimeter": 2,
+    "interior": 18,
+    "interior_over_1mm": 18,
+    "deep": 18,
+    "worst": 0.3807992935181003
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": false,
+   "edges": {
+    "probe_edges": 20,
+    "return_edges": 1,
+    "both_perimeter": 20,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 2.4324145686544317e-06
+   },
+   "back_pixels": 1,
+   "candidates": [
+    25
+   ],
+   "front": [
+    0
+   ],
+   "back": [
+    0
+   ]
+  }
+ }
+}
