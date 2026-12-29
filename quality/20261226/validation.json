@@ -1,6 +1,6 @@
 {
   "bodies": 81,
-  "body_edits": 40,
+  "body_edits": 41,
   "checked_fbx": 176,
   "conflict_pixels_after": 0,
   "conflict_pixels_before": 731314,
@@ -9,6 +9,148 @@
     "prop": 8
   },
   "editor": "untested",
+  "equal_depth_hits": {
+    "complete": {
+      "NA_ButlerLibrary_11x7_LOD1": {
+        "after_sha256": "cb8113c6c67eaef31993d59606190eb9d122be894c78169e0c57d867f5cb198b",
+        "before_sha256": "b48486ad5d7f73bf97cdb251587c020f21ecdcfd3c63fc97f277ce7bf7bf3c67",
+        "support": {
+          "after": {
+            "backfaces": 1873,
+            "coincident": [
+              {
+                "back": 13799,
+                "back_m": 0.05999755859375,
+                "first_front": false,
+                "front": 45943,
+                "front_m": 0.05999755859375001,
+                "probe": 11265
+              },
+              {
+                "back": 13799,
+                "back_m": 0.05999755859375,
+                "first_front": false,
+                "front": 45943,
+                "front_m": 0.05999755859375001,
+                "probe": 30471
+              },
+              {
+                "back": 13799,
+                "back_m": 0.05999755859375,
+                "first_front": false,
+                "front": 45943,
+                "front_m": 0.05999755859375001,
+                "probe": 30476
+              },
+              {
+                "back": 13799,
+                "back_m": 0.0599975585937429,
+                "first_front": false,
+                "front": 45943,
+                "front_m": 0.0599975585937429,
+                "probe": 30480
+              },
+              {
+                "back": 13799,
+                "back_m": 0.05999755859375,
+                "first_front": false,
+                "front": 45943,
+                "front_m": 0.05999755859375001,
+                "probe": 30483
+              },
+              {
+                "back": 13799,
+                "back_m": 0.05999755859375,
+                "first_front": false,
+                "front": 45943,
+                "front_m": 0.05999755859375001,
+                "probe": 30485
+              },
+              {
+                "back": 13799,
+                "back_m": 0.05999755859375,
+                "first_front": false,
+                "front": 45943,
+                "front_m": 0.05999755859375001,
+                "probe": 30486
+              }
+            ],
+            "hits": 38442,
+            "max_depth_m": 0.060004,
+            "numeric_retests": 115,
+            "probes": 38442,
+            "within_3m": 38442
+          },
+          "before": {
+            "backfaces": 1866,
+            "coincident": [
+              {
+                "back": 13833,
+                "back_m": 0.05999755859375,
+                "first_front": true,
+                "front": 13718,
+                "front_m": 0.05999755859375,
+                "probe": 11265
+              },
+              {
+                "back": 13833,
+                "back_m": 0.05999755859375,
+                "first_front": true,
+                "front": 13718,
+                "front_m": 0.05999755859375,
+                "probe": 30471
+              },
+              {
+                "back": 13833,
+                "back_m": 0.05999755859375,
+                "first_front": true,
+                "front": 13718,
+                "front_m": 0.05999755859375,
+                "probe": 30476
+              },
+              {
+                "back": 13833,
+                "back_m": 0.0599975585937429,
+                "first_front": true,
+                "front": 13718,
+                "front_m": 0.059997558593742895,
+                "probe": 30480
+              },
+              {
+                "back": 13833,
+                "back_m": 0.05999755859375,
+                "first_front": true,
+                "front": 13718,
+                "front_m": 0.05999755859375,
+                "probe": 30483
+              },
+              {
+                "back": 13833,
+                "back_m": 0.05999755859375,
+                "first_front": true,
+                "front": 13718,
+                "front_m": 0.05999755859375,
+                "probe": 30485
+              },
+              {
+                "back": 13833,
+                "back_m": 0.05999755859375,
+                "first_front": true,
+                "front": 13718,
+                "front_m": 0.05999755859375,
+                "probe": 30486
+              }
+            ],
+            "hits": 38442,
+            "max_depth_m": 0.060004,
+            "numeric_retests": 115,
+            "probes": 38442,
+            "within_3m": 38442
+          }
+        }
+      }
+    }
+  },
   "extra_camera_conflict_pixels": 0,
   "families": 27,
   "files": {
@@ -17,12 +159,42 @@
     ".png": 242
   },
   "front_support_3m": 1540002,
-  "index_sha256": "5cf0633ac2674ae0444633a19f48b13a365dd6fb1c19f1c5f36f5645a15fbd8c",
+  "index_sha256": "d69437072dd4d821a9625aad4fe8ccb30a0c9720e1f4d57a6020a9fd84390b9a",
   "inspection": {
     "checked": 9,
     "inspect": 18
   },
-  "plan": "b50f5774019f86f18476a8a542382eec0956f22ee5755a4f5f5a03fd199c2a29",
+  "lot_edges": {
+    "affected": 4,
+    "spans": 18,
+    "table_sha256": "4284bb915566a293b6d83a231766409c5a288c66d4fafc5e545ae62ef459da4b"
+  },
+  "perspectives": {
+    "bodies_by_view_count": {
+      "168": 81
+    },
+    "comparisons": 3150,
+    "edits": 14,
+    "max_delta_m": 5.353232941374131e-06,
+    "placements": 0,
+    "standalone_after": 0,
+    "standalone_before": 477,
+    "supplementary_views": 168,
+    "table_sha256": "65b01e93d82f58636d3eea96ad750c42c5a897da4df12c623bf1e7249565ab41",
+    "within_member_after": 0,
+    "within_member_before": 0
+  },
+  "plan": "d18982c05afbd0f6b2042597b60d87200be789a4f0d7f52176f5017b322203ea",
+  "precision": {
+    "collapsed_uv16": 498916,
+    "inverted_uv16": 1326,
+    "meshes": 176,
+    "micro_triangles": 0,
+    "placements": 0,
+    "restored_corners": 0,
+    "table_sha256": "9e508fbbfb6967eed96da88212a9876ca0e8555aa9fc71ebee654663b823b975",
+    "tangent_edits": 0
+  },
   "project": "Columbia",
   "release": "not approved",
   "revision": "1590175edd5d3a1910372100e853c3d76fa48332",

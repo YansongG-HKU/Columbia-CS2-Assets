@@ -14,26 +14,53 @@ Blender 逐一回读了 176 个 FBX。18 组带有进一步观察项。**全套�
 
 请保留 [雕塑署名、来源、修改和许可](https://github.com/YansongG-HKU/Columbia-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/CREDITS.md)。Alma Mater 适用 CC BY 4.0，The Thinker 的改编模型适用 CC BY-SA 4.0。Butler Library 的外部草坪参考与架高草地区分记录。
 
+## 补充视角
+
+[分层复核](https://github.com/YansongG-HKU/Columbia-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/perspectives.csv)从首轮表面修复后开始。单体共设 168 个补充视角，包括 72 个 768 像素视角。先做几何相交检查，没有同向重叠对的主体可直接排除。单体冲突采样 477 → 0。14 个层级有补修，另做 3,150 次补修前后轮廓对照，最大可见深度变化为 0.00535 毫米。 部分视角也用于方案选择，和下面的复测有重合。不要将两组数字相加。 Fayerweather Hall 的远景主体沿相邻覆盖面的边缘收窄，保留两片原 UV 区域，主体仍为 500 个三角面。
+
+## 数值精度与切线
+
+[逐文件结果](https://github.com/YansongG-HKU/Columbia-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/precision.csv)包含 176 份 FBX 检查，其中 0 份仅供指定组合。核对原始平滑层长度、法线和已有切线数据。局部坐标和 UV 分别模拟转为单精度，检查三角形面积和朝向。未检出坍缩或翻转。
+
+作为敏感性检查，若进一步把 UV 直接量化到半精度，498,916 个三角面的 UV 会退化，另计 1,326 次朝向翻转。未确认 Editor 会做这种量化。原始 UV 保持现有精度，实机需近看小窗、细格栅和石材接缝。
+
+## 按名称标注的地块试放
+
+[外伸区间表](https://github.com/YansongG-HKU/Columbia-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/lot-edges.csv)按每格 8 米复核近、中、远三档。有 4 栋超出以原点居中的名称尺寸。高度取边界向外 1 毫米以外的三角形区域。`X_min` 与 `X_max` 的区间沿 Z 轴，`Z_min` 与 `Z_max` 的区间沿 X 轴。保留模型原尺寸、共享坐标、设置和文件名。以下为容纳全部网格的格数下限，需在独立预设核对道路、碰撞和坡地。
+
+| 建筑 | 坐标原点不变 | 外伸位置 |
+|---|---:|---|
+| Havemeyer Hall | 9 × 8 格 | 近、中景两侧各约 0.55 米，在 33.7 米以上 |
+| Kent Hall | 9 × 4 格 | 三档两侧各约 0.35 米，远景延伸到地面 |
+| Schermerhorn Hall | 9 × 6 格 | 近、中景两侧各约 0.30 米，在 25.9 米附近 |
+| Hamilton Hall | 9 × 4 格 | 近、中景两侧各约 0.40 米，在 25.3 米附近 |
+
+在 `NA_ButlerLibrary_11x7_LOD1` 的 38,442 条窗后射线中，7 条先命中的面朝向发生变化。最近命中背面的计数为 1,866 → 1,873。逐条分别检测正面、背面，修订前后均在同一深度找到两面，四次读数最大差不超过 10⁻¹⁰ 米。原始命中方向、两面编号与米制深度保存在 [validation.json](https://github.com/YansongG-HKU/Columbia-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/validation.json) 的 `equal_depth_hits.complete`。需在 Editor 近看该处室内、遮挡与闪烁。
+
 ## 表面与遮挡
 
 主体以调整表面前的版本作对照。在 25 个 512 像素视角和 32 个 640 像素视角中检查同向、局部距离不超过 0.02 毫米的重叠三角面。桥体另看下方。检查接近可见表层的采样点，标出基础色通道差至少 12 或法线差超过 5° 的冲突。同一视角中相同像素只计一次，再按视角和主体累计。
 
-- 共检查 81 个主体层级，修订 40 个。上述冲突采样数由 731,314 降至 0。
+- 共检查 81 个主体层级，修订 41 个。上述冲突采样数由 731,314 降至 0。
 - 修订处另用 96 个视角复测，桥体用 144 个。加测冲突 0 次。修订前后轮廓一致，深度变化超过 1 毫米的采样为零。部分加测视角用于修订取舍。
 - 窗后正向支撑在 3 米内命中 1,540,002 / 1,540,002 个探针。没有窗面时两项均为零。遮挡、背面命中、透明过滤、地基和光照仍需实机复查。
 
 ## 下载与重建
 
-仓库保存了[增量索引](https://github.com/YansongG-HKU/Columbia-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/payload/index.json)和 `changes.zip.partNNN` 分片。分片需要匹配的输入，不能直接导入。维护者可在 [GitHub Releases](https://github.com/YansongG-HKU/Columbia-CS2-Assets/releases) 查看未发布的草稿文件 `CS2-Columbia-20261226.zip`。草稿只供有相应仓库权限的协作者使用。
+仓库保存了[增量索引](https://github.com/YansongG-HKU/Columbia-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/payload/index.json)和 `changes.zip.partNNN` 分片。分片需要匹配的输入，不能直接导入。维护者可在 [GitHub Releases](https://github.com/YansongG-HKU/Columbia-CS2-Assets/releases) 查看未发布的草稿文件 `CS2-Columbia-20261226-r2.zip`。草稿只供有相应仓库权限的协作者使用。请选择与此版本同名的所有编号分卷和 `.parts.json`，其他版本留作回退。
 
 从[共用工具](https://github.com/YansongG-HKU/Columbia-CS2-Assets-Next/tree/model-qa/20261226-strict/tools/cs2_models)取同一分支的脚本，以下命令在该工具目录执行。`QUALITY` 表示此仓库的 `quality/20261226` 的实际路径。校验下载包需要 Python 3.11 或更新版本。独立地从 Git 获取索引，勿以包内索引自证。
 
+用 GitHub CLI 或从草稿下载后，在同一目录合并文件。把 `FULL_SHA256` 替换为本版草稿或 PR 所列完整 ZIP 摘要。在包含同名 ZIP 的目录中合并会被拒绝，已有完整包时从第三条命令开始。
+
 ```sh
-python delivery.py QUALITY CS2-Columbia-20261226.zip
+gh release download model-qa-20261226-strict -R YansongG-HKU/Columbia-CS2-Assets -p "CS2-Columbia-20261226-r2.zip.*" --skip-existing -D .
+python join_download.py CS2-Columbia-20261226-r2.zip.parts.json FULL_SHA256
+python delivery.py QUALITY CS2-Columbia-20261226-r2.zip
 python replay.py verify QUALITY/payload Ready/Columbia
 ```
 
-第一条校验下载包中的每个模型文件和复核记录，第二条校验解压后的模型目录。若持有来源清单所列的 `reference/` 或 `separated/` 原件，在单独环境安装 `zstandard==0.25.0`。用包含这些目录的路径替代 `INPUT`，向不存在的 `OUTPUT` 恢复。
+后两条分别校验包内文件及复核记录、解压后的模型目录。若持有来源清单所列的 `reference/` 或 `separated/` 原件，在单独环境安装 `zstandard==0.25.0`。用包含这些目录的路径替代 `INPUT`，向不存在的 `OUTPUT` 恢复。
 
 ```sh
 python replay.py restore QUALITY/payload INPUT OUTPUT

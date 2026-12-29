@@ -5,9 +5,9 @@
     "batch01/DodgeHall/NA_DodgeHall_9x5.fbx": {
       "base": "reference/batch01/DodgeHall/NA_DodgeHall_9x5.fbx",
       "base_sha256": "2ba16552bffb05d35aad9b93ac90757198d4a322a6f4d0a258f4f5487bd24501",
-      "patch": "c841a00cec752bc2cac9db318ba991476d0efcfca68a9bac8c04afadc1f1b67a",
-      "sha256": "13299ba611a33c27b5566474b9f733d39250153a80e360efbb6679f5b7e6bbfa",
-      "size": 1098188
+      "patch": "684a97cd8900bf989eadc81058a566de6d03961ea35835ed9090ab8dd887ed07",
+      "sha256": "d080cf484321ead39f75a4d80e08929594dcbbc6f993df5b13ce8a9554dc0d4c",
+      "size": 1098476
     },
     "batch01/DodgeHall/NA_DodgeHall_9x5_BaseColor.png": {
       "base": "reference/batch01/DodgeHall/NA_DodgeHall_9x5_BaseColor.png",
@@ -131,9 +131,9 @@
     "batch01/JohnJayHall/NA_JohnJayHall_8x4.fbx": {
       "base": "reference/batch01/JohnJayHall/NA_JohnJayHall_8x4.fbx",
       "base_sha256": "0ade5713f6b15610c2bf7278459ae6ab27ec74db02d638f8ae9109438975ca37",
-      "patch": "522e7d8fc9c3b8227a3ddfdc25a96917e528ae4275e15689a7cccfec6c6d9875",
-      "sha256": "468d2862a2d00ce3d5209c819e83c69957cf5a0cf1afb47a921f57e7eb5b6c69",
-      "size": 1482252
+      "patch": "35ce900e5248b7809aed9deab89fce0a0463ea45012d4f0216193282ee0e6a03",
+      "sha256": "da8567090f7cd5dd25aff2bc1d296fc507d7bb40067d443dc5e8a89ecea1ccc9",
+      "size": 1482316
     },
     "batch01/JohnJayHall/NA_JohnJayHall_8x4_BaseColor.png": {
       "base": "reference/batch01/JohnJayHall/NA_JohnJayHall_8x4_BaseColor.png",
@@ -163,9 +163,9 @@
     "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD1.fbx": {
       "base": "reference/batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD1.fbx",
       "base_sha256": "619bb7efd72975cea242beaa593fd11b54640efb7f6bf6542adf92b25f8c5173",
-      "patch": "af3a9e9a693857c9fb86ea677a4e61fa8862aa4f638c0d48dc321f3096376909",
-      "sha256": "a298e7586287d328da5c603099f2f087a43d02d39259280d800b39b43a1d4bfd",
-      "size": 885980
+      "patch": "5ac421580f4b4dd7c3924ba14607960e496a1d218eefd4daab216ce87d87d27e",
+      "sha256": "182ad7f2c031117da59a0565c84632e5f86c6a5132555e2719fcc506d3dc191c",
+      "size": 886044
     },
     "batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD1_Gls.fbx": {
       "base": "reference/batch01/JohnJayHall/NA_JohnJayHall_8x4_LOD1_Gls.fbx",
@@ -253,9 +253,9 @@
     "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10.fbx": {
       "base": "reference/batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10.fbx",
       "base_sha256": "5506d0c80923b5c90213f1b641198b8aac84461758f714d77af18ad94d73df8b",
-      "patch": "dff517792fe64de6cd02d817e99f76a6c2392dc4919fcf19656a0449ef1069c3",
-      "sha256": "f2da9ff2d9721f045ba389bdf4e94316cb0fabc533b9bb649ac343c328723909",
-      "size": 4758252
+      "patch": "d270f80d7413c45cdc3fc92d2adc5b99374fae7db2b3cda8e33196eae04eb86e",
+      "sha256": "dff01dca4db72ca783b53730c9f1a6677976dde7572813284568d767ca67e8e5",
+      "size": 4778108
     },
     "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_BaseColor.png": {
       "base": "reference/batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_BaseColor.png",
@@ -287,9 +287,9 @@
     "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD1.fbx": {
       "base": "reference/batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD1.fbx",
       "base_sha256": "f71420b5c56caedde39a14a8725c9d1d1b512b8fb44dcbcd5d6a7fa1ed843c14",
-      "patch": "bbcb89d596bc0017c4afd71bb7dcff57cb472861f5726f548dc2cd3388b7d030",
-      "sha256": "5a41cb2e35a53843b11f6e06284c8de9209ec57ab6620926397e15b64dbb12f1",
-      "size": 2533820
+      "patch": "c3436dfcdc664da0334a0ba9b5f765aa4bd49d56150cdf77e20096867b52459c",
+      "sha256": "65ad0413d2588d008c01bdc76fae5851c6f29841a30ab7cd5ad29e804c1e2fe6",
+      "size": 2534220
     },
     "batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD1_Gra.fbx": {
       "base": "reference/batch01/LowMemorialLibrary/NA_ColumbiaLowLibrary_13x10_LOD1_Gra.fbx",
@@ -512,9 +512,9 @@
     "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12.fbx": {
       "base": "reference/batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12.fbx",
       "base_sha256": "ac603c53e8d0cd33f428cd867153bbd11643b12b293e130461a48e86487f702b",
-      "patch": "c70892ed5066d01a4302758837ed5df15fbc4a59e4a885ce55e80ec9c9071232",
-      "sha256": "dca20cb10c0af9571762b91bd96cdd1fc7bfaa76d3189edcbe449ca3856f3ffb",
-      "size": 108108
+      "patch": "5556bc7d347d391c94b54d1bbbb20d544ac3a381593c4291fd24d06d3734a025",
+      "sha256": "72015811d66717d4d068ec38995a7e64eeb2311348f11b90747463acfe0e0319",
+      "size": 108124
     },
     "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_BaseColor.png": {
       "base": "reference/batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_BaseColor.png",
@@ -544,9 +544,9 @@
     "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD1.fbx": {
       "base": "reference/batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD1.fbx",
       "base_sha256": "c7e54b236ae95bd2cea74a1ace96f6a91b77b754894e4069681d57e9c113644e",
-      "patch": "79b658110276ebb501c495c143a0827a720f9185681680ce68ba40c1d3c6c05f",
-      "sha256": "0d323463958f19bed3252b3f8c0258c039ab2541f4b952965e328702239fea6b",
-      "size": 75084
+      "patch": "77acaf358584e077cb285f04b7a2557797c6447192f05bdb4122c866bddb6ec5",
+      "sha256": "d5b7283d682b35658ae2a1deddaac1d8499e742968a8537598bcab2336aa5320",
+      "size": 75100
     },
     "batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD1_Gls.fbx": {
       "base": "reference/batch01/UrisHallPlacementTrial/NA_UrisHallPlacementTrial_10x12_LOD1_Gls.fbx",
@@ -927,9 +927,9 @@
     "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5.fbx": {
       "base": "reference/batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5.fbx",
       "base_sha256": "b7cbd9ddc3ee52c1875b5d3f7b681323f98fe26b004cbe5babdbb2ddc7427a49",
-      "patch": "65d03e8322af158f5fdd138c8815a0e2837f955b847ebdc02ecdcaccbf17d99e",
-      "sha256": "d5fbde030b830c6e2195619475487bf646b61f63b960fdf4232a0f40ee675b7e",
-      "size": 724284
+      "patch": "97f3e853cb42a82084655b7c840f01716f193cd7aa98b95954fca7cd290dd015",
+      "sha256": "96c1f978ea15f3f72fb01fce215d5f5d5e5100df872ec308c510e973b6cc0e30",
+      "size": 725052
     },
     "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_BaseColor.png": {
       "base": "reference/batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_BaseColor.png",
@@ -980,9 +980,9 @@
     "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2.fbx": {
       "base": "reference/batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2.fbx",
       "base_sha256": "18b8144763ee2475ca791622ee1d7a30a4667332381347085e2d7dd547b9373e",
-      "patch": "014bbf38558c059a78be5baf7d77a32c67f42a0420ddb97cde4e6dca265cbbc9",
-      "sha256": "fc0538474fe60de873b0f9bdddf46c0a5577394a9cd1bf5043988dee60dfff47",
-      "size": 55740
+      "patch": "8b477ed4ca8ec9150984268986ec3eba5c1ea8966631020e03c0c98bf65bc647",
+      "sha256": "102b5b9c8c5c5f4290ce7f9122af217f229baf872b308eeed3b99afb357ea08b",
+      "size": 53404
     },
     "batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2_BaseColor.png": {
       "base": "reference/batch02/NA_FayerweatherHall_6x5/NA_FayerweatherHall_6x5_LOD2_BaseColor.png",
@@ -1796,9 +1796,9 @@
     "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6.fbx": {
       "base": "reference/batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6.fbx",
       "base_sha256": "2379a816cdce4e9cef619dc77c429fffed9af54056f6f4d5c1dc3a6be8e5099b",
-      "patch": "11828ac2704126bbfbe0ee62fa445eee9d0f7623771ca1f1de9be06a1b63a202",
-      "sha256": "fbb92077c4f6e43cde7afa48e500ca7fc4fa5ca1c00ccc891921bd3bb4253ebe",
-      "size": 947852
+      "patch": "d6457654caaedea481816727a9011411d336b0acb40e61899731b235c5f6b9ac",
+      "sha256": "e63f6a776122185988c6d683718dd7be9c3306af5c797cb1c9cd8fd4eaa639a9",
+      "size": 948268
     },
     "batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_BaseColor.png": {
       "base": "reference/batch02/NA_SchermerhornHall_8x6/NA_SchermerhornHall_8x6_BaseColor.png",
@@ -2260,9 +2260,9 @@
     "batch03/PupinHall/NA_PupinHall_8x3.fbx": {
       "base": "reference/batch03/PupinHall/NA_PupinHall_8x3.fbx",
       "base_sha256": "7d729cde122b518fb4b242419783e3664bda126685319d73e58ef3fd2aacab44",
-      "patch": "ebd89b294b1bd3a6804573cd25ecbb70d8f49907b2a8432de1394f5ecce4298e",
-      "sha256": "d05c686360773a9123065af4d368164ae0b9549a4d99070a63c9073531378ec7",
-      "size": 2303564
+      "patch": "837adb59c0a79d253f2a7cfd69a7f414156837db72c27872861d519e39c61bfa",
+      "sha256": "09ce47960abdedab37f68a9faeb1ef28c8b506b16607bec6601d23a651a2d806",
+      "size": 2303660
     },
     "batch03/PupinHall/NA_PupinHall_8x3_BaseColor.png": {
       "base": "reference/batch03/PupinHall/NA_PupinHall_8x3_BaseColor.png",
@@ -2294,9 +2294,9 @@
     "batch03/PupinHall/NA_PupinHall_8x3_LOD1.fbx": {
       "base": "reference/batch03/PupinHall/NA_PupinHall_8x3_LOD1.fbx",
       "base_sha256": "e2916f24e1a282a12f3ea1e953c5cb8f072dc3f1db562f5c0b1d8b5e2ad7bab0",
-      "patch": "dcd9c57ef9cbd62af2dcd89bf6f24810158167d0e9e302c7a28231473fae21dd",
-      "sha256": "395efea71c2d6f80b136c17ea86cdf1e481031d2808378c5cd3fb7d47fc75951",
-      "size": 1478972
+      "patch": "020f562f2958b4082d94e9e12e57bbfd53cf5e1a002c4ebdd877bd22279e3c40",
+      "sha256": "4332ba04c949445360f94cc905690e0034a3c062b84311ab484568b551b546fe",
+      "size": 1479036
     },
     "batch03/PupinHall/NA_PupinHall_8x3_LOD1_Gls.fbx": {
       "base": "reference/batch03/PupinHall/NA_PupinHall_8x3_LOD1_Gls.fbx",
@@ -2380,9 +2380,9 @@
     "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7.fbx": {
       "base": "reference/batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7.fbx",
       "base_sha256": "9e410fd3b80e9ece0bce84301137d853d1b11c4b0f09c16acd2fc5b60e224703",
-      "patch": "bb60dc6269259089c8dbc7fb215097da1ef4a8f1b1faf6d02f450f7c409d4eca",
-      "sha256": "fccfd6ebf962421f5bb0ef615525ad4d321118f117183ff71f91246e717cf30f",
-      "size": 2192380
+      "patch": "7417d63a72a3b3b1a8d0b350c3a4be3d2edf4811de9b94e3b32882e6048576c3",
+      "sha256": "21e008cb61b4834f9c75d133efb5837946ecf2ce0fe18bc53ca7fee346de3091",
+      "size": 2192716
     },
     "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_BaseColor.png": {
       "base": "reference/batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_BaseColor.png",
@@ -2419,9 +2419,9 @@
     "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD1.fbx": {
       "base": "reference/batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD1.fbx",
       "base_sha256": "ccc5a599f2d2bf574a839a87ae12695c3bcbcfe877e9e014af02d82b09066b4a",
-      "patch": "479bf0d54221f14db2c94bc80240c525f2f905368904e88a7ea40acd092d9583",
-      "sha256": "d9513e8e570fc455ce8e3b51a65946dffbda4488ac29d77e8f8633209972718e",
-      "size": 1014428
+      "patch": "bca07d16d5225f45d0dfcec0ec179409da7ded9e5ae83f64ec298a5bfd8037f7",
+      "sha256": "cb8113c6c67eaef31993d59606190eb9d122be894c78169e0c57d867f5cb198b",
+      "size": 1014652
     },
     "batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD1_Gls.fbx": {
       "base": "reference/batch04/NA_ButlerLibrary_11x7/NA_ButlerLibrary_11x7_LOD1_Gls.fbx",
@@ -2937,12 +2937,12 @@
   },
   "format": "cs2-model-checkpoint-1",
   "parts": {
-    "changes.zip.part001": "0f00f36f3dc0069f2b2662edea5f4f0ae3307e44c590162e79b8ded33e50e474",
-    "changes.zip.part002": "f2a99244ea6317848f4be49558fb42120eb6ee4885dd478c446df36d6df4a3db",
-    "changes.zip.part003": "9f47ef021dabd660838f2efeb76aa07670fd6e8a253135add8cc9b6ae97044ef",
-    "changes.zip.part004": "2fd628d2ed7016832abc12cfd65af48aab5f6718df56f7352a33df001bcf6664",
-    "changes.zip.part005": "93a3983d9265aa3b4daa61c84d6d5e43e051e047f27a6d131ee6d35ce09d1b8a",
-    "changes.zip.part006": "6c59a6268d1c0d9afdfb226aedbf37060906d773738a46057ecb84101ff67faf"
+    "changes.zip.part001": "d447dbc3b436cebbdba3d6e7cc26c15ad3c510fd5fea6c47d7da1d6cd886f258",
+    "changes.zip.part002": "e72cc1f8ed8b6639f383ce90c5df25897c09ff7c13deb1e45ceb1e03b0d4626d",
+    "changes.zip.part003": "d57d7d795d5fa34a79f6e6eb86bb43271c4b133e0c9c33365ffa4c05ecdd0d19",
+    "changes.zip.part004": "e996f599e7bccdc1625d311467c8beb971d582e08c11a21f7fa8f7c72279d721",
+    "changes.zip.part005": "37f274d5991cd08fd7cd60b73ff7b77f4d6aa11ae1dbca15541b4ef31822c908",
+    "changes.zip.part006": "3be4efcd29930771e81bb670704b4d7756fb1ef64c5974a238dd2a18377fd211"
   },
   "project": "Columbia",
   "release": "not approved",
