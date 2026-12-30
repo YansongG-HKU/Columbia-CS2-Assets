@@ -1,0 +1,784 @@
+{
+ "Columbia/AveryHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.82707656,
+    0.52317018,
+    0.20551723
+   ],
+   "scale": 13.6800658,
+   "center": [
+    22.4633357,
+    9.7862034,
+    8.3473285
+   ]
+  }
+ },
+ "Columbia/ButlerLibrary": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.80183314,
+    0.56109383,
+    0.20551723
+   ],
+   "scale": 23.5993451,
+   "center": [
+    -40.299998,
+    24.8596973,
+    5.6999938
+   ]
+  }
+ },
+ "Columbia/DodgeHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.93595245,
+    -0.2859295,
+    0.20551723
+   ],
+   "scale": 18.9786473,
+   "center": [
+    -30.0566673,
+    -7.8399968,
+    13.850001
+   ]
+  }
+ },
+ "Columbia/EarlHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.30960055,
+    0.92839117,
+    0.20551723
+   ],
+   "scale": 12.0919383,
+   "center": [
+    -6.8499996,
+    15.0000022,
+    15.5833324
+   ]
+  }
+ },
+ "Columbia/FurnaldHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.90284702,
+    0.37766376,
+    0.20551723
+   ],
+   "scale": 18.0909339,
+   "center": [
+    23.4566669,
+    11.2400017,
+    22.2500006
+   ]
+  }
+ },
+ "Columbia/HamiltonHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.8690954,
+    -0.44992871,
+    0.20551723
+   ],
+   "scale": 16.8908725,
+   "center": [
+    -29.5000013,
+    -11.9649982,
+    25.4000009
+   ]
+  }
+ },
+ "Columbia/HavemeyerHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.92475235,
+    -0.32030573,
+    0.20551723
+   ],
+   "scale": 21.8356097,
+   "center": [
+    -25.5833337,
+    -10.7999984,
+    33.4000003
+   ]
+  }
+ },
+ "Columbia/JohnJayHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.90226308,
+    -0.37905672,
+    0.20551723
+   ],
+   "scale": 18.8643591,
+   "center": [
+    29.1316662,
+    -13.1399937,
+    42.4300028
+   ]
+  }
+ },
+ "Columbia/KentHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.91613668,
+    0.34417474,
+    0.20551723
+   ],
+   "scale": 16.8526496,
+   "center": [
+    -26.7733332,
+    11.0400025,
+    8.7499959
+   ]
+  }
+ },
+ "Columbia/LernerHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.71750838,
+    -0.66554067,
+    0.20551723
+   ],
+   "scale": 22.1917583,
+   "center": [
+    -23.1999995,
+    -25.4666452,
+    19.2000287
+   ]
+  }
+ },
+ "Columbia/LewisohnHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.7337038,
+    -0.64764296,
+    0.20551723
+   ],
+   "scale": 13.9074503,
+   "center": [
+    16.5333335,
+    -9.8499978,
+    6.400003
+   ]
+  }
+ },
+ "Columbia/LowMemorialLibrary": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.33721149,
+    0.91872252,
+    0.20551723
+   ],
+   "scale": 30.0,
+   "center": [
+    -15.2999999,
+    34.7583377,
+    13.3799915
+   ]
+  }
+ },
+ "Columbia/MathematicsHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.88164878,
+    0.4248036,
+    0.20551723
+   ],
+   "scale": 16.2041054,
+   "center": [
+    20.1733329,
+    10.0900002,
+    5.5499991
+   ]
+  }
+ },
+ "Columbia/PhilosophyHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.73745314,
+    -0.64337045,
+    0.20551723
+   ],
+   "scale": 14.2098588,
+   "center": [
+    -16.5333335,
+    -9.8499988,
+    6.4000015
+   ]
+  }
+ },
+ "Columbia/PupinHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.90740984,
+    0.3665652,
+    0.20551723
+   ],
+   "scale": 19.5377964,
+   "center": [
+    -26.2833316,
+    9.7950029,
+    43.3666674
+   ]
+  }
+ },
+ "Columbia/SchermerhornHall": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.82597924,
+    0.52490091,
+    0.20551723
+   ],
+   "scale": 18.9968745,
+   "center": [
+    25.5666663,
+    15.6000013,
+    25.9999975
+   ]
+  }
+ },
+ "Columbia/StPaulsChapel": {
+  "approach": {
+   "size": 356,
+   "frames": [
+    "old0",
+    "old1",
+    "trial1",
+    "old2"
+   ],
+   "eye": [
+    0.325,
+    -1.0,
+    0.225
+   ]
+  },
+  "roof": {
+   "size": 364,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    -0.691,
+    1.0,
+    0.723
+   ]
+  },
+  "oblique": {
+   "size": 425,
+   "frames": [
+    "old1",
+    "trial1"
+   ],
+   "eye": [
+    0.21363256,
+    0.95505172,
+    0.20551723
+   ],
+   "scale": 14.3482184,
+   "center": [
+    5.2181228,
+    17.5114174,
+    0.9999958
+   ]
+  }
+ }
+}
